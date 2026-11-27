@@ -33,13 +33,13 @@ object EarningsEngine {
             }
         }
         val selected = work.filter(::touches)
-        if(salary==null||salary.includeExtras)selected.filter { it.status == ShiftStatus.SCHEDULED }.forEach { issues += Issue.UNCONFIRMED_SHIFT }
+        selected.filter { it.status == ShiftStatus.SCHEDULED }.forEach { issues += Issue.UNCONFIRMED_SHIFT }
         val completed = work.filter { it.status == ShiftStatus.COMPLETED }
         var latestEnd: Instant? = null
         var latestSelectedEnd: Instant? = null
         for (s in completed) {
             val selectedShift = touches(s)
-            if ((salary==null||salary.includeExtras) && (if (selectedShift) latestEnd else latestSelectedEnd)?.let { it > s.start.toInstant() } == true) issues += Issue.OVERLAPPING_WORK
+            if ((if (selectedShift) latestEnd else latestSelectedEnd)?.let { it > s.start.toInstant() } == true) issues += Issue.OVERLAPPING_WORK
             latestEnd = maxOf(latestEnd ?: s.end.toInstant(), s.end.toInstant())
             if (selectedShift) latestSelectedEnd = maxOf(latestSelectedEnd ?: s.end.toInstant(), s.end.toInstant())
         }
@@ -76,7 +76,7 @@ object EarningsEngine {
                 if (salary==null && s.hourlyRate == null && s.fixedPayment==null) issues += Issue.MISSING_RATE
                 unpaid += ticks.count { allocated(it) && it !in paidSet }
                 paidBreak += paid.count { t -> allocated(t) && s.breaks.any { it.paid && inBreak(t, it) } }
-                if ((salary==null||salary.includeExtras) && s.rules.any { it.threshold == Threshold.WEEKLY } && !weeklyContextConfirmed) issues += Issue.CONTEXT_REQUIRED
+                if (s.rules.any { it.threshold == Threshold.WEEKLY } && !weeklyContextConfirmed) issues += Issue.CONTEXT_REQUIRED
             }
             val fixedApplied = mutableSetOf<String>()
             data class Key(val category: Category, val ruleId: String?, val rate: BigDecimal?)

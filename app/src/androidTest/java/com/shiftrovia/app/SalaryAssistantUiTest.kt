@@ -50,6 +50,7 @@ class SalaryAssistantUiTest {
             val clipboard=context.getSystemService(android.content.Context.CLIPBOARD_SERVICE) as android.content.ClipboardManager
             assertEquals("Please help me review this recorded salary period.",clipboard.primaryClip!!.getItemAt(0).coerceToText(context).toString())
             val payment=runBlocking{Codec.readSalary(db.records().salaries().first().single().payload)}
+            assertTrue(payment.requiresNextPeriod)
             scenario.onActivity{runBlocking{ViewModelProvider(it)[AppModel::class.java].saveSalary(payment.copy(basePay=decimal("3200"),notes="Explicit user correction"))}}
             assertEquals(decimal("3000.00"),Codec.readEstimate(runBlocking{db.records().revisions().first().single().estimateJson}).gross)
             compose.onNodeWithTag("nav:4").performClick();compose.onNodeWithText("Plan, leave and reports").performScrollTo().performClick()

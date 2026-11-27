@@ -168,7 +168,7 @@
     <string name="delete_all_note">Ceci supprime permanentement les employeurs, les changements, les révisions payslip, les enregistrements de timer et les annexes cryptées. Les fichiers exportés et les copies du clipboard resteront hors de cette application.</string>
     <string name="premium">Première</string>
     <string name="billing_unavailable">L\'achat n\'est pas disponible dans cette construction de développement. Il n\'y a pas de frais et aucun droit simulé. Les prix et les limites de fonctionnalités ne sont pas définitives.</string>
-    <string name="version">Développement construit 0.1.0 · validation de sortie en attente</string>
+    <string name="version">Développement construit 0.2.0 · validation de sortie en attente</string>
     <string name="voice">Navigation vocale</string>
     <string name="voice_privacy">Voix utilise un fournisseur de parole installé, qui peut envoyer votre parole à son propre service. Seulement commencer si vous acceptez le traitement de ce fournisseur. Les enregistrements de changement et de payslip ne sont pas fournis. Contrôles de touch restent disponibles.</string>
     <string name="voice_commands">Dis un des étiquettes de navigation: Dashboard, Calendrier, Rentages, Payslips ou Plus. Aucun enregistrement financier n\'est modifié par un commandement vocal.</string>

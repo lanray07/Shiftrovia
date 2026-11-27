@@ -11,6 +11,7 @@ class SnapshotTest {
     @Test fun salarySnapshotKeepsAnnualInputsAndConfirmedPeriod(){
         val salary=SalaryPayment("salary","a",period.start,period.endInclusive,"GBP",decimal("3000.00"),true,true,decimal("36000.00"),12,"User checked contract",decimal("25.00"),decimal("-5.00"))
         assertEquals(salary,Codec.readSalary(Codec.salary(salary)))
+        assertFalse(Codec.readSalary(Codec.salary(salary.copy(requiresNextPeriod=false))).requiresNextPeriod)
         val e=PayEngine.calculate(period,listOf(shift),listOf(salary));assertEquals(e,Codec.readEstimate(Codec.estimate(e)))
         assertEquals(salary,Codec.readEstimate(Codec.estimate(e)).salary)
     }

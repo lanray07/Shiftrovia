@@ -18,6 +18,12 @@ class SalaryAssistantTest {
     @Test(expected=IllegalArgumentException::class) fun adjustmentsRequireExplanation(){salary.copy(adjustment=decimal("-50"))}
     @Test fun salaryCannotCrossEmployerOrCurrencyScope(){val e=PayEngine.calculate(period,listOf(shift),listOf(salary.copy(employerId="other")));assertEquals(decimal("147.50"),e.gross);assertNull(e.salary);val usd=PayEngine.calculate(period.copy(currency="USD"),listOf(shift.copy(currency="USD")),listOf(salary));assertEquals(decimal("147.50"),usd.gross)}
     @Test fun missingNextSalaryPeriodCannotSilentlyRevertToHourly(){val next=period.copy(start=period.start.plusMonths(1),endInclusive=period.start.plusMonths(1).withDayOfMonth(31));val s=shift.copy(start=shift.start.plusMonths(1),end=shift.end.plusMonths(1));assertTrue(Issue.MISSING_SALARY_PERIOD in PayEngine.calculate(next,listOf(s),listOf(salary)).issues);assertTrue(PayEngine.calculate(next,listOf(s),listOf(salary.copy(requiresNextPeriod=false))).complete)}
+    @Test fun salaryRetainsRecordedWorkValidationGuards(){
+        assertTrue(Issue.UNCONFIRMED_SHIFT in PayEngine.calculate(period,listOf(shift.copy(status=ShiftStatus.SCHEDULED)),listOf(salary)).issues)
+        assertTrue(Issue.OVERLAPPING_WORK in PayEngine.calculate(period,listOf(shift,shift.copy(id="overlap")),listOf(salary)).issues)
+        val weekly=shift.copy(rules=listOf(OvertimeRule("weekly",Threshold.WEEKLY,2400,decimal("1.5"))))
+        assertTrue(Issue.CONTEXT_REQUIRED in PayEngine.calculate(period,listOf(weekly),listOf(salary)).issues)
+    }
     @Test(expected=IllegalArgumentException::class) fun adjustedSalaryNeedsExplanation(){salary.copy(annualAmount=decimal("36000"),paymentsPerYear=12,basePay=decimal("2000"))}
     @Test fun annualSnapshotIsIndependentOfFutureChanges(){val saved=salary.copy(annualAmount=decimal("36000"),paymentsPerYear=12);val changed=saved.copy(annualAmount=decimal("48000"),basePay=decimal("4000"));assertEquals(decimal("3000"),saved.basePay);assertNotEquals(saved,changed)}
     @Test fun exactDraftAndOvernightAreReviewable(){val d=LocalAssistant.draft("2026-11-05 22:00 to 06:00",period.start,period.zone,"en");assertTrue(d.overnight);assertEquals(LocalDate.of(2026,11,6),d.end.toLocalDate())}

@@ -168,7 +168,7 @@
     <string name="delete_all_note">Detta permanent raderar arbetsgivare, växlingar, payslip recensioner, timer-registrar och krypterade bifogar. Exporterade filer och clipboard-kopior kommer att förbli utanför denna app.</string>
     <string name="premium">Premium</string>
     <string name="billing_unavailable">Inköp är inte tillgänglig i denna utveckling byggnad. Det finns ingen belastning och ingen simulerad rättighet. Priser och funktioner gränser är inte slutgiltiga.</string>
-    <string name="version">Utveckling bygg 0.1.0 · release validation pending</string>
+    <string name="version">Utveckling bygg 0.2.0 · release validation pending</string>
     <string name="voice">Röstnavigering</string>
     <string name="voice_privacy">Voice använder en installerad talleverantör, som kan skicka ditt tal till sin egen tjänst. Börja det endast om du håller med om den leverantörens hantering. Shift och payslip-registret levereras inte. Touch kontroller förblir tillgängliga.</string>
     <string name="voice_commands">Säg en av navigationsetiketterna: Dashboard, Kalender, Inkomst, Payslips eller Mer. Ingen finansiell rekord ändras av en röstkommando.</string>
