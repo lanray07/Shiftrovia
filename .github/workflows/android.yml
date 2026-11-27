@@ -1,5 +1,21 @@
 name: Android verification
-on: [push, pull_request]
+on:
+  push:
+    paths-ignore:
+      - 'deliverables/**'
+      - 'README.md'
+      - 'tools/render_*.py'
+      - 'tools/store-captions.json'
+      - 'tools/generate_store_metadata.py'
+      - 'tools/collect_delivery.py'
+  pull_request:
+    paths-ignore:
+      - 'deliverables/**'
+      - 'README.md'
+      - 'tools/render_*.py'
+      - 'tools/store-captions.json'
+      - 'tools/generate_store_metadata.py'
+      - 'tools/collect_delivery.py'
 permissions:
   contents: read
 jobs:

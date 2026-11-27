@@ -20,13 +20,13 @@ Amazon's test criteria require accurate listing assets, appropriate device behav
 
 ## Monetisation
 
-The £4.99 one-time price, `shiftrovia_premium_lifetime` SKU, palette and proposed tier limits are recommendations only. This development build charges nothing, grants no simulated entitlement and has no purchase SDK. Amazon product registration, receipt validation design, localised product retrieval, cancellation/failure handling, restore and sandbox tests remain required. [Official testing overview](https://www.developer.amazon.com/docs/in-app-purchasing/iap-testing-overview).
+The £4.99 one-time price, `shiftrovia_premium_lifetime` SKU, palette and proposed tier limits are recommendations only. An Amazon SDK adapter and signed receipt-verification boundary are implemented, with deterministic verifier tests. This development configuration charges nothing and grants no simulated entitlement. Approved product registration, store public keys, a deployed HTTPS verifier and real sandbox purchase/restore/cancellation tests remain required. [Official testing overview](https://www.developer.amazon.com/docs/in-app-purchasing/iap-testing-overview).
 
 Do not bundle ongoing paid inference into an uncosted lifetime entitlement. No remote inference provider is configured. Financial calculations are deterministic and do not use AI. The payroll enquiry draft is generated locally from a neutral template and is never sent automatically.
 
 ## Priorities
 
-1. Verify the complete native comparison workflow on a usable emulator and physical Fire tablet.
+1. The native comparison entry/correction workflow now passes on an API 30 emulator. Verify it independently on physical Fire hardware.
 2. Review real-world payroll component mapping with consented users, including rate changes, payroll cut-offs and adjustments.
 3. Add native date/time pickers, finer allowance configuration, further break-editing controls and clear source-record correction navigation.
 4. Connect the tested planning primitives to persistent rotation/leave screens; finish reminders, timesheets and backup/restore.

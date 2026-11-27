@@ -1,11 +1,131 @@
 [
   {
+    "name": "com.shiftrovia.core.CalendarExportTest",
+    "tests": 2,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "timestamp": "2026-11-27T19:20:59.791Z",
+    "cases": [
+      {
+        "name": "multibyteLinesStayWithinLimit",
+        "status": "PASS"
+      },
+      {
+        "name": "utcTimesAndEscapedSummary",
+        "status": "PASS"
+      }
+    ]
+  },
+  {
+    "name": "com.shiftrovia.core.EncryptedBackupTest",
+    "tests": 6,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "timestamp": "2026-11-27T19:20:59.880Z",
+    "cases": [
+      {
+        "name": "tamperingIsAuthenticated",
+        "status": "PASS"
+      },
+      {
+        "name": "shortPasswordRejected",
+        "status": "PASS"
+      },
+      {
+        "name": "repeatedBackupsUseDifferentSaltAndIv",
+        "status": "PASS"
+      },
+      {
+        "name": "invalidEnvelopeRejected",
+        "status": "PASS"
+      },
+      {
+        "name": "wrongPasswordDoesNotReturnPlaintext",
+        "status": "PASS"
+      },
+      {
+        "name": "portableRoundTrip",
+        "status": "PASS"
+      }
+    ]
+  },
+  {
+    "name": "com.shiftrovia.core.FixedPaymentTest",
+    "tests": 8,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "timestamp": "2026-11-27T19:21:02.585Z",
+    "cases": [
+      {
+        "name": "automaticOvertimeRequiresExplicitSeparateArrangement",
+        "status": "PASS"
+      },
+      {
+        "name": "unpaidBreakChangesAllocationButNotAgreedPayment",
+        "status": "PASS"
+      },
+      {
+        "name": "mixedHourlyAndFixedIsRejected",
+        "status": "PASS"
+      },
+      {
+        "name": "noPaidMinutesIsRejected",
+        "status": "PASS"
+      },
+      {
+        "name": "fixedPaymentIsBasicPayWithoutInventingOvertime",
+        "status": "PASS"
+      },
+      {
+        "name": "percentageAllowanceUsesFixedBase",
+        "status": "PASS"
+      },
+      {
+        "name": "splitPeriodsKeepExactUnroundedShares",
+        "status": "PASS"
+      },
+      {
+        "name": "explicitCurrencyRoundingIsAppliedOncePerCategory",
+        "status": "PASS"
+      }
+    ]
+  },
+  {
+    "name": "com.shiftrovia.core.PayCalendarTest",
+    "tests": 4,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "timestamp": "2026-11-27T19:21:02.720Z",
+    "cases": [
+      {
+        "name": "fortnightIncludesDayBeforeAnchor",
+        "status": "PASS"
+      },
+      {
+        "name": "monthEndAnchorDoesNotDrift",
+        "status": "PASS"
+      },
+      {
+        "name": "leapMonthBoundary",
+        "status": "PASS"
+      },
+      {
+        "name": "monthlyMidmonth",
+        "status": "PASS"
+      }
+    ]
+  },
+  {
     "name": "com.shiftrovia.core.PayrollTest",
     "tests": 59,
     "failures": 0,
     "errors": 0,
     "skipped": 0,
-    "timestamp": "2026-11-27T17:55:05.980Z",
+    "timestamp": "2026-11-27T19:21:02.741Z",
     "cases": [
       {
         "name": "unpaidOverridesOverlappingPaidBreak",
@@ -251,7 +371,7 @@
     "failures": 0,
     "errors": 0,
     "skipped": 0,
-    "timestamp": "2026-11-27T17:55:08.183Z",
+    "timestamp": "2026-11-27T19:21:03.240Z",
     "cases": [
       {
         "name": "requestedLeaveDoesNotReduceApprovedBalance",
@@ -284,12 +404,56 @@
     ]
   },
   {
+    "name": "com.shiftrovia.core.ReminderCadenceTest",
+    "tests": 3,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "timestamp": "2026-11-27T19:21:03.261Z",
+    "cases": [
+      {
+        "name": "todayBeforeNineIsIncludedButDeliveredReminderAdvances",
+        "status": "PASS"
+      },
+      {
+        "name": "localNineSurvivesDstAndUsesRequestedFrequency",
+        "status": "PASS"
+      },
+      {
+        "name": "monthEndDoesNotSkipFebruaryOrDrift",
+        "status": "PASS"
+      }
+    ]
+  },
+  {
+    "name": "com.shiftrovia.core.WorkloadTest",
+    "tests": 3,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "timestamp": "2026-11-27T19:21:03.264Z",
+    "cases": [
+      {
+        "name": "nestedOverlapDoesNotInventRest",
+        "status": "PASS"
+      },
+      {
+        "name": "overnightWorkCountsBothDatesAndCancelledWorkIsExcluded",
+        "status": "PASS"
+      },
+      {
+        "name": "adjacentShiftsAreNotOverlapping",
+        "status": "PASS"
+      }
+    ]
+  },
+  {
     "name": "com.shiftrovia.app.FormatsTest",
     "tests": 6,
     "failures": 0,
     "errors": 0,
     "skipped": 0,
-    "timestamp": "2026-11-27T18:00:31.537Z",
+    "timestamp": "2026-11-27T19:22:26.060Z",
     "cases": [
       {
         "name": "yenUsesNoFractionalDigits",
@@ -318,12 +482,50 @@
     ]
   },
   {
-    "name": "com.shiftrovia.app.SnapshotTest",
-    "tests": 6,
+    "name": "com.shiftrovia.app.ReceiptTokenTest",
+    "tests": 7,
     "failures": 0,
     "errors": 0,
     "skipped": 0,
-    "timestamp": "2026-11-27T18:00:31.632Z",
+    "timestamp": "2026-11-27T19:22:26.141Z",
+    "cases": [
+      {
+        "name": "wrongUserIsRejected",
+        "status": "PASS"
+      },
+      {
+        "name": "verifiedActiveReceipt",
+        "status": "PASS"
+      },
+      {
+        "name": "sandboxIsNotProductionEntitlement",
+        "status": "PASS"
+      },
+      {
+        "name": "cancellationCannotRemainActive",
+        "status": "PASS"
+      },
+      {
+        "name": "expiredProofIsNotGranted",
+        "status": "PASS"
+      },
+      {
+        "name": "wrongSkuIsRejected",
+        "status": "PASS"
+      },
+      {
+        "name": "alteredPayloadFailsSignature",
+        "status": "PASS"
+      }
+    ]
+  },
+  {
+    "name": "com.shiftrovia.app.SnapshotTest",
+    "tests": 8,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "timestamp": "2026-11-27T19:22:27.791Z",
     "cases": [
       {
         "name": "csvEscapesQuotationMarksAndFormulaStarts",
@@ -338,11 +540,19 @@
         "status": "PASS"
       },
       {
+        "name": "fixedPaymentAndSelectedRoundingSurviveSnapshot",
+        "status": "PASS"
+      },
+      {
         "name": "savedComparisonRetainsAllRowsAndFindings",
         "status": "PASS"
       },
       {
         "name": "shiftRateAndRulesRoundTripExactly",
+        "status": "PASS"
+      },
+      {
+        "name": "historicalSnapshotsDefaultToOriginalRounding",
         "status": "PASS"
       },
       {

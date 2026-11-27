@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.shiftrovia.core.FixedPaymentTest" tests="8" skipped="0" failures="0" errors="0" timestamp="2026-11-27T19:21:02.585Z" hostname="DESKTOP-MAKK9CA" time="0.132">
+  <properties/>
+  <testcase name="automaticOvertimeRequiresExplicitSeparateArrangement" classname="com.shiftrovia.core.FixedPaymentTest" time="0.01"/>
+  <testcase name="unpaidBreakChangesAllocationButNotAgreedPayment" classname="com.shiftrovia.core.FixedPaymentTest" time="0.07"/>
+  <testcase name="mixedHourlyAndFixedIsRejected" classname="com.shiftrovia.core.FixedPaymentTest" time="0.0"/>
+  <testcase name="noPaidMinutesIsRejected" classname="com.shiftrovia.core.FixedPaymentTest" time="0.004"/>
+  <testcase name="fixedPaymentIsBasicPayWithoutInventingOvertime" classname="com.shiftrovia.core.FixedPaymentTest" time="0.012"/>
+  <testcase name="percentageAllowanceUsesFixedBase" classname="com.shiftrovia.core.FixedPaymentTest" time="0.012"/>
+  <testcase name="splitPeriodsKeepExactUnroundedShares" classname="com.shiftrovia.core.FixedPaymentTest" time="0.005"/>
+  <testcase name="explicitCurrencyRoundingIsAppliedOncePerCategory" classname="com.shiftrovia.core.FixedPaymentTest" time="0.018"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

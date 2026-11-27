@@ -45,6 +45,14 @@ class PlanningControlsTest {
             val pattern=runBlocking{db.records().patterns().first().single()}
             assertEquals(3,org.json.JSONArray(pattern.cycleJson).length())
             assertTrue(runBlocking{db.records().shifts().first().size}>1)
+            compose.onNodeWithTag("field:worker_name").performScrollTo().performTextReplacement("Alex · fictional")
+            compose.onNodeWithText("Copy timesheet summary").performScrollTo().performClick()
+            compose.onNodeWithText("Export").performClick()
+            compose.waitForIdle()
+            val clipboard=context.getSystemService(android.content.Context.CLIPBOARD_SERVICE) as android.content.ClipboardManager
+            val text=clipboard.primaryClip!!.getItemAt(0).coerceToText(context).toString()
+            assertTrue(text.contains("Alex · fictional"));assertTrue(text.contains("Fictional studio"))
+            assertFalse(text.contains("£"));assertFalse(text.contains("175.05"))
         }
         db.close()
     }

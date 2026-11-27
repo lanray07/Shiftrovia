@@ -15,7 +15,7 @@ def copy(source, destination):
 copy("app/build/outputs/apk/debug/app-debug.apk", "android/debug/Shiftrovia-0.1.0-debug.apk")
 copy("app/build/outputs/apk/release/app-release-unsigned.apk", "android/release/Shiftrovia-0.1.0-release-unsigned.apk")
 copy("app/build/outputs/apk/androidTest/debug/app-debug-androidTest.apk", "android/tests/Shiftrovia-0.1.0-androidTest.apk")
-for name in ["verification-build.log", "final-build.log", "core-tests-verified.log", "localization-final.log", "emulator-final-attempt.log", "emulator.log"]:
+for name in ["verification-build.log", "final-build.log", "final-package.log", "core-tests-verified.log", "backend-tests.log", "localization-final.log", "emulator-final-attempt.log", "emulator.log"]:
     copy(name, "android/build-logs/" + name)
 copy("app/build/reports/lint-results-debug.html", "reports/lint-results-debug.html")
 copy("app/build/reports/lint-results-debug.xml", "reports/lint-results-debug.xml")
@@ -32,7 +32,7 @@ for pattern in ["core/build/test-results/test/TEST-*.xml", "app/build/test-resul
         copy(path.relative_to(root), "payroll-validation/junit/" + path.name)
 validation = out / "payroll-validation"; validation.mkdir(parents=True, exist_ok=True)
 (validation / "test-results.json").write_text(json.dumps(suites, indent=2), encoding="utf-8")
-report = ["# Calculation and snapshot test evidence", "", "Only executed JUnit results are listed. Device instrumentation is separate and has not been passed.", ""]
+report = ["# Calculation and snapshot test evidence", "", "Only executed JVM JUnit results are listed here. Executed native instrumentation and screenshots are recorded separately under native-validation and the release-readiness report.", ""]
 for suite in suites:
     report += [f'## {suite["name"]}', "", f'Tests: {suite["tests"]}; failures: {suite["failures"]}; errors: {suite["errors"]}; skipped: {suite["skipped"]}.', "", "| Test | Status |", "|---|---|"]
     report += [f'| {case["name"]} | {case["status"]} |' for case in suite["cases"]]

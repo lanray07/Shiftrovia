@@ -1,6 +1,54 @@
 # Calculation and snapshot test evidence
 
-Only executed JUnit results are listed. Device instrumentation is separate and has not been passed.
+Only executed JVM JUnit results are listed here. Executed native instrumentation and screenshots are recorded separately under native-validation and the release-readiness report.
+
+## com.shiftrovia.core.CalendarExportTest
+
+Tests: 2; failures: 0; errors: 0; skipped: 0.
+
+| Test | Status |
+|---|---|
+| multibyteLinesStayWithinLimit | PASS |
+| utcTimesAndEscapedSummary | PASS |
+
+## com.shiftrovia.core.EncryptedBackupTest
+
+Tests: 6; failures: 0; errors: 0; skipped: 0.
+
+| Test | Status |
+|---|---|
+| tamperingIsAuthenticated | PASS |
+| shortPasswordRejected | PASS |
+| repeatedBackupsUseDifferentSaltAndIv | PASS |
+| invalidEnvelopeRejected | PASS |
+| wrongPasswordDoesNotReturnPlaintext | PASS |
+| portableRoundTrip | PASS |
+
+## com.shiftrovia.core.FixedPaymentTest
+
+Tests: 8; failures: 0; errors: 0; skipped: 0.
+
+| Test | Status |
+|---|---|
+| automaticOvertimeRequiresExplicitSeparateArrangement | PASS |
+| unpaidBreakChangesAllocationButNotAgreedPayment | PASS |
+| mixedHourlyAndFixedIsRejected | PASS |
+| noPaidMinutesIsRejected | PASS |
+| fixedPaymentIsBasicPayWithoutInventingOvertime | PASS |
+| percentageAllowanceUsesFixedBase | PASS |
+| splitPeriodsKeepExactUnroundedShares | PASS |
+| explicitCurrencyRoundingIsAppliedOncePerCategory | PASS |
+
+## com.shiftrovia.core.PayCalendarTest
+
+Tests: 4; failures: 0; errors: 0; skipped: 0.
+
+| Test | Status |
+|---|---|
+| fortnightIncludesDayBeforeAnchor | PASS |
+| monthEndAnchorDoesNotDrift | PASS |
+| leapMonthBoundary | PASS |
+| monthlyMidmonth | PASS |
 
 ## com.shiftrovia.core.PayrollTest
 
@@ -82,6 +130,26 @@ Tests: 7; failures: 0; errors: 0; skipped: 0.
 | hourlyLeaveAndEmployerIsolation | PASS |
 | datesBeforeAnchorUseCycleCorrectly | PASS |
 
+## com.shiftrovia.core.ReminderCadenceTest
+
+Tests: 3; failures: 0; errors: 0; skipped: 0.
+
+| Test | Status |
+|---|---|
+| todayBeforeNineIsIncludedButDeliveredReminderAdvances | PASS |
+| localNineSurvivesDstAndUsesRequestedFrequency | PASS |
+| monthEndDoesNotSkipFebruaryOrDrift | PASS |
+
+## com.shiftrovia.core.WorkloadTest
+
+Tests: 3; failures: 0; errors: 0; skipped: 0.
+
+| Test | Status |
+|---|---|
+| nestedOverlapDoesNotInventRest | PASS |
+| overnightWorkCountsBothDatesAndCancelledWorkIsExcluded | PASS |
+| adjacentShiftsAreNotOverlapping | PASS |
+
 ## com.shiftrovia.app.FormatsTest
 
 Tests: 6; failures: 0; errors: 0; skipped: 0.
@@ -95,15 +163,31 @@ Tests: 6; failures: 0; errors: 0; skipped: 0.
 | unknownIsNeverRenderedAsZero | PASS |
 | germanFormattingUsesCommaForCurrencyFraction | PASS |
 
+## com.shiftrovia.app.ReceiptTokenTest
+
+Tests: 7; failures: 0; errors: 0; skipped: 0.
+
+| Test | Status |
+|---|---|
+| wrongUserIsRejected | PASS |
+| verifiedActiveReceipt | PASS |
+| sandboxIsNotProductionEntitlement | PASS |
+| cancellationCannotRemainActive | PASS |
+| expiredProofIsNotGranted | PASS |
+| wrongSkuIsRejected | PASS |
+| alteredPayloadFailsSignature | PASS |
+
 ## com.shiftrovia.app.SnapshotTest
 
-Tests: 6; failures: 0; errors: 0; skipped: 0.
+Tests: 8; failures: 0; errors: 0; skipped: 0.
 
 | Test | Status |
 |---|---|
 | csvEscapesQuotationMarksAndFormulaStarts | PASS |
 | repeatingFractionLedgerAmountsPersistAsStrings | PASS |
 | futureRateEditCannotMutateSerializedSnapshot | PASS |
+| fixedPaymentAndSelectedRoundingSurviveSnapshot | PASS |
 | savedComparisonRetainsAllRowsAndFindings | PASS |
 | shiftRateAndRulesRoundTripExactly | PASS |
+| historicalSnapshotsDefaultToOriginalRounding | PASS |
 | optionalPayslipAmountsRetainNullAndScale | PASS |
