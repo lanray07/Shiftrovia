@@ -18,6 +18,7 @@ import java.time.format.FormatStyle
     Panel {
         Text(tr(R.string.calculation_trail),Modifier.testTag("comparison:ledger"),style=MaterialTheme.typography.titleLarge)
         Text(tr(R.string.rounding_note));Text(tr(roundingLabel(expected.period.rounding)))
+        expected.salary?.let{s->Text(tr(R.string.salary_base)+" · ${s.start} — ${s.endInclusive}");Text(tr(R.string.salary_scope_note));Text(s.notes);s.annualAmount?.let{PairLine(tr(R.string.annual_salary),formatMoney(it,s.currency,locale()));PairLine(tr(R.string.salary_payment_count),s.paymentsPerYear.toString())}}
         expected.lines.forEach{line->
             val source=sources[line.shiftId]
             val label=when(line.category){Category.REGULAR->R.string.basic_pay;Category.OVERTIME->R.string.overtime_pay;Category.ALLOWANCE->R.string.allowances;Category.BONUS->R.string.bonuses;Category.ADJUSTMENT->R.string.adjustments}

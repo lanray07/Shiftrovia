@@ -6,6 +6,8 @@ import org.json.JSONObject
 import java.time.*
 
 object Codec {
+    fun salary(s:SalaryPayment):String=obj("id" to s.id,"employer" to s.employerId,"start" to s.start,"end" to s.endInclusive,"currency" to s.currency,"base" to s.basePay,"confirmed" to s.confirmed,"extras" to s.includeExtras,"annual" to s.annualAmount,"payments" to s.paymentsPerYear,"notes" to s.notes,"bonus" to s.bonus,"adjustment" to s.adjustment).toString()
+    fun readSalary(raw:String):SalaryPayment{val j=JSONObject(raw);return SalaryPayment(j.getString("id"),j.getString("employer"),LocalDate.parse(j.getString("start")),LocalDate.parse(j.getString("end")),j.getString("currency"),j.amount("base")!!,j.getBoolean("confirmed"),j.getBoolean("extras"),j.amount("annual"),if(j.isNull("payments"))null else j.getInt("payments"),j.getString("notes"),j.amount("bonus") ?: ZERO,j.amount("adjustment") ?: ZERO)}
     private fun JSONObject.optional(key: String) = if (isNull(key) || !has(key)) null else getString(key)
     private fun JSONObject.amount(key: String) = optional(key)?.let(::decimal)
     // Decimal strings survive Android JSONTokener, which otherwise parses JSON fractions through Double.
@@ -38,7 +40,7 @@ object Codec {
             j.amount("regularHours"), j.amount("overtimeHours"), j.amount("basic"), j.amount("ot"), j.amount("allowances"), j.amount("bonuses"), j.amount("adjustments"), j.amount("gross"), j.amount("deductions"), j.amount("net"), j.getBoolean("confirmed"), j.getBoolean("breakdownComplete"), j.getString("notes"))
     }
     fun estimate(e: Estimate) = obj("employer" to e.period.employerId, "start" to e.period.start, "end" to e.period.endInclusive, "zone" to e.period.zone, "currency" to e.period.currency, "allocation" to e.period.allocation,"rounding" to e.period.rounding,
-        "regular" to e.regularMinutes, "ot" to e.overtimeMinutes, "unpaid" to e.unpaidMinutes, "paidBreak" to e.paidBreakMinutes,
+        "regular" to e.regularMinutes, "ot" to e.overtimeMinutes, "unpaid" to e.unpaidMinutes, "paidBreak" to e.paidBreakMinutes,"salary" to e.salary?.let(::salary),
         "issues" to JSONArray(e.issues.map { it.name }), "ids" to JSONArray(e.sourceShiftIds), "assumptions" to JSONArray(e.assumptions),
         "lines" to JSONArray(e.lines.map { obj("shift" to it.shiftId, "category" to it.category, "rule" to it.ruleId, "minutes" to it.minutes, "amount" to it.exactAmount, "rate" to it.rate, "note" to it.note) })).toString()
     fun readEstimate(raw: String): Estimate {
@@ -46,7 +48,7 @@ object Codec {
         fun strings(key: String) = j.getJSONArray(key).let { a -> (0 until a.length()).map { a.getString(it) } }
         return Estimate(PayPeriod(j.getString("employer"), LocalDate.parse(j.getString("start")), LocalDate.parse(j.getString("end")), ZoneId.of(j.getString("zone")), j.getString("currency"), Allocation.valueOf(j.getString("allocation")),j.optional("rounding")?.let(java.math.RoundingMode::valueOf) ?: java.math.RoundingMode.HALF_UP),
             j.getJSONArray("lines").objects().map { LedgerLine(it.getString("shift"), Category.valueOf(it.getString("category")), it.optional("rule"), it.getLong("minutes"), it.amount("amount")!!, it.amount("rate"), it.getString("note")) },
-            strings("issues").map(Issue::valueOf).toSet(), j.getLong("regular"), j.getLong("ot"), j.getLong("unpaid"), j.getLong("paidBreak"), strings("ids"), strings("assumptions"))
+            strings("issues").map(Issue::valueOf).toSet(), j.getLong("regular"), j.getLong("ot"), j.getLong("unpaid"), j.getLong("paidBreak"), strings("ids"), strings("assumptions"),j.optional("salary")?.let(::readSalary))
     }
     fun comparison(c: Comparison) = obj("status" to c.status, "version" to c.engineVersion, "difference" to c.grossDifference,
         "unexplained" to c.unexplainedDifference, "findings" to JSONArray(c.findings.map { it.name }), "rows" to JSONArray(c.rows.map { obj("key" to it.key, "expected" to it.expected, "actual" to it.actual, "monetary" to it.monetary) })).toString()

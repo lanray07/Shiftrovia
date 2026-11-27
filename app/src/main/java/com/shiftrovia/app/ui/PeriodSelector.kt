@@ -26,7 +26,7 @@ import java.time.format.*
 
 @Composable fun CurrencyChoice(state:AppState,employer:String,initial:String):String {
     var selected by rememberSaveable(employer){mutableStateOf(initial)};var open by remember{mutableStateOf(false)}
-    val currencies=(state.shifts.filter{it.employerId==employer}.map{it.currency}+initial).distinct().sorted()
+    val currencies=(state.shifts.filter{it.employerId==employer}.map{it.currency}+state.salaries.filter{it.employerId==employer}.map{it.currency}+initial).distinct().sorted()
     if(currencies.size>1){OutlinedButton({open=true}){Text(tr(R.string.currency_display)+" · "+selected)};DropdownMenu(open,{open=false}){currencies.forEach{currency->DropdownMenuItem({Text(currency)},{selected=currency;open=false})}}}
     return selected
 }

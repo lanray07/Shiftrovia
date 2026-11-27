@@ -12,6 +12,13 @@ import org.junit.runner.RunWith
 @RunWith(AndroidJUnit4::class)
 class MigrationTest {
     @get:Rule val helper=MigrationTestHelper(InstrumentationRegistry.getInstrumentation(),ShiftroviaDatabase::class.java)
+    @Test fun salaryMigrationKeepsJobsAndAllowsSalaryRecords(){
+        helper.createDatabase("migration-3-4",3).apply{execSQL("INSERT INTO employers(id,name,currency,rate,archived) VALUES('retained','Existing employer','GBP','15',0)");execSQL("INSERT INTO jobs(id,employerId,title,rate,currency,effectiveFrom,archived) VALUES('job','retained','Retained role','15','GBP','2026-01-01',0)");close()}
+        val db=helper.runMigrationsAndValidate("migration-3-4",4,true,MIGRATION_3_4)
+        db.query("SELECT name FROM employers").use{assertTrue(it.moveToFirst());assertEquals("Existing employer",it.getString(0))}
+        db.query("SELECT title FROM jobs").use{assertTrue(it.moveToFirst());assertEquals("Retained role",it.getString(0))}
+        db.execSQL("INSERT INTO salary_payments(id,employerId,payload) VALUES('s','retained','{}')");db.close()
+    }
     @Test fun migrationPreservesExistingEmployerAndCreatesPlanningTables() {
         helper.createDatabase("migration-1-2",1).apply {execSQL("INSERT INTO employers(id,name,currency,rate,archived) VALUES('retained','Existing employer','GBP','15.25',0)");close()}
         val migrated=helper.runMigrationsAndValidate("migration-1-2",2,true,MIGRATION_1_2)

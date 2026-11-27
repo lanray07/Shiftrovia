@@ -19,7 +19,7 @@ import java.time.ZonedDateTime
 import java.util.UUID
 
 private val Application.preferences by preferencesDataStore("settings")
-data class AppState(val employers: List<EmployerEntity> = emptyList(), val shifts: List<Shift> = emptyList(), val revisions: List<PayslipRevision> = emptyList(), val timer: TimerEntity? = null, val loaded: Boolean = false, val planning: PlanningState = PlanningState(),val jobs:List<JobEntity> = emptyList())
+data class AppState(val employers: List<EmployerEntity> = emptyList(), val shifts: List<Shift> = emptyList(), val revisions: List<PayslipRevision> = emptyList(), val timer: TimerEntity? = null, val loaded: Boolean = false, val planning: PlanningState = PlanningState(),val jobs:List<JobEntity> = emptyList(),val salaries:List<SalaryPayment> = emptyList())
 class AppModel(app: Application) : AndroidViewModel(app) {
     val billing=com.shiftrovia.app.billing.AmazonBilling(app,viewModelScope)
     val database = ShiftroviaDatabase.open(app)
@@ -29,11 +29,16 @@ class AppModel(app: Application) : AndroidViewModel(app) {
     private val planning = combine(dao.patterns(), dao.leave(), dao.policies(), dao.payConfigs()) { patterns, leave, policies, pay -> PlanningState(patterns, leave, policies, pay) }
     val state = combine(combine(dao.employers(), dao.shifts(), dao.revisions(), dao.timer()) { employers, shifts, revisions, timer ->
         AppState(employers, shifts.map { Codec.readShift(it.payload) }, revisions, timer, true)
-    }, planning,dao.jobs()) { base, planning,jobs -> base.copy(planning = planning,jobs=jobs) }.catch { error.value = true }.stateIn(viewModelScope, SharingStarted.WhileSubscribed(5000), AppState())
+    }, planning,dao.jobs(),dao.salaries()) { base, planning,jobs,salaries -> base.copy(planning = planning,jobs=jobs,salaries=salaries.map{Codec.readSalary(it.payload)}) }.catch { error.value = true }.stateIn(viewModelScope, SharingStarted.WhileSubscribed(5000), AppState())
     val settings = app.preferences.data.catch { emit(emptyPreferences()) }.map { it[stringPreferencesKey("locale")] ?: "" }.stateIn(viewModelScope, SharingStarted.Eagerly, "")
     fun run(action: suspend () -> Unit) { viewModelScope.launch { try { action() } catch (_: Exception) { error.value = true } } }
     fun locale(tag: String) = run { getApplication<Application>().preferences.edit { it[stringPreferencesKey("locale")] = tag };getApplication<Application>().getSharedPreferences("device_options",android.content.Context.MODE_PRIVATE).edit().putString("locale",tag).apply() }
     fun employer(value: EmployerEntity) = run { dao.saveEmployer(value) }
+    suspend fun saveSalary(value:SalaryPayment)=withContext(Dispatchers.IO){database.withTransaction{
+        require(dao.salaryRecords().map{Codec.readSalary(it.payload)}.none{it.id!=value.id&&it.employerId==value.employerId&&it.currency==value.currency&&it.start<=value.endInclusive&&it.endInclusive>=value.start}){"Overlapping salary periods"}
+        dao.saveSalary(SalaryEntity(value.id,value.employerId,Codec.salary(value)))
+    }}
+    fun deleteSalary(id:String)=run{dao.deleteSalary(id)}
     fun job(value:JobEntity)=run{require(value.title.isNotBlank());java.time.LocalDate.parse(value.effectiveFrom);MoneyPolicy(value.currency);value.rate?.let{val amount=decimal(it);validateAmount(amount);require(amount>=ZERO)};dao.saveJob(value)}
     fun shift(value: Shift) = run { val previous = dao.findShift(value.id); dao.saveShift(ShiftEntity(value.id, value.employerId, Codec.shift(value), previous?.patternId)); Reminders.schedule(getApplication(),value) }
     fun finishTimer(value: Shift) = run { database.withTransaction { dao.saveShift(ShiftEntity(value.id, value.employerId, Codec.shift(value))); dao.clearTimer() } }

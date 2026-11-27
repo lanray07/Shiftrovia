@@ -17,9 +17,10 @@ fun canRecognize(activity: Activity) = SpeechRecognizer.isRecognitionAvailable(a
 class SpokenFeedback(activity: Activity) {
     private var ready = false
     private val engine = TextToSpeech(activity) { ready = it == TextToSpeech.SUCCESS }
-    fun say(text: String, locale: Locale): Boolean {
+    fun say(text: String, locale: Locale,offlineOnly:Boolean=false): Boolean {
         if (!ready || engine.isLanguageAvailable(locale) < TextToSpeech.LANG_AVAILABLE) return false
         engine.language = locale
+        if(offlineOnly){val voice=engine.voices?.filter{!it.isNetworkConnectionRequired&&it.locale.language==locale.language}?.sortedByDescending{it.locale.country==locale.country}?.firstOrNull() ?: return false;engine.voice=voice}
         return engine.speak(text, TextToSpeech.QUEUE_FLUSH, null, "shiftrovia") == TextToSpeech.SUCCESS
     }
     fun close() { engine.stop(); engine.shutdown() }

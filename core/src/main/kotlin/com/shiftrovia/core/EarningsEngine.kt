@@ -7,13 +7,16 @@ import java.time.temporal.TemporalAdjusters
 
 /** Pure deterministic engine. Input rates/rules are historical snapshots, never live employer defaults. */
 object EarningsEngine {
-    const val VERSION = "1.1.0"
+    const val VERSION = "1.2.0"
     private val mc = MathContext.DECIMAL128
     private data class Minute(val instant: Instant, val local: LocalDateTime, val sourceWall: LocalDateTime)
-    fun calculate(period: PayPeriod, shifts: List<Shift>, weeklyContextConfirmed: Boolean = false): Estimate {
+    fun calculate(period: PayPeriod, shifts: List<Shift>, weeklyContextConfirmed: Boolean = false,salary:SalaryPayment?=null): Estimate {
+        salary?.let{require(it.employerId==period.employerId && it.currency==period.currency && it.start==period.start && it.endInclusive==period.endInclusive)}
         require(shifts.map { it.id }.distinct().size == shifts.size) { "Duplicate shift IDs" }
         val issues = linkedSetOf<Issue>()
         val lines = mutableListOf<LedgerLine>()
+        if(salary!=null){lines+=LedgerLine("salary:${salary.id}",Category.REGULAR,"salary",0,salary.basePay,null,"confirmed period salary; hourly base excluded");if(!salary.confirmed)issues+=Issue.UNCONFIRMED_SALARY}
+        salary?.let{s->if(s.bonus.compareTo(ZERO)!=0)lines+=LedgerLine("salary:${s.id}",Category.BONUS,"salary-bonus",0,s.bonus,null,"user-recorded period bonus");if(s.adjustment.compareTo(ZERO)!=0)lines+=LedgerLine("salary:${s.id}",Category.ADJUSTMENT,"salary-adjustment",0,s.adjustment,null,"user-recorded explained adjustment")}
         val ids = mutableListOf<String>()
         val daily = mutableMapOf<LocalDate, Long>()
         val weekly = mutableMapOf<LocalDate, Long>()
@@ -30,17 +33,17 @@ object EarningsEngine {
             }
         }
         val selected = work.filter(::touches)
-        selected.filter { it.status == ShiftStatus.SCHEDULED }.forEach { issues += Issue.UNCONFIRMED_SHIFT }
+        if(salary==null||salary.includeExtras)selected.filter { it.status == ShiftStatus.SCHEDULED }.forEach { issues += Issue.UNCONFIRMED_SHIFT }
         val completed = work.filter { it.status == ShiftStatus.COMPLETED }
         var latestEnd: Instant? = null
         var latestSelectedEnd: Instant? = null
         for (s in completed) {
             val selectedShift = touches(s)
-            if ((if (selectedShift) latestEnd else latestSelectedEnd)?.let { it > s.start.toInstant() } == true) issues += Issue.OVERLAPPING_WORK
+            if ((salary==null||salary.includeExtras) && (if (selectedShift) latestEnd else latestSelectedEnd)?.let { it > s.start.toInstant() } == true) issues += Issue.OVERLAPPING_WORK
             latestEnd = maxOf(latestEnd ?: s.end.toInstant(), s.end.toInstant())
             if (selectedShift) latestSelectedEnd = maxOf(latestSelectedEnd ?: s.end.toInstant(), s.end.toInstant())
         }
-        if (selected.none { it.status == ShiftStatus.COMPLETED }) issues += Issue.NO_COMPLETED_WORK
+        if (salary==null && selected.none { it.status == ShiftStatus.COMPLETED }) issues += Issue.NO_COMPLETED_WORK
         val contextStart = minOf(period.start, selected.minOfOrNull { it.start.withZoneSameInstant(period.zone).toLocalDate() } ?: period.start)
             .with(TemporalAdjusters.previousOrSame(DayOfWeek.MONDAY)).atStartOfDay(period.zone).toInstant()
         val contextEnd = maxOf(period.endInclusive, selected.maxOfOrNull { it.end.withZoneSameInstant(period.zone).toLocalDate() } ?: period.endInclusive)
@@ -70,10 +73,10 @@ object EarningsEngine {
             require(s.manualOvertimeMinutes <= paid.size) { "Overtime exceeds paid work" }
             if (touches(s)) {
                 ids += s.id
-                if (s.hourlyRate == null && s.fixedPayment==null) issues += Issue.MISSING_RATE
+                if (salary==null && s.hourlyRate == null && s.fixedPayment==null) issues += Issue.MISSING_RATE
                 unpaid += ticks.count { allocated(it) && it !in paidSet }
                 paidBreak += paid.count { t -> allocated(t) && s.breaks.any { it.paid && inBreak(t, it) } }
-                if (s.rules.any { it.threshold == Threshold.WEEKLY } && !weeklyContextConfirmed) issues += Issue.CONTEXT_REQUIRED
+                if ((salary==null||salary.includeExtras) && s.rules.any { it.threshold == Threshold.WEEKLY } && !weeklyContextConfirmed) issues += Issue.CONTEXT_REQUIRED
             }
             val fixedApplied = mutableSetOf<String>()
             data class Key(val category: Category, val ruleId: String?, val rate: BigDecimal?)
@@ -102,11 +105,15 @@ object EarningsEngine {
                     val rate = s.hourlyRate ?: s.fixedPayment?.multiply(BigDecimal(60))?.divide(BigDecimal(paid.size),mc)
                     // Difference of cumulative shares preserves the exact fixed amount across split periods.
                     val baseMinute=s.fixedPayment?.let{amount->amount.multiply(BigDecimal(index+1)).divide(BigDecimal(paid.size),mc)-amount.multiply(BigDecimal(index)).divide(BigDecimal(paid.size),mc)}
-                    if (rate != null) {
+                    if(salary!=null && !isOt)add(Category.REGULAR,"salary-covered",null,ZERO,1)
+                    if(salary!=null && isOt && !salary.includeExtras)add(Category.OVERTIME,"salary-covered",null,ZERO,1)
+                    if(salary!=null && salary.includeExtras && isOt && rate==null)issues+=Issue.MISSING_RATE
+                    if (rate != null && (salary==null || (salary.includeExtras && isOt))) {
                         add(if (isOt) Category.OVERTIME else Category.REGULAR, if (manual) "manual" else rule?.id,
                             rate.multiply(multiplier), baseMinute ?: rate.multiply(multiplier).divide(BigDecimal(60), mc), 1)
                     }
-                    s.allowances.filter { it.applies(tick.local, isOt) }.forEach { a ->
+                    s.allowances.filter { (salary==null||salary.includeExtras) && it.applies(tick.local, isOt) }.forEach { a ->
+                        if(salary!=null && a.kind==AllowanceKind.PERCENT_BASE && rate==null)issues+=Issue.MISSING_RATE
                         val amount = when (a.kind) {
                             AllowanceKind.FIXED_SHIFT -> if (fixedApplied.add(a.id)) a.value else ZERO
                             AllowanceKind.PER_HOUR -> a.value.divide(BigDecimal(60), mc)
@@ -125,6 +132,6 @@ object EarningsEngine {
         }
         return Estimate(period, lines, issues, regular, overtime, unpaid, paidBreak, ids,
             listOf("engine=$VERSION", "completed shifts only", "expected minus payslip", "category rounding=${period.rounding}",
-                "currency=${period.currency}", "allocation=${period.allocation}", "overtime=highest priority; manual overrides; no stacking", "weekly context confirmed=$weeklyContextConfirmed"))
+                "currency=${period.currency}", "allocation=${period.allocation}", "overtime=highest priority; manual overrides; no stacking", "weekly context confirmed=$weeklyContextConfirmed", "salary=${salary?.id ?: "none"}; extras=${salary?.includeExtras ?: false}; no automatic proration"),salary)
     }
 }

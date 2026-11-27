@@ -23,7 +23,7 @@ import java.math.BigDecimal
     var worker by rememberSaveable{mutableStateOf("")};var notes by rememberSaveable{mutableStateOf("")};var financial by rememberSaveable{mutableStateOf(false)}
     var confirm by remember{mutableStateOf<String?>(null)};var failure by remember{mutableStateOf(false)};var completed by remember{mutableStateOf(false)}
     val employerRecord=state.employers.find{it.id==employer}
-    val estimate=remember(start,end,state.shifts,employer){runCatching { EarningsEngine.calculate(PayPeriod(employer,LocalDate.parse(start),LocalDate.parse(end),ZoneId.systemDefault(),employerRecord?.currency ?: "GBP"),state.shifts) }.getOrNull()}
+    val estimate=remember(start,end,state.shifts,state.salaries,employer){runCatching { PayEngine.calculate(PayPeriod(employer,LocalDate.parse(start),LocalDate.parse(end),ZoneId.systemDefault(),employerRecord?.currency ?: "GBP"),state.shifts,state.salaries) }.getOrNull()}
     val selected=state.shifts.filter{it.employerId==employer && it.id in (estimate?.sourceShiftIds ?: emptyList())}
     fun textReport():String=buildString{
         val e=estimate!!
@@ -41,14 +41,20 @@ import java.math.BigDecimal
             appendLine()
         }
         appendLine(context.getString(R.string.regular_hours)+": "+e.regularMinutes+" min");appendLine(context.getString(R.string.overtime_hours)+": "+e.overtimeMinutes+" min")
-        if(financial){appendLine(context.getString(R.string.estimated_gross)+": "+formatMoney(e.gross,e.period.currency,locale));appendLine(context.getString(R.string.gross_not_net))}
+        if(financial){e.salary?.let{appendLine(context.getString(R.string.salary_base)+": "+formatMoney(it.basePay,it.currency,locale));appendLine(context.getString(R.string.salary_scope_note))};appendLine(context.getString(R.string.estimated_gross)+": "+formatMoney(e.gross,e.period.currency,locale));appendLine(context.getString(R.string.gross_not_net))}
         if(!e.complete)appendLine(context.getString(R.string.incomplete_estimate));appendLine(notes)
+    }
+    fun salaryRows():List<List<String>> {
+        if(!financial)return emptyList()
+        val e=estimate ?: return emptyList();val salary=e.salary ?: return emptyList()
+        fun row(label:Int,amount:BigDecimal)=listOf(worker,employerRecord?.name ?: "",context.getString(label),start,end,"","","","",context.getString(R.string.salary_scope_note),e.period.currency,e.policy.round(amount).toPlainString())
+        return buildList{add(row(R.string.salary_base,salary.basePay));if(salary.bonus.compareTo(ZERO)!=0)add(row(R.string.bonuses,salary.bonus));if(salary.adjustment.compareTo(ZERO)!=0)add(row(R.string.adjustments,salary.adjustment))}
     }
     fun write(uri:android.net.Uri?,kind:String) {if(uri==null)return;scope.launch{runCatching{withContext(Dispatchers.IO){
         context.contentResolver.openOutputStream(uri)!!.use{stream->
             when(kind){
                 "pdf"->writePdf(stream,textReport())
-                "csv"->{val e=estimate!!;val columns=listOf(R.string.worker_name,R.string.employer,R.string.job_title,R.string.start_time,R.string.end_time,R.string.regular_hours,R.string.overtime_hours,R.string.paid_break,R.string.unpaid_break,R.string.notes).map{key->context.getString(key)+(if(key in listOf(R.string.regular_hours,R.string.overtime_hours,R.string.paid_break,R.string.unpaid_break))" ("+context.getString(R.string.minutes)+")" else "")}+(if(financial)listOf(context.getString(R.string.currency),context.getString(R.string.estimated_gross))else emptyList());val data=listOf(columns)+selected.map{s->val lines=e.lines.filter{it.shiftId==s.id};val one=EarningsEngine.calculate(e.period,listOf(s));val known=s.hourlyRate!=null||s.fixedPayment!=null;listOf(worker,employerRecord?.name ?: "",state.jobs.find{it.id==s.jobId}?.title ?: "",s.start.toOffsetDateTime().toString(),s.end.toOffsetDateTime().toString(),if(known)lines.filter{it.category==Category.REGULAR}.sumOf{it.minutes}.toString()else "",if(known)lines.filter{it.category==Category.OVERTIME}.sumOf{it.minutes}.toString()else "",one.paidBreakMinutes.toString(),one.unpaidMinutes.toString(),notes)+(if(financial)listOf(s.currency,if(known)e.policy.round(lines.fold(ZERO){a,b->a+b.exactAmount}).toPlainString()else "")else emptyList())};stream.bufferedWriter().use{writer->writer.write(data.joinToString("\r\n"){row->row.joinToString(","){csvCell(it)}})}}
+                "csv"->{val e=estimate!!;val columns=listOf(R.string.worker_name,R.string.employer,R.string.job_title,R.string.start_time,R.string.end_time,R.string.regular_hours,R.string.overtime_hours,R.string.paid_break,R.string.unpaid_break,R.string.notes).map{key->context.getString(key)+(if(key in listOf(R.string.regular_hours,R.string.overtime_hours,R.string.paid_break,R.string.unpaid_break))" ("+context.getString(R.string.minutes)+")" else "")}+(if(financial)listOf(context.getString(R.string.currency),context.getString(R.string.estimated_gross))else emptyList());val data=listOf(columns)+selected.map{s->val lines=e.lines.filter{it.shiftId==s.id};val one=EarningsEngine.calculate(e.period,listOf(s));val known=s.hourlyRate!=null||s.fixedPayment!=null;listOf(worker,employerRecord?.name ?: "",state.jobs.find{it.id==s.jobId}?.title ?: "",s.start.toOffsetDateTime().toString(),s.end.toOffsetDateTime().toString(),if(known)lines.filter{it.category==Category.REGULAR}.sumOf{it.minutes}.toString()else "",if(known)lines.filter{it.category==Category.OVERTIME}.sumOf{it.minutes}.toString()else "",one.paidBreakMinutes.toString(),one.unpaidMinutes.toString(),notes)+(if(financial)listOf(s.currency,if(known)e.policy.round(lines.fold(ZERO){a,b->a+b.exactAmount}).toPlainString()else "")else emptyList())}+salaryRows();stream.bufferedWriter().use{writer->writer.write(data.joinToString("\r\n"){row->row.joinToString(","){csvCell(it)}})}}
                 else->{val first=LocalDate.parse(start);val last=LocalDate.parse(end);val shifts=state.shifts.filter{it.employerId==employer&&it.status!=ShiftStatus.CANCELLED&&it.start.toLocalDate()<=last&&it.end.toLocalDate()>=first};stream.bufferedWriter().use{it.write(calendarIcs(shifts,context.getString(R.string.calendar)))}}
             }
         }

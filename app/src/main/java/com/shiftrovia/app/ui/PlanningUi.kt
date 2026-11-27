@@ -30,7 +30,8 @@ import org.json.JSONObject
     TextButton(back) { Text(tr(R.string.back)) }
     PageTitle(tr(R.string.planning_title), tr(R.string.planning_intro))
     EmployerChoice(state, employer) { employer = it }
-    Panel{Text(tr(R.string.local_assistant),style=MaterialTheme.typography.titleLarge);Text(tr(R.string.local_assistant_note));Text(tr(R.string.assistant_summary).format(locale(),state.shifts.count{it.employerId==employer&&it.status==ShiftStatus.COMPLETED},state.shifts.count{it.employerId==employer&&it.status==ShiftStatus.SCHEDULED}))}
+    AssistantPanel(state,employer,model)
+    SalaryPanel(state,employer,model)
     Panel {Text(tr(R.string.jobs),style=MaterialTheme.typography.titleLarge);Action(R.string.add_job){addJob=true};state.jobs.filter{it.employerId==employer}.forEach{job->TextButton({jobEditor=job;addJob=true}){Text(job.title+" · "+job.effectiveFrom)}}}
     Panel {
         Text(tr(R.string.pay_settings), style = MaterialTheme.typography.titleLarge)

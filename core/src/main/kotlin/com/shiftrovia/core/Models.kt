@@ -80,10 +80,10 @@ data class PayPeriod(val employerId: String, val start: LocalDate, val endInclus
 }
 data class LedgerLine(val shiftId: String, val category: Category, val ruleId: String?,
     val minutes: Long, val exactAmount: BigDecimal, val rate: BigDecimal?, val note: String)
-enum class Issue { MISSING_RATE, UNCONFIRMED_SHIFT, OVERLAPPING_WORK, NO_COMPLETED_WORK, CONTEXT_REQUIRED, CURRENCY_MISMATCH }
+enum class Issue { MISSING_RATE, UNCONFIRMED_SHIFT, OVERLAPPING_WORK, NO_COMPLETED_WORK, CONTEXT_REQUIRED, CURRENCY_MISMATCH, UNCONFIRMED_SALARY, SALARY_PERIOD_MISMATCH, SALARY_CONFLICT }
 data class Estimate(val period: PayPeriod, val lines: List<LedgerLine>, val issues: Set<Issue>,
     val regularMinutes: Long, val overtimeMinutes: Long, val unpaidMinutes: Long, val paidBreakMinutes: Long,
-    val sourceShiftIds: List<String>, val assumptions: List<String>) {
+    val sourceShiftIds: List<String>, val assumptions: List<String>,val salary:SalaryPayment?=null) {
     val policy = MoneyPolicy(period.currency,period.rounding)
     val complete get() = issues.isEmpty()
     // Round categories once; displayed category totals always add up to displayed gross.

@@ -19,6 +19,11 @@ data class TimerEntity(@PrimaryKey val id: Int = 1, val employerId: String, val 
 
 @Dao
 interface RecordsDao {
+    @Query("SELECT * FROM salary_payments ORDER BY id") fun salaries():Flow<List<SalaryEntity>>
+    @Query("SELECT * FROM salary_payments") suspend fun salaryRecords():List<SalaryEntity>
+    @Upsert suspend fun saveSalary(value:SalaryEntity)
+    @Query("DELETE FROM salary_payments WHERE id=:id") suspend fun deleteSalary(id:String)
+    @Query("DELETE FROM salary_payments") suspend fun deleteSalaries()
     @Query("SELECT * FROM jobs ORDER BY title,effectiveFrom DESC") fun jobs():Flow<List<JobEntity>>
     @Upsert suspend fun saveJob(value:JobEntity)
     @Query("DELETE FROM jobs") suspend fun deleteJobs()
@@ -58,12 +63,12 @@ interface RecordsDao {
     @Query("DELETE FROM attachments") suspend fun deleteAttachments()
     @Query("DELETE FROM shifts") suspend fun deleteShifts()
     @Query("DELETE FROM employers") suspend fun deleteEmployers()
-    @Transaction suspend fun eraseRecords() { clearTimer(); deleteRevisions(); deleteAttachments(); deleteShifts(); deleteSkips(); deletePatterns(); deleteLeaveRecords(); deleteLeavePolicies(); deletePayConfigs(); deleteJobs(); deleteEmployers() }
+    @Transaction suspend fun eraseRecords() { clearTimer(); deleteRevisions(); deleteAttachments(); deleteShifts(); deleteSkips(); deletePatterns(); deleteLeaveRecords(); deleteLeavePolicies(); deletePayConfigs(); deleteSalaries(); deleteJobs(); deleteEmployers() }
 }
-@Database(entities = [EmployerEntity::class, ShiftEntity::class, PayslipRevision::class, AttachmentEntity::class, TimerEntity::class, PatternEntity::class, SkippedOccurrence::class, LeaveEntity::class, LeavePolicy::class, PayConfig::class, JobEntity::class], version = 3, exportSchema = true)
+@Database(entities = [EmployerEntity::class, ShiftEntity::class, PayslipRevision::class, AttachmentEntity::class, TimerEntity::class, PatternEntity::class, SkippedOccurrence::class, LeaveEntity::class, LeavePolicy::class, PayConfig::class, JobEntity::class,SalaryEntity::class], version = 4, exportSchema = true)
 abstract class ShiftroviaDatabase : RoomDatabase() {
     abstract fun records(): RecordsDao
     companion object {
-        fun open(context: Context) = Room.databaseBuilder(context, ShiftroviaDatabase::class.java, "shiftrovia.db").addMigrations(MIGRATION_1_2,MIGRATION_2_3).build()
+        fun open(context: Context) = Room.databaseBuilder(context, ShiftroviaDatabase::class.java, "shiftrovia.db").addMigrations(MIGRATION_1_2,MIGRATION_2_3,MIGRATION_3_4).build()
     }
 }

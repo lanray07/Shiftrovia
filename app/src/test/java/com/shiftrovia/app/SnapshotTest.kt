@@ -8,6 +8,12 @@ import org.junit.Test
 import java.time.*
 
 class SnapshotTest {
+    @Test fun salarySnapshotKeepsAnnualInputsAndConfirmedPeriod(){
+        val salary=SalaryPayment("salary","a",period.start,period.endInclusive,"GBP",decimal("3000.00"),true,true,decimal("36000.00"),12,"User checked contract",decimal("25.00"),decimal("-5.00"))
+        assertEquals(salary,Codec.readSalary(Codec.salary(salary)))
+        val e=PayEngine.calculate(period,listOf(shift),listOf(salary));assertEquals(e,Codec.readEstimate(Codec.estimate(e)))
+        assertEquals(salary,Codec.readEstimate(Codec.estimate(e)).salary)
+    }
     private val start = ZonedDateTime.parse("2026-11-02T09:00Z[Europe/London]")
     private val shift = Shift("s", "a", start, start.plusHours(8), "GBP", decimal("16.12345678"),
         manualOvertimeMinutes = 30, overtimeMultiplier = decimal("1.5"), allowances = listOf(Allowance("enhancement", AllowanceKind.PERCENT_BASE, decimal("25.12345678"))))
