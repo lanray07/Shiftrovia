@@ -1,0 +1,3 @@
+11-27 18:48:08.670  5934  5954 I TestRunner: started: comparisonRevisionIsNotOverwrittenByWorkCorrection(com.shiftrovia.app.PersistenceTest)
+11-27 18:48:08.729  1898  1898 I BgTaskExecutorImpl: Starting EXCLUSIVE background task TNG_MINUS_ONE_SYNC.
+11-27 18:48:08.743  5934  5954 I TestRunner: finished: comparisonRevisionIsNotOverwrittenByWorkCorrection(com.shiftrovia.app.PersistenceTest)

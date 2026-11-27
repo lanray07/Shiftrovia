@@ -6,7 +6,7 @@ Verified using v3.1 scheme (APK Signature Scheme v3.1): false
 Verified using v4 scheme (APK Signature Scheme v4): false
 Verified for SourceStamp: false
 Number of signers: 1
-PASS: unsigned release APK alignment checked with zipalign -c -P 16 4
+PASS: final unsigned release alignment -c -P 16 4
 package: com.shiftrovia.app
 uses-permission: name='android.permission.INTERNET'
 uses-permission: name='android.permission.RECORD_AUDIO'

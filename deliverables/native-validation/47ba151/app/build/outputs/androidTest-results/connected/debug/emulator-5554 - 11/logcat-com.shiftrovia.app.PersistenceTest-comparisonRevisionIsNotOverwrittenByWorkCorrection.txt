@@ -1,0 +1,6 @@
+11-27 19:05:57.082  5864  5884 I TestRunner: started: comparisonRevisionIsNotOverwrittenByWorkCorrection(com.shiftrovia.app.PersistenceTest)
+11-27 19:05:57.096  1726  1726 D l       : setAvailableAccounts() 0 -> 0.
+11-27 19:05:57.096  1726  1726 D l       : availableAccounts hasn't changed, returning.
+11-27 19:05:57.096  1726  1726 D l       : modelLoaded
+11-27 19:05:57.126  5864  5878 W System  : A resource failed to call release.
+11-27 19:05:57.144  5864  5884 I TestRunner: finished: comparisonRevisionIsNotOverwrittenByWorkCorrection(com.shiftrovia.app.PersistenceTest)

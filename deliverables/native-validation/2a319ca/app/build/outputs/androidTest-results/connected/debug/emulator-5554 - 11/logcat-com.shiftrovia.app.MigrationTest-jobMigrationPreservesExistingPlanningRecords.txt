@@ -1,0 +1,5 @@
+11-27 19:40:45.500  5872  5892 I TestRunner: started: jobMigrationPreservesExistingPlanningRecords(com.shiftrovia.app.MigrationTest)
+11-27 19:40:45.522   693   713 I ndroid.systemu: NativeAlloc concurrent copying GC freed 33340(1397KB) AllocSpace objects, 0(0B) LOS objects, 49% free, 7783KB/15MB, paused 12us total 207.203ms
+11-27 19:40:45.540   347  1231 W ServiceManager: Permission failure: android.permission.ACCESS_SURFACE_FLINGER from uid=10168 pid=5970
+11-27 19:40:45.540   347  1231 D PermissionCache: checking android.permission.ACCESS_SURFACE_FLINGER for uid=10168 => denied (123 us)
+11-27 19:40:45.546  5872  5892 I TestRunner: finished: jobMigrationPreservesExistingPlanningRecords(com.shiftrovia.app.MigrationTest)

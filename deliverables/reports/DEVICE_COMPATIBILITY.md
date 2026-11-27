@@ -4,7 +4,7 @@ Date: 27 November 2026. No physical Fire model is certified.
 
 | Configuration | Status | Evidence |
 |---|---|---|
-| Native API 30 Android emulator | PASS | GitHub Actions run 46053841823, commit 47ba151; all 13 instrumented tests passed. KVM, x86_64 google_apis image, tablet window 1920×1200, density 240. Native Compose captures exclude system chrome. |
+| Native API 30 Android emulator | PASS | GitHub Actions run 46058017224, commit 2a319ca; all 15 instrumented tests passed. KVM, x86_64 google_apis image, tablet window 1920�1200, density 240. Native Compose captures exclude system chrome. |
 | Payslip entry and correction | PASS | Actual manual form entry, £70 review, corrected match, immutable prior revision. |
 | Room, documents, restore | PASS | Native persistence, decimal serialization, migrations 1→2 and 2→3, AES-GCM tamper rejection, wrong-password preservation and attachment rekeying. |
 | Local Windows emulator | FAIL | CPU firmware virtualization disabled; software QEMU versions 37.2.13, 35.5.10 and 34.x exit with access violation 0xC0000005 before boot. tools/emulator_probe.py reproduces failure. No BIOS changes made. |

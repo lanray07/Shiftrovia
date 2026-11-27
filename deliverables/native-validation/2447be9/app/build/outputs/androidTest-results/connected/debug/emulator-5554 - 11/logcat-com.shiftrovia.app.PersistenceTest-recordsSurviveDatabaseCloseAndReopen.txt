@@ -1,0 +1,7 @@
+11-27 18:48:08.777  5934  5954 I TestRunner: started: recordsSurviveDatabaseCloseAndReopen(com.shiftrovia.app.PersistenceTest)
+11-27 18:48:08.778  1898  2299 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.googlequicksearchbox/files/sharedminusonemodule/shared/SharedMinusOneData.pb.tmp
+11-27 18:48:08.782  1898  2244 I TngMinusOneSync: Syncing TNG:-1
+11-27 18:48:08.786  1150  2558 W GCoreFlp: No location to return for getLastLocation()
+11-27 18:48:08.853  1325  2918 I PeopleChimeraService: onService. callbacks = zup@c79bd1b, request = com.google.android.gms.common.internal.GetServiceRequest@555eeb8
+11-27 18:48:08.878   712   734 I ndroid.systemu: NativeAlloc concurrent copying GC freed 1021(159KB) AllocSpace objects, 0(0B) LOS objects, 49% free, 7781KB/15MB, paused 12us total 557.761ms
+11-27 18:48:08.889  5934  5954 I TestRunner: finished: recordsSurviveDatabaseCloseAndReopen(com.shiftrovia.app.PersistenceTest)

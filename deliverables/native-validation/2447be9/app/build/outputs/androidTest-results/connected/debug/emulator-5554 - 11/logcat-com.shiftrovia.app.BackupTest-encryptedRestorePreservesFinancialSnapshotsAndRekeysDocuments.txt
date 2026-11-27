@@ -1,0 +1,9 @@
+11-27 18:47:35.426  5934  5954 I TestRunner: started: encryptedRestorePreservesFinancialSnapshotsAndRekeysDocuments(com.shiftrovia.app.BackupTest)
+11-27 18:47:35.464   426   426 I keystore: del USRPKEY_shiftrovia_documents 10167
+11-27 18:47:35.464   426   426 I keystore: del USRSKEY_shiftrovia_documents 10167
+11-27 18:47:35.464   426   426 I keystore: del USRCERT_shiftrovia_documents 10167
+11-27 18:47:35.465   426   426 I keystore: del CACERT_shiftrovia_documents 10167
+11-27 18:47:35.537  5934  5945 I .shiftrovia.ap: Compiler allocated 4180KB to compile com.shiftrovia.core.Estimate com.shiftrovia.core.EarningsEngine.calculate(com.shiftrovia.core.PayPeriod, java.util.List, boolean)
+11-27 18:47:35.615  1325  5731 I Vision  : Requesting optional module download of ocr.
+11-27 18:47:35.616  1325  5731 I Vision  : Checking for download completion for 132999 -- ocr
+11-27 18:47:37.431  5934  5954 I TestRunner: finished: encryptedRestorePreservesFinancialSnapshotsAndRekeysDocuments(com.shiftrovia.app.BackupTest)

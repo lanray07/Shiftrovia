@@ -1,0 +1,3 @@
+11-27 19:05:57.159  5864  5884 I TestRunner: started: recordsSurviveDatabaseCloseAndReopen(com.shiftrovia.app.PersistenceTest)
+11-27 19:05:57.179  1453  5634 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/en-GB/comparison-native.png
+11-27 19:05:57.202  5864  5884 I TestRunner: finished: recordsSurviveDatabaseCloseAndReopen(com.shiftrovia.app.PersistenceTest)

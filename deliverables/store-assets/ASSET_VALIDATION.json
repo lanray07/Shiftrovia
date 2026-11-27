@@ -1,0 +1,35 @@
+{
+  "structuralStatus": "PASS",
+  "screenshots": 176,
+  "localeCounts": {
+    "ar": 8,
+    "de-DE": 8,
+    "en-AU": 8,
+    "en-GB": 8,
+    "en-US": 8,
+    "es-419": 8,
+    "es-ES": 8,
+    "fr-CA": 8,
+    "fr-FR": 8,
+    "hi-IN": 8,
+    "id-ID": 8,
+    "it-IT": 8,
+    "ja-JP": 8,
+    "ko-KR": 8,
+    "nl-NL": 8,
+    "pl-PL": 8,
+    "pt-BR": 8,
+    "pt-PT": 8,
+    "sv-SE": 8,
+    "tr-TR": 8,
+    "zh-CN": 8,
+    "zh-TW": 8
+  },
+  "icons": [
+    114,
+    512
+  ],
+  "editorialApproval": "NOT TESTED",
+  "physicalFireReview": "NOT TESTED",
+  "requirementsSource": "https://developer.amazon.com/docs/app-submission/add-store-listing-information"
+}

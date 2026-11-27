@@ -1,0 +1,5 @@
+11-27 19:40:45.429  5872  5892 I TestRunner: started: migrationPreservesExistingEmployerAndCreatesPlanningTables(com.shiftrovia.app.MigrationTest)
+11-27 19:40:45.446   289   289 I Zygote  : Process 4645 exited due to signal 9 (Killed)
+11-27 19:40:45.452   683   683 V AvrcpMediaPlayerList: onActiveSessionsChanged: number of controllers: 0
+11-27 19:40:45.483   493   536 I libprocessgroup: Successfully killed process cgroup uid 10139 pid 4645 in 43ms
+11-27 19:40:45.499  5872  5892 I TestRunner: finished: migrationPreservesExistingEmployerAndCreatesPlanningTables(com.shiftrovia.app.MigrationTest)

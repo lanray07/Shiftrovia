@@ -1,0 +1,12 @@
+{
+  "appVersion": "0.1.0",
+  "sourceCommit": "2a319ca39eab73711a1387419cdce03bed016741",
+  "collectedAtUtc": "2026-11-27T19:49:11.670145+00:00",
+  "jvmTests": 113,
+  "jvmFailures": 0,
+  "releaseSigning": "unsigned; no publisher signing or submission",
+  "nativeEvidence": "See native-validation and store screenshot manifest for separately executed run/source provenance.",
+  "nativeTests": 15,
+  "nativeFailures": 0,
+  "nativeRun": 46058017224
+}

@@ -1,0 +1,5 @@
+11-27 19:40:57.000  5872  5892 I TestRunner: started: comparisonRevisionIsNotOverwrittenByWorkCorrection(com.shiftrovia.app.PersistenceTest)
+11-27 19:40:57.005  1891  1891 D l       : setAvailableAccounts() 0 -> 0.
+11-27 19:40:57.005  1891  1891 D l       : availableAccounts hasn't changed, returning.
+11-27 19:40:57.005  1891  1891 D l       : modelLoaded
+11-27 19:40:57.052  5872  5892 I TestRunner: finished: comparisonRevisionIsNotOverwrittenByWorkCorrection(com.shiftrovia.app.PersistenceTest)

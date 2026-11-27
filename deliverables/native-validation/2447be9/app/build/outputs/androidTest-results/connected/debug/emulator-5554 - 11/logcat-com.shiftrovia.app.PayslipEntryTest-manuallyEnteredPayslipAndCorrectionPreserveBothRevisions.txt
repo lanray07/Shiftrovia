@@ -1,0 +1,184 @@
+11-27 18:47:41.334  5934  5954 I TestRunner: started: manuallyEnteredPayslipAndCorrectionPreserveBothRevisions(com.shiftrovia.app.PayslipEntryTest)
+11-27 18:47:41.336  5934  5954 D IdlingRegistry: Registering idling resources: [androidx.compose.ui.test.EspressoLink@d54e6d6]
+11-27 18:47:41.377  5934  5954 W Settings: Setting always_finish_activities has moved from android.provider.Settings.System to android.provider.Settings.Global, returning read-only value.
+11-27 18:47:41.380   495   528 D EventSequenceValidator: Transition from ACTIVITY_CANCELLED to INTENT_STARTED
+11-27 18:47:41.385   495   528 D EventSequenceValidator: Transition from INTENT_STARTED to ACTIVITY_LAUNCHED
+11-27 18:47:41.395   366  1143 W ServiceManager: Permission failure: android.permission.ACCESS_SURFACE_FLINGER from uid=10168 pid=6032
+11-27 18:47:41.395   366  1143 D PermissionCache: checking android.permission.ACCESS_SURFACE_FLINGER for uid=10168 => denied (103 us)
+11-27 18:47:41.400  5934  5934 D LifecycleMonitor: Lifecycle status change: com.shiftrovia.app.MainActivity@7d2b186 in: PRE_ON_CREATE
+11-27 18:47:41.401  5934  5934 V ActivityScenario: Activity lifecycle changed event received but ignored because the reported transition was not ON_CREATE while the last known transition was PRE_ON_CREATE
+11-27 18:47:41.407  5934  5934 D LifecycleMonitor: Lifecycle status change: com.shiftrovia.app.MainActivity@7d2b186 in: CREATED
+11-27 18:47:41.407  5934  5934 V ActivityScenario: Update currentActivityStage to CREATED, currentActivity=com.shiftrovia.app.MainActivity@7d2b186
+11-27 18:47:41.409  5934  5934 D LifecycleMonitor: Lifecycle status change: com.shiftrovia.app.MainActivity@7d2b186 in: STARTED
+11-27 18:47:41.410  5934  5934 V ActivityScenario: Update currentActivityStage to STARTED, currentActivity=com.shiftrovia.app.MainActivity@7d2b186
+11-27 18:47:41.410  5934  5934 D LifecycleMonitor: Lifecycle status change: com.shiftrovia.app.MainActivity@7d2b186 in: RESUMED
+11-27 18:47:41.410  5934  5934 V ActivityScenario: Update currentActivityStage to RESUMED, currentActivity=com.shiftrovia.app.MainActivity@7d2b186
+11-27 18:47:41.462  5983  5983 I TTS.GoogleTTSService: Creating Google TTS service, version 22.10.313224691
+11-27 18:47:41.463  5934  5934 I TextToSpeech: Sucessfully bound to com.google.android.tts
+11-27 18:47:41.474  5983  5983 I TTS.VoiceDataManager: Downloading en-us ...
+11-27 18:47:41.474  5983  5983 W TTS.Dispatcher: No local or network voice found, failing dispatch
+11-27 18:47:41.474  5983  5983 I TTS.GoogleTTSServiceImp: currentLocale = en-US
+11-27 18:47:41.538  5934  5934 I TextToSpeech: Connected to ComponentInfo{com.google.android.tts/com.google.android.tts.service.GoogleTTSService}
+11-27 18:47:41.546  5983  6061 W TTS.Dispatcher: The requested voice is not available for this app identifier
+11-27 18:47:41.546  5983  6061 I TTS.GoogleTTSServiceImp: currentLocale = en-US
+11-27 18:47:41.553   495   533 D ArtManagerInternalImpl: /data/misc/iorapd/com.shiftrovia.app/1/com.shiftrovia.app.MainActivity/compiled_traces/compiled_trace.pb doesn't exist
+11-27 18:47:41.554   495   528 D EventSequenceValidator: Transition from ACTIVITY_LAUNCHED to ACTIVITY_FINISHED
+11-27 18:47:41.557  5983  6061 W TTS.Dispatcher: The requested voice is not available for this app identifier
+11-27 18:47:41.557  5983  6061 I TTS.GoogleTTSServiceImp: For default lang en-us is name en-US-language (en-us-x-sfg-server)
+11-27 18:47:41.591  5934  6016 I TextToSpeech: Set up connection to ComponentInfo{com.google.android.tts/com.google.android.tts.service.GoogleTTSService}
+11-27 18:47:41.596   495   533 I ActivityTaskManager: Displayed com.shiftrovia.app/.MainActivity: +162ms
+11-27 18:47:41.658   495  6053 D HostConnection: HostConnection::get() New Host Connection established 0x7686a066b810, tid 6053
+11-27 18:47:41.660   495  6053 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID_EMU_vulkan ANDROID_EMU_deferred_vulkan_commands ANDROID_EMU_vulkan_null_optional_strings ANDROID_EMU_vulkan_create_resources_with_requirements ANDROID_EMU_YUV_Cache ANDROID_EMU_vulkan_ignored_handles ANDROID_EMU_has_shared_slots_host_memory_allocator ANDROID_EMU_vulkan_free_memory_sync ANDROID_EMU_vulkan_shader_float16_int8 ANDROID_EMU_vulkan_async_queue_submit ANDROID_EMU_sync_buffer_data ANDROID_EMU_vulkan_async_qsri ANDROID_EMU_read_color_buffer_dma ANDROID_EMU_hwc_color_transform ANDROID_EMU_hwc_display_power_mode GL_OES_EGL_image_external_essl3 GL_OES_vertex_array_object GL_KHR_texture_compression_astc_ldr ANDROID_EMU_host_side_tracing ANDROID_EMU_gles_max_version_3_0
+11-27 18:47:41.662   495  6053 D EGL_emulation: eglCreateContext: 0x7686907182b0: maj 3 min 0 rcv 3
+11-27 18:47:41.663   495  6053 D EGL_emulation: eglMakeCurrent: 0x7686907182b0: ver 3 0 (tinfo 0x768630792420) (first time)
+11-27 18:47:41.731  5934  5945 I .shiftrovia.ap: Compiler allocated 4130KB to compile com.shiftrovia.core.Estimate com.shiftrovia.core.EarningsEngine.calculate(com.shiftrovia.core.PayPeriod, java.util.List, boolean)
+11-27 18:47:41.916  5934  5946 I .shiftrovia.ap: Background young concurrent copying GC freed 757551(20MB) AllocSpace objects, 4(108KB) LOS objects, 17% free, 39MB/48MB, paused 14us total 106.487ms
+11-27 18:47:42.051  5934  5948 W System  : A resource failed to call release.
+11-27 18:47:42.797   415   415 I perfetto: probes_producer.cc:329  Producer stop (id=5)
+11-27 18:47:42.798   416   416 E libc    : The property "ro.build.fingerprint" has a value with length 92 that is too large for __system_property_get()/__system_property_read(); use __system_property_read_callback() instead.
+11-27 18:47:42.799   416   416 I perfetto: ng_service_impl.cc:1948 Tracing session 5 ended, total sessions:1
+11-27 18:47:43.491   495   528 I system_server: Explicit concurrent copying GC freed 177104(8977KB) AllocSpace objects, 25(1772KB) LOS objects, 49% free, 13MB/26MB, paused 16us total 47.026ms
+11-27 18:47:44.529  1441  1494 I PeriodicStatsRunner: PeriodicStatsRunner.call():180 call()
+11-27 18:47:44.529  1441  1494 I PeriodicStatsRunner: PeriodicStatsRunner.call():184 No submit PeriodicStats since input started.
+11-27 18:47:45.618  1325  5731 I Vision  : Requesting optional module download of ocr.
+11-27 18:47:45.618  1325  5731 I Vision  : Checking for download completion for 143001 -- ocr
+11-27 18:47:45.799   415   415 I perfetto: probes_producer.cc:329  Producer stop (id=6)
+11-27 18:47:45.799   416   416 E libc    : The property "ro.build.fingerprint" has a value with length 92 that is too large for __system_property_get()/__system_property_read(); use __system_property_read_callback() instead.
+11-27 18:47:45.799   416   416 I perfetto: ng_service_impl.cc:1948 Tracing session 6 ended, total sessions:0
+11-27 18:47:45.800   415   415 I perfetto: ftrace_procfs.cc:183    disabled ftrace
+11-27 18:47:46.640  1441  1494 I PeriodicStatsRunner: PeriodicStatsRunner.call():180 call()
+11-27 18:47:46.640  1441  1494 I PeriodicStatsRunner: PeriodicStatsRunner.call():184 No submit PeriodicStats since input started.
+11-27 18:47:47.145  5934  5934 W IdlingPolicy: These resources are not idle: [Compose-Espresso link]
+11-27 18:47:47.654  5983  6013 I SP      : Sync for en-us succeeded in 8188 ms: {added: [en-us-x-afh-r19, en-us-x-fis-r19, en-us-x-hol-r19, en-us-x-iod-r19, en-us-x-iof-r19, en-us-x-ioh-r19, en-us-x-ioj-r19, en-us-x-jmp-r19, en-us-x-sfg-r19, en-us-x-tme-r19, en-us-x-tpd-r19], metadata: false
+11-27 18:47:47.677  5983  6013 I SP      : GC for 'en-us' (<bpi@617c1dc number=10 name=POST_SYNC_GC>) with ttl of 0 ms took 0 ms (0/0/0)
+11-27 18:47:47.678  5983  6009 I TTS.VoiceDataDownloader: Superpack download completed.
+11-27 18:47:47.678  5983  6009 I TTS.VoiceDataDownloader: Download en-us Success true
+11-27 18:47:47.678  5983  6009 I TTS.VoiceDataManager: Downloaded voice en-us
+11-27 18:47:47.683  5983  6009 I TTS.VoiceDataDownloader: getAvailableVoicesInfo en-us
+11-27 18:47:47.683  5983  6009 I TTS.VoiceGenerator: Cache cleared
+11-27 18:47:47.946   284   284 I Zygote  : Process 5423 exited due to signal 9 (Killed)
+11-27 18:47:47.982   495   536 I libprocessgroup: Successfully killed process cgroup uid 10115 pid 5423 in 40ms
+11-27 18:47:49.095   284   284 I Zygote  : Process 5060 exited due to signal 9 (Killed)
+11-27 18:47:49.098   284   284 I Zygote  : Process 3392 exited due to signal 9 (Killed)
+11-27 18:47:49.129   495   536 I libprocessgroup: Successfully killed process cgroup uid 10146 pid 3392 in 34ms
+11-27 18:47:49.129   495   536 I libprocessgroup: Successfully killed process cgroup uid 10122 pid 5060 in 0ms
+11-27 18:47:50.961   284   284 I Zygote  : Process 5494 exited due to signal 9 (Killed)
+11-27 18:47:50.997   495   536 I libprocessgroup: Successfully killed process cgroup uid 10114 pid 5494 in 37ms
+11-27 18:47:52.145  5934  5934 W IdlingPolicy: These resources are not idle: [Compose-Espresso link]
+11-27 18:47:52.202  5934  5934 W UiControllerImpl: Waiting for: DYNAMIC_TASKS_HAVE_IDLED for 1000 iterations.
+11-27 18:47:52.669   284   284 I Zygote  : Process 4599 exited due to signal 9 (Killed)
+11-27 18:47:52.690   495   536 I libprocessgroup: Successfully killed process cgroup uid 10120 pid 4599 in 28ms
+11-27 18:47:53.216  5934  5934 W UiControllerImpl: Waiting for: DYNAMIC_TASKS_HAVE_IDLED for 1100 iterations.
+11-27 18:47:53.706   284   284 I Zygote  : Process 5351 exited due to signal 9 (Killed)
+11-27 18:47:53.747   495   536 I libprocessgroup: Successfully killed process cgroup uid 10138 pid 5351 in 45ms
+11-27 18:47:54.231  5934  5934 W UiControllerImpl: Waiting for: DYNAMIC_TASKS_HAVE_IDLED for 1200 iterations.
+11-27 18:47:55.244  5934  5934 W UiControllerImpl: Waiting for: DYNAMIC_TASKS_HAVE_IDLED for 1300 iterations.
+11-27 18:47:56.258  5934  5934 W UiControllerImpl: Waiting for: DYNAMIC_TASKS_HAVE_IDLED for 1400 iterations.
+11-27 18:47:57.145  5934  5934 W IdlingPolicy: These resources are not idle: [Compose-Espresso link]
+11-27 18:47:58.980  1325  6074 I Vision  : Requesting optional module download of ocr.
+11-27 18:47:58.980  1325  6074 I Vision  : Checking for download completion for 156363 -- ocr
+11-27 18:48:00.001   712   712 D KeyguardClockSwitch: Updating clock: 648
+11-27 18:48:02.145  5934  5934 W IdlingPolicy: These resources are not idle: [Compose-Espresso link]
+11-27 18:48:02.318  5934  5934 W UiControllerImpl: Waiting for: DYNAMIC_TASKS_HAVE_IDLED for 2000 iterations.
+11-27 18:48:03.332  5934  5934 W UiControllerImpl: Waiting for: DYNAMIC_TASKS_HAVE_IDLED for 2100 iterations.
+11-27 18:48:04.346  5934  5934 W UiControllerImpl: Waiting for: DYNAMIC_TASKS_HAVE_IDLED for 2200 iterations.
+11-27 18:48:05.360  5934  5934 W UiControllerImpl: Waiting for: DYNAMIC_TASKS_HAVE_IDLED for 2300 iterations.
+11-27 18:48:06.374  5934  5934 W UiControllerImpl: Waiting for: DYNAMIC_TASKS_HAVE_IDLED for 2400 iterations.
+11-27 18:48:07.145  5934  5934 W IdlingPolicy: These resources are not idle: [Compose-Espresso link]
+11-27 18:48:08.148   495   528 D EventSequenceValidator: Transition from ACTIVITY_FINISHED to INTENT_STARTED
+11-27 18:48:08.150   495   528 D EventSequenceValidator: Transition from INTENT_STARTED to ACTIVITY_LAUNCHED
+11-27 18:48:08.152  5934  5934 D LifecycleMonitor: Lifecycle status change: com.shiftrovia.app.MainActivity@7d2b186 in: PAUSED
+11-27 18:48:08.152  5934  5934 V ActivityScenario: Update currentActivityStage to PAUSED, currentActivity=com.shiftrovia.app.MainActivity@7d2b186
+11-27 18:48:08.222   284   284 I Zygote  : Process 5095 exited due to signal 9 (Killed)
+11-27 18:48:08.246   495   536 I libprocessgroup: Successfully killed process cgroup uid 10119 pid 5095 in 91ms
+11-27 18:48:08.265  5934  5934 D LifecycleMonitor: Lifecycle status change: com.shiftrovia.app.MainActivity@7d2b186 in: STOPPED
+11-27 18:48:08.266  5934  5934 V ActivityScenario: Update currentActivityStage to STOPPED, currentActivity=com.shiftrovia.app.MainActivity@7d2b186
+11-27 18:48:08.277   495   533 D ArtManagerInternalImpl: /data/misc/iorapd/com.shiftrovia.app.test/0/androidx.test.core.app.InstrumentationActivityInvoker$EmptyActivity/compiled_traces/compiled_trace.pb doesn't exist
+11-27 18:48:08.277   495   533 I ActivityTaskManager: Displayed com.shiftrovia.app.test/androidx.test.core.app.InstrumentationActivityInvoker$EmptyActivity: +117ms
+11-27 18:48:08.289   495   528 D EventSequenceValidator: Transition from ACTIVITY_LAUNCHED to ACTIVITY_FINISHED
+11-27 18:48:08.312   892   892 E libprocessgroup: set_timerslack_ns write failed: Operation not permitted
+11-27 18:48:08.327   892   892 E libprocessgroup: set_timerslack_ns write failed: Operation not permitted
+11-27 18:48:08.337   892   892 D RecentsOrientedState: current RecentsOrientedState: [this=RecentsOrientedState@1f53a54 mOrientationHandler=PortraitPagedViewHandler@7ccbd62 mDisplayRotation=0 mTouchRotation=0 mRecentsActivityRotation=0 isRecentsActivityRotationAllowed=false mSystemRotation=true mFlags=299]
+11-27 18:48:08.337   892   892 D RecentsOrientedState: current RecentsOrientedState: [this=RecentsOrientedState@1f53a54 mOrientationHandler=PortraitPagedViewHandler@7ccbd62 mDisplayRotation=0 mTouchRotation=0 mRecentsActivityRotation=0 isRecentsActivityRotationAllowed=false mSystemRotation=true mFlags=299]
+11-27 18:48:08.350   495  6053 D HostConnection: HostConnection::get() New Host Connection established 0x7686a066b810, tid 6053
+11-27 18:48:08.356   495  6053 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID_EMU_vulkan ANDROID_EMU_deferred_vulkan_commands ANDROID_EMU_vulkan_null_optional_strings ANDROID_EMU_vulkan_create_resources_with_requirements ANDROID_EMU_YUV_Cache ANDROID_EMU_vulkan_ignored_handles ANDROID_EMU_has_shared_slots_host_memory_allocator ANDROID_EMU_vulkan_free_memory_sync ANDROID_EMU_vulkan_shader_float16_int8 ANDROID_EMU_vulkan_async_queue_submit ANDROID_EMU_sync_buffer_data ANDROID_EMU_vulkan_async_qsri ANDROID_EMU_read_color_buffer_dma ANDROID_EMU_hwc_color_transform ANDROID_EMU_hwc_display_power_mode GL_OES_EGL_image_external_essl3 GL_OES_vertex_array_object GL_KHR_texture_compression_astc_ldr ANDROID_EMU_host_side_tracing ANDROID_EMU_gles_max_version_3_0
+11-27 18:48:08.358   495  6053 D EGL_emulation: eglCreateContext: 0x7686906f1f80: maj 3 min 0 rcv 3
+11-27 18:48:08.406  5934  5934 D LifecycleMonitor: Lifecycle status change: com.shiftrovia.app.MainActivity@7d2b186 in: DESTROYED
+11-27 18:48:08.406  5934  5934 V ActivityScenario: Update currentActivityStage to DESTROYED, currentActivity=null
+11-27 18:48:08.408  5934  5954 D IdlingRegistry: Unregistering idling resources: [androidx.compose.ui.test.EspressoLink@d54e6d6]
+11-27 18:48:08.423   495  6053 D EGL_emulation: eglMakeCurrent: 0x7686906f1f80: ver 3 0 (tinfo 0x768630792420) (first time)
+11-27 18:48:08.431   892   892 E libprocessgroup: set_timerslack_ns write failed: Operation not permitted
+11-27 18:48:08.432  5934  5934 W IdlingResourceRegistry: Closing span for resource not idle: Compose-Espresso link
+11-27 18:48:08.432  5934  5954 E TestRunner: failed: manuallyEnteredPayslipAndCorrectionPreserveBothRevisions(com.shiftrovia.app.PayslipEntryTest)
+11-27 18:48:08.433  5934  5954 E TestRunner: ----- begin exception -----
+11-27 18:48:08.433  5934  5954 E TestRunner: java.lang.IllegalStateException: No ActivityResultRegistryOwner was provided via LocalActivityResultRegistryOwner
+11-27 18:48:08.433  5934  5954 E TestRunner: 	at androidx.activity.compose.ActivityResultRegistryKt.rememberLauncherForActivityResult(ActivityResultRegistry.kt:93)
+11-27 18:48:08.433  5934  5954 E TestRunner: 	at com.shiftrovia.app.ui.UiKt.VoiceButton(Ui.kt:376)
+11-27 18:48:08.433  5934  5954 E TestRunner: 	at com.shiftrovia.app.ui.UiKt$Shiftrovia$1$1$2$2.invoke(Ui.kt:107)
+11-27 18:48:08.433  5934  5954 E TestRunner: 	at com.shiftrovia.app.ui.UiKt$Shiftrovia$1$1$2$2.invoke(Ui.kt:103)
+11-27 18:48:08.433  5934  5954 E TestRunner: 	at androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.jvm.kt:118)
+11-27 18:48:08.433  5934  5954 E TestRunner: 	at androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.jvm.kt:35)
+11-27 18:48:08.433  5934  5954 E TestRunner: 	at androidx.compose.material3.ScaffoldKt$ScaffoldLayout$1$1$bodyContentPlaceables$1.invoke(Scaffold.kt:261)
+11-27 18:48:08.433  5934  5954 E TestRunner: 	at androidx.compose.material3.ScaffoldKt$ScaffoldLayout$1$1$bodyContentPlaceables$1.invoke(Scaffold.kt:238)
+11-27 18:48:08.433  5934  5954 E TestRunner: 	at androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.jvm.kt:109)
+11-27 18:48:08.433  5934  5954 E TestRunner: 	at androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.jvm.kt:35)
+11-27 18:48:08.433  5934  5954 E TestRunner: 	at androidx.compose.ui.layout.LayoutNodeSubcompositionsState$subcompose$3$1$1.invoke(SubcomposeLayout.kt:1017)
+11-27 18:48:08.433  5934  5954 E TestRunner: 	at androidx.compose.ui.layout.LayoutNodeSubcompositionsState$subcompose$3$1$1.invoke(SubcomposeLayout.kt:493)
+11-27 18:48:08.433  5934  5954 E TestRunner: 	at androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.jvm.kt:109)
+11-27 18:48:08.433  5934  5954 E TestRunner: 	at androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.jvm.kt:35)
+11-27 18:48:08.433  5934  5954 E TestRunner: 	at androidx.compose.runtime.ActualJvm_jvmKt.invokeComposable(ActualJvm.jvm.kt:97)
+11-27 18:48:08.433  5934  5954 E TestRunner: 	at androidx.compose.runtime.ComposerImpl.doCompose(Composer.kt:3604)
+11-27 18:48:08.433  5934  5954 E TestRunner: 	at androidx.compose.runtime.ComposerImpl.recompose$runtime_release(Composer.kt:3552)
+11-27 18:48:08.433  5934  5954 E TestRunner: 	at androidx.compose.runtime.CompositionImpl.recompose(Composition.kt:948)
+11-27 18:48:08.433  5934  5954 E TestRunner: 	at androidx.compose.runtime.Recomposer.performRecompose(Recomposer.kt:1206)
+11-27 18:48:08.433  5934  5954 E TestRunner: 	at androidx.compose.runtime.Recomposer.access$performRecompose(Recomposer.kt:132)
+11-27 18:48:08.433  5934  5954 E TestRunner: 	at androidx.compose.runtime.Recomposer$runRecomposeAndApplyChanges$2$1.invoke(Recomposer.kt:616)
+11-27 18:48:08.433  5934  5954 E TestRunner: 	at androidx.compose.runtime.Recomposer$runRecomposeAndApplyChanges$2$1.invoke(Recomposer.kt:585)
+11-27 18:48:08.433  5934  5954 E TestRunner: 	at androidx.compose.ui.test.TestMonotonicFrameClock$withFrameNanos$2$1$1.invoke(TestMonotonicFrameClock.jvm.kt:104)
+11-27 18:48:08.433  5934  5954 E TestRunner: 	at androidx.compose.ui.test.TestMonotonicFrameClock$withFrameNanos$2$1$1.invoke(TestMonotonicFrameClock.jvm.kt:103)
+11-27 18:48:08.433  5934  5954 E TestRunner: 	at androidx.compose.ui.test.TestMonotonicFrameClock$performFrame$1.invoke(TestMonotonicFrameClock.jvm.kt:149)
+11-27 18:48:08.433  5934  5954 E TestRunner: 	at androidx.compose.ui.test.TestMonotonicFrameClock$performFrame$1.invoke(TestMonotonicFrameClock.jvm.kt:132)
+11-27 18:48:08.433  5934  5954 E TestRunner: 	at androidx.compose.ui.test.FrameDeferringContinuationInterceptor.runWithoutResumingCoroutines(FrameDeferringContinuationInterceptor.jvm.kt:60)
+11-27 18:48:08.433  5934  5954 E TestRunner: 	at androidx.compose.ui.test.TestMonotonicFrameClock.performFrame(TestMonotonicFrameClock.jvm.kt:132)
+11-27 18:48:08.433  5934  5954 E TestRunner: 	at androidx.compose.ui.test.TestMonotonicFrameClock.access$performFrame(TestMonotonicFrameClock.jvm.kt:53)
+11-27 18:48:08.433  5934  5954 E TestRunner: 	at androidx.compose.ui.test.TestMonotonicFrameClock$withFrameNanos$2$1$2.invokeSuspend(TestMonotonicFrameClock.jvm.kt:110)
+11-27 18:48:08.433  5934  5954 E TestRunner: 	at kotlin.coroutines.jvm.internal.BaseContinuationImpl.resumeWith(ContinuationImpl.kt:33)
+11-27 18:48:08.433  5934  5954 E TestRunner: 	at kotlinx.coroutines.DispatchedTaskKt.resume(DispatchedTask.kt:235)
+11-27 18:48:08.433  5934  5954 E TestRunner: 	at kotlinx.coroutines.DispatchedTaskKt.dispatch(DispatchedTask.kt:168)
+11-27 18:48:08.433  5934  5954 E TestRunner: 	at kotlinx.coroutines.CancellableContinuationImpl.dispatchResume(CancellableContinuationImpl.kt:474)
+11-27 18:48:08.433  5934  5954 E TestRunner: 	at kotlinx.coroutines.CancellableContinuationImpl.resumeImpl(CancellableContinuationImpl.kt:508)
+11-27 18:48:08.433  5934  5954 E TestRunner: 	at kotlinx.coroutines.CancellableContinuationImpl.resumeImpl$default(CancellableContinuationImpl.kt:497)
+11-27 18:48:08.433  5934  5954 E TestRunner: 	at kotlinx.coroutines.CancellableContinuationImpl.resumeUndispatched(CancellableContinuationImpl.kt:595)
+11-27 18:48:08.433  5934  5954 E TestRunner: 	at kotlinx.coroutines.test.CancellableContinuationRunnable.run(TestDispatcher.kt:64)
+11-27 18:48:08.433  5934  5954 E TestRunner: 	at kotlinx.coroutines.test.TestDispatcher.processEvent$kotlinx_coroutines_test(TestDispatcher.kt:28)
+11-27 18:48:08.433  5934  5954 E TestRunner: 	at kotlinx.coroutines.test.TestCoroutineScheduler.runCurrent(TestCoroutineScheduler.kt:136)
+11-27 18:48:08.434  5934  5954 E TestRunner: 	at androidx.compose.ui.test.AbstractMainTestClock$advanceDispatcher$1.invoke(AbstractMainTestClock.jvm.kt:72)
+11-27 18:48:08.434  5934  5954 E TestRunner: 	at androidx.compose.ui.test.AbstractMainTestClock$advanceDispatcher$1.invoke(AbstractMainTestClock.jvm.kt:65)
+11-27 18:48:08.434  5934  5954 E TestRunner: 	at androidx.compose.ui.test.AndroidSynchronization_androidKt.runOnUiThread(AndroidSynchronization.android.kt:33)
+11-27 18:48:08.434  5934  5954 E TestRunner: 	at androidx.compose.ui.test.MainTestClockImpl$1.invoke(MainTestClockImpl.android.kt:29)
+11-27 18:48:08.434  5934  5954 E TestRunner: 	at androidx.compose.ui.test.MainTestClockImpl$1.invoke(MainTestClockImpl.android.kt:29)
+11-27 18:48:08.434  5934  5954 E TestRunner: 	at androidx.compose.ui.test.AbstractMainTestClock.advanceDispatcher(AbstractMainTestClock.jvm.kt:65)
+11-27 18:48:08.434  5934  5954 E TestRunner: 	at androidx.compose.ui.test.AbstractMainTestClock.advanceTimeByFrame(AbstractMainTestClock.jvm.kt:36)
+11-27 18:48:08.434  5934  5954 E TestRunner: 	at androidx.compose.ui.test.ComposeIdlingResource.isIdleNow(ComposeIdlingResource.android.kt:73)
+11-27 18:48:08.434  5934  5954 E TestRunner: 	at androidx.compose.ui.test.IdlingResourceRegistry.areAllResourcesIdle(IdlingResourceRegistry.jvm.kt:122)
+11-27 18:48:08.434  5934  5954 E TestRunner: 	at androidx.compose.ui.test.IdlingResourceRegistry.access$areAllResourcesIdle(IdlingResourceRegistry.jvm.kt:27)
+11-27 18:48:08.434  5934  5954 E TestRunner: 	at androidx.compose.ui.test.IdlingResourceRegistry$isIdleOrEnsurePolling$1$1$1.invokeSuspend(IdlingResourceRegistry.jvm.kt:106)
+11-27 18:48:08.434  5934  5954 E TestRunner: 	at kotlin.coroutines.jvm.internal.BaseContinuationImpl.resumeWith(ContinuationImpl.kt:33)
+11-27 18:48:08.434  5934  5954 E TestRunner: 	at kotlinx.coroutines.DispatchedTask.run(DispatchedTask.kt:108)
+11-27 18:48:08.434  5934  5954 E TestRunner: 	at android.os.Handler.handleCallback(Handler.java:938)
+11-27 18:48:08.434  5934  5954 E TestRunner: 	at android.os.Handler.dispatchMessage(Handler.java:99)
+11-27 18:48:08.434  5934  5954 E TestRunner: 	at androidx.test.espresso.base.Interrogator.loopAndInterrogate(Interrogator.java:14)
+11-27 18:48:08.434  5934  5954 E TestRunner: 	at androidx.test.espresso.base.UiControllerImpl.loopUntil(UiControllerImpl.java:8)
+11-27 18:48:08.434  5934  5954 E TestRunner: 	at androidx.test.espresso.base.UiControllerImpl.loopMainThreadUntilIdle(UiControllerImpl.java:16)
+11-27 18:48:08.434  5934  5954 E TestRunner: 	at androidx.test.espresso.Espresso$1.run(Espresso.java:1)
+11-27 18:48:08.434  5934  5954 E TestRunner: 	at java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:462)
+11-27 18:48:08.434  5934  5954 E TestRunner: 	at java.util.concurrent.FutureTask.run(FutureTask.java:266)
+11-27 18:48:08.434  5934  5954 E TestRunner: 	at android.os.Handler.handleCallback(Handler.java:938)
+11-27 18:48:08.434  5934  5954 E TestRunner: 	at android.os.Handler.dispatchMessage(Handler.java:99)
+11-27 18:48:08.434  5934  5954 E TestRunner: 	at android.os.Looper.loop(Looper.java:223)
+11-27 18:48:08.434  5934  5954 E TestRunner: 	at android.app.ActivityThread.main(ActivityThread.java:7656)
+11-27 18:48:08.434  5934  5954 E TestRunner: 	at java.lang.reflect.Method.invoke(Native Method)
+11-27 18:48:08.434  5934  5954 E TestRunner: 	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:592)
+11-27 18:48:08.434  5934  5954 E TestRunner: 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:947)
+11-27 18:48:08.434  5934  5954 E TestRunner: ----- end exception -----
+11-27 18:48:08.440  5934  5954 I TestRunner: finished: manuallyEnteredPayslipAndCorrectionPreserveBothRevisions(com.shiftrovia.app.PayslipEntryTest)

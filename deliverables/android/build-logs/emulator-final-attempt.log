@@ -1,0 +1,448 @@
+INFO         | Android emulator version 35.5.10.0 (build_id 13402964) (CL:N/A)
+INFO         | Graphics backend: gfxstream
+DEBUG   | Current emulator version 35.5.10 is the same as the required version 35.5.10.
+INFO         | Found AVD name 'Shiftrovia_QA_API30'
+INFO         | Found AVD target architecture: x86_64
+INFO         | argv[0]: 'D:\AndroidQA\QueueMora-Emulator35\emulator\emulator.exe'; program directory: 'D:\AndroidQA\QueueMora-Emulator35\emulator'
+INFO         | Found systemPath D:\BillmivoToolchain\sdk\system-images\android-30\google_apis\x86_64\
+DEBUG   | autoconfig: -skin 1080x1920
+DEBUG   | autoconfig: -skindir (null)
+WARNING      | Please update the emulator to one that supports the feature(s): Vulkan
+DEBUG   | [FeatureControl] Feature 'Vulkan' (21) state set to disabled
+DEBUG   | querying file version info API...
+DEBUG   | found kernelbase.dll
+DEBUG   | GetFileVersionInfoSizeW found. On Windows 10?
+DEBUG   | GetFileVersionInfoW found. On Windows 10?
+DEBUG   | VerQueryValueW found. Can query file versions
+DEBUG   | queryFileVersionInfo: path not found: amdvlk64.dll
+DEBUG   | querying file version info API...
+DEBUG   | queryFileVersionInfo: path not found: amdvlk32.dll
+DEBUG   | querying file version info API...
+DEBUG   | autoconfig: -kernel D:\BillmivoToolchain\sdk\system-images\android-30\google_apis\x86_64\\kernel-ranchu
+DEBUG   | Target arch = 'x86_64'
+DEBUG   | Auto-detect: Kernel image requires new device naming scheme.
+DEBUG   | Auto-detect: Kernel does not support YAFFS2 partitions.
+DEBUG   | autoconfig: -ramdisk D:\BillmivoToolchain\sdk\system-images\android-30\google_apis\x86_64\\ramdisk.img
+DEBUG   | Using initial system image: D:\BillmivoToolchain\sdk\system-images\android-30\google_apis\x86_64\\system.img
+DEBUG   | Using initial vendor image: D:\BillmivoToolchain\sdk\system-images\android-30\google_apis\x86_64\\vendor.img
+DEBUG   | autoconfig: -data D:\App Projects\Shiftrovia\.tools\avd\Shiftrovia_QA_API30.avd\userdata-qemu.img
+DEBUG   | autoconfig: -initdata D:\App Projects\Shiftrovia\.tools\avd\Shiftrovia_QA_API30.avd\userdata.img
+DEBUG   | autoconfig: -cache D:\App Projects\Shiftrovia\.tools\avd\Shiftrovia_QA_API30.avd\cache.img
+INFO         | Increasing RAM size to 2048MB
+DEBUG   | VM heap size 0MB is below hardware specified minimum of 512MB,setting it to that value
+DEBUG   | System image is read only
+INFO         | IPv4 server found: 192.168.0.1
+INFO         | Ignore IPv6 address: 9052:9ed9:f201:0:9052:9ed9:f201:0
+INFO         | Ignore IPv6 address: 9052:9ed9:f201:0:9052:9ed9:f201:0
+INFO         | Ignore IPv6 address: 9052:9ed9:f201:0:9052:9ed9:f201:0
+INFO         | Ignore IPv6 address: 8058:9ed9:f201:0:9052:9ed9:f201:0
+INFO         | Ignore IPv6 address: 8058:9ed9:f201:0:9052:9ed9:f201:0
+INFO         | Ignore IPv6 address: 8058:9ed9:f201:0:9052:9ed9:f201:0
+INFO         | Ignore IPv6 address: 985e:9ed9:f201:0:9052:9ed9:f201:0
+INFO         | Ignore IPv6 address: 985e:9ed9:f201:0:9052:9ed9:f201:0
+INFO         | Ignore IPv6 address: 985e:9ed9:f201:0:9052:9ed9:f201:0
+DEBUG   | IPv6 DNS server found: b064:9ed9:f201:0:9052:9ed9:f201:0
+DEBUG   | IPv6 DNS server found: b064:9ed9:f201:0:9052:9ed9:f201:0
+INFO         | Ignore IPv6 address: b870:9ed9:f201:0:9052:9ed9:f201:0
+INFO         | Ignore IPv6 address: b870:9ed9:f201:0:9052:9ed9:f201:0
+INFO         | Ignore IPv6 address: b870:9ed9:f201:0:9052:9ed9:f201:0
+INFO         | Ignore IPv6 address: d876:9ed9:f201:0:9052:9ed9:f201:0
+INFO         | Ignore IPv6 address: d876:9ed9:f201:0:9052:9ed9:f201:0
+INFO         | Ignore IPv6 address: d876:9ed9:f201:0:9052:9ed9:f201:0
+DEBUG   | Found 2 DNS servers:
+DEBUG   | 	192.168.0.1
+DEBUG   | 	fd6a:aed8:9e18:0:3e45:7aff:fe47:5ba8
+INFO         | Checking system compatibility:
+INFO         |   Checking: hasCompatibleHypervisor
+INFO         |      Ok: Hypervisor compatibility to run avd: `Shiftrovia_QA_API30` are met
+INFO         |   Checking: hasSufficientSystem
+INFO         |      Ok: System requirements to run avd: `Shiftrovia_QA_API30` are met
+INFO         |   Checking: hasSufficientHwGpu
+INFO         |      Ok: Hardware GPU requirements to run avd: `Shiftrovia_QA_API30` are passed
+INFO         |   Checking: hasSufficientDiskSpace
+INFO         |      Ok: Disk space requirements to run avd: `Shiftrovia_QA_API30` are met
+DEBUG   | Starting hostapd main loop.
+DEBUG   | found magic skin width=1080 height=1920 bpp=32
+
+DEBUG   | Requested console port 5582: Inferring adb port 5583.
+DEBUG   | CPU Acceleration: DISABLED
+DEBUG   | CPU Acceleration status: Android Emulator hypervisor driver is not installed on this machine
+I1127 17:54:18.746176    7772 opengles.cpp:285] android_startOpenglesRenderer: gpu info
+I1127 17:54:18.747326    7772 opengles.cpp:286] GPU #1
+  Make: 1002
+  Model: AMD Radeon (TM) R5 M320
+  Device ID: 6665
+
+I1127 17:54:20.776740    7772 userspace-boot-properties.cpp:741] Userspace boot properties:
+I1127 17:54:20.776773    7772 userspace-boot-properties.cpp:745]   android.bootanim=0
+I1127 17:54:20.776786    7772 userspace-boot-properties.cpp:745]   android.qemud=1
+I1127 17:54:20.776795    7772 userspace-boot-properties.cpp:745]   androidboot.boot_devices=pci0000:00/0000:00:03.0 pci0000:00/0000:00:06.0
+I1127 17:54:20.776805    7772 userspace-boot-properties.cpp:745]   androidboot.hardware=ranchu
+I1127 17:54:20.776815    7772 userspace-boot-properties.cpp:745]   androidboot.serialno=EMULATOR35X5X10X0
+I1127 17:54:20.776824    7772 userspace-boot-properties.cpp:745]   androidboot.vbmeta.digest=fe75c2a5d8acc56679b9ff248d9bbb4830bcd72c5bca68461d9e9de20914a4e1
+I1127 17:54:20.776836    7772 userspace-boot-properties.cpp:745]   androidboot.vbmeta.hash_alg=sha256
+I1127 17:54:20.776844    7772 userspace-boot-properties.cpp:745]   androidboot.vbmeta.size=6144
+I1127 17:54:20.776872    7772 userspace-boot-properties.cpp:745]   qemu=1
+I1127 17:54:20.776887    7772 userspace-boot-properties.cpp:745]   qemu.avd_name=Shiftrovia_QA_API30
+I1127 17:54:20.776895    7772 userspace-boot-properties.cpp:745]   qemu.camera_hq_edge_processing=0
+I1127 17:54:20.776902    7772 userspace-boot-properties.cpp:745]   qemu.camera_protocol_ver=1
+I1127 17:54:20.776909    7772 userspace-boot-properties.cpp:745]   qemu.dalvik.vm.heapsize=512m
+I1127 17:54:20.776917    7772 userspace-boot-properties.cpp:745]   qemu.encrypt=1
+I1127 17:54:20.776923    7772 userspace-boot-properties.cpp:745]   qemu.gles=1
+I1127 17:54:20.776930    7772 userspace-boot-properties.cpp:745]   qemu.gltransport=pipe
+I1127 17:54:20.776936    7772 userspace-boot-properties.cpp:745]   qemu.gltransport.drawFlushInterval=800
+I1127 17:54:20.776943    7772 userspace-boot-properties.cpp:745]   qemu.hwcodec.avcdec=2
+I1127 17:54:20.776951    7772 userspace-boot-properties.cpp:745]   qemu.hwcodec.hevcdec=2
+I1127 17:54:20.776964    7772 userspace-boot-properties.cpp:745]   qemu.hwcodec.vpxdec=2
+I1127 17:54:20.776971    7772 userspace-boot-properties.cpp:745]   qemu.opengles.version=131072
+I1127 17:54:20.776977    7772 userspace-boot-properties.cpp:745]   qemu.settings.system.screen_off_timeout=2147483647
+I1127 17:54:20.776983    7772 userspace-boot-properties.cpp:745]   qemu.virtiowifi=1
+I1127 17:54:20.776989    7772 userspace-boot-properties.cpp:745]   qemu.vsync=60
+DEBUG   | handleCpuAcceleration: feature check for hvf
+WARNING      | x86_64 emulation may not work without hardware acceleration!
+DEBUG   | registered 'boot-properties' qemud service
+DEBUG   | Adding boot property: 'qemu.cmdline' = 'androidboot.logcat=*:V androidboot.consolepipe=qemu_pipe,pipe:logcat'
+DEBUG   | Adding boot property: 'qemu.logcat' = 'start'
+WARNING      | FeatureControl is requesting a non existing feature.
+DEBUG   | Path:D:\BillmivoToolchain\sdk\platform-tools\adb.exe protocol version: 41
+DEBUG   |  no root specified: 
+DEBUG   | Found: 1 adb executables
+DEBUG   | Adb: D:\BillmivoToolchain\sdk\platform-tools\adb.exe
+DEBUG   | Path:D:\BillmivoToolchain\sdk\platform-tools\adb.exe protocol version: 41
+INFO         | Storing crashdata in: C:\Users\User\AppData\Local\Temp\\AndroidEmulator\emu-crash-35.5.10.db, detection is enabled for process: 10764
+INFO         | Guest Driver: Auto (ext controls)
+WARNING      | Your AVD has been configured with an in-guest renderer, but the system image does not support guest rendering.Falling back to 'swiftshader_indirect' mode.
+library_mode swiftshader_indirect gpu mode swiftshader_indirect
+DEBUG   | GPU emulation enabled using 'swiftshader_indirect' mode
+INFO         | Initializing hardware OpenGLES emulation support
+INFO         | HealthMonitor disabled.
+DEBUG   | create display 0
+DEBUG   | setDisplayPose 0 x 0 y 0 w 1080 h 1920 dpi 0
+INFO         | SharedLibrary::open for [libGLESv2.dll]: not found in map, open for the first time
+
+INFO         | SharedLibrary::open for [libGLESv2.dll] (win32): call LoadLibraryA
+
+INFO         | SharedLibrary::open succeeded for [libGLESv2.dll]. File name: [D:\AndroidQA\QueueMora-Emulator35\emulator\lib64\gles_swiftshader\libGLESv2.dll]
+
+INFO         | SharedLibrary::open for [libEGL.dll]: not found in map, open for the first time
+
+INFO         | SharedLibrary::open for [libEGL.dll] (win32): call LoadLibraryA
+
+INFO         | SharedLibrary::open succeeded for [libEGL.dll]. File name: [D:\AndroidQA\QueueMora-Emulator35\emulator\lib64\gles_swiftshader\libEGL.dll]
+
+INFO         | Graphics Adapter Vendor Google (Google Inc.)
+INFO         | Graphics Adapter Android Emulator OpenGL ES Translator (Google SwiftShader)
+INFO         | Graphics API Version OpenGL ES 3.0 (OpenGL ES 3.0 SwiftShader 4.0.0.1)
+INFO         | Graphics API Extensions GL_OES_EGL_sync GL_OES_EGL_image GL_OES_EGL_image_external GL_OES_depth24 GL_OES_depth32 GL_OES_element_index_uint GL_OES_texture_float GL_OES_texture_float_linear GL_OES_compressed_paletted_texture GL_OES_compressed_ETC1_RGB8_texture GL_OES_depth_texture GL_OES_texture_half_float GL_OES_texture_half_float_linear GL_OES_packed_depth_stencil GL_OES_vertex_half_float GL_OES_standard_derivatives GL_OES_texture_npot GL_OES_rgb8_rgba8 GL_EXT_color_buffer_float GL_EXT_color_buffer_half_float GL_EXT_texture_format_BGRA8888 GL_APPLE_texture_format_BGRA8888 
+INFO         | Graphics Device Extensions N/A
+INFO         | Setting vsync to 60 hz
+DEBUG   | Found 2 DNS servers:
+DEBUG   | 	192.168.0.1
+DEBUG   | 	fd6a:aed8:9e18:0:3e45:7aff:fe47:5ba8
+INFO         | Content of hardware configuration file:
+INFO         | 	hw.cpu.arch = x86_64
+INFO         | 	hw.cpu.ncore = 1
+INFO         | 	hw.ramSize = 2048
+INFO         | 	hw.screen = multi-touch
+INFO         | 	hw.mainKeys = false
+INFO         | 	hw.trackBall = false
+INFO         | 	hw.keyboard = false
+INFO         | 	hw.keyboard.lid = true
+INFO         | 	hw.keyboard.charmap = qwerty2
+INFO         | 	hw.dPad = false
+INFO         | 	hw.rotaryInput = false
+INFO         | 	hw.gsmModem = true
+INFO         | 	hw.gps = true
+INFO         | 	hw.battery = true
+INFO         | 	hw.accelerometer = true
+INFO         | 	hw.accelerometer_uncalibrated = true
+INFO         | 	hw.gyroscope = true
+INFO         | 	hw.audioInput = true
+INFO         | 	hw.audioOutput = true
+INFO         | 	hw.sdCard = true
+INFO         | 	disk.cachePartition = true
+INFO         | 	disk.cachePartition.path = D:\App Projects\Shiftrovia\.tools\avd\Shiftrovia_QA_API30.avd\cache.img
+INFO         | 	disk.cachePartition.size = 66m
+INFO         | 	test.quitAfterBootTimeOut = -1
+INFO         | 	test.delayAdbTillBootComplete = 0
+INFO         | 	test.monitorAdb = 0
+INFO         | 	hw.lcd.width = 1080
+INFO         | 	hw.lcd.height = 1920
+INFO         | 	hw.lcd.depth = 32
+INFO         | 	hw.lcd.circular = false
+INFO         | 	hw.lcd.density = 420
+INFO         | 	hw.lcd.backlight = true
+INFO         | 	hw.lcd.vsync = 60
+INFO         | 	hw.gltransport = pipe
+INFO         | 	hw.gltransport.asg.writeBufferSize = 1048576
+INFO         | 	hw.gltransport.asg.writeStepSize = 4096
+INFO         | 	hw.gltransport.asg.dataRingSize = 32768
+INFO         | 	hw.gltransport.drawFlushInterval = 800
+INFO         | 	hw.displayRegion.0.1.xOffset = -1
+INFO         | 	hw.displayRegion.0.1.yOffset = -1
+INFO         | 	hw.displayRegion.0.1.width = 0
+INFO         | 	hw.displayRegion.0.1.height = 0
+INFO         | 	hw.displayRegion.0.2.xOffset = -1
+INFO         | 	hw.displayRegion.0.2.yOffset = -1
+INFO         | 	hw.displayRegion.0.2.width = 0
+INFO         | 	hw.displayRegion.0.2.height = 0
+INFO         | 	hw.displayRegion.0.3.xOffset = -1
+INFO         | 	hw.displayRegion.0.3.yOffset = -1
+INFO         | 	hw.displayRegion.0.3.width = 0
+INFO         | 	hw.displayRegion.0.3.height = 0
+INFO         | 	hw.display1.width = 0
+INFO         | 	hw.display1.height = 0
+INFO         | 	hw.display1.density = 0
+INFO         | 	hw.display1.xOffset = -1
+INFO         | 	hw.display1.yOffset = -1
+INFO         | 	hw.display1.flag = 0
+INFO         | 	hw.display2.width = 0
+INFO         | 	hw.display2.height = 0
+INFO         | 	hw.display2.density = 0
+INFO         | 	hw.display2.xOffset = -1
+INFO         | 	hw.display2.yOffset = -1
+INFO         | 	hw.display2.flag = 0
+INFO         | 	hw.display3.width = 0
+INFO         | 	hw.display3.height = 0
+INFO         | 	hw.display3.density = 0
+INFO         | 	hw.display3.xOffset = -1
+INFO         | 	hw.display3.yOffset = -1
+INFO         | 	hw.display3.flag = 0
+INFO         | 	hw.multi_display_window = false
+INFO         | 	hw.hotplug_multi_display = false
+INFO         | 	hw.gpu.enabled = true
+INFO         | 	hw.gpu.mode = swiftshader_indirect
+INFO         | 	hw.initialOrientation = portrait
+INFO         | 	hw.camera.back = emulated
+INFO         | 	hw.camera.front = none
+INFO         | 	vm.heapSize = 512
+INFO         | 	hw.sensors.light = true
+INFO         | 	hw.sensors.pressure = true
+INFO         | 	hw.sensors.humidity = true
+INFO         | 	hw.sensors.proximity = true
+INFO         | 	hw.sensors.magnetic_field = true
+INFO         | 	hw.sensors.magnetic_field_uncalibrated = true
+INFO         | 	hw.sensors.gyroscope_uncalibrated = true
+INFO         | 	hw.sensors.orientation = true
+INFO         | 	hw.sensors.temperature = true
+INFO         | 	hw.sensors.rgbclight = false
+INFO         | 	hw.sensor.hinge = false
+INFO         | 	hw.sensor.hinge.count = 0
+INFO         | 	hw.sensor.hinge.type = 0
+INFO         | 	hw.sensor.hinge.sub_type = 0
+INFO         | 	hw.sensor.hinge.resizable.config = 1
+INFO         | 	hw.sensor.hinge.fold_to_displayRegion.0.1_at_posture = 1
+INFO         | 	hw.sensor.roll = false
+INFO         | 	hw.sensor.roll.count = 0
+INFO         | 	hw.sensor.roll.resize_to_displayRegion.0.1_at_posture = 6
+INFO         | 	hw.sensor.roll.resize_to_displayRegion.0.2_at_posture = 6
+INFO         | 	hw.sensor.roll.resize_to_displayRegion.0.3_at_posture = 6
+INFO         | 	hw.sensors.heart_rate = false
+INFO         | 	hw.sensors.wrist_tilt = false
+INFO         | 	hw.useext4 = true
+INFO         | 	hw.arc = false
+INFO         | 	hw.arc.autologin = false
+INFO         | 	hw.device.name = pixel_2
+INFO         | 	kernel.path = D:\BillmivoToolchain\sdk\system-images\android-30\google_apis\x86_64\\kernel-ranchu
+INFO         | 	kernel.newDeviceNaming = yes
+INFO         | 	kernel.supportsYaffs2 = no
+INFO         | 	disk.ramdisk.path = D:\BillmivoToolchain\sdk\system-images\android-30\google_apis\x86_64\\ramdisk.img
+INFO         | 	disk.systemPartition.initPath = D:\BillmivoToolchain\sdk\system-images\android-30\google_apis\x86_64\\system.img
+INFO         | 	disk.systemPartition.size = 3083m
+INFO         | 	disk.vendorPartition.initPath = D:\BillmivoToolchain\sdk\system-images\android-30\google_apis\x86_64\\vendor.img
+INFO         | 	disk.vendorPartition.size = 800m
+INFO         | 	disk.dataPartition.path = D:\App Projects\Shiftrovia\.tools\avd\Shiftrovia_QA_API30.avd\userdata-qemu.img
+INFO         | 	disk.dataPartition.size = 6g
+INFO         | 	disk.encryptionKeyPartition.path = D:\App Projects\Shiftrovia\.tools\avd\Shiftrovia_QA_API30.avd\encryptionkey.img
+INFO         | 	PlayStore.enabled = false
+INFO         | 	avd.name = Shiftrovia_QA_API30
+INFO         | 	avd.id = Shiftrovia_QA_API30
+INFO         | 	fastboot.forceColdBoot = false
+INFO         | 	userdata.useQcow2 = false
+INFO         | 	firstboot.bootFromDownloadableSnapshot = true
+INFO         | 	firstboot.bootFromLocalSnapshot = true
+INFO         | 	firstboot.saveToLocalSnapshot = true
+INFO         | 	android.sdk.root = D:\BillmivoToolchain\sdk
+INFO         | 	android.avd.home = C:\Users\User\.android\avd
+INFO         | .
+INFO         | QEMU options list:
+INFO         | 	 argv[00] = "D:\AndroidQA\QueueMora-Emulator35\emulator\qemu\windows-x86_64\qemu-system-x86_64-headless.exe"
+INFO         | 	 argv[01] = "-dns-server"
+INFO         | 	 argv[02] = "192.168.0.1,fd6a:aed8:9e18:0:3e45:7aff:fe47:5ba8"
+INFO         | 	 argv[03] = "-no-audio"
+INFO         | 	 argv[04] = "-mem-path"
+INFO         | 	 argv[05] = "D:\App Projects\Shiftrovia\.tools\avd\Shiftrovia_QA_API30.avd\snapshots\default_boot\ram.img"
+INFO         | 	 argv[06] = "-serial"
+INFO         | 	 argv[07] = "con:"
+INFO         | 	 argv[08] = "-android-ports"
+INFO         | 	 argv[09] = "5582,5583"
+INFO         | 	 argv[10] = "-device"
+INFO         | 	 argv[11] = "goldfish_pstore,addr=0xff018000,size=0x10000,file=D:\App Projects\Shiftrovia\.tools\avd\Shiftrovia_QA_API30.avd\data\misc\pstore\pstore.bin"
+INFO         | 	 argv[12] = "-cpu"
+INFO         | 	 argv[13] = "android64"
+INFO         | 	 argv[14] = "-m"
+INFO         | 	 argv[15] = "2048"
+INFO         | 	 argv[16] = "-lcd-density"
+INFO         | 	 argv[17] = "420"
+INFO         | 	 argv[18] = "-nodefaults"
+INFO         | 	 argv[19] = "-kernel"
+INFO         | 	 argv[20] = "D:\BillmivoToolchain\sdk\system-images\android-30\google_apis\x86_64\\kernel-ranchu"
+INFO         | 	 argv[21] = "-initrd"
+INFO         | 	 argv[22] = "D:\BillmivoToolchain\sdk\system-images\android-30\google_apis\x86_64\\ramdisk.img"
+INFO         | 	 argv[23] = "-drive"
+INFO         | 	 argv[24] = "if=none,index=0,id=system,if=none,file=D:\BillmivoToolchain\sdk\system-images\android-30\google_apis\x86_64\\system.img,read-only"
+INFO         | 	 argv[25] = "-device"
+INFO         | 	 argv[26] = "virtio-blk-pci,drive=system,modern-pio-notify"
+INFO         | 	 argv[27] = "-drive"
+INFO         | 	 argv[28] = "if=none,index=1,id=cache,if=none,file=D:\App Projects\Shiftrovia\.tools\avd\Shiftrovia_QA_API30.avd\cache.img.qcow2,overlap-check=none,cache=unsafe,l2-cache-size=1048576"
+INFO         | 	 argv[29] = "-device"
+INFO         | 	 argv[30] = "virtio-blk-pci,drive=cache,modern-pio-notify"
+INFO         | 	 argv[31] = "-drive"
+INFO         | 	 argv[32] = "if=none,index=2,id=userdata,if=none,file=D:\App Projects\Shiftrovia\.tools\avd\Shiftrovia_QA_API30.avd\userdata-qemu.img.qcow2,overlap-check=none,cache=unsafe,l2-cache-size=1048576"
+INFO         | 	 argv[33] = "-device"
+INFO         | 	 argv[34] = "virtio-blk-pci,drive=userdata,modern-pio-notify"
+INFO         | 	 argv[35] = "-drive"
+INFO         | 	 argv[36] = "if=none,index=3,id=encrypt,if=none,file=D:\App Projects\Shiftrovia\.tools\avd\Shiftrovia_QA_API30.avd\encryptionkey.img.qcow2,overlap-check=none,cache=unsafe,l2-cache-size=1048576"
+INFO         | 	 argv[37] = "-device"
+INFO         | 	 argv[38] = "virtio-blk-pci,drive=encrypt,modern-pio-notify"
+INFO         | 	 argv[39] = "-drive"
+INFO         | 	 argv[40] = "if=none,index=4,id=vendor,if=none,file=D:\BillmivoToolchain\sdk\system-images\android-30\google_apis\x86_64\\vendor.img,read-only"
+INFO         | 	 argv[41] = "-device"
+INFO         | 	 argv[42] = "virtio-blk-pci,drive=vendor,modern-pio-notify"
+INFO         | 	 argv[43] = "-netdev"
+INFO         | 	 argv[44] = "user,id=mynet"
+INFO         | 	 argv[45] = "-device"
+INFO         | 	 argv[46] = "virtio-net-pci,netdev=mynet"
+INFO         | 	 argv[47] = "-device"
+INFO         | 	 argv[48] = "virtio-rng-pci"
+INFO         | 	 argv[49] = "-show-cursor"
+INFO         | 	 argv[50] = "-device"
+INFO         | 	 argv[51] = "virtio_input_multi_touch_pci_1"
+INFO         | 	 argv[52] = "-device"
+INFO         | 	 argv[53] = "virtio_input_multi_touch_pci_2"
+INFO         | 	 argv[54] = "-device"
+INFO         | 	 argv[55] = "virtio_input_multi_touch_pci_3"
+INFO         | 	 argv[56] = "-device"
+INFO         | 	 argv[57] = "virtio_input_multi_touch_pci_4"
+INFO         | 	 argv[58] = "-device"
+INFO         | 	 argv[59] = "virtio_input_multi_touch_pci_5"
+INFO         | 	 argv[60] = "-device"
+INFO         | 	 argv[61] = "virtio_input_multi_touch_pci_6"
+INFO         | 	 argv[62] = "-device"
+INFO         | 	 argv[63] = "virtio_input_multi_touch_pci_7"
+INFO         | 	 argv[64] = "-device"
+INFO         | 	 argv[65] = "virtio_input_multi_touch_pci_8"
+INFO         | 	 argv[66] = "-device"
+INFO         | 	 argv[67] = "virtio_input_multi_touch_pci_9"
+INFO         | 	 argv[68] = "-device"
+INFO         | 	 argv[69] = "virtio_input_multi_touch_pci_10"
+INFO         | 	 argv[70] = "-device"
+INFO         | 	 argv[71] = "virtio_input_multi_touch_pci_11"
+INFO         | 	 argv[72] = "-netdev"
+INFO         | 	 argv[73] = "user,id=virtio-wifi,dhcpstart=10.0.2.16"
+INFO         | 	 argv[74] = "-device"
+INFO         | 	 argv[75] = "virtio-wifi-pci,netdev=virtio-wifi"
+INFO         | 	 argv[76] = "-L"
+INFO         | 	 argv[77] = "D:\AndroidQA\QueueMora-Emulator35\emulator/lib/pc-bios"
+INFO         | 	 argv[78] = "-soundhw"
+INFO         | 	 argv[79] = "hda"
+INFO         | 	 argv[80] = "-vga"
+INFO         | 	 argv[81] = "none"
+INFO         | 	 argv[82] = "-append"
+INFO         | 	 argv[83] = "8250.nr_uarts=1 clocksource=pit no_timer_check console=ttyS0,38400 earlyprintk=ttyS0 ndns=2 mac80211_hwsim.radios=1 loop.max_part=7 ramoops.mem_address=0xff018000 ramoops.mem_size=0x10000 memmap=0x10000$0xff018000 printk.devkmsg=on android.bootanim=0 android.qemud=1 androidboot.boot_devices=pci0000:00/0000:00:03.0 pci0000:00/0000:00:06.0 androidboot.hardware=ranchu androidboot.serialno=EMULATOR35X5X10X0 androidboot.vbmeta.digest=fe75c2a5d8acc56679b9ff248d9bbb4830bcd72c5bca68461d9e9de20914a4e1 androidboot.vbmeta.hash_alg=sha256 androidboot.vbmeta.size=6144 qemu=1 qemu.avd_name=Shiftrovia_QA_API30 qemu.camera_hq_edge_processing=0 qemu.camera_protocol_ver=1 qemu.dalvik.vm.heapsize=512m qemu.encrypt=1 qemu.gles=1 qemu.gltransport=pipe qemu.gltransport.drawFlushInterval=800 qemu.hwcodec.avcdec=2 qemu.hwcodec.hevcdec=2 qemu.hwcodec.vpxdec=2 qemu.opengles.version=131072 qemu.settings.system.screen_off_timeout=2147483647 qemu.virtiowifi=1 qemu.vsync=60"
+INFO         | 	 argv[84] = "-android-hw"
+INFO         | 	 argv[85] = "D:\App Projects\Shiftrovia\.tools\avd\Shiftrovia_QA_API30.avd\hardware-qemu.ini"
+INFO         | Concatenated QEMU options: D:\AndroidQA\QueueMora-Emulator35\emulator\qemu\windows-x86_64\qemu-system-x86_64-headless.exe -dns-server 192.168.0.1,fd6a:aed8:9e18:0:3e45:7aff:fe47:5ba8 -no-audio -mem-path "D:\App Projects\Shiftrovia\.tools\avd\Shiftrovia_QA_API30.avd\snapshots\default_boot\ram.img" -serial con: -android-ports 5582,5583 -device "goldfish_pstore,addr=0xff018000,size=0x10000,file=D:\App Projects\Shiftrovia\.tools\avd\Shiftrovia_QA_API30.avd\data\misc\pstore\pstore.bin" -cpu android64 -m 2048 -lcd-density 420 -nodefaults -kernel D:\BillmivoToolchain\sdk\system-images\android-30\google_apis\x86_64\\kernel-ranchu -initrd D:\BillmivoToolchain\sdk\system-images\android-30\google_apis\x86_64\\ramdisk.img -drive if=none,index=0,id=system,if=none,file=D:\BillmivoToolchain\sdk\system-images\android-30\google_apis\x86_64\\system.img,read-only -device virtio-blk-pci,drive=system,modern-pio-notify -drive "if=none,index=1,id=cache,if=none,file=D:\App Projects\Shiftrovia\.tools\avd\Shiftrovia_QA_API30.avd\cache.img.qcow2,overlap-check=none,cache=unsafe,l2-cache-size=1048576" -device virtio-blk-pci,drive=cache,modern-pio-notify -drive "if=none,index=2,id=userdata,if=none,file=D:\App Projects\Shiftrovia\.tools\avd\Shiftrovia_QA_API30.avd\userdata-qemu.img.qcow2,overlap-check=none,cache=unsafe,l2-cache-size=1048576" -device virtio-blk-pci,drive=userdata,modern-pio-notify -drive "if=none,index=3,id=encrypt,if=none,file=D:\App Projects\Shiftrovia\.tools\avd\Shiftrovia_QA_API30.avd\encryptionkey.img.qcow2,overlap-check=none,cache=unsafe,l2-cache-size=1048576" -device virtio-blk-pci,drive=encrypt,modern-pio-notify -drive if=none,index=4,id=vendor,if=none,file=D:\BillmivoToolchain\sdk\system-images\android-30\google_apis\x86_64\\vendor.img,read-only -device virtio-blk-pci,drive=vendor,modern-pio-notify -netdev user,id=mynet -device virtio-net-pci,netdev=mynet -device virtio-rng-pci -show-cursor -device virtio_input_multi_touch_pci_1 -device virtio_input_multi_touch_pci_2 -device virtio_input_multi_touch_pci_3 -device virtio_input_multi_touch_pci_4 -device virtio_input_multi_touch_pci_5 -device virtio_input_multi_touch_pci_6 -device virtio_input_multi_touch_pci_7 -device virtio_input_multi_touch_pci_8 -device virtio_input_multi_touch_pci_9 -device virtio_input_multi_touch_pci_10 -device virtio_input_multi_touch_pci_11 -netdev user,id=virtio-wifi,dhcpstart=10.0.2.16 -device virtio-wifi-pci,netdev=virtio-wifi -L D:\AndroidQA\QueueMora-Emulator35\emulator/lib/pc-bios -soundhw hda -vga none -append "8250.nr_uarts=1 clocksource=pit no_timer_check console=ttyS0,38400 earlyprintk=ttyS0 ndns=2 mac80211_hwsim.radios=1 loop.max_part=7 ramoops.mem_address=0xff018000 ramoops.mem_size=0x10000 memmap=0x10000$0xff018000 printk.devkmsg=on android.bootanim=0 android.qemud=1 androidboot.boot_devices=pci0000:00/0000:00:03.0 pci0000:00/0000:00:06.0 androidboot.hardware=ranchu androidboot.serialno=EMULATOR35X5X10X0 androidboot.vbmeta.digest=fe75c2a5d8acc56679b9ff248d9bbb4830bcd72c5bca68461d9e9de20914a4e1 androidboot.vbmeta.hash_alg=sha256 androidboot.vbmeta.size=6144 qemu=1 qemu.avd_name=Shiftrovia_QA_API30 qemu.camera_hq_edge_processing=0 qemu.camera_protocol_ver=1 qemu.dalvik.vm.heapsize=512m qemu.encrypt=1 qemu.gles=1 qemu.gltransport=pipe qemu.gltransport.drawFlushInterval=800 qemu.hwcodec.avcdec=2 qemu.hwcodec.hevcdec=2 qemu.hwcodec.vpxdec=2 qemu.opengles.version=131072 qemu.settings.system.screen_off_timeout=2147483647 qemu.virtiowifi=1 qemu.vsync=60" -android-hw "D:\App Projects\Shiftrovia\.tools\avd\Shiftrovia_QA_API30.avd\hardware-qemu.ini"
+DEBUG   | Android qemu version 35.5.10.0 (build_id 13402964) (CL:N/A)
+DEBUG   | Starting QEMU main loop
+DEBUG   | android_fopen: Failed to open /qemu.conf, err: 2
+DEBUG   | Adding boot property: 'ro.opengles.version' = '131072'
+DEBUG   | Adding boot property: 'qemu.sf.fake_camera' = 'back'
+DEBUG   | Adding boot property: 'qemu.adb.secure' = '1'
+DEBUG   | Adding boot property: 'dalvik.vm.heapsize' = '512m'
+DEBUG   | Adding boot property: 'qemu.hw.mainkeys' = '0'
+DEBUG   | Adding boot property: 'qemu.sf.lcd_density' = '420'
+DEBUG   | goldfish_events.have-dpad: false
+DEBUG   | goldfish_events.have-trackball: false
+DEBUG   | goldfish_events.have-camera: true
+DEBUG   | goldfish_events.have-keyboard: false
+DEBUG   | goldfish_events.have-lidswitch: true
+DEBUG   | goldfish_events.have-tabletmode: false
+DEBUG   | goldfish_events.have-touch: false
+DEBUG   | goldfish_events.have-multitouch: false
+INFO         | Monitoring duration of emulator setup.
+DEBUG   | Adding boot property: 'qemu.timezone' = 'Europe/London'
+DEBUG   | android_hw_fingerprint_init: fingerprint qemud listen service initialized
+DEBUG   | Successfully initialized Wi-Fi
+DEBUG   | emulator_window_fb_rotate
+INFO         | Setting display: 0 configuration to: 1080x1920, dpi: 420x420 
+DEBUG   | setDisplayPose 0 x 0 y 0 w 1080 h 1920 dpi 0
+INFO         | setDisplayActiveConfig 0
+DEBUG   | Adjusting window size by 0.38x for hw_lcd_density
+DEBUG   | config multidisplay with config.ini 0x0 0x0 0x0
+DEBUG   | No acpi ini file provided, using default
+DEBUG   | Crash info: hw.gpu.enabled=no
+DEBUG   | Crash info: hw.cpu.ncore=4
+DEBUG   | Crash info: avd_space=552462185985
+DEBUG   | Crash info: disk.dataPartition.size=6442450944
+DEBUG   | Crash info: hw.sensor.hinge=no
+DEBUG   | Crash info: hw.gpu.mode=auto
+DEBUG   | Crash info: hw.lcd.height=1920
+DEBUG   | Crash info: hw.ramSize=1536M
+DEBUG   | Crash info: hw.lcd.width=1080
+DEBUG   | Crash info: PlayStore.enabled=no
+DEBUG   | Crash info: cpu_cores=8
+DEBUG   | Crash info: free_ram=1244
+DEBUG   | Crash info: ro.build.fingerprint=??
+DEBUG   | Crash info: sessionId=
+USER_INFO    | Emulator is performing a full startup. This may take upto two minutes, or more.
+INFO         | emuDirName: 'D:\AndroidQA\QueueMora-Emulator35\emulator'
+INFO         | try dir D:\AndroidQA\QueueMora-Emulator35\emulator
+INFO         | Trying emulator path 'D:\AndroidQA\QueueMora-Emulator35\emulator\qemu\windows-x86_64\qemu-system-x86_64-headless.exe'
+INFO         | Found target-specific 64-bit emulator binary: D:\AndroidQA\QueueMora-Emulator35\emulator\qemu\windows-x86_64\qemu-system-x86_64-headless.exe
+INFO         | Adding library search path: 'D:\AndroidQA\QueueMora-Emulator35\emulator\lib64'
+INFO         | Adding library search path: 'D:\AndroidQA\QueueMora-Emulator35\emulator\lib64\gles_swiftshader'
+INFO         | Quoted param: [D:\AndroidQA\QueueMora-Emulator35\emulator\qemu\windows-x86_64\qemu-system-x86_64-headless.exe]
+INFO         | Quoted param: [-avd]
+INFO         | Quoted param: [Shiftrovia_QA_API30]
+INFO         | Quoted param: [-no-window]
+INFO         | Quoted param: [-no-audio]
+INFO         | Quoted param: [-no-boot-anim]
+INFO         | Quoted param: [-gpu]
+INFO         | Quoted param: [off]
+INFO         | Quoted param: [-no-snapshot]
+INFO         | Quoted param: [-memory]
+INFO         | Quoted param: [1536]
+INFO         | Quoted param: [-port]
+INFO         | Quoted param: [5582]
+INFO         | Quoted param: [-accel]
+INFO         | Quoted param: [off]
+INFO         | Quoted param: [-cores]
+INFO         | Quoted param: [1]
+INFO         | Quoted param: [-feature]
+INFO         | Quoted param: [-Vulkan]
+INFO         | Quoted param: [-show-kernel]
+INFO         | Quoted param: [-verbose]
+DEBUG   | emulator: Running :D:\AndroidQA\QueueMora-Emulator35\emulator\qemu\windows-x86_64\qemu-system-x86_64-headless.exe
+DEBUG   | qemu backend: argv[00] = "D:\AndroidQA\QueueMora-Emulator35\emulator\qemu\windows-x86_64\qemu-system-x86_64-headless.exe"
+DEBUG   | qemu backend: argv[01] = "-avd"
+DEBUG   | qemu backend: argv[02] = "Shiftrovia_QA_API30"
+DEBUG   | qemu backend: argv[03] = "-no-window"
+DEBUG   | qemu backend: argv[04] = "-no-audio"
+DEBUG   | qemu backend: argv[05] = "-no-boot-anim"
+DEBUG   | qemu backend: argv[06] = "-gpu"
+DEBUG   | qemu backend: argv[07] = "off"
+DEBUG   | qemu backend: argv[08] = "-no-snapshot"
+DEBUG   | qemu backend: argv[09] = "-memory"
+DEBUG   | qemu backend: argv[10] = "1536"
+DEBUG   | qemu backend: argv[11] = "-port"
+DEBUG   | qemu backend: argv[12] = "5582"
+DEBUG   | qemu backend: argv[13] = "-accel"
+DEBUG   | qemu backend: argv[14] = "off"
+DEBUG   | qemu backend: argv[15] = "-cores"
+DEBUG   | qemu backend: argv[16] = "1"
+DEBUG   | qemu backend: argv[17] = "-feature"
+DEBUG   | qemu backend: argv[18] = "-Vulkan"
+DEBUG   | qemu backend: argv[19] = "-show-kernel"
+DEBUG   | qemu backend: argv[20] = "-verbose"
+DEBUG   | Concatenated backend parameters:  D:\AndroidQA\QueueMora-Emulator35\emulator\qemu\windows-x86_64\qemu-system-x86_64-headless.exe -avd Shiftrovia_QA_API30 -no-window -no-audio -no-boot-anim -gpu off -no-snapshot -memory 1536 -port 5582 -accel off -cores 1 -feature -Vulkan -show-kernel -verbose

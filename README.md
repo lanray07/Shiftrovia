@@ -60,7 +60,7 @@ Core records and comparison run offline without an account, advertising or analy
 
 ## Release
 
-See `deliverables/reports/RELEASE_READINESS.md` for verified artifacts, test results, blockers and outstanding product requirements. Amazon distribution, purchasing, translations and physical Fire compatibility must pass their own release gates before submission. No publication has been performed.
+See `deliverables/reports/RELEASE_READINESS.md` for verified artifacts, test results, blockers and outstanding product requirements. Amazon distribution, purchasing, translations and physical Fire compatibility must pass their own release gates before submission. No store publication or submission has been performed.
 
 Optional Amazon purchasing and the undeployed receipt verification service are documented in `backend/receipt-verifier/README.md`. Production receipt secrets and signing keys belong only on the server. No approved product, production verification endpoint or store keys are bundled.
 

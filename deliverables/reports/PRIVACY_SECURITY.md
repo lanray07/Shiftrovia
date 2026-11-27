@@ -16,7 +16,8 @@ This is an implementation report, not a legal compliance certification or penetr
 | Receipt proof verification | PASS | RSA-2048+ signed scope/expiry/environment validation and 9 deterministic server tests. This does not establish a live Amazon purchase. |
 | Live billing/service | BLOCKED | No approved product/store keys or deployed HTTPS verifier. Server shared secret/private signing key must stay off device and out of Git. |
 | Network disclosure | PASS | INTERNET is present for optional receipt verification. No work/payslip records are sent. Speech provider may independently use its network. Cleartext app traffic disabled. |
-| Export/clipboard controls | NOT TESTED | Explicit confirmation implemented; timesheet financial figures default off. Generated files, backups and clipboard are outside app protection. Picker/copy behavior needs device review. |
+| Timesheet copied-summary privacy | PASS | Native real-form test confirms the copied summary includes worker/employer and excludes currency/pay amounts by default. |
+| Other export/clipboard controls | NOT TESTED | Explicit confirmation implemented; timesheet financial figures default off. Generated files, backups and clipboard are outside app protection. Picker/copy behavior needs device review. |
 | Deletion | NOT TESTED | Erases records, documents, document key and cached proof; cancels recorded alarms. It does not cancel Amazon purchases or delete earlier exports. Full UI journey still requires verification. |
 | Analytics/remote AI | PASS | No analytics/advertising SDK or external AI configured; no silent record upload path. |
 | Legal/store disclosures | BLOCKED | Publisher/contact, retention, verifier operator/hosting, rights process and final store data declarations require owner inputs and review. |
