@@ -313,6 +313,11 @@
     <string name="overlap_minutes">%1$d minutes de surlap</string>
     <string name="rest_minutes">%1$d Après quelques minutes de la fin du changement enregistré</string>
     <string name="next_rest_day">Une date sans travail enregistré</string>
+    <string name="nav_dashboard">Accueil</string>
+    <string name="nav_calendar">Calendrier</string>
+    <string name="nav_earnings">Revenus</string>
+    <string name="nav_payslips">Paie</string>
+    <string name="nav_more">Plus</string>
     <string-array name="voice_commands">
         <item>tableau de bord</item>
         <item>calendrier</item>

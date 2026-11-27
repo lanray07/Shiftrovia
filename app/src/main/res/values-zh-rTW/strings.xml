@@ -313,6 +313,11 @@
     <string name="overlap_minutes">%1$d 分鐘 超越</string>
     <string name="rest_minutes">%1$d 記錄前的轉換結束後幾分鐘</string>
     <string name="next_rest_day">下一篇:未登記工作</string>
+    <string name="nav_dashboard">總覽</string>
+    <string name="nav_calendar">日曆</string>
+    <string name="nav_earnings">收入</string>
+    <string name="nav_payslips">工資單</string>
+    <string name="nav_more">更多</string>
     <string-array name="voice_commands">
         <item>戴斯板</item>
         <item>日曆</item>

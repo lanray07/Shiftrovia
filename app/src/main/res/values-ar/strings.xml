@@ -313,6 +313,11 @@
     <string name="overlap_minutes">%1$d دقائق متفرقة</string>
     <string name="rest_minutes">%1$d بعد دقائق من انتهاء التغيير السجل السابق</string>
     <string name="next_rest_day">التالي: التالي بدون عمل مسجل</string>
+    <string name="nav_dashboard">الرئيسية</string>
+    <string name="nav_calendar">التقويم</string>
+    <string name="nav_earnings">الأرباح</string>
+    <string name="nav_payslips">الرواتب</string>
+    <string name="nav_more">المزيد</string>
     <string-array name="voice_commands">
         <item>لوحة التحكم</item>
         <item>التقويم</item>

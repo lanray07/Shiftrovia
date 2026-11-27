@@ -313,6 +313,11 @@
     <string name="overlap_minutes">%1$d Minit yang berlebihan</string>
     <string name="rest_minutes">%1$d Setelah beberapa menit setelah perubahan yang tercatat sebelumnya berakhir</string>
     <string name="next_rest_day">Next Post Tanpa Rekaman Kerja</string>
+    <string name="nav_dashboard">Ringkasan</string>
+    <string name="nav_calendar">Kalender</string>
+    <string name="nav_earnings">Pendapatan</string>
+    <string name="nav_payslips">Slip gaji</string>
+    <string name="nav_more">Lainnya</string>
     <string-array name="voice_commands">
         <item>dashboard yang</item>
         <item>kalendar</item>

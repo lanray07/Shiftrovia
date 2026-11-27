@@ -313,6 +313,11 @@
     <string name="overlap_minutes">%1$d Minuto di trascorrimento</string>
     <string name="rest_minutes">%1$d Dopo un minuto di scambio registrato</string>
     <string name="next_rest_day">Next post: Lavoro senza registrazione</string>
+    <string name="nav_dashboard">Riepilogo</string>
+    <string name="nav_calendar">Calendario</string>
+    <string name="nav_earnings">Guadagni</string>
+    <string name="nav_payslips">Buste paga</string>
+    <string name="nav_more">Altro</string>
     <string-array name="voice_commands">
         <item>il dashboard</item>
         <item>calendario</item>

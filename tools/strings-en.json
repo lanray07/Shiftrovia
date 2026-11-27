@@ -311,5 +311,10 @@
   "overlap_count": "Overlapping shift pairs: %1$d",
   "overlap_minutes": "%1$d minutes overlap",
   "rest_minutes": "%1$d minutes since the previous recorded shift ended",
-  "next_rest_day": "Next date without recorded work"
+  "next_rest_day": "Next date without recorded work",
+  "nav_dashboard": "Home",
+  "nav_calendar": "Calendar",
+  "nav_earnings": "Earnings",
+  "nav_payslips": "Payslips",
+  "nav_more": "More"
 }

@@ -313,6 +313,11 @@
     <string name="overlap_minutes">%1$d minutes overlap</string>
     <string name="rest_minutes">%1$d minutes since the previous recorded shift ended</string>
     <string name="next_rest_day">Next date without recorded work</string>
+    <string name="nav_dashboard">Home</string>
+    <string name="nav_calendar">Calendar</string>
+    <string name="nav_earnings">Earnings</string>
+    <string name="nav_payslips">Payslips</string>
+    <string name="nav_more">More</string>
     <string-array name="voice_commands">
         <item>dashboard</item>
         <item>calendar</item>

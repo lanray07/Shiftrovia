@@ -313,6 +313,11 @@
     <string name="overlap_minutes">%1$d Minut överlappning</string>
     <string name="rest_minutes">%1$d minuter efter det att den tidigare registrerade ändringen avslutades</string>
     <string name="next_rest_day">Nästa datum utan registrerat arbete</string>
+    <string name="nav_dashboard">Översikt</string>
+    <string name="nav_calendar">Kalender</string>
+    <string name="nav_earnings">Inkomst</string>
+    <string name="nav_payslips">Lönebesked</string>
+    <string name="nav_more">Mer</string>
     <string-array name="voice_commands">
         <item>dashboard</item>
         <item>kalender</item>

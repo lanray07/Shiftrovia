@@ -11,6 +11,24 @@ SOURCE = json.loads((ROOT / "tools/strings-en.json").read_text(encoding="utf-8")
 GLOSSARY = json.loads((ROOT / "tools/payroll-glossary.json").read_text(encoding="utf-8"))
 GLOSSARY_KEYS = ["payslips", "gross", "net", "basic_pay", "overtime_pay", "allowances", "deductions", "regular_hours", "overtime_hours", "review", "match", "incomplete"]
 LANGUAGES = {"fr": "fr", "es": "es", "de": "de", "it": "it", "pt-rBR": "pt", "pt-rPT": "pt", "nl": "nl", "pl": "pl", "sv": "sv", "ar": "ar", "hi": "hi", "ja": "ja", "ko": "ko", "tr": "tr", "in": "id", "zh-rCN": "zh", "zh-rTW": "zh"}
+NAV_KEYS=['nav_dashboard','nav_calendar','nav_earnings','nav_payslips','nav_more']
+NAV={
+ 'en':['Home','Calendar','Earnings','Payslips','More'],
+ 'fr':['Accueil','Calendrier','Revenus','Paie','Plus'],
+ 'es':['Inicio','Calendario','Ingresos','Nóminas','Más'],
+ 'de':['Übersicht','Kalender','Verdienst','Abrechnung','Mehr'],
+ 'it':['Riepilogo','Calendario','Guadagni','Buste paga','Altro'],
+ 'pt':['Início','Calendário','Ganhos','Recibos','Mais'],
+ 'nl':['Overzicht','Kalender','Inkomsten','Loonstroken','Meer'],
+ 'pl':['Pulpit','Kalendarz','Zarobki','Paski płac','Więcej'],
+ 'sv':['Översikt','Kalender','Inkomst','Lönebesked','Mer'],
+ 'ar':['الرئيسية','التقويم','الأرباح','الرواتب','المزيد'],
+ 'hi':['मुखपृष्ठ','कैलेंडर','कमाई','वेतन पर्ची','और'],
+ 'ja':['ホーム','カレンダー','収入','給与明細','その他'],
+ 'ko':['홈','달력','수입','급여명세서','더보기'],
+ 'tr':['Özet','Takvim','Kazanç','Bordro','Diğer'],
+ 'id':['Ringkasan','Kalender','Pendapatan','Slip gaji','Lainnya'],
+ 'zh':['总览','日历','收入','工资单','更多']}
 COMMANDS = {"en": ["dashboard", "calendar", "earnings", "payslips", "more"], "fr": ["tableau de bord", "calendrier", "revenus", "fiches de paie", "plus"], "es": ["inicio", "calendario", "ingresos", "nóminas", "más"], "de": ["übersicht", "kalender", "verdienst", "gehaltsabrechnungen", "mehr"], "ar": ["لوحة التحكم", "التقويم", "الأرباح", "كشوف الرواتب", "المزيد"]}
 def write_resource(qualifier, values, commands):
     folder = ROOT / "app/src/main/res" / ("values" + ("-" + qualifier if qualifier else ""))
@@ -47,6 +65,7 @@ def main():
             current = cache.setdefault(key, {})
             for name, value in cache[shared].items():
                 current.setdefault(name, value)
+        cache.setdefault(key,{}).update(dict(zip(NAV_KEYS,NAV[lang])))
         if key not in cache or set(cache[key]) != set(SOURCE):
             values = {}; pending = []
             for name, text in SOURCE.items():
@@ -77,13 +96,14 @@ def main():
         commands = COMMANDS.get(lang, [values[k].lower() for k in COMMANDS["en"]])
         write_resource(qualifier, values, commands)
         bad = [k for k in SOURCE if sorted(re.findall(r'%\d+\$[ds]', SOURCE[k])) != sorted(re.findall(r'%\d+\$[ds]', values[k]))]
-        report[qualifier] = {"translated": len(values), "total": len(SOURCE), "placeholder_errors": bad, "review": "NOT TESTED", "method": "local M2M100 machine translation"}
+        report[qualifier] = {"translated": len(values), "total": len(SOURCE), "placeholder_errors": bad, "review": "NOT TESTED", "method": "local M2M100 with controlled navigation labels and payroll glossary"}
         print(f'{qualifier}: {len(values)}/{len(SOURCE)}, placeholder errors={len(bad)}', flush=True)
     # Shared-language resources provide regional fallback; individual terminology requires review.
     for target, source in {"fr-rCA": "fr", "fr-rFR": "fr", "es-rES": "es", "b+es+419": "es"}.items():
         source_folder = ROOT / "app/src/main/res" / ("values-" + source)
         dest = ROOT / "app/src/main/res" / ("values-" + target); dest.mkdir(exist_ok=True); shutil.copy2(source_folder / "strings.xml", dest / "strings.xml")
     output = ROOT / "deliverables/localization/validation"; output.mkdir(parents=True, exist_ok=True)
+    cache_file.write_text(json.dumps(cache, ensure_ascii=False, indent=2), encoding="utf-8")
     (output / "machine-coverage.json").write_text(json.dumps(report, ensure_ascii=False, indent=2), encoding="utf-8")
 
 if __name__ == "__main__": main()

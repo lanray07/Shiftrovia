@@ -82,7 +82,7 @@ private val statusLabels = mapOf(ComparisonStatus.MATCH to R.string.match, Compa
     val activity = remember(original) { generateSequence(original) { (it as? android.content.ContextWrapper)?.baseContext }.filterIsInstance<Activity>().firstOrNull() }
     CompositionLocalProvider(LocalHostActivity provides activity, LocalActivityResultRegistryOwner provides checkNotNull(activity as? ActivityResultRegistryOwner), LocalContext provides context, LocalLayoutDirection provides if (context.resources.configuration.layoutDirection == 1) LayoutDirection.Rtl else LayoutDirection.Ltr) {
         ShiftroviaTheme {
-            val tabs = listOf(R.string.dashboard, R.string.calendar, R.string.earnings, R.string.payslips, R.string.more)
+            val tabs = listOf(R.string.nav_dashboard, R.string.nav_calendar, R.string.nav_earnings, R.string.nav_payslips, R.string.nav_more)
             val icons = listOf(AppIcons.SpaceDashboard, AppIcons.CalendarMonth, AppIcons.Insights, AppIcons.ReceiptLong, AppIcons.Tune)
             var tab by rememberSaveable { mutableIntStateOf(0) }
             var selectedEmployer by rememberSaveable { mutableStateOf("") }
@@ -104,7 +104,7 @@ private val statusLabels = mapOf(ComparisonStatus.MATCH to R.string.match, Compa
                 val tablet = maxWidth >= 760.dp
                 Scaffold(modifier=Modifier.testTag("locale:$tag"), bottomBar = { if (!tablet) NavigationBar { tabs.forEachIndexed { i, label -> NavigationBarItem(tab == i, { tab = i; detail = null; planning = false }, { Icon(icons[i], null) }, modifier=Modifier.testTag("nav:$i"), label = { Text(tr(label), maxLines = 1) }) } } }) { padding ->
                     Row(Modifier.fillMaxSize().padding(padding)) {
-                        if (tablet) NavigationRail { Spacer(Modifier.height(24.dp)); Icon(AppIcons.CalendarMonth, tr(R.string.app_name), tint = MaterialTheme.colorScheme.primary, modifier = Modifier.size(36.dp)); Spacer(Modifier.height(32.dp)); tabs.forEachIndexed { i, label -> NavigationRailItem(tab == i, { tab = i; detail = null; planning = false }, { Icon(icons[i], null) }, modifier=Modifier.testTag("nav:$i"), label = { Text(tr(label)) }) } }
+                        if (tablet) NavigationRail { Spacer(Modifier.height(24.dp)); Icon(AppIcons.CalendarMonth, tr(R.string.app_name), tint = MaterialTheme.colorScheme.primary, modifier = Modifier.size(36.dp)); Spacer(Modifier.height(32.dp)); tabs.forEachIndexed { i, label -> NavigationRailItem(tab == i, { tab = i; detail = null; planning = false }, { Icon(icons[i], null) }, modifier=Modifier.testTag("nav:$i"), label = { Text(tr(label),modifier=Modifier.widthIn(max=76.dp),fontSize=12.sp,maxLines=2,textAlign=androidx.compose.ui.text.style.TextAlign.Center,overflow=androidx.compose.ui.text.style.TextOverflow.Ellipsis) }) } }
                         Column(Modifier.weight(1f).testTag("page:scroll").verticalScroll(pageScroll).padding(if (tablet) 36.dp else 20.dp).widthIn(max = 1200.dp), verticalArrangement = Arrangement.spacedBy(22.dp)) {
                             Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.SpaceBetween, verticalAlignment = Alignment.CenterVertically) { Text("SHIFTROVIA", fontWeight = FontWeight.Black, letterSpacing = 3.sp, color = MaterialTheme.colorScheme.primary); VoiceButton { tab = it; detail = null } }
                             if (locale().language != "en") Text(tr(R.string.translation_preview), color = MaterialTheme.colorScheme.error)

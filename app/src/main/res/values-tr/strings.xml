@@ -313,6 +313,11 @@
     <string name="overlap_minutes">%1$d dakika aşırı</string>
     <string name="rest_minutes">%1$d Geçmiş kayıtlı değişim bittiği günden bu yana</string>
     <string name="next_rest_day">Sonraki YazıKayıt Olmayan Çalışma</string>
+    <string name="nav_dashboard">Özet</string>
+    <string name="nav_calendar">Takvim</string>
+    <string name="nav_earnings">Kazanç</string>
+    <string name="nav_payslips">Bordro</string>
+    <string name="nav_more">Diğer</string>
     <string-array name="voice_commands">
         <item>dashboard için</item>
         <item>takvim</item>

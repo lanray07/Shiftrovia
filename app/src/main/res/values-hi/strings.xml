@@ -313,6 +313,11 @@
     <string name="overlap_minutes">%1$d मिनटों से अधिक</string>
     <string name="rest_minutes">%1$d पिछले रिकॉर्ड परिवर्तन के बाद से कुछ मिनट</string>
     <string name="next_rest_day">अगली तारीख बिना रिकॉर्ड किए काम</string>
+    <string name="nav_dashboard">मुखपृष्ठ</string>
+    <string name="nav_calendar">कैलेंडर</string>
+    <string name="nav_earnings">कमाई</string>
+    <string name="nav_payslips">वेतन पर्ची</string>
+    <string name="nav_more">और</string>
     <string-array name="voice_commands">
         <item>डैशबोर्ड</item>
         <item>कैलेंडर</item>

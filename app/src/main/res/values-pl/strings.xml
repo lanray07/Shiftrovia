@@ -313,6 +313,11 @@
     <string name="overlap_minutes">%1$d minuty przełomowe</string>
     <string name="rest_minutes">%1$d Minuta od czasu zakończenia poprzedniego zarejestrowanej zmiany</string>
     <string name="next_rest_day">Następny wpisNastępny Bez nagrań</string>
+    <string name="nav_dashboard">Pulpit</string>
+    <string name="nav_calendar">Kalendarz</string>
+    <string name="nav_earnings">Zarobki</string>
+    <string name="nav_payslips">Paski płac</string>
+    <string name="nav_more">Więcej</string>
     <string-array name="voice_commands">
         <item>dashboardy</item>
         <item>kalendarz</item>

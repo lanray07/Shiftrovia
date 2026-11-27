@@ -313,6 +313,11 @@
     <string name="overlap_minutes">%1$d Minutos de sobrecogida</string>
     <string name="rest_minutes">%1$d minutos después de que se terminó el cambio registrado anterior</string>
     <string name="next_rest_day">Next Post Sin trabajo registrado</string>
+    <string name="nav_dashboard">Inicio</string>
+    <string name="nav_calendar">Calendario</string>
+    <string name="nav_earnings">Ingresos</string>
+    <string name="nav_payslips">Nóminas</string>
+    <string name="nav_more">Más</string>
     <string-array name="voice_commands">
         <item>inicio</item>
         <item>calendario</item>

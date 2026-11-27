@@ -313,6 +313,11 @@
     <string name="overlap_minutes">%1$d Minuten überlappend</string>
     <string name="rest_minutes">%1$d Nach dem letzten Rekordwechsel ist die</string>
     <string name="next_rest_day">Nächster Datum ohne aufgezeichnetes Werk</string>
+    <string name="nav_dashboard">Übersicht</string>
+    <string name="nav_calendar">Kalender</string>
+    <string name="nav_earnings">Verdienst</string>
+    <string name="nav_payslips">Abrechnung</string>
+    <string name="nav_more">Mehr</string>
     <string-array name="voice_commands">
         <item>übersicht</item>
         <item>kalender</item>

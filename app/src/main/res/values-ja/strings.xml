@@ -313,6 +313,11 @@
     <string name="overlap_minutes">%1$d 数分 超越</string>
     <string name="rest_minutes">%1$d 過去の記録変更が終了した後、</string>
     <string name="next_rest_day">次の日付 記録されていない作業</string>
+    <string name="nav_dashboard">ホーム</string>
+    <string name="nav_calendar">カレンダー</string>
+    <string name="nav_earnings">収入</string>
+    <string name="nav_payslips">給与明細</string>
+    <string name="nav_more">その他</string>
     <string-array name="voice_commands">
         <item>ダッシュボード</item>
         <item>日程</item>

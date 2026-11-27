@@ -313,6 +313,11 @@
     <string name="overlap_minutes">%1$d 분간  ⁇</string>
     <string name="rest_minutes">%1$d 이전 기록된 변화가 끝난 후 몇 분</string>
     <string name="next_rest_day">다음 날짜 기록된 작업 없이</string>
+    <string name="nav_dashboard">홈</string>
+    <string name="nav_calendar">달력</string>
+    <string name="nav_earnings">수입</string>
+    <string name="nav_payslips">급여명세서</string>
+    <string name="nav_more">더보기</string>
     <string-array name="voice_commands">
         <item>다시보드</item>
         <item>일정</item>
