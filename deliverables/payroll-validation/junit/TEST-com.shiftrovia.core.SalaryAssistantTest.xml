@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.shiftrovia.core.SalaryAssistantTest" tests="24" skipped="0" failures="0" errors="0" timestamp="2026-11-27T21:25:21.398Z" hostname="DESKTOP-MAKK9CA" time="0.107">
+  <properties/>
+  <testcase name="missingHourlyRatesRemainUnknownWhileKnownAllowancesStayVisible" classname="com.shiftrovia.core.SalaryAssistantTest" time="0.004"/>
+  <testcase name="exactDraftAndOvernightAreReviewable" classname="com.shiftrovia.core.SalaryAssistantTest" time="0.036"/>
+  <testcase name="salaryWorksWithoutInventedWorkOrHourlyRate" classname="com.shiftrovia.core.SalaryAssistantTest" time="0.005"/>
+  <testcase name="conflictingDatesRejected" classname="com.shiftrovia.core.SalaryAssistantTest" time="0.001"/>
+  <testcase name="adjustmentsRequireExplanation" classname="com.shiftrovia.core.SalaryAssistantTest" time="0.0"/>
+  <testcase name="recordedBonusAndExplainedAdjustmentHaveSeparateLedgerCategories" classname="com.shiftrovia.core.SalaryAssistantTest" time="0.008"/>
+  <testcase name="explicitExtrasUseRecordedRates" classname="com.shiftrovia.core.SalaryAssistantTest" time="0.003"/>
+  <testcase name="salaryRetainsRecordedWorkValidationGuards" classname="com.shiftrovia.core.SalaryAssistantTest" time="0.003"/>
+  <testcase name="salaryCannotCrossEmployerOrCurrencyScope" classname="com.shiftrovia.core.SalaryAssistantTest" time="0.005"/>
+  <testcase name="dstAmbiguityRequiresClarification" classname="com.shiftrovia.core.SalaryAssistantTest" time="0.001"/>
+  <testcase name="summariesRespectScope" classname="com.shiftrovia.core.SalaryAssistantTest" time="0.009"/>
+  <testcase name="annualCalculatorUsesExplicitPaymentCount" classname="com.shiftrovia.core.SalaryAssistantTest" time="0.002"/>
+  <testcase name="salaryDoesNotDoubleCountHourlyBaseOrExtras" classname="com.shiftrovia.core.SalaryAssistantTest" time="0.001"/>
+  <testcase name="overlappingAndPartialPeriodsBlock" classname="com.shiftrovia.core.SalaryAssistantTest" time="0.003"/>
+  <testcase name="missingSalaryMoneyStaysUnknownInTheComparisonRows" classname="com.shiftrovia.core.SalaryAssistantTest" time="0.004"/>
+  <testcase name="localeCaseFoldingAndArabicDiacriticsAreHandled" classname="com.shiftrovia.core.SalaryAssistantTest" time="0.004"/>
+  <testcase name="ambiguousDateRejected" classname="com.shiftrovia.core.SalaryAssistantTest" time="0.001"/>
+  <testcase name="adjustedSalaryNeedsExplanation" classname="com.shiftrovia.core.SalaryAssistantTest" time="0.0"/>
+  <testcase name="annualSnapshotIsIndependentOfFutureChanges" classname="com.shiftrovia.core.SalaryAssistantTest" time="0.001"/>
+  <testcase name="missingNextSalaryPeriodCannotSilentlyRevertToHourly" classname="com.shiftrovia.core.SalaryAssistantTest" time="0.005"/>
+  <testcase name="missingExtraRateBlocksComparison" classname="com.shiftrovia.core.SalaryAssistantTest" time="0.001"/>
+  <testcase name="unsupportedCompoundsDoNotMatchEmbeddedRelativeWords" classname="com.shiftrovia.core.SalaryAssistantTest" time="0.003"/>
+  <testcase name="localizedRelativeDate" classname="com.shiftrovia.core.SalaryAssistantTest" time="0.001"/>
+  <testcase name="unconfirmedSalaryCannotMatch" classname="com.shiftrovia.core.SalaryAssistantTest" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

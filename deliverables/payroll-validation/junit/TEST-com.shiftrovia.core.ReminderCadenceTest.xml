@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testsuite name="com.shiftrovia.core.ReminderCadenceTest" tests="3" skipped="0" failures="0" errors="0" timestamp="2026-11-27T19:21:03.261Z" hostname="DESKTOP-MAKK9CA" time="0.0">
+<testsuite name="com.shiftrovia.core.ReminderCadenceTest" tests="3" skipped="0" failures="0" errors="0" timestamp="2026-11-27T21:25:21.389Z" hostname="DESKTOP-MAKK9CA" time="0.001">
   <properties/>
-  <testcase name="todayBeforeNineIsIncludedButDeliveredReminderAdvances" classname="com.shiftrovia.core.ReminderCadenceTest" time="0.0"/>
+  <testcase name="todayBeforeNineIsIncludedButDeliveredReminderAdvances" classname="com.shiftrovia.core.ReminderCadenceTest" time="0.001"/>
   <testcase name="localNineSurvivesDstAndUsesRequestedFrequency" classname="com.shiftrovia.core.ReminderCadenceTest" time="0.0"/>
   <testcase name="monthEndDoesNotSkipFebruaryOrDrift" classname="com.shiftrovia.core.ReminderCadenceTest" time="0.0"/>
   <system-out><![CDATA[]]></system-out>

@@ -25,3 +25,8 @@ This is an implementation report, not a legal compliance certification or penetr
 Optional receipt service: request body bounded to 4 KB; allowed SKU and production/test environment verified with Amazon; private receipt values not logged; local bind default. The example process uses an in-memory IP limiter. Production requires reviewed TLS termination, proxy trust and durable abuse controls before enabling the app endpoint. No server was deployed.
 
 Source permissions include INTERNET, optional microphone declaration, POST_NOTIFICATIONS, RECEIVE_BOOT_COMPLETED and SDK receiver permissions; no broad file/location permission. Validate the final APK manifest and third-party SDK behavior during release review. No production secrets are bundled. Dependency lint warnings and physical device testing remain open release work.
+
+
+## Salary and local assistant extension (0.2.0)
+
+Salary records and frozen calculation snapshots remain local app data and are included in encrypted backups. Explicit amount-known flags survive snapshot serialization; unknown pay cannot be displayed as a confirmed zero. The assistant prepares drafts and editable enquiry text locally. Copy is an explicit user action; no enquiry is sent. Optional dictation delegates to the installed recognition provider after notice, and spoken financial summaries require an installed offline-capable voice. Physical-device/provider behavior and legal review remain unverified. Native salary, encrypted-restore, migration and explicit edited-clipboard journeys are recorded in the release-readiness report.

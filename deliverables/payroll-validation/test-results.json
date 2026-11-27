@@ -5,7 +5,7 @@
     "failures": 0,
     "errors": 0,
     "skipped": 0,
-    "timestamp": "2026-11-27T19:20:59.791Z",
+    "timestamp": "2026-11-27T21:25:17.843Z",
     "cases": [
       {
         "name": "multibyteLinesStayWithinLimit",
@@ -23,7 +23,7 @@
     "failures": 0,
     "errors": 0,
     "skipped": 0,
-    "timestamp": "2026-11-27T19:20:59.880Z",
+    "timestamp": "2026-11-27T21:25:17.937Z",
     "cases": [
       {
         "name": "tamperingIsAuthenticated",
@@ -57,7 +57,7 @@
     "failures": 0,
     "errors": 0,
     "skipped": 0,
-    "timestamp": "2026-11-27T19:21:02.585Z",
+    "timestamp": "2026-11-27T21:25:20.681Z",
     "cases": [
       {
         "name": "automaticOvertimeRequiresExplicitSeparateArrangement",
@@ -99,7 +99,7 @@
     "failures": 0,
     "errors": 0,
     "skipped": 0,
-    "timestamp": "2026-11-27T19:21:02.720Z",
+    "timestamp": "2026-11-27T21:25:20.840Z",
     "cases": [
       {
         "name": "fortnightIncludesDayBeforeAnchor",
@@ -125,7 +125,7 @@
     "failures": 0,
     "errors": 0,
     "skipped": 0,
-    "timestamp": "2026-11-27T19:21:02.741Z",
+    "timestamp": "2026-11-27T21:25:20.866Z",
     "cases": [
       {
         "name": "unpaidOverridesOverlappingPaidBreak",
@@ -371,7 +371,7 @@
     "failures": 0,
     "errors": 0,
     "skipped": 0,
-    "timestamp": "2026-11-27T19:21:03.240Z",
+    "timestamp": "2026-11-27T21:25:21.367Z",
     "cases": [
       {
         "name": "requestedLeaveDoesNotReduceApprovedBalance",
@@ -409,7 +409,7 @@
     "failures": 0,
     "errors": 0,
     "skipped": 0,
-    "timestamp": "2026-11-27T19:21:03.261Z",
+    "timestamp": "2026-11-27T21:25:21.389Z",
     "cases": [
       {
         "name": "todayBeforeNineIsIncludedButDeliveredReminderAdvances",
@@ -426,12 +426,118 @@
     ]
   },
   {
+    "name": "com.shiftrovia.core.SalaryAssistantTest",
+    "tests": 24,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "timestamp": "2026-11-27T21:25:21.398Z",
+    "cases": [
+      {
+        "name": "missingHourlyRatesRemainUnknownWhileKnownAllowancesStayVisible",
+        "status": "PASS"
+      },
+      {
+        "name": "exactDraftAndOvernightAreReviewable",
+        "status": "PASS"
+      },
+      {
+        "name": "salaryWorksWithoutInventedWorkOrHourlyRate",
+        "status": "PASS"
+      },
+      {
+        "name": "conflictingDatesRejected",
+        "status": "PASS"
+      },
+      {
+        "name": "adjustmentsRequireExplanation",
+        "status": "PASS"
+      },
+      {
+        "name": "recordedBonusAndExplainedAdjustmentHaveSeparateLedgerCategories",
+        "status": "PASS"
+      },
+      {
+        "name": "explicitExtrasUseRecordedRates",
+        "status": "PASS"
+      },
+      {
+        "name": "salaryRetainsRecordedWorkValidationGuards",
+        "status": "PASS"
+      },
+      {
+        "name": "salaryCannotCrossEmployerOrCurrencyScope",
+        "status": "PASS"
+      },
+      {
+        "name": "dstAmbiguityRequiresClarification",
+        "status": "PASS"
+      },
+      {
+        "name": "summariesRespectScope",
+        "status": "PASS"
+      },
+      {
+        "name": "annualCalculatorUsesExplicitPaymentCount",
+        "status": "PASS"
+      },
+      {
+        "name": "salaryDoesNotDoubleCountHourlyBaseOrExtras",
+        "status": "PASS"
+      },
+      {
+        "name": "overlappingAndPartialPeriodsBlock",
+        "status": "PASS"
+      },
+      {
+        "name": "missingSalaryMoneyStaysUnknownInTheComparisonRows",
+        "status": "PASS"
+      },
+      {
+        "name": "localeCaseFoldingAndArabicDiacriticsAreHandled",
+        "status": "PASS"
+      },
+      {
+        "name": "ambiguousDateRejected",
+        "status": "PASS"
+      },
+      {
+        "name": "adjustedSalaryNeedsExplanation",
+        "status": "PASS"
+      },
+      {
+        "name": "annualSnapshotIsIndependentOfFutureChanges",
+        "status": "PASS"
+      },
+      {
+        "name": "missingNextSalaryPeriodCannotSilentlyRevertToHourly",
+        "status": "PASS"
+      },
+      {
+        "name": "missingExtraRateBlocksComparison",
+        "status": "PASS"
+      },
+      {
+        "name": "unsupportedCompoundsDoNotMatchEmbeddedRelativeWords",
+        "status": "PASS"
+      },
+      {
+        "name": "localizedRelativeDate",
+        "status": "PASS"
+      },
+      {
+        "name": "unconfirmedSalaryCannotMatch",
+        "status": "PASS"
+      }
+    ]
+  },
+  {
     "name": "com.shiftrovia.core.WorkloadTest",
     "tests": 3,
     "failures": 0,
     "errors": 0,
     "skipped": 0,
-    "timestamp": "2026-11-27T19:21:03.264Z",
+    "timestamp": "2026-11-27T21:25:21.508Z",
     "cases": [
       {
         "name": "nestedOverlapDoesNotInventRest",
@@ -453,7 +559,7 @@
     "failures": 0,
     "errors": 0,
     "skipped": 0,
-    "timestamp": "2026-11-27T19:22:26.060Z",
+    "timestamp": "2026-11-27T21:31:25.688Z",
     "cases": [
       {
         "name": "yenUsesNoFractionalDigits",
@@ -487,7 +593,7 @@
     "failures": 0,
     "errors": 0,
     "skipped": 0,
-    "timestamp": "2026-11-27T19:22:26.141Z",
+    "timestamp": "2026-11-27T21:31:25.773Z",
     "cases": [
       {
         "name": "wrongUserIsRejected",
@@ -521,11 +627,11 @@
   },
   {
     "name": "com.shiftrovia.app.SnapshotTest",
-    "tests": 8,
+    "tests": 10,
     "failures": 0,
     "errors": 0,
     "skipped": 0,
-    "timestamp": "2026-11-27T19:22:27.791Z",
+    "timestamp": "2026-11-27T21:31:26.905Z",
     "cases": [
       {
         "name": "csvEscapesQuotationMarksAndFormulaStarts",
@@ -541,6 +647,14 @@
       },
       {
         "name": "fixedPaymentAndSelectedRoundingSurviveSnapshot",
+        "status": "PASS"
+      },
+      {
+        "name": "unknownLedgerAmountsDoNotBecomeZeroAfterSerialization",
+        "status": "PASS"
+      },
+      {
+        "name": "salarySnapshotKeepsAnnualInputsAndConfirmedPeriod",
         "status": "PASS"
       },
       {

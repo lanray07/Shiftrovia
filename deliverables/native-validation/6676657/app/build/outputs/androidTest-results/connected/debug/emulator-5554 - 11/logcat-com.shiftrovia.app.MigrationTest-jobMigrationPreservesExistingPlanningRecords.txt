@@ -1,0 +1,4 @@
+11-27 21:02:54.856  5891  5911 I TestRunner: started: jobMigrationPreservesExistingPlanningRecords(com.shiftrovia.app.MigrationTest)
+11-27 21:02:54.912   347   347 E Layer   : [Surface(name=Task=1)/@0x1eee8c - animation-leash#0] No local sync point found
+11-27 21:02:54.912   347   347 E Layer   : [Surface(name=Task=10)/@0x62269d5 - animation-leash#0] No local sync point found
+11-27 21:02:55.066  5891  5911 I TestRunner: finished: jobMigrationPreservesExistingPlanningRecords(com.shiftrovia.app.MigrationTest)

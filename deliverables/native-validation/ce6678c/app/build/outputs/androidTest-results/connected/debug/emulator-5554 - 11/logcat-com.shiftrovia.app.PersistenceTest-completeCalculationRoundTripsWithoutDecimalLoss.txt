@@ -1,0 +1,6 @@
+11-27 21:34:01.293  5777  5797 I TestRunner: started: completeCalculationRoundTripsWithoutDecimalLoss(com.shiftrovia.app.PersistenceTest)
+11-27 21:34:01.317  2081  2081 I BgTaskExecutorImpl: Starting EXCLUSIVE background task TNG_MINUS_ONE_SYNC.
+11-27 21:34:01.330  2081  2383 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.googlequicksearchbox/files/sharedminusonemodule/shared/SharedMinusOneData.pb.tmp
+11-27 21:34:01.332  2081  2323 I TngMinusOneSync: Syncing TNG:-1
+11-27 21:34:01.341   702   727 I ndroid.systemu: NativeAlloc concurrent copying GC freed 31154(1354KB) AllocSpace objects, 2(40KB) LOS objects, 49% free, 7732KB/15MB, paused 17us total 134.169ms
+11-27 21:34:01.368  5777  5797 I TestRunner: finished: completeCalculationRoundTripsWithoutDecimalLoss(com.shiftrovia.app.PersistenceTest)

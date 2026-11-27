@@ -4,7 +4,10 @@ from pathlib import Path
 
 root = Path(__file__).resolve().parents[1]
 out = root / "deliverables"
-version=re.search(r'versionName\s*=\s*"([^"]+)"',(root/'app/build.gradle.kts').read_text()).group(1)
+version=re.search(r'versionName\s*=\s*"([^"]+)"',(root/'app/build.gradle.kts').read_text(encoding='utf8')).group(1)
+for variant in ('debug','release'):
+    metadata=json.loads((root/f'app/build/outputs/apk/{variant}/output-metadata.json').read_text(encoding='utf8'))
+    assert all(element['versionName']==version for element in metadata['elements']),f'Rebuild package version: {variant}'
 # Refuse to relabel old packages as a fresh delivery after source edits.
 main_inputs=list((root/'app/src/main').rglob('*'))+list((root/'core/src/main').rglob('*'))+[root/'app/build.gradle.kts',root/'core/build.gradle.kts']
 main_time=max(path.stat().st_mtime for path in main_inputs if path.is_file())
@@ -23,7 +26,7 @@ def copy(source, destination):
 copy("app/build/outputs/apk/debug/app-debug.apk", f"android/debug/Shiftrovia-{version}-debug.apk")
 copy("app/build/outputs/apk/release/app-release-unsigned.apk", f"android/release/Shiftrovia-{version}-release-unsigned.apk")
 copy("app/build/outputs/apk/androidTest/debug/app-debug-androidTest.apk", f"android/tests/Shiftrovia-{version}-androidTest.apk")
-for name in ["verification-build.log", "final-build.log", "final-package.log", "core-tests-verified.log", "backend-tests.log", "localization-final.log", "emulator-final-attempt.log", "emulator.log"]:
+for name in ["verification-build.log", "final-build.log", "final-package.log", "salary-final-build.log", "salary-build.log", "localization-salary.log", "core-tests-verified.log", "backend-tests.log", "localization-final.log", "emulator-final-attempt.log", "emulator.log"]:
     copy(name, "android/build-logs/" + name)
 copy("app/build/reports/lint-results-debug.html", "reports/lint-results-debug.html")
 copy("app/build/reports/lint-results-debug.xml", "reports/lint-results-debug.xml")
@@ -50,7 +53,7 @@ commit=subprocess.check_output(['git','-c',f'safe.directory={root.as_posix()}','
 provenance={'appVersion':version,'sourceCommit':commit,'collectedAtUtc':datetime.datetime.now(datetime.timezone.utc).isoformat(),'jvmTests':sum(s['tests'] for s in suites),'jvmFailures':sum(s['failures']+s['errors'] for s in suites),'releaseSigning':'unsigned; no publisher signing or submission','nativeEvidence':'See native-validation and store screenshot manifest for separately executed run/source provenance.'}
 native=out/'native-validation'/commit[:7]/'EVIDENCE.json'
 if native.exists():
-    executed=json.loads(native.read_text())
+    executed=json.loads(native.read_text(encoding='utf8'))
     assert executed['sourceCommit']==commit
     provenance.update(nativeTests=executed['tests'],nativeFailures=executed['failures'],nativeRun=executed['workflowRun'])
 (out/'android/BUILD_PROVENANCE.json').write_text(json.dumps(provenance,indent=2),encoding='utf8')

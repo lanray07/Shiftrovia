@@ -1,0 +1,3 @@
+11-27 21:33:49.147  5777  5797 I TestRunner: started: salaryMigrationKeepsJobsAndAllowsSalaryRecords(com.shiftrovia.app.MigrationTest)
+11-27 21:33:49.272   702   727 I ndroid.systemu: NativeAlloc concurrent copying GC freed 201404(9612KB) AllocSpace objects, 53(1316KB) LOS objects, 49% free, 8505KB/16MB, paused 40us total 435.416ms
+11-27 21:33:49.342  5777  5797 I TestRunner: finished: salaryMigrationKeepsJobsAndAllowsSalaryRecords(com.shiftrovia.app.MigrationTest)

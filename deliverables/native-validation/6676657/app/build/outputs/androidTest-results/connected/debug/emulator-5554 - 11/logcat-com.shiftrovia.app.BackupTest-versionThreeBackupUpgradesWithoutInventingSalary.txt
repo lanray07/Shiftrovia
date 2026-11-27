@@ -1,0 +1,67 @@
+11-27 21:02:44.155  5891  5911 I TestRunner: started: versionThreeBackupUpgradesWithoutInventingSalary(com.shiftrovia.app.BackupTest)
+11-27 21:02:44.234  5891  5921 D ProfileInstaller: Installing profile for com.shiftrovia.app
+11-27 21:02:46.819   286   286 I Zygote  : Process 4457 exited due to signal 9 (Killed)
+11-27 21:02:46.856   496   538 I libprocessgroup: Successfully killed process cgroup uid 10114 pid 4457 in 43ms
+11-27 21:02:47.223   286   286 I Zygote  : Process 3332 exited due to signal 9 (Killed)
+11-27 21:02:47.261   496   538 I libprocessgroup: Successfully killed process cgroup uid 10146 pid 3332 in 44ms
+11-27 21:02:48.605  1363  5923 I Vision  : Requesting optional module download of ocr.
+11-27 21:02:48.605  1363  5923 I Vision  : Checking for download completion for 177077 -- ocr
+11-27 21:02:48.654   286   286 D Zygote  : Forked child process 5926
+11-27 21:02:48.660  5926  5926 W id.gms.unstabl: Unexpected CPU variant for X86 using defaults: x86_64
+11-27 21:02:48.664   391   406 I adbd    : jdwp connection from 5926
+11-27 21:02:48.674  5926  5926 I id.gms.unstabl: The ClassLoaderContext is a special shared library.
+11-27 21:02:48.676  5926  5926 I chatty  : uid=10122 com.google.android.gms.unstable identical 1 line
+11-27 21:02:48.680  5926  5926 I id.gms.unstabl: The ClassLoaderContext is a special shared library.
+11-27 21:02:48.680  5926  5926 D nativeloader: classloader namespace configured for unbundled product apk. library_path=/product/priv-app/PrebuiltGmsCore/lib/x86_64:/product/priv-app/PrebuiltGmsCore/PrebuiltGmsCore.apk!/lib/x86_64:/product/lib64:/system/product/lib64
+11-27 21:02:48.684  5926  5926 D NetworkSecurityConfig: Using Network Security Config from resource network_security_config debugBuild: false
+11-27 21:02:48.685  5926  5926 D NetworkSecurityConfig: Using Network Security Config from resource network_security_config debugBuild: false
+11-27 21:02:48.717  5926  5926 W DynamiteModule: Local module descriptor class for providerinstaller not found.
+11-27 21:02:48.721  5926  5926 W ProviderHelper: Unknown dynamite feature providerinstaller
+11-27 21:02:48.722  5926  5926 I DynamiteModule: Considering local module providerinstaller:0 and remote module providerinstaller:0
+11-27 21:02:48.723  5926  5926 W ProviderInstaller: Failed to load providerinstaller module: No acceptable module found. Local version is 0 and remote version is 0.
+11-27 21:02:48.725  5926  5926 V NativeCrypto: Registering com/google/android/gms/org/conscrypt/NativeCrypto's 286 native methods...
+11-27 21:02:48.733  5926  5926 I ProviderInstaller: Installed default security provider GmsCore_OpenSSL
+11-27 21:02:48.736  5926  5926 I Safeboot: Checking safeboot...
+11-27 21:02:48.736  5926  5926 I Safeboot: Not entering safeboot; wrong process.
+11-27 21:02:48.760  5926  5926 W bdhq    : Primes not initialized, returning default (no-op) Primes instance which will ignore all calls. Please call Primes.initialize(...) before using any Primes API.
+11-27 21:02:48.777  5926  5926 I TetheringManager: registerTetheringEventCallback:com.google.android.gms
+11-27 21:02:48.858  5926  5943 E libc    : Access denied finding property "persist.adb.tls_server.enable"
+11-27 21:02:48.859  5926  5943 E libc    : Access denied finding property "service.adb.tls.port"
+11-27 21:02:48.848  5926  5926 W Binder:5926_2: type=1400 audit(0.0:86): avc: denied { read } for name="u:object_r:system_adbd_prop:s0" dev="tmpfs" ino=596 scontext=u:r:gmscore_app:s0:c512,c768 tcontext=u:object_r:system_adbd_prop:s0 tclass=file permissive=0 app=com.google.android.gms
+11-27 21:02:48.856  5926  5926 W Binder:5926_2: type=1400 audit(0.0:87): avc: denied { read } for name="u:object_r:adbd_prop:s0" dev="tmpfs" ino=456 scontext=u:r:gmscore_app:s0:c512,c768 tcontext=u:object_r:adbd_prop:s0 tclass=file permissive=0 app=com.google.android.gms
+11-27 21:02:48.978  1133  2370 W GLSUser : [AppCertManager] Failed to get security token.
+11-27 21:02:48.978  1133  2370 W GLSUser : java.io.IOException: Invalid scope
+11-27 21:02:48.978  1133  2370 W GLSUser : 	at adac.b(:com.google.android.gms@201817023@20.18.17 (040800-311416286):23)
+11-27 21:02:48.978  1133  2370 W GLSUser : 	at adac.a(:com.google.android.gms@201817023@20.18.17 (040800-311416286):18)
+11-27 21:02:48.978  1133  2370 W GLSUser : 	at adac.a(:com.google.android.gms@201817023@20.18.17 (040800-311416286):11)
+11-27 21:02:48.978  1133  2370 W GLSUser : 	at huk.a(:com.google.android.gms@201817023@20.18.17 (040800-311416286):16)
+11-27 21:02:48.978  1133  2370 W GLSUser : 	at hui.a(:com.google.android.gms@201817023@20.18.17 (040800-311416286):41)
+11-27 21:02:48.978  1133  2370 W GLSUser : 	at hud.a(:com.google.android.gms@201817023@20.18.17 (040800-311416286):0)
+11-27 21:02:48.978  1133  2370 W GLSUser : 	at hug.a(:com.google.android.gms@201817023@20.18.17 (040800-311416286):10)
+11-27 21:02:48.978  1133  2370 W GLSUser : 	at fzn.call(:com.google.android.gms@201817023@20.18.17 (040800-311416286):5)
+11-27 21:02:48.978  1133  2370 W GLSUser : 	at java.util.concurrent.FutureTask.run(FutureTask.java:266)
+11-27 21:02:48.978  1133  2370 W GLSUser : 	at sji.b(:com.google.android.gms@201817023@20.18.17 (040800-311416286):12)
+11-27 21:02:48.978  1133  2370 W GLSUser : 	at sji.run(:com.google.android.gms@201817023@20.18.17 (040800-311416286):7)
+11-27 21:02:48.978  1133  2370 W GLSUser : 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1167)
+11-27 21:02:48.978  1133  2370 W GLSUser : 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:641)
+11-27 21:02:48.978  1133  2370 W GLSUser : 	at spj.run(:com.google.android.gms@201817023@20.18.17 (040800-311416286):0)
+11-27 21:02:48.978  1133  2370 W GLSUser : 	at java.lang.Thread.run(Thread.java:923)
+11-27 21:02:49.022  1133  2370 W GLSUser : [AppCertManager] IOException while requesting key:
+11-27 21:02:49.022  1133  2370 W GLSUser : java.io.IOException: Invalid device key response.
+11-27 21:02:49.022  1133  2370 W GLSUser : 	at huk.a(:com.google.android.gms@201817023@20.18.17 (040800-311416286):46)
+11-27 21:02:49.022  1133  2370 W GLSUser : 	at hui.a(:com.google.android.gms@201817023@20.18.17 (040800-311416286):41)
+11-27 21:02:49.022  1133  2370 W GLSUser : 	at hud.a(:com.google.android.gms@201817023@20.18.17 (040800-311416286):0)
+11-27 21:02:49.022  1133  2370 W GLSUser : 	at hug.a(:com.google.android.gms@201817023@20.18.17 (040800-311416286):10)
+11-27 21:02:49.022  1133  2370 W GLSUser : 	at fzn.call(:com.google.android.gms@201817023@20.18.17 (040800-311416286):5)
+11-27 21:02:49.022  1133  2370 W GLSUser : 	at java.util.concurrent.FutureTask.run(FutureTask.java:266)
+11-27 21:02:49.022  1133  2370 W GLSUser : 	at sji.b(:com.google.android.gms@201817023@20.18.17 (040800-311416286):12)
+11-27 21:02:49.022  1133  2370 W GLSUser : 	at sji.run(:com.google.android.gms@201817023@20.18.17 (040800-311416286):7)
+11-27 21:02:49.022  1133  2370 W GLSUser : 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1167)
+11-27 21:02:49.022  1133  2370 W GLSUser : 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:641)
+11-27 21:02:49.022  1133  2370 W GLSUser : 	at spj.run(:com.google.android.gms@201817023@20.18.17 (040800-311416286):0)
+11-27 21:02:49.022  1133  2370 W GLSUser : 	at java.lang.Thread.run(Thread.java:923)
+11-27 21:02:49.060  1363  5819 I ChmraDebugLogger: [52] null
+11-27 21:02:49.068  1363  5819 I ChimeraConfigService: Scheduling checkin for one-off execution between [3300,43200] seconds from now (1795813369068)
+11-27 21:02:49.075  1363  5819 I ChimeraConfigService: Scheduling checkin every 43200 seconds, with flex of 1800 seconds
+11-27 21:02:49.097  1363  5710 I TelephonySpam: TelephonySpamChimeraService - Running Telephony Spam Chimera Service
+11-27 21:02:49.155  5891  5911 I TestRunner: finished: versionThreeBackupUpgradesWithoutInventingSalary(com.shiftrovia.app.BackupTest)

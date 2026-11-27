@@ -1,0 +1,3 @@
+11-27 21:03:08.454  5891  5911 I TestRunner: started: comparisonRevisionIsNotOverwrittenByWorkCorrection(com.shiftrovia.app.PersistenceTest)
+11-27 21:03:08.481  5891  5905 W System  : A resource failed to call release.
+11-27 21:03:08.505  5891  5911 I TestRunner: finished: comparisonRevisionIsNotOverwrittenByWorkCorrection(com.shiftrovia.app.PersistenceTest)

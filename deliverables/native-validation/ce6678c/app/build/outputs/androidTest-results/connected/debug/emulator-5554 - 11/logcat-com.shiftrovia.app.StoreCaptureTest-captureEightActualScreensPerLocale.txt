@@ -1,0 +1,1428 @@
+11-27 21:34:21.173  5777  5797 I TestRunner: started: captureEightActualScreensPerLocale(com.shiftrovia.app.StoreCaptureTest)
+11-27 21:34:21.176  5777  5797 D IdlingRegistry: Registering idling resources: [androidx.compose.ui.test.EspressoLink@9c7f44b]
+11-27 21:34:21.243  1444  1509 I PeriodicStatsRunner: PeriodicStatsRunner.call():180 call()
+11-27 21:34:21.243  1444  1509 I PeriodicStatsRunner: PeriodicStatsRunner.call():184 No submit PeriodicStats since input started.
+11-27 21:34:21.317   288   288 I Zygote  : Process 3460 exited due to signal 9 (Killed)
+11-27 21:34:21.320   702   727 I ndroid.systemu: NativeAlloc concurrent copying GC freed 11553(493KB) AllocSpace objects, 0(0B) LOS objects, 49% free, 7760KB/15MB, paused 16us total 279.342ms
+11-27 21:34:21.331   499   542 I libprocessgroup: Successfully killed process cgroup uid 10145 pid 3460 in 205ms
+11-27 21:34:21.443  1444  1509 I PeriodicStatsRunner: PeriodicStatsRunner.call():180 call()
+11-27 21:34:21.443  1444  1509 I PeriodicStatsRunner: PeriodicStatsRunner.call():184 No submit PeriodicStats since input started.
+11-27 21:34:21.580  5777  5791 W System  : A resource failed to call release.
+11-27 21:34:21.580  5777  5791 W System  : A resource failed to call dispose.
+11-27 21:34:21.827  5777  5797 W Settings: Setting always_finish_activities has moved from android.provider.Settings.System to android.provider.Settings.Global, returning read-only value.
+11-27 21:34:21.829   499   534 D EventSequenceValidator: Transition from ACTIVITY_CANCELLED to INTENT_STARTED
+11-27 21:34:21.830   421   421 I perfetto: ing_service_impl.cc:758 Configured tracing session 11, #sources:1, duration:5000 ms, #buffers:1, total buffer size:4096 KB, total sessions:1, uid:1071 session name: ""
+11-27 21:34:21.831   420   420 I perfetto: probes_producer.cc:230  Ftrace setup (target_buf=11)
+11-27 21:34:21.835   499   534 D EventSequenceValidator: Transition from INTENT_STARTED to ACTIVITY_LAUNCHED
+11-27 21:34:21.837  5777  5777 D LifecycleMonitor: Lifecycle status change: com.shiftrovia.app.MainActivity@1e2863b in: PRE_ON_CREATE
+11-27 21:34:21.837  5777  5777 V ActivityScenario: Activity lifecycle changed event received but ignored because the reported transition was not ON_CREATE while the last known transition was PRE_ON_CREATE
+11-27 21:34:21.842  5777  5777 D LifecycleMonitor: Lifecycle status change: com.shiftrovia.app.MainActivity@1e2863b in: CREATED
+11-27 21:34:21.842  5777  5777 V ActivityScenario: Update currentActivityStage to CREATED, currentActivity=com.shiftrovia.app.MainActivity@1e2863b
+11-27 21:34:21.843  5777  5777 D LifecycleMonitor: Lifecycle status change: com.shiftrovia.app.MainActivity@1e2863b in: STARTED
+11-27 21:34:21.843  5777  5777 V ActivityScenario: Update currentActivityStage to STARTED, currentActivity=com.shiftrovia.app.MainActivity@1e2863b
+11-27 21:34:21.850  5777  5777 D LifecycleMonitor: Lifecycle status change: com.shiftrovia.app.MainActivity@1e2863b in: RESUMED
+11-27 21:34:21.850  5777  5777 V ActivityScenario: Update currentActivityStage to RESUMED, currentActivity=com.shiftrovia.app.MainActivity@1e2863b
+11-27 21:34:21.875   420   420 I perfetto: ftrace_procfs.cc:176    enabled ftrace
+11-27 21:34:21.880  1444  1509 I PeriodicStatsRunner: PeriodicStatsRunner.call():180 call()
+11-27 21:34:21.880  1444  1509 I PeriodicStatsRunner: PeriodicStatsRunner.call():184 No submit PeriodicStats since input started.
+11-27 21:34:21.905  5777  5777 I TextToSpeech: Sucessfully bound to com.google.android.tts
+11-27 21:34:21.905  5827  5827 I TTS.GoogleTTSService: Creating Google TTS service, version 22.10.313224691
+11-27 21:34:21.921  5827  5827 W TTS.Dispatcher: No network voice found, will fall back to local immediately
+11-27 21:34:21.961  1444  1509 I PeriodicStatsRunner: PeriodicStatsRunner.call():180 call()
+11-27 21:34:21.961  1444  1509 I PeriodicStatsRunner: PeriodicStatsRunner.call():184 No submit PeriodicStats since input started.
+11-27 21:34:21.969   499   534 D EventSequenceValidator: Transition from ACTIVITY_LAUNCHED to ACTIVITY_FINISHED
+11-27 21:34:21.970   499   539 D ArtManagerInternalImpl: /data/misc/iorapd/com.shiftrovia.app/2/com.shiftrovia.app.MainActivity/compiled_traces/compiled_trace.pb doesn't exist
+11-27 21:34:21.971   499   539 I ActivityTaskManager: Displayed com.shiftrovia.app/.MainActivity: +137ms
+11-27 21:34:22.021  5777  5777 I TextToSpeech: Connected to ComponentInfo{com.google.android.tts/com.google.android.tts.service.GoogleTTSService}
+11-27 21:34:22.022  5827  6006 W TTS.Dispatcher: The requested voice is not available for this app identifier
+11-27 21:34:22.026  5827  6006 I TTS.GoogleTTSServiceImp: currentLocale = en-US
+11-27 21:34:22.030  5827  6006 W TTS.Dispatcher: The requested voice is not available for this app identifier
+11-27 21:34:22.030  5827  6006 I TTS.GoogleTTSServiceImp: For default lang en-us is name en-US-language (en-us-x-sfg-server)
+11-27 21:34:22.032  5777  5979 I TextToSpeech: Set up connection to ComponentInfo{com.google.android.tts/com.google.android.tts.service.GoogleTTSService}
+11-27 21:34:22.056  2081  2471 I PBSessionCacheImpl: Deleted sessionId[9154130604708498] from persistence.
+11-27 21:34:22.062  2081  2323 W SearchServiceCore: Abort, client detached.
+11-27 21:34:22.128  5777  5789 I .shiftrovia.ap: Background concurrent copying GC freed 681944(19MB) AllocSpace objects, 1(20KB) LOS objects, 50% free, 21MB/42MB, paused 35us total 117.582ms
+11-27 21:34:22.178  5777  5788 I .shiftrovia.ap: Compiler allocated 4712KB to compile com.shiftrovia.core.Estimate com.shiftrovia.core.EarningsEngine.calculate(com.shiftrovia.core.PayPeriod, java.util.List, boolean, com.shiftrovia.core.SalaryPayment)
+11-27 21:34:22.679  1717  2173 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/en-GB/.pending-1796420062-01-dashboard.png
+11-27 21:34:22.733   288   288 D Zygote  : Forked child process 6029
+11-27 21:34:22.737  6029  6029 W id.gms.unstabl: Unexpected CPU variant for X86 using defaults: x86_64
+11-27 21:34:22.740   402   414 I adbd    : jdwp connection from 6029
+11-27 21:34:22.746  6029  6029 I id.gms.unstabl: The ClassLoaderContext is a special shared library.
+11-27 21:34:22.747  6029  6029 I chatty  : uid=10122 com.google.android.gms.unstable identical 1 line
+11-27 21:34:22.750  6029  6029 I id.gms.unstabl: The ClassLoaderContext is a special shared library.
+11-27 21:34:22.750  6029  6029 D nativeloader: classloader namespace configured for unbundled product apk. library_path=/product/priv-app/PrebuiltGmsCore/lib/x86_64:/product/priv-app/PrebuiltGmsCore/PrebuiltGmsCore.apk!/lib/x86_64:/product/lib64:/system/product/lib64
+11-27 21:34:22.754  6029  6029 D NetworkSecurityConfig: Using Network Security Config from resource network_security_config debugBuild: false
+11-27 21:34:22.754  6029  6029 D NetworkSecurityConfig: Using Network Security Config from resource network_security_config debugBuild: false
+11-27 21:34:22.770  6029  6029 W DynamiteModule: Local module descriptor class for providerinstaller not found.
+11-27 21:34:22.775  6029  6029 W ProviderHelper: Unknown dynamite feature providerinstaller
+11-27 21:34:22.777  6029  6029 I DynamiteModule: Considering local module providerinstaller:0 and remote module providerinstaller:0
+11-27 21:34:22.778  6029  6029 W ProviderInstaller: Failed to load providerinstaller module: No acceptable module found. Local version is 0 and remote version is 0.
+11-27 21:34:22.781  6029  6029 V NativeCrypto: Registering com/google/android/gms/org/conscrypt/NativeCrypto's 286 native methods...
+11-27 21:34:22.788  6029  6029 I ProviderInstaller: Installed default security provider GmsCore_OpenSSL
+11-27 21:34:22.792  6029  6029 I Safeboot: Checking safeboot...
+11-27 21:34:22.792  6029  6029 I Safeboot: Not entering safeboot; wrong process.
+11-27 21:34:22.810  6029  6029 W bdhq    : Primes not initialized, returning default (no-op) Primes instance which will ignore all calls. Please call Primes.initialize(...) before using any Primes API.
+11-27 21:34:22.825  1717  2173 D MediaProvider: Moving /storage/emulated/0/Pictures/Shiftrovia-QA/en-GB/.pending-1796420062-01-dashboard.png to /storage/emulated/0/Pictures/Shiftrovia-QA/en-GB/01-dashboard.png
+11-27 21:34:22.832  6029  6029 I TetheringManager: registerTetheringEventCallback:com.google.android.gms
+11-27 21:34:22.955  6029  6047 E libc    : Access denied finding property "persist.adb.tls_server.enable"
+11-27 21:34:22.955  6029  6047 E libc    : Access denied finding property "service.adb.tls.port"
+11-27 21:34:22.944  6029  6029 W Binder:6029_3: type=1400 audit(0.0:83): avc: denied { read } for name="u:object_r:system_adbd_prop:s0" dev="tmpfs" ino=558 scontext=u:r:gmscore_app:s0:c512,c768 tcontext=u:object_r:system_adbd_prop:s0 tclass=file permissive=0 app=com.google.android.gms
+11-27 21:34:22.952  6029  6029 W Binder:6029_3: type=1400 audit(0.0:84): avc: denied { read } for name="u:object_r:adbd_prop:s0" dev="tmpfs" ino=418 scontext=u:r:gmscore_app:s0:c512,c768 tcontext=u:object_r:adbd_prop:s0 tclass=file permissive=0 app=com.google.android.gms
+11-27 21:34:23.079  1189  2949 W GLSUser : [AppCertManager] Failed to get security token.
+11-27 21:34:23.079  1189  2949 W GLSUser : java.io.IOException: Invalid scope
+11-27 21:34:23.079  1189  2949 W GLSUser : 	at adac.b(:com.google.android.gms@201817023@20.18.17 (040800-311416286):23)
+11-27 21:34:23.079  1189  2949 W GLSUser : 	at adac.a(:com.google.android.gms@201817023@20.18.17 (040800-311416286):18)
+11-27 21:34:23.079  1189  2949 W GLSUser : 	at adac.a(:com.google.android.gms@201817023@20.18.17 (040800-311416286):11)
+11-27 21:34:23.079  1189  2949 W GLSUser : 	at huk.a(:com.google.android.gms@201817023@20.18.17 (040800-311416286):16)
+11-27 21:34:23.079  1189  2949 W GLSUser : 	at hui.a(:com.google.android.gms@201817023@20.18.17 (040800-311416286):41)
+11-27 21:34:23.079  1189  2949 W GLSUser : 	at hud.a(:com.google.android.gms@201817023@20.18.17 (040800-311416286):0)
+11-27 21:34:23.079  1189  2949 W GLSUser : 	at hug.a(:com.google.android.gms@201817023@20.18.17 (040800-311416286):10)
+11-27 21:34:23.079  1189  2949 W GLSUser : 	at fzn.call(:com.google.android.gms@201817023@20.18.17 (040800-311416286):5)
+11-27 21:34:23.079  1189  2949 W GLSUser : 	at java.util.concurrent.FutureTask.run(FutureTask.java:266)
+11-27 21:34:23.079  1189  2949 W GLSUser : 	at sji.b(:com.google.android.gms@201817023@20.18.17 (040800-311416286):12)
+11-27 21:34:23.079  1189  2949 W GLSUser : 	at sji.run(:com.google.android.gms@201817023@20.18.17 (040800-311416286):7)
+11-27 21:34:23.079  1189  2949 W GLSUser : 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1167)
+11-27 21:34:23.079  1189  2949 W GLSUser : 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:641)
+11-27 21:34:23.079  1189  2949 W GLSUser : 	at spj.run(:com.google.android.gms@201817023@20.18.17 (040800-311416286):0)
+11-27 21:34:23.079  1189  2949 W GLSUser : 	at java.lang.Thread.run(Thread.java:923)
+11-27 21:34:23.087  1189  2949 W Conscrypt: Could not set socket write timeout: java.net.SocketException: Socket closed
+11-27 21:34:23.087  1189  2949 W Conscrypt: 	at com.google.android.gms.org.conscrypt.Platform.setSocketWriteTimeout(:com.google.android.gms@201817023@20.18.17 (040800-311416286):2)
+11-27 21:34:23.087  1189  2949 W Conscrypt: 	at com.google.android.gms.org.conscrypt.ConscryptFileDescriptorSocket.setSoWriteTimeout(:com.google.android.gms@201817023@20.18.17 (040800-311416286):0)
+11-27 21:34:23.175  1717  2173 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/en-GB/.pending-1796420063-02-calendar.png
+11-27 21:34:23.273  1717  2173 D MediaProvider: Moving /storage/emulated/0/Pictures/Shiftrovia-QA/en-GB/.pending-1796420063-02-calendar.png to /storage/emulated/0/Pictures/Shiftrovia-QA/en-GB/02-calendar.png
+11-27 21:34:23.594  1189  2949 W Conscrypt: Could not set socket write timeout: java.net.SocketException: Socket closed
+11-27 21:34:23.594  1189  2949 W Conscrypt: 	at com.google.android.gms.org.conscrypt.Platform.setSocketWriteTimeout(:com.google.android.gms@201817023@20.18.17 (040800-311416286):2)
+11-27 21:34:23.594  1189  2949 W Conscrypt: 	at com.google.android.gms.org.conscrypt.ConscryptFileDescriptorSocket.setSoWriteTimeout(:com.google.android.gms@201817023@20.18.17 (040800-311416286):0)
+11-27 21:34:23.657  1189  2949 W GLSUser : [AppCertManager] IOException while requesting key:
+11-27 21:34:23.657  1189  2949 W GLSUser : java.io.IOException: Invalid device key response.
+11-27 21:34:23.657  1189  2949 W GLSUser : 	at huk.a(:com.google.android.gms@201817023@20.18.17 (040800-311416286):46)
+11-27 21:34:23.657  1189  2949 W GLSUser : 	at hui.a(:com.google.android.gms@201817023@20.18.17 (040800-311416286):41)
+11-27 21:34:23.657  1189  2949 W GLSUser : 	at hud.a(:com.google.android.gms@201817023@20.18.17 (040800-311416286):0)
+11-27 21:34:23.657  1189  2949 W GLSUser : 	at hug.a(:com.google.android.gms@201817023@20.18.17 (040800-311416286):10)
+11-27 21:34:23.657  1189  2949 W GLSUser : 	at fzn.call(:com.google.android.gms@201817023@20.18.17 (040800-311416286):5)
+11-27 21:34:23.657  1189  2949 W GLSUser : 	at java.util.concurrent.FutureTask.run(FutureTask.java:266)
+11-27 21:34:23.657  1189  2949 W GLSUser : 	at sji.b(:com.google.android.gms@201817023@20.18.17 (040800-311416286):12)
+11-27 21:34:23.657  1189  2949 W GLSUser : 	at sji.run(:com.google.android.gms@201817023@20.18.17 (040800-311416286):7)
+11-27 21:34:23.657  1189  2949 W GLSUser : 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1167)
+11-27 21:34:23.657  1189  2949 W GLSUser : 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:641)
+11-27 21:34:23.657  1189  2949 W GLSUser : 	at spj.run(:com.google.android.gms@201817023@20.18.17 (040800-311416286):0)
+11-27 21:34:23.657  1189  2949 W GLSUser : 	at java.lang.Thread.run(Thread.java:923)
+11-27 21:34:23.919  1717  2173 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/en-GB/.pending-1796420063-03-earnings.png
+11-27 21:34:24.018  1717  2173 D MediaProvider: Moving /storage/emulated/0/Pictures/Shiftrovia-QA/en-GB/.pending-1796420063-03-earnings.png to /storage/emulated/0/Pictures/Shiftrovia-QA/en-GB/03-earnings.png
+11-27 21:34:24.178  1717  2173 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/en-GB/.pending-1796420064-04-payslips.png
+11-27 21:34:24.274  1717  2173 D MediaProvider: Moving /storage/emulated/0/Pictures/Shiftrovia-QA/en-GB/.pending-1796420064-04-payslips.png to /storage/emulated/0/Pictures/Shiftrovia-QA/en-GB/04-payslips.png
+11-27 21:34:24.323  5777  5788 I .shiftrovia.ap: Compiler allocated 5356KB to compile void com.shiftrovia.app.ui.UiKt$Shiftrovia$1$1$2$2.invoke(androidx.compose.foundation.layout.PaddingValues, androidx.compose.runtime.Composer, int)
+11-27 21:34:24.594  1717  1737 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/en-GB/.pending-1796420064-05-comparison.png
+11-27 21:34:24.614  1392  6011 I Vision  : Requesting optional module download of ocr.
+11-27 21:34:24.614  1392  6011 I Vision  : Checking for download completion for 209091 -- ocr
+11-27 21:34:24.659   499  1096 D WifiNl80211Manager: Scan result ready event
+11-27 21:34:24.659   499  1096 D WifiNative: Scan result ready event
+11-27 21:34:24.698  1717  1737 D MediaProvider: Moving /storage/emulated/0/Pictures/Shiftrovia-QA/en-GB/.pending-1796420064-05-comparison.png to /storage/emulated/0/Pictures/Shiftrovia-QA/en-GB/05-comparison.png
+11-27 21:34:24.815  1717  2173 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/en-GB/.pending-1796420064-06-breakdown.png
+11-27 21:34:24.923  1717  2173 D MediaProvider: Moving /storage/emulated/0/Pictures/Shiftrovia-QA/en-GB/.pending-1796420064-06-breakdown.png to /storage/emulated/0/Pictures/Shiftrovia-QA/en-GB/06-breakdown.png
+11-27 21:34:25.085  1717  2173 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/en-GB/.pending-1796420065-07-ledger.png
+11-27 21:34:25.189  1717  2173 D MediaProvider: Moving /storage/emulated/0/Pictures/Shiftrovia-QA/en-GB/.pending-1796420065-07-ledger.png to /storage/emulated/0/Pictures/Shiftrovia-QA/en-GB/07-ledger.png
+11-27 21:34:25.368  5777  5777 I TextToSpeech: Sucessfully bound to com.google.android.tts
+11-27 21:34:25.691  1444  1509 I PeriodicStatsRunner: PeriodicStatsRunner.call():180 call()
+11-27 21:34:25.691  1444  1509 I PeriodicStatsRunner: PeriodicStatsRunner.call():184 No submit PeriodicStats since input started.
+11-27 21:34:26.127  1444  1509 I PeriodicStatsRunner: PeriodicStatsRunner.call():180 call()
+11-27 21:34:26.127  1444  1509 I PeriodicStatsRunner: PeriodicStatsRunner.call():184 No submit PeriodicStats since input started.
+11-27 21:34:26.379  5777  5777 I TextToSpeech: Connected to ComponentInfo{com.google.android.tts/com.google.android.tts.service.GoogleTTSService}
+11-27 21:34:26.381  5827  5982 W TTS.Dispatcher: The requested voice is not available for this app identifier
+11-27 21:34:26.381  5827  5982 I TTS.GoogleTTSServiceImp: currentLocale = en-US
+11-27 21:34:26.383  5827  5982 W TTS.Dispatcher: The requested voice is not available for this app identifier
+11-27 21:34:26.383  5827  5982 I TTS.GoogleTTSServiceImp: For default lang en-us is name en-US-language (en-us-x-sfg-server)
+11-27 21:34:26.384  5777  5979 I TextToSpeech: Set up connection to ComponentInfo{com.google.android.tts/com.google.android.tts.service.GoogleTTSService}
+11-27 21:34:26.550  1717  2173 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/en-GB/.pending-1796420066-08-planning.png
+11-27 21:34:26.647  1717  2173 D MediaProvider: Moving /storage/emulated/0/Pictures/Shiftrovia-QA/en-GB/.pending-1796420066-08-planning.png to /storage/emulated/0/Pictures/Shiftrovia-QA/en-GB/08-planning.png
+11-27 21:34:26.831   420   420 I perfetto: probes_producer.cc:329  Producer stop (id=11)
+11-27 21:34:26.832   420   420 I perfetto: ftrace_procfs.cc:183    disabled ftrace
+11-27 21:34:26.832   421   421 E libc    : The property "ro.build.fingerprint" has a value with length 92 that is too large for __system_property_get()/__system_property_read(); use __system_property_read_callback() instead.
+11-27 21:34:26.833   421   421 I perfetto: ng_service_impl.cc:1948 Tracing session 11 ended, total sessions:0
+11-27 21:34:27.064  1444  1509 I PeriodicStatsRunner: PeriodicStatsRunner.call():180 call()
+11-27 21:34:27.064  1444  1509 I PeriodicStatsRunner: PeriodicStatsRunner.call():184 No submit PeriodicStats since input started.
+11-27 21:34:27.130  1392  1409 W System  : A resource failed to call close.
+11-27 21:34:27.179  5777  5789 I .shiftrovia.ap: Background young concurrent copying GC freed 682681(16MB) AllocSpace objects, 0(0B) LOS objects, 17% free, 37MB/45MB, paused 14us total 109.778ms
+11-27 21:34:27.423  1717  2173 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/en-US/.pending-1796420067-01-dashboard.png
+11-27 21:34:27.526  1717  2173 D MediaProvider: Moving /storage/emulated/0/Pictures/Shiftrovia-QA/en-US/.pending-1796420067-01-dashboard.png to /storage/emulated/0/Pictures/Shiftrovia-QA/en-US/01-dashboard.png
+11-27 21:34:27.840  1717  1737 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/en-US/.pending-1796420067-02-calendar.png
+11-27 21:34:27.938  1717  1737 D MediaProvider: Moving /storage/emulated/0/Pictures/Shiftrovia-QA/en-US/.pending-1796420067-02-calendar.png to /storage/emulated/0/Pictures/Shiftrovia-QA/en-US/02-calendar.png
+11-27 21:34:28.611  1717  1737 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/en-US/.pending-1796420068-03-earnings.png
+11-27 21:34:28.709  1717  1737 D MediaProvider: Moving /storage/emulated/0/Pictures/Shiftrovia-QA/en-US/.pending-1796420068-03-earnings.png to /storage/emulated/0/Pictures/Shiftrovia-QA/en-US/03-earnings.png
+11-27 21:34:28.862  1717  1737 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/en-US/.pending-1796420068-04-payslips.png
+11-27 21:34:28.957  1717  1737 D MediaProvider: Moving /storage/emulated/0/Pictures/Shiftrovia-QA/en-US/.pending-1796420068-04-payslips.png to /storage/emulated/0/Pictures/Shiftrovia-QA/en-US/04-payslips.png
+11-27 21:34:29.279  1717  1737 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/en-US/.pending-1796420069-05-comparison.png
+11-27 21:34:29.400  1717  1737 D MediaProvider: Moving /storage/emulated/0/Pictures/Shiftrovia-QA/en-US/.pending-1796420069-05-comparison.png to /storage/emulated/0/Pictures/Shiftrovia-QA/en-US/05-comparison.png
+11-27 21:34:29.512  1717  1737 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/en-US/.pending-1796420069-06-breakdown.png
+11-27 21:34:29.613  1717  1737 D MediaProvider: Moving /storage/emulated/0/Pictures/Shiftrovia-QA/en-US/.pending-1796420069-06-breakdown.png to /storage/emulated/0/Pictures/Shiftrovia-QA/en-US/06-breakdown.png
+11-27 21:34:29.758  1717  2173 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/en-US/.pending-1796420069-07-ledger.png
+11-27 21:34:29.874  1717  2173 D MediaProvider: Moving /storage/emulated/0/Pictures/Shiftrovia-QA/en-US/.pending-1796420069-07-ledger.png to /storage/emulated/0/Pictures/Shiftrovia-QA/en-US/07-ledger.png
+11-27 21:34:30.043  5777  5777 I TextToSpeech: Sucessfully bound to com.google.android.tts
+11-27 21:34:31.051  5777  5777 I TextToSpeech: Connected to ComponentInfo{com.google.android.tts/com.google.android.tts.service.GoogleTTSService}
+11-27 21:34:31.062  5827  5844 W TTS.Dispatcher: The requested voice is not available for this app identifier
+11-27 21:34:31.062  5827  5844 I TTS.GoogleTTSServiceImp: currentLocale = en-US
+11-27 21:34:31.073  5827  5844 W TTS.Dispatcher: The requested voice is not available for this app identifier
+11-27 21:34:31.074  5827  5844 I TTS.GoogleTTSServiceImp: For default lang en-us is name en-US-language (en-us-x-sfg-server)
+11-27 21:34:31.074  5777  5979 I TextToSpeech: Set up connection to ComponentInfo{com.google.android.tts/com.google.android.tts.service.GoogleTTSService}
+11-27 21:34:31.261  1717  2173 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/en-US/.pending-1796420071-08-planning.png
+11-27 21:34:31.357  1717  2173 D MediaProvider: Moving /storage/emulated/0/Pictures/Shiftrovia-QA/en-US/.pending-1796420071-08-planning.png to /storage/emulated/0/Pictures/Shiftrovia-QA/en-US/08-planning.png
+11-27 21:34:32.089  1717  2173 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/en-AU/.pending-1796420072-01-dashboard.png
+11-27 21:34:32.103   499   545 E libprocessgroup: AddTidToCgroup failed to write '6070'; fd=67: Invalid argument
+11-27 21:34:32.103   499   545 E libprocessgroup: Failed to add task into cgroup
+11-27 21:34:32.103   499   545 W libprocessgroup: ExecuteForTask failed for aggregate profile: Invalid argument
+11-27 21:34:32.209  1717  1736 D MediaProvider: Moving /storage/emulated/0/Pictures/Shiftrovia-QA/en-AU/.pending-1796420072-01-dashboard.png to /storage/emulated/0/Pictures/Shiftrovia-QA/en-AU/01-dashboard.png
+11-27 21:34:32.224  2952  2963 I oid.apps.photo: Compiler allocated 4207KB to compile ptw vpb.a(android.database.Cursor, puw)
+11-27 21:34:32.269  2952  6072 I XmpUtil : XMP parse: only JPEG file is supported
+11-27 21:34:32.270  2952  6071 I XmpUtil : XMP parse: only JPEG file is supported
+11-27 21:34:32.274  1717  5607 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/en-AU/01-dashboard.png
+11-27 21:34:32.275  1717  5503 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/en-US/08-planning.png
+11-27 21:34:32.278  1717  5960 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/en-AU/01-dashboard.png
+11-27 21:34:32.281  1717  5607 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/en-AU/01-dashboard.png
+11-27 21:34:32.285  1717  5607 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/en-US/08-planning.png
+11-27 21:34:32.288  1717  5960 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/en-US/08-planning.png
+11-27 21:34:32.295  2952  6072 I XmpUtil : XMP parse: only JPEG file is supported
+11-27 21:34:32.297  2952  6073 I XmpUtil : XMP parse: only JPEG file is supported
+11-27 21:34:32.298  1717  5960 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/en-US/06-breakdown.png
+11-27 21:34:32.305  1717  5503 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/en-US/06-breakdown.png
+11-27 21:34:32.307  1717  5607 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/en-US/06-breakdown.png
+11-27 21:34:32.317  1717  5607 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/en-US/07-ledger.png
+11-27 21:34:32.318  2952  6071 I XmpUtil : XMP parse: only JPEG file is supported
+11-27 21:34:32.323  1717  5960 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/en-US/05-comparison.png
+11-27 21:34:32.324  1717  5506 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/en-US/07-ledger.png
+11-27 21:34:32.333  1717  5607 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/en-US/05-comparison.png
+11-27 21:34:32.334  1717  5960 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/en-US/07-ledger.png
+11-27 21:34:32.338  1717  5503 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/en-US/05-comparison.png
+11-27 21:34:32.341  2952  6072 I XmpUtil : XMP parse: only JPEG file is supported
+11-27 21:34:32.346  2952  6073 I XmpUtil : XMP parse: only JPEG file is supported
+11-27 21:34:32.346  1717  5503 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/en-US/04-payslips.png
+11-27 21:34:32.351  1717  5960 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/en-US/03-earnings.png
+11-27 21:34:32.354  1717  5506 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/en-US/04-payslips.png
+11-27 21:34:32.358  1717  5503 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/en-US/03-earnings.png
+11-27 21:34:32.361  1717  5960 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/en-US/04-payslips.png
+11-27 21:34:32.364  1717  5607 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/en-US/03-earnings.png
+11-27 21:34:32.367  2952  6071 I XmpUtil : XMP parse: only JPEG file is supported
+11-27 21:34:32.370  1717  5607 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/en-US/02-calendar.png
+11-27 21:34:32.372  2952  6073 I XmpUtil : XMP parse: only JPEG file is supported
+11-27 21:34:32.375  1717  5503 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/en-US/01-dashboard.png
+11-27 21:34:32.379  1717  5607 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/en-US/01-dashboard.png
+11-27 21:34:32.381  1717  5960 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/en-US/01-dashboard.png
+11-27 21:34:32.383  1717  5503 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/en-US/02-calendar.png
+11-27 21:34:32.386  2952  6072 I XmpUtil : XMP parse: only JPEG file is supported
+11-27 21:34:32.388  1717  5960 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/en-US/02-calendar.png
+11-27 21:34:32.391  1717  5503 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/en-GB/08-planning.png
+11-27 21:34:32.393  2952  6073 I XmpUtil : XMP parse: only JPEG file is supported
+11-27 21:34:32.395  1717  5503 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/en-GB/07-ledger.png
+11-27 21:34:32.398  1717  5960 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/en-GB/07-ledger.png
+11-27 21:34:32.401  1717  5607 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/en-GB/07-ledger.png
+11-27 21:34:32.410  2952  6071 I XmpUtil : XMP parse: only JPEG file is supported
+11-27 21:34:32.412  1717  5503 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/en-GB/06-breakdown.png
+11-27 21:34:32.415  1717  1752 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/en-GB/08-planning.png
+11-27 21:34:32.419  1717  5607 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/en-GB/06-breakdown.png
+11-27 21:34:32.420  1717  5960 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/en-GB/08-planning.png
+11-27 21:34:32.423  1717  5503 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/en-GB/06-breakdown.png
+11-27 21:34:32.424  2952  6073 I XmpUtil : XMP parse: only JPEG file is supported
+11-27 21:34:32.427  1717  5503 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/en-GB/05-comparison.png
+11-27 21:34:32.430  1717  5960 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/en-GB/05-comparison.png
+11-27 21:34:32.432  1717  5607 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/en-GB/05-comparison.png
+11-27 21:34:32.439  2952  6072 I XmpUtil : XMP parse: only JPEG file is supported
+11-27 21:34:32.444  2952  6071 I XmpUtil : XMP parse: only JPEG file is supported
+11-27 21:34:32.446  1717  5503 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/en-GB/04-payslips.png
+11-27 21:34:32.450  1717  5960 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/en-GB/03-earnings.png
+11-27 21:34:32.451  1717  1752 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/en-GB/04-payslips.png
+11-27 21:34:32.458  1717  5503 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/en-GB/04-payslips.png
+11-27 21:34:32.462  1717  5607 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/en-GB/03-earnings.png
+11-27 21:34:32.469  2952  6073 I XmpUtil : XMP parse: only JPEG file is supported
+11-27 21:34:32.471  1717  5503 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/en-GB/03-earnings.png
+11-27 21:34:32.474  1717  5607 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/en-GB/02-calendar.png
+11-27 21:34:32.485  2952  6072 I XmpUtil : XMP parse: only JPEG file is supported
+11-27 21:34:32.491  1717  5607 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/en-GB/02-calendar.png
+11-27 21:34:32.492  1717  5503 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/en-GB/01-dashboard.png
+11-27 21:34:32.498  1717  1752 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/en-GB/02-calendar.png
+11-27 21:34:32.499  1717  5607 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/en-GB/01-dashboard.png
+11-27 21:34:32.502  2952  6071 I XmpUtil : XMP parse: only JPEG file is supported
+11-27 21:34:32.504  1717  5607 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/en-GB/01-dashboard.png
+11-27 21:34:32.505  1717  1752 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/en-GB/11-missing-salary.png
+11-27 21:34:32.508  2952  6073 I XmpUtil : XMP parse: only JPEG file is supported
+11-27 21:34:32.511  1717  5607 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/en-GB/11-missing-salary.png
+11-27 21:34:32.518  1717  1752 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/en-GB/10-assistant-draft.png
+11-27 21:34:32.519  1717  5503 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/en-GB/11-missing-salary.png
+11-27 21:34:32.528  1717  5503 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/en-GB/10-assistant-draft.png
+11-27 21:34:32.533  1717  1752 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/en-GB/10-assistant-draft.png
+11-27 21:34:32.540  2952  6072 I XmpUtil : XMP parse: only JPEG file is supported
+11-27 21:34:32.545  1717  1752 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/en-GB/09-salary-comparison.png
+11-27 21:34:32.551  1717  5503 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/en-GB/09-salary-comparison.png
+11-27 21:34:32.554  1717  1752 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/en-GB/09-salary-comparison.png
+11-27 21:34:32.563  1717  1752 D CompatibilityChangeReporter: Compat change id reported: 150939131; UID 10161; state: ENABLED
+11-27 21:34:32.567  1717  5503 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/en-AU/.pending-1796420072-02-calendar.png
+11-27 21:34:32.694  1717  5607 D MediaProvider: Moving /storage/emulated/0/Pictures/Shiftrovia-QA/en-AU/.pending-1796420072-02-calendar.png to /storage/emulated/0/Pictures/Shiftrovia-QA/en-AU/02-calendar.png
+11-27 21:34:33.377  1717  1752 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/en-AU/.pending-1796420073-03-earnings.png
+11-27 21:34:33.481  1717  1752 D MediaProvider: Moving /storage/emulated/0/Pictures/Shiftrovia-QA/en-AU/.pending-1796420073-03-earnings.png to /storage/emulated/0/Pictures/Shiftrovia-QA/en-AU/03-earnings.png
+11-27 21:34:33.626  1717  5607 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/en-AU/.pending-1796420073-04-payslips.png
+11-27 21:34:33.725  1717  5607 D MediaProvider: Moving /storage/emulated/0/Pictures/Shiftrovia-QA/en-AU/.pending-1796420073-04-payslips.png to /storage/emulated/0/Pictures/Shiftrovia-QA/en-AU/04-payslips.png
+11-27 21:34:34.060  1717  1752 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/en-AU/.pending-1796420074-05-comparison.png
+11-27 21:34:34.164  1717  1752 D MediaProvider: Moving /storage/emulated/0/Pictures/Shiftrovia-QA/en-AU/.pending-1796420074-05-comparison.png to /storage/emulated/0/Pictures/Shiftrovia-QA/en-AU/05-comparison.png
+11-27 21:34:34.275  1717  1752 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/en-AU/.pending-1796420074-06-breakdown.png
+11-27 21:34:34.374  1717  1752 D MediaProvider: Moving /storage/emulated/0/Pictures/Shiftrovia-QA/en-AU/.pending-1796420074-06-breakdown.png to /storage/emulated/0/Pictures/Shiftrovia-QA/en-AU/06-breakdown.png
+11-27 21:34:34.511  1717  1752 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/en-AU/.pending-1796420074-07-ledger.png
+11-27 21:34:34.616  1717  1752 D MediaProvider: Moving /storage/emulated/0/Pictures/Shiftrovia-QA/en-AU/.pending-1796420074-07-ledger.png to /storage/emulated/0/Pictures/Shiftrovia-QA/en-AU/07-ledger.png
+11-27 21:34:34.648  1392  6077 I Vision  : Requesting optional module download of ocr.
+11-27 21:34:34.648  1392  6077 I Vision  : Checking for download completion for 219125 -- ocr
+11-27 21:34:34.793  5777  5777 I TextToSpeech: Sucessfully bound to com.google.android.tts
+11-27 21:34:35.035  2081  2382 W OpaSSRequestSender: Failed to get ZeroStateResponse from AssistantClientSyncWorker with error java.util.concurrent.TimeoutException
+11-27 21:34:35.783  5777  5777 I TextToSpeech: Connected to ComponentInfo{com.google.android.tts/com.google.android.tts.service.GoogleTTSService}
+11-27 21:34:35.784  5827  5844 W TTS.Dispatcher: The requested voice is not available for this app identifier
+11-27 21:34:35.785  5827  5844 I TTS.GoogleTTSServiceImp: currentLocale = en-US
+11-27 21:34:35.790  5827  5844 W TTS.Dispatcher: The requested voice is not available for this app identifier
+11-27 21:34:35.790  5827  5844 I TTS.GoogleTTSServiceImp: For default lang en-us is name en-US-language (en-us-x-sfg-server)
+11-27 21:34:35.802  5777  5979 I TextToSpeech: Set up connection to ComponentInfo{com.google.android.tts/com.google.android.tts.service.GoogleTTSService}
+11-27 21:34:35.966  1717  5607 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/en-AU/.pending-1796420075-08-planning.png
+11-27 21:34:36.063  1717  5607 D MediaProvider: Moving /storage/emulated/0/Pictures/Shiftrovia-QA/en-AU/.pending-1796420075-08-planning.png to /storage/emulated/0/Pictures/Shiftrovia-QA/en-AU/08-planning.png
+11-27 21:34:36.817  1717  1752 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/fr-FR/.pending-1796420076-01-dashboard.png
+11-27 21:34:36.925  1717  1752 D MediaProvider: Moving /storage/emulated/0/Pictures/Shiftrovia-QA/fr-FR/.pending-1796420076-01-dashboard.png to /storage/emulated/0/Pictures/Shiftrovia-QA/fr-FR/01-dashboard.png
+11-27 21:34:37.238  1717  1752 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/fr-FR/.pending-1796420077-02-calendar.png
+11-27 21:34:37.343  1717  1752 D MediaProvider: Moving /storage/emulated/0/Pictures/Shiftrovia-QA/fr-FR/.pending-1796420077-02-calendar.png to /storage/emulated/0/Pictures/Shiftrovia-QA/fr-FR/02-calendar.png
+11-27 21:34:37.973  1717  1752 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/fr-FR/.pending-1796420077-03-earnings.png
+11-27 21:34:38.075  1717  1752 D MediaProvider: Moving /storage/emulated/0/Pictures/Shiftrovia-QA/fr-FR/.pending-1796420077-03-earnings.png to /storage/emulated/0/Pictures/Shiftrovia-QA/fr-FR/03-earnings.png
+11-27 21:34:38.242  1717  1752 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/fr-FR/.pending-1796420078-04-payslips.png
+11-27 21:34:38.340  1717  1752 D MediaProvider: Moving /storage/emulated/0/Pictures/Shiftrovia-QA/fr-FR/.pending-1796420078-04-payslips.png to /storage/emulated/0/Pictures/Shiftrovia-QA/fr-FR/04-payslips.png
+11-27 21:34:38.667  1717  1752 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/fr-FR/.pending-1796420078-05-comparison.png
+11-27 21:34:38.768  1717  1752 D MediaProvider: Moving /storage/emulated/0/Pictures/Shiftrovia-QA/fr-FR/.pending-1796420078-05-comparison.png to /storage/emulated/0/Pictures/Shiftrovia-QA/fr-FR/05-comparison.png
+11-27 21:34:38.914  1717  1752 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/fr-FR/.pending-1796420078-06-breakdown.png
+11-27 21:34:39.013  1717  1752 D MediaProvider: Moving /storage/emulated/0/Pictures/Shiftrovia-QA/fr-FR/.pending-1796420078-06-breakdown.png to /storage/emulated/0/Pictures/Shiftrovia-QA/fr-FR/06-breakdown.png
+11-27 21:34:39.152  1717  1752 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/fr-FR/.pending-1796420079-07-ledger.png
+11-27 21:34:39.264  1717  1752 D MediaProvider: Moving /storage/emulated/0/Pictures/Shiftrovia-QA/fr-FR/.pending-1796420079-07-ledger.png to /storage/emulated/0/Pictures/Shiftrovia-QA/fr-FR/07-ledger.png
+11-27 21:34:39.440  5777  5777 I TextToSpeech: Sucessfully bound to com.google.android.tts
+11-27 21:34:40.461  5777  5777 I TextToSpeech: Connected to ComponentInfo{com.google.android.tts/com.google.android.tts.service.GoogleTTSService}
+11-27 21:34:40.463  5827  5982 W TTS.Dispatcher: The requested voice is not available for this app identifier
+11-27 21:34:40.464  5827  5982 I TTS.GoogleTTSServiceImp: currentLocale = en-US
+11-27 21:34:40.467  5827  5982 W TTS.Dispatcher: The requested voice is not available for this app identifier
+11-27 21:34:40.467  5827  5982 I TTS.GoogleTTSServiceImp: For default lang en-us is name en-US-language (en-us-x-sfg-server)
+11-27 21:34:40.471  5777  5979 I TextToSpeech: Set up connection to ComponentInfo{com.google.android.tts/com.google.android.tts.service.GoogleTTSService}
+11-27 21:34:40.650  1717  1752 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/fr-FR/.pending-1796420080-08-planning.png
+11-27 21:34:40.683  1444  1509 I VoiceInputManagerWrapper: VoiceInputManagerWrapper.shutdownVoiceInternal():95 shutdownVoiceInternal()
+11-27 21:34:40.751  1717  1752 D MediaProvider: Moving /storage/emulated/0/Pictures/Shiftrovia-QA/fr-FR/.pending-1796420080-08-planning.png to /storage/emulated/0/Pictures/Shiftrovia-QA/fr-FR/08-planning.png
+11-27 21:34:41.510  1717  5607 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/fr-CA/.pending-1796420081-01-dashboard.png
+11-27 21:34:41.616  1717  5607 D MediaProvider: Moving /storage/emulated/0/Pictures/Shiftrovia-QA/fr-CA/.pending-1796420081-01-dashboard.png to /storage/emulated/0/Pictures/Shiftrovia-QA/fr-CA/01-dashboard.png
+11-27 21:34:41.678   499   510 W JavaBinder: BinderProxy is being destroyed but the application did not call unlinkToDeath to unlink all of its death recipients beforehand.  Releasing leaked death recipient: com.android.server.AlarmManagerService$2
+11-27 21:34:41.678   499   510 I BpBinder: onLastStrongRef automatically unlinking death recipients: <uncached descriptor>
+11-27 21:34:41.934  1717  5506 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/fr-CA/.pending-1796420081-02-calendar.png
+11-27 21:34:42.036  1717  5506 D MediaProvider: Moving /storage/emulated/0/Pictures/Shiftrovia-QA/fr-CA/.pending-1796420081-02-calendar.png to /storage/emulated/0/Pictures/Shiftrovia-QA/fr-CA/02-calendar.png
+11-27 21:34:42.707  1717  5506 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/fr-CA/.pending-1796420082-03-earnings.png
+11-27 21:34:42.808  1717  5506 D MediaProvider: Moving /storage/emulated/0/Pictures/Shiftrovia-QA/fr-CA/.pending-1796420082-03-earnings.png to /storage/emulated/0/Pictures/Shiftrovia-QA/fr-CA/03-earnings.png
+11-27 21:34:42.943  2081  2337 W OpaSSRequestSender: Failed to get ZeroStateResponse from AssistantClientSyncWorker with error java.util.concurrent.TimeoutException
+11-27 21:34:42.964  1717  5506 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/fr-CA/.pending-1796420082-04-payslips.png
+11-27 21:34:43.083  1717  5506 D MediaProvider: Moving /storage/emulated/0/Pictures/Shiftrovia-QA/fr-CA/.pending-1796420082-04-payslips.png to /storage/emulated/0/Pictures/Shiftrovia-QA/fr-CA/04-payslips.png
+11-27 21:34:43.089  2952  2963 I oid.apps.photo: Compiler allocated 4411KB to compile ptw vpb.a(android.database.Cursor, puw)
+11-27 21:34:43.105  2952  6073 I XmpUtil : XMP parse: only JPEG file is supported
+11-27 21:34:43.107  2952  6072 I XmpUtil : XMP parse: only JPEG file is supported
+11-27 21:34:43.125  1717  5506 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/fr-CA/03-earnings.png
+11-27 21:34:43.143  1717  1752 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/fr-CA/04-payslips.png
+11-27 21:34:43.144  1717  5506 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/fr-CA/03-earnings.png
+11-27 21:34:43.146  1717  1752 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/fr-CA/03-earnings.png
+11-27 21:34:43.151  1717  1752 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/fr-CA/04-payslips.png
+11-27 21:34:43.155  1717  5506 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/fr-CA/04-payslips.png
+11-27 21:34:43.163  2952  6071 I XmpUtil : XMP parse: only JPEG file is supported
+11-27 21:34:43.167  2952  6073 I XmpUtil : XMP parse: only JPEG file is supported
+11-27 21:34:43.168  1717  5506 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/fr-CA/02-calendar.png
+11-27 21:34:43.173  1717  5503 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/fr-CA/02-calendar.png
+11-27 21:34:43.174  1717  1752 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/fr-CA/01-dashboard.png
+11-27 21:34:43.176  1717  5607 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/fr-CA/02-calendar.png
+11-27 21:34:43.181  1717  1752 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/fr-CA/01-dashboard.png
+11-27 21:34:43.185  1717  5503 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/fr-CA/01-dashboard.png
+11-27 21:34:43.186  2952  6072 I XmpUtil : XMP parse: only JPEG file is supported
+11-27 21:34:43.198  1717  5503 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/fr-FR/08-planning.png
+11-27 21:34:43.200  2952  6071 I XmpUtil : XMP parse: only JPEG file is supported
+11-27 21:34:43.206  1717  5506 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/fr-FR/08-planning.png
+11-27 21:34:43.210  1717  5607 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/fr-FR/07-ledger.png
+11-27 21:34:43.212  1717  1752 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/fr-FR/08-planning.png
+11-27 21:34:43.215  2952  6073 I XmpUtil : XMP parse: only JPEG file is supported
+11-27 21:34:43.218  1717  1752 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/fr-FR/06-breakdown.png
+11-27 21:34:43.294  1717  1752 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/fr-FR/06-breakdown.png
+11-27 21:34:43.301  1717  5506 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/fr-FR/06-breakdown.png
+11-27 21:34:43.323  1717  5607 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/fr-FR/07-ledger.png
+11-27 21:34:43.325  1717  5506 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/fr-FR/07-ledger.png
+11-27 21:34:43.330  2952  6072 I XmpUtil : XMP parse: only JPEG file is supported
+11-27 21:34:43.333  2952  6071 I XmpUtil : XMP parse: only JPEG file is supported
+11-27 21:34:43.333  1717  5506 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/fr-FR/05-comparison.png
+11-27 21:34:43.338  1717  5607 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/fr-FR/04-payslips.png
+11-27 21:34:43.345  1717  1752 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/fr-FR/05-comparison.png
+11-27 21:34:43.346  1717  5503 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/fr-FR/04-payslips.png
+11-27 21:34:43.349  1717  5607 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/fr-FR/04-payslips.png
+11-27 21:34:43.357  1717  5506 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/fr-FR/05-comparison.png
+11-27 21:34:43.379  2952  6073 I XmpUtil : XMP parse: only JPEG file is supported
+11-27 21:34:43.382  1717  1752 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/fr-FR/03-earnings.png
+11-27 21:34:43.386  2952  6071 I XmpUtil : XMP parse: only JPEG file is supported
+11-27 21:34:43.390  1717  1752 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/fr-FR/02-calendar.png
+11-27 21:34:43.393  1717  5503 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/fr-FR/03-earnings.png
+11-27 21:34:43.400  1717  1752 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/fr-FR/02-calendar.png
+11-27 21:34:43.402  1717  1752 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/fr-FR/02-calendar.png
+11-27 21:34:43.406  2952  6072 I XmpUtil : XMP parse: only JPEG file is supported
+11-27 21:34:43.409  1717  1752 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/fr-FR/01-dashboard.png
+11-27 21:34:43.412  1717  5503 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/fr-FR/03-earnings.png
+11-27 21:34:43.418  1717  5503 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/fr-FR/01-dashboard.png
+11-27 21:34:43.422  2952  6071 I XmpUtil : XMP parse: only JPEG file is supported
+11-27 21:34:43.424  1717  5503 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/en-AU/08-planning.png
+11-27 21:34:43.436  1717  5506 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/fr-FR/01-dashboard.png
+11-27 21:34:43.439  2952  6073 I XmpUtil : XMP parse: only JPEG file is supported
+11-27 21:34:43.444  1717  5506 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/en-AU/07-ledger.png
+11-27 21:34:43.446  1717  5503 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/en-AU/08-planning.png
+11-27 21:34:43.450  1717  2173 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/en-AU/07-ledger.png
+11-27 21:34:43.452  1717  5607 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/fr-CA/.pending-1796420083-05-comparison.png
+11-27 21:34:43.454  1717  2173 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/en-AU/07-ledger.png
+11-27 21:34:43.457  1717  5506 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/en-AU/08-planning.png
+11-27 21:34:43.477  2952  6072 I XmpUtil : XMP parse: only JPEG file is supported
+11-27 21:34:43.480  2952  6071 I XmpUtil : XMP parse: only JPEG file is supported
+11-27 21:34:43.484  1717  2173 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/en-AU/05-comparison.png
+11-27 21:34:43.486  1717  5506 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/en-AU/06-breakdown.png
+11-27 21:34:43.489  1717  2173 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/en-AU/05-comparison.png
+11-27 21:34:43.492  1717  5607 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/en-AU/05-comparison.png
+11-27 21:34:43.493  1717  5506 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/en-AU/06-breakdown.png
+11-27 21:34:43.496  1717  5607 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/en-AU/06-breakdown.png
+11-27 21:34:43.500  2952  6073 I XmpUtil : XMP parse: only JPEG file is supported
+11-27 21:34:43.503  1717  5607 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/en-AU/04-payslips.png
+11-27 21:34:43.505  2952  6071 I XmpUtil : XMP parse: only JPEG file is supported
+11-27 21:34:43.509  1717  2173 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/en-AU/04-payslips.png
+11-27 21:34:43.510  1717  5503 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/en-AU/03-earnings.png
+11-27 21:34:43.512  1717  5506 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/en-AU/04-payslips.png
+11-27 21:34:43.515  1717  2173 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/en-AU/03-earnings.png
+11-27 21:34:43.523  1717  2173 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/en-AU/03-earnings.png
+11-27 21:34:43.524  2952  6072 I XmpUtil : XMP parse: only JPEG file is supported
+11-27 21:34:43.528  1717  5506 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/en-AU/02-calendar.png
+11-27 21:34:43.532  1717  2173 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/en-AU/02-calendar.png
+11-27 21:34:43.534  1717  5506 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/en-AU/02-calendar.png
+11-27 21:34:43.581  1717  2173 D MediaProvider: Moving /storage/emulated/0/Pictures/Shiftrovia-QA/fr-CA/.pending-1796420083-05-comparison.png to /storage/emulated/0/Pictures/Shiftrovia-QA/fr-CA/05-comparison.png
+11-27 21:34:43.739  1717  2173 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/fr-CA/.pending-1796420083-06-breakdown.png
+11-27 21:34:43.843  1717  5503 D MediaProvider: Moving /storage/emulated/0/Pictures/Shiftrovia-QA/fr-CA/.pending-1796420083-06-breakdown.png to /storage/emulated/0/Pictures/Shiftrovia-QA/fr-CA/06-breakdown.png
+11-27 21:34:43.986  1717  5503 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/fr-CA/.pending-1796420083-07-ledger.png
+11-27 21:34:44.089  1717  5503 D MediaProvider: Moving /storage/emulated/0/Pictures/Shiftrovia-QA/fr-CA/.pending-1796420083-07-ledger.png to /storage/emulated/0/Pictures/Shiftrovia-QA/fr-CA/07-ledger.png
+11-27 21:34:44.261  5777  5777 I TextToSpeech: Sucessfully bound to com.google.android.tts
+11-27 21:34:44.654  1392  6082 I Vision  : Requesting optional module download of ocr.
+11-27 21:34:44.654  1392  6082 I Vision  : Checking for download completion for 229131 -- ocr
+11-27 21:34:45.258  5777  5777 I TextToSpeech: Connected to ComponentInfo{com.google.android.tts/com.google.android.tts.service.GoogleTTSService}
+11-27 21:34:45.260  5827  5982 W TTS.Dispatcher: The requested voice is not available for this app identifier
+11-27 21:34:45.260  5827  5982 I TTS.GoogleTTSServiceImp: currentLocale = en-US
+11-27 21:34:45.264  5827  5982 W TTS.Dispatcher: The requested voice is not available for this app identifier
+11-27 21:34:45.265  5827  5982 I TTS.GoogleTTSServiceImp: For default lang en-us is name en-US-language (en-us-x-sfg-server)
+11-27 21:34:45.267  5777  5979 I TextToSpeech: Set up connection to ComponentInfo{com.google.android.tts/com.google.android.tts.service.GoogleTTSService}
+11-27 21:34:45.440  1717  2173 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/fr-CA/.pending-1796420085-08-planning.png
+11-27 21:34:45.454  5777  5789 I .shiftrovia.ap: Background young concurrent copying GC freed 702518(17MB) AllocSpace objects, 0(0B) LOS objects, 36% free, 31MB/49MB, paused 11us total 105.310ms
+11-27 21:34:45.541  1717  2173 D MediaProvider: Moving /storage/emulated/0/Pictures/Shiftrovia-QA/fr-CA/.pending-1796420085-08-planning.png to /storage/emulated/0/Pictures/Shiftrovia-QA/fr-CA/08-planning.png
+11-27 21:34:46.325  1717  2173 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/es-ES/.pending-1796420086-01-dashboard.png
+11-27 21:34:46.431  1717  2173 D MediaProvider: Moving /storage/emulated/0/Pictures/Shiftrovia-QA/es-ES/.pending-1796420086-01-dashboard.png to /storage/emulated/0/Pictures/Shiftrovia-QA/es-ES/01-dashboard.png
+11-27 21:34:46.729  1717  5503 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/es-ES/.pending-1796420086-02-calendar.png
+11-27 21:34:46.833  1717  5503 D MediaProvider: Moving /storage/emulated/0/Pictures/Shiftrovia-QA/es-ES/.pending-1796420086-02-calendar.png to /storage/emulated/0/Pictures/Shiftrovia-QA/es-ES/02-calendar.png
+11-27 21:34:47.474  1717  5503 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/es-ES/.pending-1796420087-03-earnings.png
+11-27 21:34:47.573  1717  5503 D MediaProvider: Moving /storage/emulated/0/Pictures/Shiftrovia-QA/es-ES/.pending-1796420087-03-earnings.png to /storage/emulated/0/Pictures/Shiftrovia-QA/es-ES/03-earnings.png
+11-27 21:34:47.730  1717  5503 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/es-ES/.pending-1796420087-04-payslips.png
+11-27 21:34:47.743  2081  2373 W OpaSSRequestSender: Failed to get ZeroStateResponse from AssistantClientSyncWorker with error java.util.concurrent.TimeoutException
+11-27 21:34:47.830  1717  5503 D MediaProvider: Moving /storage/emulated/0/Pictures/Shiftrovia-QA/es-ES/.pending-1796420087-04-payslips.png to /storage/emulated/0/Pictures/Shiftrovia-QA/es-ES/04-payslips.png
+11-27 21:34:48.113  5777  5789 I .shiftrovia.ap: Background concurrent copying GC freed 1033268(30MB) AllocSpace objects, 5(196KB) LOS objects, 49% free, 19MB/38MB, paused 13us total 106.010ms
+11-27 21:34:48.164  1717  5503 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/es-ES/.pending-1796420088-05-comparison.png
+11-27 21:34:48.266  1717  5503 D MediaProvider: Moving /storage/emulated/0/Pictures/Shiftrovia-QA/es-ES/.pending-1796420088-05-comparison.png to /storage/emulated/0/Pictures/Shiftrovia-QA/es-ES/05-comparison.png
+11-27 21:34:48.408  1717  5503 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/es-ES/.pending-1796420088-06-breakdown.png
+11-27 21:34:48.511  1717  5503 D MediaProvider: Moving /storage/emulated/0/Pictures/Shiftrovia-QA/es-ES/.pending-1796420088-06-breakdown.png to /storage/emulated/0/Pictures/Shiftrovia-QA/es-ES/06-breakdown.png
+11-27 21:34:48.646  1717  5503 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/es-ES/.pending-1796420088-07-ledger.png
+11-27 21:34:48.748  1717  5503 D MediaProvider: Moving /storage/emulated/0/Pictures/Shiftrovia-QA/es-ES/.pending-1796420088-07-ledger.png to /storage/emulated/0/Pictures/Shiftrovia-QA/es-ES/07-ledger.png
+11-27 21:34:48.918  5777  5777 I TextToSpeech: Sucessfully bound to com.google.android.tts
+11-27 21:34:49.922  5777  5777 I TextToSpeech: Connected to ComponentInfo{com.google.android.tts/com.google.android.tts.service.GoogleTTSService}
+11-27 21:34:49.924  5827  5982 W TTS.Dispatcher: The requested voice is not available for this app identifier
+11-27 21:34:49.924  5827  5982 I TTS.GoogleTTSServiceImp: currentLocale = en-US
+11-27 21:34:49.927  5827  5982 W TTS.Dispatcher: The requested voice is not available for this app identifier
+11-27 21:34:49.928  5827  5982 I TTS.GoogleTTSServiceImp: For default lang en-us is name en-US-language (en-us-x-sfg-server)
+11-27 21:34:49.929  5777  5979 I TextToSpeech: Set up connection to ComponentInfo{com.google.android.tts/com.google.android.tts.service.GoogleTTSService}
+11-27 21:34:50.120  1717  5503 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/es-ES/.pending-1796420090-08-planning.png
+11-27 21:34:50.227  1717  5503 D MediaProvider: Moving /storage/emulated/0/Pictures/Shiftrovia-QA/es-ES/.pending-1796420090-08-planning.png to /storage/emulated/0/Pictures/Shiftrovia-QA/es-ES/08-planning.png
+11-27 21:34:50.800  1392  6082 I GmscoreIpa: Starting mediastore instant index
+11-27 21:34:50.941  1717  5503 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/es-419/.pending-1796420090-01-dashboard.png
+11-27 21:34:51.046  1717  5503 D MediaProvider: Moving /storage/emulated/0/Pictures/Shiftrovia-QA/es-419/.pending-1796420090-01-dashboard.png to /storage/emulated/0/Pictures/Shiftrovia-QA/es-419/01-dashboard.png
+11-27 21:34:51.352  1717  5503 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/es-419/.pending-1796420091-02-calendar.png
+11-27 21:34:51.456  1717  5503 D MediaProvider: Moving /storage/emulated/0/Pictures/Shiftrovia-QA/es-419/.pending-1796420091-02-calendar.png to /storage/emulated/0/Pictures/Shiftrovia-QA/es-419/02-calendar.png
+11-27 21:34:52.108  1717  5503 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/es-419/.pending-1796420092-03-earnings.png
+11-27 21:34:52.207  1717  5503 D MediaProvider: Moving /storage/emulated/0/Pictures/Shiftrovia-QA/es-419/.pending-1796420092-03-earnings.png to /storage/emulated/0/Pictures/Shiftrovia-QA/es-419/03-earnings.png
+11-27 21:34:52.368  1717  5503 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/es-419/.pending-1796420092-04-payslips.png
+11-27 21:34:52.471  1717  5503 D MediaProvider: Moving /storage/emulated/0/Pictures/Shiftrovia-QA/es-419/.pending-1796420092-04-payslips.png to /storage/emulated/0/Pictures/Shiftrovia-QA/es-419/04-payslips.png
+11-27 21:34:52.807  1717  2173 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/es-419/.pending-1796420092-05-comparison.png
+11-27 21:34:52.911  1717  2173 D MediaProvider: Moving /storage/emulated/0/Pictures/Shiftrovia-QA/es-419/.pending-1796420092-05-comparison.png to /storage/emulated/0/Pictures/Shiftrovia-QA/es-419/05-comparison.png
+11-27 21:34:53.040  1717  2173 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/es-419/.pending-1796420093-06-breakdown.png
+11-27 21:34:53.138  1717  2173 D MediaProvider: Moving /storage/emulated/0/Pictures/Shiftrovia-QA/es-419/.pending-1796420093-06-breakdown.png to /storage/emulated/0/Pictures/Shiftrovia-QA/es-419/06-breakdown.png
+11-27 21:34:53.275  1717  5503 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/es-419/.pending-1796420093-07-ledger.png
+11-27 21:34:53.367  2952  6072 I XmpUtil : XMP parse: only JPEG file is supported
+11-27 21:34:53.367  2952  6071 I XmpUtil : XMP parse: only JPEG file is supported
+11-27 21:34:53.370  1717  2173 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/es-419/06-breakdown.png
+11-27 21:34:53.375  1717  5503 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/es-419/05-comparison.png
+11-27 21:34:53.378  1717  5607 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/es-419/06-breakdown.png
+11-27 21:34:53.380  1717  5506 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/es-419/06-breakdown.png
+11-27 21:34:53.382  1717  5506 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/es-419/05-comparison.png
+11-27 21:34:53.384  1717  5607 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/es-419/05-comparison.png
+11-27 21:34:53.388  2952  6073 I XmpUtil : XMP parse: only JPEG file is supported
+11-27 21:34:53.392  1717  5607 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/es-419/04-payslips.png
+11-27 21:34:53.394  1717  5506 D MediaProvider: Moving /storage/emulated/0/Pictures/Shiftrovia-QA/es-419/.pending-1796420093-07-ledger.png to /storage/emulated/0/Pictures/Shiftrovia-QA/es-419/07-ledger.png
+11-27 21:34:53.404  2952  6072 I XmpUtil : XMP parse: only JPEG file is supported
+11-27 21:34:53.406  1717  5607 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/es-419/04-payslips.png
+11-27 21:34:53.411  1717  5506 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/es-419/03-earnings.png
+11-27 21:34:53.449  1717  5607 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/es-419/04-payslips.png
+11-27 21:34:53.455  1717  5506 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/es-419/03-earnings.png
+11-27 21:34:53.458  2952  6071 I XmpUtil : XMP parse: only JPEG file is supported
+11-27 21:34:53.461  1717  5506 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/es-419/02-calendar.png
+11-27 21:34:53.464  1717  5607 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/es-419/02-calendar.png
+11-27 21:34:53.466  1717  5503 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/es-419/02-calendar.png
+11-27 21:34:53.468  1717  5506 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/es-419/03-earnings.png
+11-27 21:34:53.475  2952  6073 I XmpUtil : XMP parse: only JPEG file is supported
+11-27 21:34:53.477  2952  6072 I XmpUtil : XMP parse: only JPEG file is supported
+11-27 21:34:53.481  1717  5506 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/es-419/01-dashboard.png
+11-27 21:34:53.482  1717  5607 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/es-ES/08-planning.png
+11-27 21:34:53.485  1717  5506 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/es-419/01-dashboard.png
+11-27 21:34:53.488  1717  5503 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/es-419/01-dashboard.png
+11-27 21:34:53.499  2952  6071 I XmpUtil : XMP parse: only JPEG file is supported
+11-27 21:34:53.504  1717  5503 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/es-ES/08-planning.png
+11-27 21:34:53.506  1717  5506 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/es-ES/07-ledger.png
+11-27 21:34:53.509  1717  6084 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/es-ES/08-planning.png
+11-27 21:34:53.511  1717  5956 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/es-ES/07-ledger.png
+11-27 21:34:53.514  1717  6084 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/es-ES/07-ledger.png
+11-27 21:34:53.516  2952  6073 I XmpUtil : XMP parse: only JPEG file is supported
+11-27 21:34:53.520  1717  6084 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/es-ES/06-breakdown.png
+11-27 21:34:53.520  2952  6072 I XmpUtil : XMP parse: only JPEG file is supported
+11-27 21:34:53.525  1717  5503 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/es-ES/05-comparison.png
+11-27 21:34:53.526  1717  5506 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/es-ES/06-breakdown.png
+11-27 21:34:53.529  1717  6084 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/es-ES/05-comparison.png
+11-27 21:34:53.530  1717  5503 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/es-ES/06-breakdown.png
+11-27 21:34:53.534  1717  5956 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/es-ES/05-comparison.png
+11-27 21:34:53.537  2952  6071 I XmpUtil : XMP parse: only JPEG file is supported
+11-27 21:34:53.545  1717  5956 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/es-ES/04-payslips.png
+11-27 21:34:53.549  2952  6073 I XmpUtil : XMP parse: only JPEG file is supported
+11-27 21:34:53.553  1717  1737 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/es-ES/03-earnings.png
+11-27 21:34:53.558  1717  1737 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/es-ES/04-payslips.png
+11-27 21:34:53.559  1717  5506 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/es-ES/03-earnings.png
+11-27 21:34:53.575  1717  5956 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/es-ES/04-payslips.png
+11-27 21:34:53.586  5777  5777 I TextToSpeech: Sucessfully bound to com.google.android.tts
+11-27 21:34:53.589  1717  5506 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/es-ES/03-earnings.png
+11-27 21:34:53.601  2952  6072 I XmpUtil : XMP parse: only JPEG file is supported
+11-27 21:34:53.605  1717  5506 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/es-ES/02-calendar.png
+11-27 21:34:53.608  2952  6073 I XmpUtil : XMP parse: only JPEG file is supported
+11-27 21:34:53.610  1717  5506 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/es-ES/01-dashboard.png
+11-27 21:34:53.615  1717  5506 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/es-ES/02-calendar.png
+11-27 21:34:53.616  1717  5956 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/es-ES/02-calendar.png
+11-27 21:34:53.622  2952  6071 I XmpUtil : XMP parse: only JPEG file is supported
+11-27 21:34:53.624  1717  5506 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/es-ES/01-dashboard.png
+11-27 21:34:53.626  1717  1737 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/fr-CA/08-planning.png
+11-27 21:34:53.628  1717  5956 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/es-ES/01-dashboard.png
+11-27 21:34:53.631  1717  6084 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/fr-CA/08-planning.png
+11-27 21:34:53.634  2952  6072 I XmpUtil : XMP parse: only JPEG file is supported
+11-27 21:34:53.636  1717  5506 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/fr-CA/08-planning.png
+11-27 21:34:53.639  1717  6084 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/fr-CA/07-ledger.png
+11-27 21:34:53.643  2952  6073 I XmpUtil : XMP parse: only JPEG file is supported
+11-27 21:34:53.644  1717  5956 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/fr-CA/07-ledger.png
+11-27 21:34:53.646  1717  6084 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/fr-CA/07-ledger.png
+11-27 21:34:53.648  1717  5506 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/fr-CA/06-breakdown.png
+11-27 21:34:53.653  2952  6071 I XmpUtil : XMP parse: only JPEG file is supported
+11-27 21:34:53.654  1717  5506 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/fr-CA/06-breakdown.png
+11-27 21:34:53.658  1717  5956 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/fr-CA/06-breakdown.png
+11-27 21:34:53.659  1717  6084 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/fr-CA/05-comparison.png
+11-27 21:34:53.664  1717  5506 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/fr-CA/05-comparison.png
+11-27 21:34:53.666  1717  5506 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/fr-CA/05-comparison.png
+11-27 21:34:53.692  2952  3529 I XmpUtil : XMP parse: only JPEG file is supported
+11-27 21:34:53.695  1717  5956 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/es-419/07-ledger.png
+11-27 21:34:53.706  1717  5956 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/es-419/07-ledger.png
+11-27 21:34:53.708  1717  5506 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/es-419/07-ledger.png
+11-27 21:34:54.587  5777  5796 I .shiftrovia.ap: Waiting for a blocking GC ProfileSaver
+11-27 21:34:54.641  5777  5796 I .shiftrovia.ap: WaitForGcToComplete blocked ProfileSaver on HeapTrim for 53.208ms
+11-27 21:34:54.659  1392  6082 I Vision  : Requesting optional module download of ocr.
+11-27 21:34:54.659  1392  6082 I Vision  : Checking for download completion for 239136 -- ocr
+11-27 21:34:54.661  5777  5777 I TextToSpeech: Connected to ComponentInfo{com.google.android.tts/com.google.android.tts.service.GoogleTTSService}
+11-27 21:34:54.670  5827  5982 W TTS.Dispatcher: The requested voice is not available for this app identifier
+11-27 21:34:54.672  5827  5982 I TTS.GoogleTTSServiceImp: currentLocale = en-US
+11-27 21:34:54.674  5827  5982 W TTS.Dispatcher: The requested voice is not available for this app identifier
+11-27 21:34:54.675  5827  5982 I TTS.GoogleTTSServiceImp: For default lang en-us is name en-US-language (en-us-x-sfg-server)
+11-27 21:34:54.678  5777  5979 I TextToSpeech: Set up connection to ComponentInfo{com.google.android.tts/com.google.android.tts.service.GoogleTTSService}
+11-27 21:34:54.829  1717  5960 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/es-419/.pending-1796420094-08-planning.png
+11-27 21:34:54.930  1717  5960 D MediaProvider: Moving /storage/emulated/0/Pictures/Shiftrovia-QA/es-419/.pending-1796420094-08-planning.png to /storage/emulated/0/Pictures/Shiftrovia-QA/es-419/08-planning.png
+11-27 21:34:55.690  1717  5506 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/de-DE/.pending-1796420095-01-dashboard.png
+11-27 21:34:55.790  1717  5506 D MediaProvider: Moving /storage/emulated/0/Pictures/Shiftrovia-QA/de-DE/.pending-1796420095-01-dashboard.png to /storage/emulated/0/Pictures/Shiftrovia-QA/de-DE/01-dashboard.png
+11-27 21:34:56.086  1717  5506 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/de-DE/.pending-1796420096-02-calendar.png
+11-27 21:34:56.184  1717  5506 D MediaProvider: Moving /storage/emulated/0/Pictures/Shiftrovia-QA/de-DE/.pending-1796420096-02-calendar.png to /storage/emulated/0/Pictures/Shiftrovia-QA/de-DE/02-calendar.png
+11-27 21:34:56.820  1717  5506 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/de-DE/.pending-1796420096-03-earnings.png
+11-27 21:34:56.921  1717  5506 D MediaProvider: Moving /storage/emulated/0/Pictures/Shiftrovia-QA/de-DE/.pending-1796420096-03-earnings.png to /storage/emulated/0/Pictures/Shiftrovia-QA/de-DE/03-earnings.png
+11-27 21:34:57.078  1717  5960 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/de-DE/.pending-1796420097-04-payslips.png
+11-27 21:34:57.135  2081  2445 W GmsLocationProvider: Error removing location updates: 16
+11-27 21:34:57.179  1717  5960 D MediaProvider: Moving /storage/emulated/0/Pictures/Shiftrovia-QA/de-DE/.pending-1796420097-04-payslips.png to /storage/emulated/0/Pictures/Shiftrovia-QA/de-DE/04-payslips.png
+11-27 21:34:57.506  1717  5506 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/de-DE/.pending-1796420097-05-comparison.png
+11-27 21:34:57.615  1717  5506 D MediaProvider: Moving /storage/emulated/0/Pictures/Shiftrovia-QA/de-DE/.pending-1796420097-05-comparison.png to /storage/emulated/0/Pictures/Shiftrovia-QA/de-DE/05-comparison.png
+11-27 21:34:57.760  1717  5506 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/de-DE/.pending-1796420097-06-breakdown.png
+11-27 21:34:57.865  1717  5506 D MediaProvider: Moving /storage/emulated/0/Pictures/Shiftrovia-QA/de-DE/.pending-1796420097-06-breakdown.png to /storage/emulated/0/Pictures/Shiftrovia-QA/de-DE/06-breakdown.png
+11-27 21:34:58.008  1717  5506 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/de-DE/.pending-1796420098-07-ledger.png
+11-27 21:34:58.110  1717  5503 D MediaProvider: Moving /storage/emulated/0/Pictures/Shiftrovia-QA/de-DE/.pending-1796420098-07-ledger.png to /storage/emulated/0/Pictures/Shiftrovia-QA/de-DE/07-ledger.png
+11-27 21:34:58.290  5777  5777 I TextToSpeech: Sucessfully bound to com.google.android.tts
+11-27 21:34:59.283  5777  5777 I TextToSpeech: Connected to ComponentInfo{com.google.android.tts/com.google.android.tts.service.GoogleTTSService}
+11-27 21:34:59.285  5827  5844 W TTS.Dispatcher: The requested voice is not available for this app identifier
+11-27 21:34:59.286  5827  5844 I TTS.GoogleTTSServiceImp: currentLocale = en-US
+11-27 21:34:59.287  5827  5844 W TTS.Dispatcher: The requested voice is not available for this app identifier
+11-27 21:34:59.288  5827  5844 I TTS.GoogleTTSServiceImp: For default lang en-us is name en-US-language (en-us-x-sfg-server)
+11-27 21:34:59.289  5777  5979 I TextToSpeech: Set up connection to ComponentInfo{com.google.android.tts/com.google.android.tts.service.GoogleTTSService}
+11-27 21:34:59.464  1717  5503 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/de-DE/.pending-1796420099-08-planning.png
+11-27 21:34:59.565  1717  5503 D MediaProvider: Moving /storage/emulated/0/Pictures/Shiftrovia-QA/de-DE/.pending-1796420099-08-planning.png to /storage/emulated/0/Pictures/Shiftrovia-QA/de-DE/08-planning.png
+11-27 21:34:59.978  5777  5789 I .shiftrovia.ap: Background concurrent copying GC freed 1122942(31MB) AllocSpace objects, 3(148KB) LOS objects, 48% free, 25MB/49MB, paused 98us total 107.428ms
+11-27 21:35:00.002   702   702 D KeyguardClockSwitch: Updating clock: 935
+11-27 21:35:00.373  1717  5503 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/it-IT/.pending-1796420100-01-dashboard.png
+11-27 21:35:00.477  1717  5503 D MediaProvider: Moving /storage/emulated/0/Pictures/Shiftrovia-QA/it-IT/.pending-1796420100-01-dashboard.png to /storage/emulated/0/Pictures/Shiftrovia-QA/it-IT/01-dashboard.png
+11-27 21:35:00.772  1717  5503 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/it-IT/.pending-1796420100-02-calendar.png
+11-27 21:35:00.870  1717  5503 D MediaProvider: Moving /storage/emulated/0/Pictures/Shiftrovia-QA/it-IT/.pending-1796420100-02-calendar.png to /storage/emulated/0/Pictures/Shiftrovia-QA/it-IT/02-calendar.png
+11-27 21:35:00.951  1480  5432 I Dialer  : OmtpVvmCarrierCfgHlpr - OmtpEvent:CONFIG_STATUS_SMS_TIME_OUT
+11-27 21:35:00.951  1480  1480 I Dialer  : RetryPolicy - discarding deferred status: configuration_state=4
+11-27 21:35:00.952  1480  1480 I Dialer  : VvmTaskExecutor - no more tasks, stopping service if no task are added in 5000 millis
+11-27 21:35:00.952  1480  1480 I Dialer  : VvmTaskReceiver - task received
+11-27 21:35:00.953  1480  1480 I Dialer  : VvmTaskReceiver - TaskExecutor already running
+11-27 21:35:00.953  1480  1480 I Dialer  : Task.createTask - create task:com.android.voicemail.impl.ActivationTask
+11-27 21:35:00.953  1480  1480 I Dialer  : RetryPolicy - retry #3 for com.android.voicemail.impl.ActivationTask@fdcf597 queued, executing in 5000
+11-27 21:35:00.953  1480  1480 I Dialer  : VvmTaskExecutor - com.android.voicemail.impl.ActivationTask@fdcf597 added
+11-27 21:35:00.953  1480  1480 I Dialer  : VvmTaskExecutor - minimal wait time:5000
+11-27 21:35:00.953  1480  1480 I Dialer  : VvmTaskExecutor - sleep for 5000 millis
+11-27 21:35:01.538  1717  5503 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/it-IT/.pending-1796420101-03-earnings.png
+11-27 21:35:01.638  1717  5503 D MediaProvider: Moving /storage/emulated/0/Pictures/Shiftrovia-QA/it-IT/.pending-1796420101-03-earnings.png to /storage/emulated/0/Pictures/Shiftrovia-QA/it-IT/03-earnings.png
+11-27 21:35:01.794  1717  5960 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/it-IT/.pending-1796420101-04-payslips.png
+11-27 21:35:01.896  1717  5960 D MediaProvider: Moving /storage/emulated/0/Pictures/Shiftrovia-QA/it-IT/.pending-1796420101-04-payslips.png to /storage/emulated/0/Pictures/Shiftrovia-QA/it-IT/04-payslips.png
+11-27 21:35:02.210  1717  5960 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/it-IT/.pending-1796420102-05-comparison.png
+11-27 21:35:02.327  1717  5960 D MediaProvider: Moving /storage/emulated/0/Pictures/Shiftrovia-QA/it-IT/.pending-1796420102-05-comparison.png to /storage/emulated/0/Pictures/Shiftrovia-QA/it-IT/05-comparison.png
+11-27 21:35:02.461  1717  5960 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/it-IT/.pending-1796420102-06-breakdown.png
+11-27 21:35:02.564  1717  5960 D MediaProvider: Moving /storage/emulated/0/Pictures/Shiftrovia-QA/it-IT/.pending-1796420102-06-breakdown.png to /storage/emulated/0/Pictures/Shiftrovia-QA/it-IT/06-breakdown.png
+11-27 21:35:02.694  1717  5960 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/it-IT/.pending-1796420102-07-ledger.png
+11-27 21:35:02.811  1717  5503 D MediaProvider: Moving /storage/emulated/0/Pictures/Shiftrovia-QA/it-IT/.pending-1796420102-07-ledger.png to /storage/emulated/0/Pictures/Shiftrovia-QA/it-IT/07-ledger.png
+11-27 21:35:02.984  5777  5777 I TextToSpeech: Sucessfully bound to com.google.android.tts
+11-27 21:35:03.987  5777  5777 I TextToSpeech: Connected to ComponentInfo{com.google.android.tts/com.google.android.tts.service.GoogleTTSService}
+11-27 21:35:03.990  5827  5982 W TTS.Dispatcher: The requested voice is not available for this app identifier
+11-27 21:35:03.991  5827  5982 I TTS.GoogleTTSServiceImp: currentLocale = en-US
+11-27 21:35:04.006  5827  5982 W TTS.Dispatcher: The requested voice is not available for this app identifier
+11-27 21:35:04.008  5827  5982 I TTS.GoogleTTSServiceImp: For default lang en-us is name en-US-language (en-us-x-sfg-server)
+11-27 21:35:04.010  5777  5979 I TextToSpeech: Set up connection to ComponentInfo{com.google.android.tts/com.google.android.tts.service.GoogleTTSService}
+11-27 21:35:04.156  1717  5503 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/it-IT/.pending-1796420104-08-planning.png
+11-27 21:35:04.253  1717  5503 D MediaProvider: Moving /storage/emulated/0/Pictures/Shiftrovia-QA/it-IT/.pending-1796420104-08-planning.png to /storage/emulated/0/Pictures/Shiftrovia-QA/it-IT/08-planning.png
+11-27 21:35:04.437   288   288 I Zygote  : Process 5276 exited due to signal 9 (Killed)
+11-27 21:35:04.476   499   542 I libprocessgroup: Successfully killed process cgroup uid 10140 pid 5276 in 41ms
+11-27 21:35:04.665  1392  6087 I Vision  : Requesting optional module download of ocr.
+11-27 21:35:04.665  1392  6087 I Vision  : Checking for download completion for 249142 -- ocr
+11-27 21:35:05.006  1717  5503 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/pt-BR/.pending-1796420105-01-dashboard.png
+11-27 21:35:05.108  1717  5503 D MediaProvider: Moving /storage/emulated/0/Pictures/Shiftrovia-QA/pt-BR/.pending-1796420105-01-dashboard.png to /storage/emulated/0/Pictures/Shiftrovia-QA/pt-BR/01-dashboard.png
+11-27 21:35:05.391  1717  5503 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/pt-BR/.pending-1796420105-02-calendar.png
+11-27 21:35:05.487  2952  2963 I oid.apps.photo: Compiler allocated 4207KB to compile ptw vpb.a(android.database.Cursor, puw)
+11-27 21:35:05.492  1717  5960 D MediaProvider: Moving /storage/emulated/0/Pictures/Shiftrovia-QA/pt-BR/.pending-1796420105-02-calendar.png to /storage/emulated/0/Pictures/Shiftrovia-QA/pt-BR/02-calendar.png
+11-27 21:35:05.567  2952  6073 I XmpUtil : XMP parse: only JPEG file is supported
+11-27 21:35:05.573  2952  6071 I XmpUtil : XMP parse: only JPEG file is supported
+11-27 21:35:05.578  1717  5503 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/pt-BR/01-dashboard.png
+11-27 21:35:05.579  1717  5960 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/pt-BR/02-calendar.png
+11-27 21:35:05.607  1717  1736 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/pt-BR/01-dashboard.png
+11-27 21:35:05.609  1717  5960 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/pt-BR/01-dashboard.png
+11-27 21:35:05.618  2952  6072 I XmpUtil : XMP parse: only JPEG file is supported
+11-27 21:35:05.623  1717  1736 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/pt-BR/02-calendar.png
+11-27 21:35:05.624  1717  5960 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/it-IT/08-planning.png
+11-27 21:35:05.627  1717  5503 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/pt-BR/02-calendar.png
+11-27 21:35:05.633  2952  6073 I XmpUtil : XMP parse: only JPEG file is supported
+11-27 21:35:05.639  1717  1736 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/it-IT/07-ledger.png
+11-27 21:35:05.651  1717  1736 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/it-IT/08-planning.png
+11-27 21:35:05.653  1717  5503 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/it-IT/08-planning.png
+11-27 21:35:05.672  1717  1736 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/it-IT/07-ledger.png
+11-27 21:35:05.674  1717  5503 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/it-IT/07-ledger.png
+11-27 21:35:05.680  2952  6071 I XmpUtil : XMP parse: only JPEG file is supported
+11-27 21:35:05.687  2952  6073 I XmpUtil : XMP parse: only JPEG file is supported
+11-27 21:35:05.687  1717  5503 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/it-IT/06-breakdown.png
+11-27 21:35:05.695  1717  1736 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/it-IT/06-breakdown.png
+11-27 21:35:05.697  1717  5503 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/it-IT/06-breakdown.png
+11-27 21:35:05.700  1717  1736 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/it-IT/05-comparison.png
+11-27 21:35:05.706  1717  5960 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/it-IT/05-comparison.png
+11-27 21:35:05.711  1717  5960 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/it-IT/05-comparison.png
+11-27 21:35:05.720  5777  5789 I .shiftrovia.ap: Background concurrent copying GC freed 1070384(30MB) AllocSpace objects, 5(340KB) LOS objects, 44% free, 30MB/54MB, paused 87us total 139.653ms
+11-27 21:35:05.721  2952  6072 I XmpUtil : XMP parse: only JPEG file is supported
+11-27 21:35:05.722  2952  6071 I XmpUtil : XMP parse: only JPEG file is supported
+11-27 21:35:05.731  1717  5960 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/it-IT/04-payslips.png
+11-27 21:35:05.734  1717  1736 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/it-IT/03-earnings.png
+11-27 21:35:05.738  1717  5503 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/it-IT/03-earnings.png
+11-27 21:35:05.746  1717  1737 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/it-IT/03-earnings.png
+11-27 21:35:05.755  1717  5506 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/it-IT/04-payslips.png
+11-27 21:35:05.771  2952  6073 I XmpUtil : XMP parse: only JPEG file is supported
+11-27 21:35:05.773  1717  1737 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/it-IT/04-payslips.png
+11-27 21:35:05.782  1717  5506 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/it-IT/02-calendar.png
+11-27 21:35:05.786  1717  1737 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/it-IT/02-calendar.png
+11-27 21:35:05.788  1717  5506 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/it-IT/02-calendar.png
+11-27 21:35:05.796  2952  6071 I XmpUtil : XMP parse: only JPEG file is supported
+11-27 21:35:05.797  2952  6072 I XmpUtil : XMP parse: only JPEG file is supported
+11-27 21:35:05.807  1717  1737 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/de-DE/08-planning.png
+11-27 21:35:05.815  1717  5506 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/it-IT/01-dashboard.png
+11-27 21:35:05.823  1717  5503 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/de-DE/08-planning.png
+11-27 21:35:05.825  1717  5506 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/de-DE/08-planning.png
+11-27 21:35:05.848  1717  5506 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/it-IT/01-dashboard.png
+11-27 21:35:05.857  2952  6073 I XmpUtil : XMP parse: only JPEG file is supported
+11-27 21:35:05.872  1717  5506 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/de-DE/07-ledger.png
+11-27 21:35:05.878  1717  1737 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/de-DE/07-ledger.png
+11-27 21:35:05.880  1717  1737 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/it-IT/01-dashboard.png
+11-27 21:35:05.897  2952  6072 I XmpUtil : XMP parse: only JPEG file is supported
+11-27 21:35:05.899  1717  5503 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/de-DE/07-ledger.png
+11-27 21:35:05.907  1717  5506 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/de-DE/06-breakdown.png
+11-27 21:35:05.917  2952  6071 I XmpUtil : XMP parse: only JPEG file is supported
+11-27 21:35:05.926  1717  5503 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/de-DE/05-comparison.png
+11-27 21:35:05.934  1717  5506 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/de-DE/06-breakdown.png
+11-27 21:35:05.936  1717  5503 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/de-DE/06-breakdown.png
+11-27 21:35:05.943  2952  6073 I XmpUtil : XMP parse: only JPEG file is supported
+11-27 21:35:05.945  1717  5506 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/de-DE/05-comparison.png
+11-27 21:35:05.947  1717  1737 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/de-DE/05-comparison.png
+11-27 21:35:05.956  1717  5503 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/de-DE/04-payslips.png
+11-27 21:35:05.959  2952  6072 I XmpUtil : XMP parse: only JPEG file is supported
+11-27 21:35:05.966  1717  1737 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/de-DE/03-earnings.png
+11-27 21:35:05.977  1717  5503 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/de-DE/04-payslips.png
+11-27 21:35:05.979  1717  1737 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/de-DE/04-payslips.png
+11-27 21:35:05.989  2952  6071 I XmpUtil : XMP parse: only JPEG file is supported
+11-27 21:35:05.992  1480  5432 I Dialer  : VvmTaskExecutor - executing task com.android.voicemail.impl.ActivationTask@fdcf597
+11-27 21:35:05.993  1480  5432 I Dialer  : PreOMigrationHandler - ComponentInfo{com.android.phone/com.android.services.telephony.TelephonyConnectionService}, ***, UserHandle{0} already migrated
+11-27 21:35:06.001  4862  4906 I VoicemailNotifier: receivers for android.intent.action.PROVIDER_CHANGED :[]
+11-27 21:35:06.002  1480  5432 I Dialer  : VvmActivationTask - VVM content provider configured - vvm_type_cvvm
+11-27 21:35:06.002  1480  5432 I Dialer  : OmtpVvmCarrierCfgHlpr - OmtpEvent:CONFIG_ACTIVATING
+11-27 21:35:06.004  4862  4906 I VoicemailNotifier: receivers for android.intent.action.PROVIDER_CHANGED :[]
+11-27 21:35:06.008  1022  3466 D SmsNumberUtils: enter filterDestAddr. destAddr="[BajqU4K5_YhSYbs-7QUn0dOwcmI]"
+11-27 21:35:06.009  1022  3466 D SmsNumberUtils: destAddr is not formatted.
+11-27 21:35:06.009  1022  3466 D SmsNumberUtils: leave filterDestAddr, new destAddr="[BajqU4K5_YhSYbs-7QUn0dOwcmI]"
+11-27 21:35:06.018  1717  5503 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/de-DE/02-calendar.png
+11-27 21:35:06.020  1717  5506 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/de-DE/03-earnings.png
+11-27 21:35:06.022  1717  5960 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/de-DE/03-earnings.png
+11-27 21:35:06.031  1717  5506 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/de-DE/02-calendar.png
+11-27 21:35:06.034  1717  1737 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/de-DE/02-calendar.png
+11-27 21:35:06.037  2952  6073 I XmpUtil : XMP parse: only JPEG file is supported
+11-27 21:35:06.045  2952  6072 I XmpUtil : XMP parse: only JPEG file is supported
+11-27 21:35:06.047  1717  1737 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/de-DE/01-dashboard.png
+11-27 21:35:06.056  1717  5506 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/es-419/08-planning.png
+11-27 21:35:06.057  1717  5503 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/de-DE/01-dashboard.png
+11-27 21:35:06.061  1717  1737 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/de-DE/01-dashboard.png
+11-27 21:35:06.063  1717  5506 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/es-419/08-planning.png
+11-27 21:35:06.068  1717  5960 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/es-419/08-planning.png
+11-27 21:35:06.168  5777  5789 I .shiftrovia.ap: Background young concurrent copying GC freed 846457(20MB) AllocSpace objects, 0(0B) LOS objects, 18% free, 44MB/54MB, paused 267us total 219.549ms
+11-27 21:35:06.211  1717  6084 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/pt-BR/.pending-1796420106-03-earnings.png
+11-27 21:35:06.323  1717  5956 D MediaProvider: Moving /storage/emulated/0/Pictures/Shiftrovia-QA/pt-BR/.pending-1796420106-03-earnings.png to /storage/emulated/0/Pictures/Shiftrovia-QA/pt-BR/03-earnings.png
+11-27 21:35:06.469  1717  5956 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/pt-BR/.pending-1796420106-04-payslips.png
+11-27 21:35:06.566  1717  5956 D MediaProvider: Moving /storage/emulated/0/Pictures/Shiftrovia-QA/pt-BR/.pending-1796420106-04-payslips.png to /storage/emulated/0/Pictures/Shiftrovia-QA/pt-BR/04-payslips.png
+11-27 21:35:06.892  1717  5956 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/pt-BR/.pending-1796420106-05-comparison.png
+11-27 21:35:06.993  1717  5956 D MediaProvider: Moving /storage/emulated/0/Pictures/Shiftrovia-QA/pt-BR/.pending-1796420106-05-comparison.png to /storage/emulated/0/Pictures/Shiftrovia-QA/pt-BR/05-comparison.png
+11-27 21:35:07.129  1717  5956 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/pt-BR/.pending-1796420107-06-breakdown.png
+11-27 21:35:07.227  1717  5956 D MediaProvider: Moving /storage/emulated/0/Pictures/Shiftrovia-QA/pt-BR/.pending-1796420107-06-breakdown.png to /storage/emulated/0/Pictures/Shiftrovia-QA/pt-BR/06-breakdown.png
+11-27 21:35:07.377  1717  5956 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/pt-BR/.pending-1796420107-07-ledger.png
+11-27 21:35:07.480  1717  5956 D MediaProvider: Moving /storage/emulated/0/Pictures/Shiftrovia-QA/pt-BR/.pending-1796420107-07-ledger.png to /storage/emulated/0/Pictures/Shiftrovia-QA/pt-BR/07-ledger.png
+11-27 21:35:07.640  5777  5777 I TextToSpeech: Sucessfully bound to com.google.android.tts
+11-27 21:35:07.796  5777  5789 I .shiftrovia.ap: Background concurrent copying GC freed 1243920(37MB) AllocSpace objects, 8(280KB) LOS objects, 49% free, 23MB/47MB, paused 114us total 126.097ms
+11-27 21:35:08.689  5777  5777 I TextToSpeech: Connected to ComponentInfo{com.google.android.tts/com.google.android.tts.service.GoogleTTSService}
+11-27 21:35:08.690  5827  5982 W TTS.Dispatcher: The requested voice is not available for this app identifier
+11-27 21:35:08.691  5827  5982 I TTS.GoogleTTSServiceImp: currentLocale = en-US
+11-27 21:35:08.694  5827  5982 W TTS.Dispatcher: The requested voice is not available for this app identifier
+11-27 21:35:08.694  5827  5982 I TTS.GoogleTTSServiceImp: For default lang en-us is name en-US-language (en-us-x-sfg-server)
+11-27 21:35:08.696  5777  5979 I TextToSpeech: Set up connection to ComponentInfo{com.google.android.tts/com.google.android.tts.service.GoogleTTSService}
+11-27 21:35:08.871  1717  5956 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/pt-BR/.pending-1796420108-08-planning.png
+11-27 21:35:08.978  1717  5956 D MediaProvider: Moving /storage/emulated/0/Pictures/Shiftrovia-QA/pt-BR/.pending-1796420108-08-planning.png to /storage/emulated/0/Pictures/Shiftrovia-QA/pt-BR/08-planning.png
+11-27 21:35:09.671  1717  5956 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/pt-PT/.pending-1796420109-01-dashboard.png
+11-27 21:35:09.775  1717  5956 D MediaProvider: Moving /storage/emulated/0/Pictures/Shiftrovia-QA/pt-PT/.pending-1796420109-01-dashboard.png to /storage/emulated/0/Pictures/Shiftrovia-QA/pt-PT/01-dashboard.png
+11-27 21:35:10.098  1717  5956 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/pt-PT/.pending-1796420110-02-calendar.png
+11-27 21:35:10.222  1717  5956 D MediaProvider: Moving /storage/emulated/0/Pictures/Shiftrovia-QA/pt-PT/.pending-1796420110-02-calendar.png to /storage/emulated/0/Pictures/Shiftrovia-QA/pt-PT/02-calendar.png
+11-27 21:35:10.500  5777  5789 I .shiftrovia.ap: Background young concurrent copying GC freed 670924(17MB) AllocSpace objects, 4(316KB) LOS objects, 22% free, 39MB/50MB, paused 18us total 107.724ms
+11-27 21:35:10.746  5777  5789 I .shiftrovia.ap: Background concurrent copying GC freed 1086133(29MB) AllocSpace objects, 1(24KB) LOS objects, 46% free, 28MB/52MB, paused 100us total 136.626ms
+11-27 21:35:11.027  1717  5956 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/pt-PT/.pending-1796420111-03-earnings.png
+11-27 21:35:11.140  1717  5956 D MediaProvider: Moving /storage/emulated/0/Pictures/Shiftrovia-QA/pt-PT/.pending-1796420111-03-earnings.png to /storage/emulated/0/Pictures/Shiftrovia-QA/pt-PT/03-earnings.png
+11-27 21:35:11.297  1717  6084 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/pt-PT/.pending-1796420111-04-payslips.png
+11-27 21:35:11.396  1717  6084 D MediaProvider: Moving /storage/emulated/0/Pictures/Shiftrovia-QA/pt-PT/.pending-1796420111-04-payslips.png to /storage/emulated/0/Pictures/Shiftrovia-QA/pt-PT/04-payslips.png
+11-27 21:35:11.694  1717  6084 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/pt-PT/.pending-1796420111-05-comparison.png
+11-27 21:35:11.795  1717  6084 D MediaProvider: Moving /storage/emulated/0/Pictures/Shiftrovia-QA/pt-PT/.pending-1796420111-05-comparison.png to /storage/emulated/0/Pictures/Shiftrovia-QA/pt-PT/05-comparison.png
+11-27 21:35:11.929  1717  6084 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/pt-PT/.pending-1796420111-06-breakdown.png
+11-27 21:35:12.029  1717  6084 D MediaProvider: Moving /storage/emulated/0/Pictures/Shiftrovia-QA/pt-PT/.pending-1796420111-06-breakdown.png to /storage/emulated/0/Pictures/Shiftrovia-QA/pt-PT/06-breakdown.png
+11-27 21:35:12.195  1717  6084 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/pt-PT/.pending-1796420112-07-ledger.png
+11-27 21:35:12.301  1717  6084 D MediaProvider: Moving /storage/emulated/0/Pictures/Shiftrovia-QA/pt-PT/.pending-1796420112-07-ledger.png to /storage/emulated/0/Pictures/Shiftrovia-QA/pt-PT/07-ledger.png
+11-27 21:35:12.458  5777  5777 I TextToSpeech: Sucessfully bound to com.google.android.tts
+11-27 21:35:13.478  5777  5777 I TextToSpeech: Connected to ComponentInfo{com.google.android.tts/com.google.android.tts.service.GoogleTTSService}
+11-27 21:35:13.483  5827  5844 W TTS.Dispatcher: The requested voice is not available for this app identifier
+11-27 21:35:13.484  5827  5844 I TTS.GoogleTTSServiceImp: currentLocale = en-US
+11-27 21:35:13.487  5827  5844 W TTS.Dispatcher: The requested voice is not available for this app identifier
+11-27 21:35:13.487  5827  5844 I TTS.GoogleTTSServiceImp: For default lang en-us is name en-US-language (en-us-x-sfg-server)
+11-27 21:35:13.492  5777  5979 I TextToSpeech: Set up connection to ComponentInfo{com.google.android.tts/com.google.android.tts.service.GoogleTTSService}
+11-27 21:35:13.649  1717  5956 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/pt-PT/.pending-1796420113-08-planning.png
+11-27 21:35:13.747  1717  5956 D MediaProvider: Moving /storage/emulated/0/Pictures/Shiftrovia-QA/pt-PT/.pending-1796420113-08-planning.png to /storage/emulated/0/Pictures/Shiftrovia-QA/pt-PT/08-planning.png
+11-27 21:35:14.508  1717  5956 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/nl-NL/.pending-1796420114-01-dashboard.png
+11-27 21:35:14.609  1717  5956 D MediaProvider: Moving /storage/emulated/0/Pictures/Shiftrovia-QA/nl-NL/.pending-1796420114-01-dashboard.png to /storage/emulated/0/Pictures/Shiftrovia-QA/nl-NL/01-dashboard.png
+11-27 21:35:14.669  1392  6090 I Vision  : Requesting optional module download of ocr.
+11-27 21:35:14.669  1392  6090 I Vision  : Checking for download completion for 259146 -- ocr
+11-27 21:35:14.889  1717  5956 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/nl-NL/.pending-1796420114-02-calendar.png
+11-27 21:35:14.987  1717  5956 D MediaProvider: Moving /storage/emulated/0/Pictures/Shiftrovia-QA/nl-NL/.pending-1796420114-02-calendar.png to /storage/emulated/0/Pictures/Shiftrovia-QA/nl-NL/02-calendar.png
+11-27 21:35:15.628  1717  5956 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/nl-NL/.pending-1796420115-03-earnings.png
+11-27 21:35:15.731  1717  5956 D MediaProvider: Moving /storage/emulated/0/Pictures/Shiftrovia-QA/nl-NL/.pending-1796420115-03-earnings.png to /storage/emulated/0/Pictures/Shiftrovia-QA/nl-NL/03-earnings.png
+11-27 21:35:15.894  1717  5956 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/nl-NL/.pending-1796420115-04-payslips.png
+11-27 21:35:15.990  1717  5956 D MediaProvider: Moving /storage/emulated/0/Pictures/Shiftrovia-QA/nl-NL/.pending-1796420115-04-payslips.png to /storage/emulated/0/Pictures/Shiftrovia-QA/nl-NL/04-payslips.png
+11-27 21:35:16.293  1717  5956 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/nl-NL/.pending-1796420116-05-comparison.png
+11-27 21:35:16.389  2952  6071 I XmpUtil : XMP parse: only JPEG file is supported
+11-27 21:35:16.390  2952  6072 I XmpUtil : XMP parse: only JPEG file is supported
+11-27 21:35:16.393  1717  6084 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/nl-NL/04-payslips.png
+11-27 21:35:16.396  1717  5506 D MediaProvider: Moving /storage/emulated/0/Pictures/Shiftrovia-QA/nl-NL/.pending-1796420116-05-comparison.png to /storage/emulated/0/Pictures/Shiftrovia-QA/nl-NL/05-comparison.png
+11-27 21:35:16.409  1717  1737 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/nl-NL/03-earnings.png
+11-27 21:35:16.423  1717  5506 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/nl-NL/03-earnings.png
+11-27 21:35:16.425  1717  5956 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/nl-NL/04-payslips.png
+11-27 21:35:16.426  1717  1737 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/nl-NL/03-earnings.png
+11-27 21:35:16.436  1717  5506 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/nl-NL/04-payslips.png
+11-27 21:35:16.440  2952  6073 I XmpUtil : XMP parse: only JPEG file is supported
+11-27 21:35:16.443  1717  5506 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/nl-NL/02-calendar.png
+11-27 21:35:16.447  1717  5956 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/nl-NL/02-calendar.png
+11-27 21:35:16.451  2952  6072 I XmpUtil : XMP parse: only JPEG file is supported
+11-27 21:35:16.455  1717  1737 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/nl-NL/01-dashboard.png
+11-27 21:35:16.457  1717  5956 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/nl-NL/02-calendar.png
+11-27 21:35:16.466  1717  5956 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/nl-NL/01-dashboard.png
+11-27 21:35:16.469  2952  6071 I XmpUtil : XMP parse: only JPEG file is supported
+11-27 21:35:16.469  1717  5956 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/nl-NL/01-dashboard.png
+11-27 21:35:16.472  1717  5506 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/pt-PT/08-planning.png
+11-27 21:35:16.475  2952  6073 I XmpUtil : XMP parse: only JPEG file is supported
+11-27 21:35:16.478  1717  5956 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/pt-PT/07-ledger.png
+11-27 21:35:16.490  1717  5506 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/pt-PT/08-planning.png
+11-27 21:35:16.492  1717  6084 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/pt-PT/07-ledger.png
+11-27 21:35:16.508  1717  1737 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/pt-PT/08-planning.png
+11-27 21:35:16.510  1717  6084 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/pt-PT/07-ledger.png
+11-27 21:35:16.523  2952  6072 I XmpUtil : XMP parse: only JPEG file is supported
+11-27 21:35:16.555  2952  6071 I XmpUtil : XMP parse: only JPEG file is supported
+11-27 21:35:16.557  1717  5607 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/nl-NL/.pending-1796420116-06-breakdown.png
+11-27 21:35:16.568  1717  6084 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/pt-PT/06-breakdown.png
+11-27 21:35:16.576  1717  5607 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/pt-PT/05-comparison.png
+11-27 21:35:16.579  1717  1737 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/pt-PT/06-breakdown.png
+11-27 21:35:16.584  1717  6092 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/pt-PT/05-comparison.png
+11-27 21:35:16.585  1717  6084 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/pt-PT/06-breakdown.png
+11-27 21:35:16.588  1717  5607 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/pt-PT/05-comparison.png
+11-27 21:35:16.592  2952  6073 I XmpUtil : XMP parse: only JPEG file is supported
+11-27 21:35:16.595  1717  5607 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/pt-PT/04-payslips.png
+11-27 21:35:16.598  1717  5607 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/pt-PT/04-payslips.png
+11-27 21:35:16.599  1717  6092 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/pt-PT/04-payslips.png
+11-27 21:35:16.602  2952  6071 I XmpUtil : XMP parse: only JPEG file is supported
+11-27 21:35:16.605  1717  5607 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/pt-PT/03-earnings.png
+11-27 21:35:16.608  1717  6084 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/pt-PT/03-earnings.png
+11-27 21:35:16.610  1717  6092 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/pt-PT/03-earnings.png
+11-27 21:35:16.613  2952  6072 I XmpUtil : XMP parse: only JPEG file is supported
+11-27 21:35:16.615  1717  6092 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/pt-PT/02-calendar.png
+11-27 21:35:16.618  1717  6084 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/pt-PT/02-calendar.png
+11-27 21:35:16.620  1717  6092 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/pt-PT/02-calendar.png
+11-27 21:35:16.628  2952  6073 I XmpUtil : XMP parse: only JPEG file is supported
+11-27 21:35:16.631  2952  6072 I XmpUtil : XMP parse: only JPEG file is supported
+11-27 21:35:16.632  1717  6092 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/pt-PT/01-dashboard.png
+11-27 21:35:16.636  1717  1737 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/pt-PT/01-dashboard.png
+11-27 21:35:16.637  1717  6084 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/pt-BR/08-planning.png
+11-27 21:35:16.640  1717  5607 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/pt-PT/01-dashboard.png
+11-27 21:35:16.642  1717  1737 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/pt-BR/08-planning.png
+11-27 21:35:16.644  1717  5607 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/pt-BR/08-planning.png
+11-27 21:35:16.647  2952  6071 I XmpUtil : XMP parse: only JPEG file is supported
+11-27 21:35:16.649  1717  5607 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/pt-BR/07-ledger.png
+11-27 21:35:16.653  1717  6092 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/pt-BR/07-ledger.png
+11-27 21:35:16.655  1717  1737 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/pt-BR/07-ledger.png
+11-27 21:35:16.658  2952  6073 I XmpUtil : XMP parse: only JPEG file is supported
+11-27 21:35:16.661  2952  6071 I XmpUtil : XMP parse: only JPEG file is supported
+11-27 21:35:16.663  1717  1737 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/pt-BR/06-breakdown.png
+11-27 21:35:16.666  1717  6084 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/pt-BR/06-breakdown.png
+11-27 21:35:16.668  1717  6092 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/pt-BR/05-comparison.png
+11-27 21:35:16.672  1717  5607 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/pt-BR/06-breakdown.png
+11-27 21:35:16.676  1717  2173 D MediaProvider: Moving /storage/emulated/0/Pictures/Shiftrovia-QA/nl-NL/.pending-1796420116-06-breakdown.png to /storage/emulated/0/Pictures/Shiftrovia-QA/nl-NL/06-breakdown.png
+11-27 21:35:16.677  1717  1737 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/pt-BR/05-comparison.png
+11-27 21:35:16.679  2952  6072 I XmpUtil : XMP parse: only JPEG file is supported
+11-27 21:35:16.684  1717  5607 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/pt-BR/05-comparison.png
+11-27 21:35:16.709  1717  1737 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/pt-BR/04-payslips.png
+11-27 21:35:16.725  1717  6092 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/pt-BR/04-payslips.png
+11-27 21:35:16.726  2952  6073 I XmpUtil : XMP parse: only JPEG file is supported
+11-27 21:35:16.730  1717  1737 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/pt-BR/04-payslips.png
+11-27 21:35:16.732  1717  6092 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/pt-BR/03-earnings.png
+11-27 21:35:16.736  1717  6084 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/pt-BR/03-earnings.png
+11-27 21:35:16.738  1717  1737 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/pt-BR/03-earnings.png
+11-27 21:35:16.778  2952  3529 I XmpUtil : XMP parse: only JPEG file is supported
+11-27 21:35:16.781  1717  1737 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/nl-NL/06-breakdown.png
+11-27 21:35:16.785  1717  1737 I chatty  : uid=10161(com.google.android.providers.media.module) Binder:1717_2 identical 1 line
+11-27 21:35:16.787  1717  1737 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/nl-NL/06-breakdown.png
+11-27 21:35:16.822  2952  3529 I XmpUtil : XMP parse: only JPEG file is supported
+11-27 21:35:16.825  1717  1737 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/nl-NL/05-comparison.png
+11-27 21:35:16.830  1717  6084 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/nl-NL/05-comparison.png
+11-27 21:35:16.835  1717  5506 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/nl-NL/.pending-1796420116-07-ledger.png
+11-27 21:35:16.835  1717  6094 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/nl-NL/05-comparison.png
+11-27 21:35:16.954  1717  6094 D MediaProvider: Moving /storage/emulated/0/Pictures/Shiftrovia-QA/nl-NL/.pending-1796420116-07-ledger.png to /storage/emulated/0/Pictures/Shiftrovia-QA/nl-NL/07-ledger.png
+11-27 21:35:17.116  5777  5777 I TextToSpeech: Sucessfully bound to com.google.android.tts
+11-27 21:35:18.133  5777  5777 I TextToSpeech: Connected to ComponentInfo{com.google.android.tts/com.google.android.tts.service.GoogleTTSService}
+11-27 21:35:18.140  5827  5844 W TTS.Dispatcher: The requested voice is not available for this app identifier
+11-27 21:35:18.140  5827  5844 I TTS.GoogleTTSServiceImp: currentLocale = en-US
+11-27 21:35:18.144  5827  5844 W TTS.Dispatcher: The requested voice is not available for this app identifier
+11-27 21:35:18.145  5827  5844 I TTS.GoogleTTSServiceImp: For default lang en-us is name en-US-language (en-us-x-sfg-server)
+11-27 21:35:18.147  5777  5979 I TextToSpeech: Set up connection to ComponentInfo{com.google.android.tts/com.google.android.tts.service.GoogleTTSService}
+11-27 21:35:18.300  1717  6094 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/nl-NL/.pending-1796420118-08-planning.png
+11-27 21:35:18.397  1717  6094 D MediaProvider: Moving /storage/emulated/0/Pictures/Shiftrovia-QA/nl-NL/.pending-1796420118-08-planning.png to /storage/emulated/0/Pictures/Shiftrovia-QA/nl-NL/08-planning.png
+11-27 21:35:19.155  1717  6094 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/pl-PL/.pending-1796420119-01-dashboard.png
+11-27 21:35:19.257  1717  6094 D MediaProvider: Moving /storage/emulated/0/Pictures/Shiftrovia-QA/pl-PL/.pending-1796420119-01-dashboard.png to /storage/emulated/0/Pictures/Shiftrovia-QA/pl-PL/01-dashboard.png
+11-27 21:35:19.539  1717  6094 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/pl-PL/.pending-1796420119-02-calendar.png
+11-27 21:35:19.644  1717  6094 D MediaProvider: Moving /storage/emulated/0/Pictures/Shiftrovia-QA/pl-PL/.pending-1796420119-02-calendar.png to /storage/emulated/0/Pictures/Shiftrovia-QA/pl-PL/02-calendar.png
+11-27 21:35:20.293  1717  6094 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/pl-PL/.pending-1796420120-03-earnings.png
+11-27 21:35:20.393  1717  6094 D MediaProvider: Moving /storage/emulated/0/Pictures/Shiftrovia-QA/pl-PL/.pending-1796420120-03-earnings.png to /storage/emulated/0/Pictures/Shiftrovia-QA/pl-PL/03-earnings.png
+11-27 21:35:20.547  1717  5506 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/pl-PL/.pending-1796420120-04-payslips.png
+11-27 21:35:20.645  1717  5506 D MediaProvider: Moving /storage/emulated/0/Pictures/Shiftrovia-QA/pl-PL/.pending-1796420120-04-payslips.png to /storage/emulated/0/Pictures/Shiftrovia-QA/pl-PL/04-payslips.png
+11-27 21:35:20.936  5777  5789 I .shiftrovia.ap: Background young concurrent copying GC freed 692997(17MB) AllocSpace objects, 4(172KB) LOS objects, 35% free, 33MB/51MB, paused 68us total 111.663ms
+11-27 21:35:20.957  1717  6094 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/pl-PL/.pending-1796420120-05-comparison.png
+11-27 21:35:20.995  1392  6090 I GmscoreIpa: Starting mediastore instant index
+11-27 21:35:21.071  1717  5506 D MediaProvider: Moving /storage/emulated/0/Pictures/Shiftrovia-QA/pl-PL/.pending-1796420120-05-comparison.png to /storage/emulated/0/Pictures/Shiftrovia-QA/pl-PL/05-comparison.png
+11-27 21:35:21.213  1717  5506 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/pl-PL/.pending-1796420121-06-breakdown.png
+11-27 21:35:21.316  1717  5506 D MediaProvider: Moving /storage/emulated/0/Pictures/Shiftrovia-QA/pl-PL/.pending-1796420121-06-breakdown.png to /storage/emulated/0/Pictures/Shiftrovia-QA/pl-PL/06-breakdown.png
+11-27 21:35:21.461  1717  5506 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/pl-PL/.pending-1796420121-07-ledger.png
+11-27 21:35:21.570  1717  5506 D MediaProvider: Moving /storage/emulated/0/Pictures/Shiftrovia-QA/pl-PL/.pending-1796420121-07-ledger.png to /storage/emulated/0/Pictures/Shiftrovia-QA/pl-PL/07-ledger.png
+11-27 21:35:21.734  5777  5777 I TextToSpeech: Sucessfully bound to com.google.android.tts
+11-27 21:35:22.716  5777  5777 I TextToSpeech: Connected to ComponentInfo{com.google.android.tts/com.google.android.tts.service.GoogleTTSService}
+11-27 21:35:22.718  5827  5844 W TTS.Dispatcher: The requested voice is not available for this app identifier
+11-27 21:35:22.719  5827  5844 I TTS.GoogleTTSServiceImp: currentLocale = en-US
+11-27 21:35:22.722  5827  5844 W TTS.Dispatcher: The requested voice is not available for this app identifier
+11-27 21:35:22.723  5827  5844 I TTS.GoogleTTSServiceImp: For default lang en-us is name en-US-language (en-us-x-sfg-server)
+11-27 21:35:22.724  5777  5979 I TextToSpeech: Set up connection to ComponentInfo{com.google.android.tts/com.google.android.tts.service.GoogleTTSService}
+11-27 21:35:22.890  1717  5506 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/pl-PL/.pending-1796420122-08-planning.png
+11-27 21:35:22.987  1717  5506 D MediaProvider: Moving /storage/emulated/0/Pictures/Shiftrovia-QA/pl-PL/.pending-1796420122-08-planning.png to /storage/emulated/0/Pictures/Shiftrovia-QA/pl-PL/08-planning.png
+11-27 21:35:23.735  1717  5506 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/sv-SE/.pending-1796420123-01-dashboard.png
+11-27 21:35:23.840  1717  5506 D MediaProvider: Moving /storage/emulated/0/Pictures/Shiftrovia-QA/sv-SE/.pending-1796420123-01-dashboard.png to /storage/emulated/0/Pictures/Shiftrovia-QA/sv-SE/01-dashboard.png
+11-27 21:35:24.140  1717  5506 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/sv-SE/.pending-1796420124-02-calendar.png
+11-27 21:35:24.241  1717  5506 D MediaProvider: Moving /storage/emulated/0/Pictures/Shiftrovia-QA/sv-SE/.pending-1796420124-02-calendar.png to /storage/emulated/0/Pictures/Shiftrovia-QA/sv-SE/02-calendar.png
+11-27 21:35:24.671  1392  6090 I Vision  : Requesting optional module download of ocr.
+11-27 21:35:24.671  1392  6090 I Vision  : Checking for download completion for 269148 -- ocr
+11-27 21:35:24.873  1717  5506 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/sv-SE/.pending-1796420124-03-earnings.png
+11-27 21:35:24.973  1717  5506 D MediaProvider: Moving /storage/emulated/0/Pictures/Shiftrovia-QA/sv-SE/.pending-1796420124-03-earnings.png to /storage/emulated/0/Pictures/Shiftrovia-QA/sv-SE/03-earnings.png
+11-27 21:35:25.135  1717  1752 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/sv-SE/.pending-1796420125-04-payslips.png
+11-27 21:35:25.232  1717  1752 D MediaProvider: Moving /storage/emulated/0/Pictures/Shiftrovia-QA/sv-SE/.pending-1796420125-04-payslips.png to /storage/emulated/0/Pictures/Shiftrovia-QA/sv-SE/04-payslips.png
+11-27 21:35:25.540  1717  1752 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/sv-SE/.pending-1796420125-05-comparison.png
+11-27 21:35:25.641  1717  1752 D MediaProvider: Moving /storage/emulated/0/Pictures/Shiftrovia-QA/sv-SE/.pending-1796420125-05-comparison.png to /storage/emulated/0/Pictures/Shiftrovia-QA/sv-SE/05-comparison.png
+11-27 21:35:25.773  1717  1752 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/sv-SE/.pending-1796420125-06-breakdown.png
+11-27 21:35:25.815  2081  2383 W OpaSSRequestSender: Failed to get ZeroStateResponse from AssistantClientSyncWorker with error java.util.concurrent.TimeoutException
+11-27 21:35:25.874  1717  1752 D MediaProvider: Moving /storage/emulated/0/Pictures/Shiftrovia-QA/sv-SE/.pending-1796420125-06-breakdown.png to /storage/emulated/0/Pictures/Shiftrovia-QA/sv-SE/06-breakdown.png
+11-27 21:35:26.017  1717  1752 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/sv-SE/.pending-1796420126-07-ledger.png
+11-27 21:35:26.126  1717  1752 D MediaProvider: Moving /storage/emulated/0/Pictures/Shiftrovia-QA/sv-SE/.pending-1796420126-07-ledger.png to /storage/emulated/0/Pictures/Shiftrovia-QA/sv-SE/07-ledger.png
+11-27 21:35:26.288  5777  5777 I TextToSpeech: Sucessfully bound to com.google.android.tts
+11-27 21:35:27.296  5777  5777 I TextToSpeech: Connected to ComponentInfo{com.google.android.tts/com.google.android.tts.service.GoogleTTSService}
+11-27 21:35:27.299  5827  5982 W TTS.Dispatcher: The requested voice is not available for this app identifier
+11-27 21:35:27.300  5827  5982 I TTS.GoogleTTSServiceImp: currentLocale = en-US
+11-27 21:35:27.306  5827  5982 W TTS.Dispatcher: The requested voice is not available for this app identifier
+11-27 21:35:27.307  5827  5982 I TTS.GoogleTTSServiceImp: For default lang en-us is name en-US-language (en-us-x-sfg-server)
+11-27 21:35:27.308  5777  5979 I TextToSpeech: Set up connection to ComponentInfo{com.google.android.tts/com.google.android.tts.service.GoogleTTSService}
+11-27 21:35:27.477  1717  2173 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/sv-SE/.pending-1796420127-08-planning.png
+11-27 21:35:27.591  2952  6072 I XmpUtil : XMP parse: only JPEG file is supported
+11-27 21:35:27.591  2952  6073 I XmpUtil : XMP parse: only JPEG file is supported
+11-27 21:35:27.594  1717  2173 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/sv-SE/06-breakdown.png
+11-27 21:35:27.597  1717  5607 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/sv-SE/06-breakdown.png
+11-27 21:35:27.599  1717  2173 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/sv-SE/06-breakdown.png
+11-27 21:35:27.603  1717  2173 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/sv-SE/07-ledger.png
+11-27 21:35:27.604  2952  6071 I XmpUtil : XMP parse: only JPEG file is supported
+11-27 21:35:27.605  1717  5607 D MediaProvider: Moving /storage/emulated/0/Pictures/Shiftrovia-QA/sv-SE/.pending-1796420127-08-planning.png to /storage/emulated/0/Pictures/Shiftrovia-QA/sv-SE/08-planning.png
+11-27 21:35:27.611  1717  1752 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/sv-SE/05-comparison.png
+11-27 21:35:27.616  1717  2173 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/sv-SE/07-ledger.png
+11-27 21:35:27.620  1717  5607 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/sv-SE/05-comparison.png
+11-27 21:35:27.631  1717  1752 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/sv-SE/07-ledger.png
+11-27 21:35:27.641  2952  6073 I XmpUtil : XMP parse: only JPEG file is supported
+11-27 21:35:27.644  1717  1752 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/sv-SE/04-payslips.png
+11-27 21:35:27.648  1717  2173 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/sv-SE/04-payslips.png
+11-27 21:35:27.650  1717  5607 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/sv-SE/04-payslips.png
+11-27 21:35:27.653  2952  6072 I XmpUtil : XMP parse: only JPEG file is supported
+11-27 21:35:27.657  1717  5607 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/sv-SE/03-earnings.png
+11-27 21:35:27.662  1717  1736 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/sv-SE/05-comparison.png
+11-27 21:35:27.664  1717  1752 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/sv-SE/03-earnings.png
+11-27 21:35:27.666  2952  6073 I XmpUtil : XMP parse: only JPEG file is supported
+11-27 21:35:27.668  1717  1752 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/sv-SE/02-calendar.png
+11-27 21:35:27.671  1717  2173 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/sv-SE/02-calendar.png
+11-27 21:35:27.673  1717  1736 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/sv-SE/02-calendar.png
+11-27 21:35:27.692  2952  6071 I XmpUtil : XMP parse: only JPEG file is supported
+11-27 21:35:27.696  1717  1736 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/sv-SE/03-earnings.png
+11-27 21:35:27.697  1717  1752 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/sv-SE/01-dashboard.png
+11-27 21:35:27.703  1717  1752 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/sv-SE/01-dashboard.png
+11-27 21:35:27.704  1717  1736 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/sv-SE/01-dashboard.png
+11-27 21:35:27.708  2952  6073 I XmpUtil : XMP parse: only JPEG file is supported
+11-27 21:35:27.712  1717  1736 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/pl-PL/08-planning.png
+11-27 21:35:27.715  1717  2173 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/pl-PL/08-planning.png
+11-27 21:35:27.719  1717  1752 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/pl-PL/08-planning.png
+11-27 21:35:27.723  2952  6071 I XmpUtil : XMP parse: only JPEG file is supported
+11-27 21:35:27.725  1717  1752 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/pl-PL/07-ledger.png
+11-27 21:35:27.738  1717  2173 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/pl-PL/07-ledger.png
+11-27 21:35:27.739  2952  6073 I XmpUtil : XMP parse: only JPEG file is supported
+11-27 21:35:27.740  1717  1752 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/pl-PL/07-ledger.png
+11-27 21:35:27.745  1717  1752 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/pl-PL/06-breakdown.png
+11-27 21:35:27.746  2952  6072 I XmpUtil : XMP parse: only JPEG file is supported
+11-27 21:35:27.749  1717  2173 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/pl-PL/05-comparison.png
+11-27 21:35:27.750  1717  1752 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/pl-PL/06-breakdown.png
+11-27 21:35:27.757  1717  2173 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/pl-PL/06-breakdown.png
+11-27 21:35:27.761  1717  2173 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/pl-PL/05-comparison.png
+11-27 21:35:27.764  1717  1752 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/pl-PL/05-comparison.png
+11-27 21:35:27.770  2952  6071 I XmpUtil : XMP parse: only JPEG file is supported
+11-27 21:35:27.772  2952  6073 I XmpUtil : XMP parse: only JPEG file is supported
+11-27 21:35:27.782  1717  2173 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/pl-PL/04-payslips.png
+11-27 21:35:27.787  1717  1752 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/pl-PL/03-earnings.png
+11-27 21:35:27.792  1717  1736 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/pl-PL/04-payslips.png
+11-27 21:35:27.808  1717  1736 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/pl-PL/03-earnings.png
+11-27 21:35:27.809  1717  1752 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/pl-PL/04-payslips.png
+11-27 21:35:27.812  1717  1752 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/pl-PL/03-earnings.png
+11-27 21:35:27.817  2952  6072 I XmpUtil : XMP parse: only JPEG file is supported
+11-27 21:35:27.820  1717  1752 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/pl-PL/02-calendar.png
+11-27 21:35:27.823  2952  6073 I XmpUtil : XMP parse: only JPEG file is supported
+11-27 21:35:27.825  1717  1736 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/pl-PL/01-dashboard.png
+11-27 21:35:27.829  1717  2173 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/pl-PL/01-dashboard.png
+11-27 21:35:27.831  1717  1736 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/pl-PL/02-calendar.png
+11-27 21:35:27.832  1717  1752 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/pl-PL/01-dashboard.png
+11-27 21:35:27.835  1717  2173 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/pl-PL/02-calendar.png
+11-27 21:35:27.838  2952  6071 I XmpUtil : XMP parse: only JPEG file is supported
+11-27 21:35:27.841  2952  6073 I XmpUtil : XMP parse: only JPEG file is supported
+11-27 21:35:27.844  1717  1752 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/nl-NL/07-ledger.png
+11-27 21:35:27.847  1717  2173 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/nl-NL/08-planning.png
+11-27 21:35:27.848  1717  5503 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/nl-NL/07-ledger.png
+11-27 21:35:27.852  1717  1736 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/nl-NL/08-planning.png
+11-27 21:35:27.853  1717  2173 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/nl-NL/07-ledger.png
+11-27 21:35:27.856  1717  1752 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/nl-NL/08-planning.png
+11-27 21:35:27.891  2952  3529 I XmpUtil : XMP parse: only JPEG file is supported
+11-27 21:35:27.894  1717  1752 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/sv-SE/08-planning.png
+11-27 21:35:27.899  1717  1752 I chatty  : uid=10161(com.google.android.providers.media.module) Binder:1717_3 identical 1 line
+11-27 21:35:27.903  1717  1752 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/sv-SE/08-planning.png
+11-27 21:35:28.401  1717  2173 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/ar/.pending-1796420128-01-dashboard.png
+11-27 21:35:28.513  1717  2173 D MediaProvider: Moving /storage/emulated/0/Pictures/Shiftrovia-QA/ar/.pending-1796420128-01-dashboard.png to /storage/emulated/0/Pictures/Shiftrovia-QA/ar/01-dashboard.png
+11-27 21:35:28.823  1717  2173 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/ar/.pending-1796420128-02-calendar.png
+11-27 21:35:28.925  1717  2173 D MediaProvider: Moving /storage/emulated/0/Pictures/Shiftrovia-QA/ar/.pending-1796420128-02-calendar.png to /storage/emulated/0/Pictures/Shiftrovia-QA/ar/02-calendar.png
+11-27 21:35:29.572  1717  2173 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/ar/.pending-1796420129-03-earnings.png
+11-27 21:35:29.685  1717  2173 D MediaProvider: Moving /storage/emulated/0/Pictures/Shiftrovia-QA/ar/.pending-1796420129-03-earnings.png to /storage/emulated/0/Pictures/Shiftrovia-QA/ar/03-earnings.png
+11-27 21:35:29.847  1717  2173 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/ar/.pending-1796420129-04-payslips.png
+11-27 21:35:29.952  1717  2173 D MediaProvider: Moving /storage/emulated/0/Pictures/Shiftrovia-QA/ar/.pending-1796420129-04-payslips.png to /storage/emulated/0/Pictures/Shiftrovia-QA/ar/04-payslips.png
+11-27 21:35:30.284  1717  2173 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/ar/.pending-1796420130-05-comparison.png
+11-27 21:35:30.391  1717  2173 D MediaProvider: Moving /storage/emulated/0/Pictures/Shiftrovia-QA/ar/.pending-1796420130-05-comparison.png to /storage/emulated/0/Pictures/Shiftrovia-QA/ar/05-comparison.png
+11-27 21:35:30.528  1717  1736 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/ar/.pending-1796420130-06-breakdown.png
+11-27 21:35:30.638  1717  1736 D MediaProvider: Moving /storage/emulated/0/Pictures/Shiftrovia-QA/ar/.pending-1796420130-06-breakdown.png to /storage/emulated/0/Pictures/Shiftrovia-QA/ar/06-breakdown.png
+11-27 21:35:30.790  1717  1736 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/ar/.pending-1796420130-07-ledger.png
+11-27 21:35:30.907  1717  1736 D MediaProvider: Moving /storage/emulated/0/Pictures/Shiftrovia-QA/ar/.pending-1796420130-07-ledger.png to /storage/emulated/0/Pictures/Shiftrovia-QA/ar/07-ledger.png
+11-27 21:35:31.092  5777  5777 I TextToSpeech: Sucessfully bound to com.google.android.tts
+11-27 21:35:32.089  5777  5777 I TextToSpeech: Connected to ComponentInfo{com.google.android.tts/com.google.android.tts.service.GoogleTTSService}
+11-27 21:35:32.090  5827  5982 W TTS.Dispatcher: The requested voice is not available for this app identifier
+11-27 21:35:32.091  5827  5982 I TTS.GoogleTTSServiceImp: currentLocale = en-US
+11-27 21:35:32.094  5827  5982 W TTS.Dispatcher: The requested voice is not available for this app identifier
+11-27 21:35:32.094  5827  5982 I TTS.GoogleTTSServiceImp: For default lang en-us is name en-US-language (en-us-x-sfg-server)
+11-27 21:35:32.096  5777  5979 I TextToSpeech: Set up connection to ComponentInfo{com.google.android.tts/com.google.android.tts.service.GoogleTTSService}
+11-27 21:35:32.259  1717  2173 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/ar/.pending-1796420132-08-planning.png
+11-27 21:35:32.362  1717  2173 D MediaProvider: Moving /storage/emulated/0/Pictures/Shiftrovia-QA/ar/.pending-1796420132-08-planning.png to /storage/emulated/0/Pictures/Shiftrovia-QA/ar/08-planning.png
+11-27 21:35:33.154  1717  2173 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/hi-IN/.pending-1796420133-01-dashboard.png
+11-27 21:35:33.253  1717  2173 D MediaProvider: Moving /storage/emulated/0/Pictures/Shiftrovia-QA/hi-IN/.pending-1796420133-01-dashboard.png to /storage/emulated/0/Pictures/Shiftrovia-QA/hi-IN/01-dashboard.png
+11-27 21:35:33.268  1189  1249 I .gms.persisten: Waiting for a blocking GC ProfileSaver
+11-27 21:35:33.531  1717  2173 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/hi-IN/.pending-1796420133-02-calendar.png
+11-27 21:35:33.631  1717  2173 D MediaProvider: Moving /storage/emulated/0/Pictures/Shiftrovia-QA/hi-IN/.pending-1796420133-02-calendar.png to /storage/emulated/0/Pictures/Shiftrovia-QA/hi-IN/02-calendar.png
+11-27 21:35:34.269  1717  2173 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/hi-IN/.pending-1796420134-03-earnings.png
+11-27 21:35:34.367  1717  2173 D MediaProvider: Moving /storage/emulated/0/Pictures/Shiftrovia-QA/hi-IN/.pending-1796420134-03-earnings.png to /storage/emulated/0/Pictures/Shiftrovia-QA/hi-IN/03-earnings.png
+11-27 21:35:34.524  1717  2173 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/hi-IN/.pending-1796420134-04-payslips.png
+11-27 21:35:34.623  1717  2173 D MediaProvider: Moving /storage/emulated/0/Pictures/Shiftrovia-QA/hi-IN/.pending-1796420134-04-payslips.png to /storage/emulated/0/Pictures/Shiftrovia-QA/hi-IN/04-payslips.png
+11-27 21:35:34.675  1392  6100 I Vision  : Requesting optional module download of ocr.
+11-27 21:35:34.675  1392  6100 I Vision  : Checking for download completion for 279152 -- ocr
+11-27 21:35:34.927  1717  2173 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/hi-IN/.pending-1796420134-05-comparison.png
+11-27 21:35:35.030  1717  2173 D MediaProvider: Moving /storage/emulated/0/Pictures/Shiftrovia-QA/hi-IN/.pending-1796420134-05-comparison.png to /storage/emulated/0/Pictures/Shiftrovia-QA/hi-IN/05-comparison.png
+11-27 21:35:35.168  1717  2173 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/hi-IN/.pending-1796420135-06-breakdown.png
+11-27 21:35:35.275  1717  2173 D MediaProvider: Moving /storage/emulated/0/Pictures/Shiftrovia-QA/hi-IN/.pending-1796420135-06-breakdown.png to /storage/emulated/0/Pictures/Shiftrovia-QA/hi-IN/06-breakdown.png
+11-27 21:35:35.415  1717  1736 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/hi-IN/.pending-1796420135-07-ledger.png
+11-27 21:35:35.533  1717  2173 D MediaProvider: Moving /storage/emulated/0/Pictures/Shiftrovia-QA/hi-IN/.pending-1796420135-07-ledger.png to /storage/emulated/0/Pictures/Shiftrovia-QA/hi-IN/07-ledger.png
+11-27 21:35:35.690  5777  5777 I TextToSpeech: Sucessfully bound to com.google.android.tts
+11-27 21:35:36.672  5777  5777 I TextToSpeech: Connected to ComponentInfo{com.google.android.tts/com.google.android.tts.service.GoogleTTSService}
+11-27 21:35:36.674  5827  5844 W TTS.Dispatcher: The requested voice is not available for this app identifier
+11-27 21:35:36.675  5827  5844 I TTS.GoogleTTSServiceImp: currentLocale = en-US
+11-27 21:35:36.677  5827  5844 W TTS.Dispatcher: The requested voice is not available for this app identifier
+11-27 21:35:36.677  5827  5844 I TTS.GoogleTTSServiceImp: For default lang en-us is name en-US-language (en-us-x-sfg-server)
+11-27 21:35:36.679  5777  5979 I TextToSpeech: Set up connection to ComponentInfo{com.google.android.tts/com.google.android.tts.service.GoogleTTSService}
+11-27 21:35:36.842  1717  2173 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/hi-IN/.pending-1796420136-08-planning.png
+11-27 21:35:36.942  1717  2173 D MediaProvider: Moving /storage/emulated/0/Pictures/Shiftrovia-QA/hi-IN/.pending-1796420136-08-planning.png to /storage/emulated/0/Pictures/Shiftrovia-QA/hi-IN/08-planning.png
+11-27 21:35:37.756  1717  2173 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/ja-JP/.pending-1796420137-01-dashboard.png
+11-27 21:35:37.857  1717  2173 D MediaProvider: Moving /storage/emulated/0/Pictures/Shiftrovia-QA/ja-JP/.pending-1796420137-01-dashboard.png to /storage/emulated/0/Pictures/Shiftrovia-QA/ja-JP/01-dashboard.png
+11-27 21:35:38.145  1717  2173 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/ja-JP/.pending-1796420138-02-calendar.png
+11-27 21:35:38.243  1717  2173 D MediaProvider: Moving /storage/emulated/0/Pictures/Shiftrovia-QA/ja-JP/.pending-1796420138-02-calendar.png to /storage/emulated/0/Pictures/Shiftrovia-QA/ja-JP/02-calendar.png
+11-27 21:35:38.908  1717  2173 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/ja-JP/.pending-1796420138-03-earnings.png
+11-27 21:35:38.995  2952  6071 I XmpUtil : XMP parse: only JPEG file is supported
+11-27 21:35:38.995  2952  6073 I XmpUtil : XMP parse: only JPEG file is supported
+11-27 21:35:38.998  1717  2173 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/ja-JP/02-calendar.png
+11-27 21:35:39.001  1717  1736 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/ja-JP/02-calendar.png
+11-27 21:35:39.003  1717  2173 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/ja-JP/02-calendar.png
+11-27 21:35:39.006  1717  2173 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/ja-JP/01-dashboard.png
+11-27 21:35:39.009  1717  1752 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/ja-JP/01-dashboard.png
+11-27 21:35:39.011  1717  1736 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/ja-JP/01-dashboard.png
+11-27 21:35:39.014  2952  6072 I XmpUtil : XMP parse: only JPEG file is supported
+11-27 21:35:39.016  1717  1736 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/hi-IN/08-planning.png
+11-27 21:35:39.019  1717  2173 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/hi-IN/08-planning.png
+11-27 21:35:39.020  1717  1752 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/hi-IN/08-planning.png
+11-27 21:35:39.023  2952  6073 I XmpUtil : XMP parse: only JPEG file is supported
+11-27 21:35:39.024  1717  2173 D MediaProvider: Moving /storage/emulated/0/Pictures/Shiftrovia-QA/ja-JP/.pending-1796420138-03-earnings.png to /storage/emulated/0/Pictures/Shiftrovia-QA/ja-JP/03-earnings.png
+11-27 21:35:39.035  1717  1752 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/hi-IN/07-ledger.png
+11-27 21:35:39.036  2952  6071 I XmpUtil : XMP parse: only JPEG file is supported
+11-27 21:35:39.043  1717  1752 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/hi-IN/06-breakdown.png
+11-27 21:35:39.043  1717  2173 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/hi-IN/07-ledger.png
+11-27 21:35:39.068  1717  2173 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/hi-IN/07-ledger.png
+11-27 21:35:39.075  2952  6072 I XmpUtil : XMP parse: only JPEG file is supported
+11-27 21:35:39.077  1717  2173 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/hi-IN/05-comparison.png
+11-27 21:35:39.090  1717  2173 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/hi-IN/06-breakdown.png
+11-27 21:35:39.091  1717  6084 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/hi-IN/05-comparison.png
+11-27 21:35:39.093  1717  1752 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/hi-IN/06-breakdown.png
+11-27 21:35:39.103  1717  2173 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/hi-IN/05-comparison.png
+11-27 21:35:39.109  2952  6073 I XmpUtil : XMP parse: only JPEG file is supported
+11-27 21:35:39.112  2952  6071 I XmpUtil : XMP parse: only JPEG file is supported
+11-27 21:35:39.114  1717  2173 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/hi-IN/04-payslips.png
+11-27 21:35:39.122  1717  1752 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/hi-IN/03-earnings.png
+11-27 21:35:39.132  1717  1752 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/hi-IN/04-payslips.png
+11-27 21:35:39.137  1717  6084 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/hi-IN/04-payslips.png
+11-27 21:35:39.137  1717  1752 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/hi-IN/03-earnings.png
+11-27 21:35:39.149  1717  2173 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/hi-IN/03-earnings.png
+11-27 21:35:39.154  2952  6072 I XmpUtil : XMP parse: only JPEG file is supported
+11-27 21:35:39.158  1717  2173 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/hi-IN/02-calendar.png
+11-27 21:35:39.168  2952  6071 I XmpUtil : XMP parse: only JPEG file is supported
+11-27 21:35:39.172  1717  6092 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/hi-IN/01-dashboard.png
+11-27 21:35:39.178  1717  6092 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/hi-IN/02-calendar.png
+11-27 21:35:39.181  1717  2173 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/hi-IN/02-calendar.png
+11-27 21:35:39.186  2952  6073 I XmpUtil : XMP parse: only JPEG file is supported
+11-27 21:35:39.192  1717  2173 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/hi-IN/01-dashboard.png
+11-27 21:35:39.193  1717  6092 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/ar/08-planning.png
+11-27 21:35:39.200  1717  6084 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/hi-IN/01-dashboard.png
+11-27 21:35:39.200  1717  1752 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/ja-JP/.pending-1796420139-04-payslips.png
+11-27 21:35:39.206  1717  2173 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/ar/08-planning.png
+11-27 21:35:39.223  1717  2173 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/ar/08-planning.png
+11-27 21:35:39.227  2952  6072 I XmpUtil : XMP parse: only JPEG file is supported
+11-27 21:35:39.230  2952  6071 I XmpUtil : XMP parse: only JPEG file is supported
+11-27 21:35:39.231  1717  2173 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/ar/07-ledger.png
+11-27 21:35:39.234  1717  6084 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/ar/07-ledger.png
+11-27 21:35:39.241  1717  1752 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/ar/07-ledger.png
+11-27 21:35:39.242  1717  2173 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/ar/06-breakdown.png
+11-27 21:35:39.247  1717  2173 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/ar/06-breakdown.png
+11-27 21:35:39.248  1717  1752 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/ar/06-breakdown.png
+11-27 21:35:39.256  2952  6073 I XmpUtil : XMP parse: only JPEG file is supported
+11-27 21:35:39.259  2952  6071 I XmpUtil : XMP parse: only JPEG file is supported
+11-27 21:35:39.261  1717  1752 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/ar/05-comparison.png
+11-27 21:35:39.261  1717  2173 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/ar/04-payslips.png
+11-27 21:35:39.267  1717  5960 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/ar/04-payslips.png
+11-27 21:35:39.269  1717  1752 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/ar/05-comparison.png
+11-27 21:35:39.270  1717  6084 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/ar/04-payslips.png
+11-27 21:35:39.272  1717  5960 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/ar/05-comparison.png
+11-27 21:35:39.276  2952  6072 I XmpUtil : XMP parse: only JPEG file is supported
+11-27 21:35:39.278  2952  6073 I XmpUtil : XMP parse: only JPEG file is supported
+11-27 21:35:39.280  1717  5960 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/ar/03-earnings.png
+11-27 21:35:39.283  1717  6084 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/ar/02-calendar.png
+11-27 21:35:39.287  1717  6092 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/ar/03-earnings.png
+11-27 21:35:39.291  1717  5960 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/ar/03-earnings.png
+11-27 21:35:39.294  1717  6092 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/ar/02-calendar.png
+11-27 21:35:39.296  1717  1752 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/ar/02-calendar.png
+11-27 21:35:39.299  2952  6071 I XmpUtil : XMP parse: only JPEG file is supported
+11-27 21:35:39.302  1717  1752 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/ar/01-dashboard.png
+11-27 21:35:39.305  1717  5960 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/ar/01-dashboard.png
+11-27 21:35:39.306  1717  1752 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/ar/01-dashboard.png
+11-27 21:35:39.318  1717  5960 D MediaProvider: Moving /storage/emulated/0/Pictures/Shiftrovia-QA/ja-JP/.pending-1796420139-04-payslips.png to /storage/emulated/0/Pictures/Shiftrovia-QA/ja-JP/04-payslips.png
+11-27 21:35:39.379  2952  3529 I XmpUtil : XMP parse: only JPEG file is supported
+11-27 21:35:39.382  1717  1752 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/ja-JP/04-payslips.png
+11-27 21:35:39.385  1717  1752 I chatty  : uid=10161(com.google.android.providers.media.module) Binder:1717_3 identical 1 line
+11-27 21:35:39.387  1717  1752 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/ja-JP/04-payslips.png
+11-27 21:35:39.395  2952  3529 I XmpUtil : XMP parse: only JPEG file is supported
+11-27 21:35:39.397  1717  1752 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/ja-JP/03-earnings.png
+11-27 21:35:39.401  1717  1752 I chatty  : uid=10161(com.google.android.providers.media.module) Binder:1717_3 identical 1 line
+11-27 21:35:39.404  1717  1752 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/ja-JP/03-earnings.png
+11-27 21:35:39.644  1717  1752 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/ja-JP/.pending-1796420139-05-comparison.png
+11-27 21:35:39.746  1717  1752 D MediaProvider: Moving /storage/emulated/0/Pictures/Shiftrovia-QA/ja-JP/.pending-1796420139-05-comparison.png to /storage/emulated/0/Pictures/Shiftrovia-QA/ja-JP/05-comparison.png
+11-27 21:35:39.881  1717  1752 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/ja-JP/.pending-1796420139-06-breakdown.png
+11-27 21:35:39.985  1717  1752 D MediaProvider: Moving /storage/emulated/0/Pictures/Shiftrovia-QA/ja-JP/.pending-1796420139-06-breakdown.png to /storage/emulated/0/Pictures/Shiftrovia-QA/ja-JP/06-breakdown.png
+11-27 21:35:40.123  1717  1752 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/ja-JP/.pending-1796420140-07-ledger.png
+11-27 21:35:40.231  1717  1752 D MediaProvider: Moving /storage/emulated/0/Pictures/Shiftrovia-QA/ja-JP/.pending-1796420140-07-ledger.png to /storage/emulated/0/Pictures/Shiftrovia-QA/ja-JP/07-ledger.png
+11-27 21:35:40.403  5777  5777 I TextToSpeech: Sucessfully bound to com.google.android.tts
+11-27 21:35:41.416  5777  5777 I TextToSpeech: Connected to ComponentInfo{com.google.android.tts/com.google.android.tts.service.GoogleTTSService}
+11-27 21:35:41.418  5827  5844 W TTS.Dispatcher: The requested voice is not available for this app identifier
+11-27 21:35:41.418  5827  5844 I TTS.GoogleTTSServiceImp: currentLocale = en-US
+11-27 21:35:41.421  5827  5844 W TTS.Dispatcher: The requested voice is not available for this app identifier
+11-27 21:35:41.421  5827  5844 I TTS.GoogleTTSServiceImp: For default lang en-us is name en-US-language (en-us-x-sfg-server)
+11-27 21:35:41.423  5777  5979 I TextToSpeech: Set up connection to ComponentInfo{com.google.android.tts/com.google.android.tts.service.GoogleTTSService}
+11-27 21:35:41.579  1717  5960 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/ja-JP/.pending-1796420141-08-planning.png
+11-27 21:35:41.682  1717  5960 D MediaProvider: Moving /storage/emulated/0/Pictures/Shiftrovia-QA/ja-JP/.pending-1796420141-08-planning.png to /storage/emulated/0/Pictures/Shiftrovia-QA/ja-JP/08-planning.png
+11-27 21:35:42.426  1717  1752 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/ko-KR/.pending-1796420142-01-dashboard.png
+11-27 21:35:42.528  1717  1752 D MediaProvider: Moving /storage/emulated/0/Pictures/Shiftrovia-QA/ko-KR/.pending-1796420142-01-dashboard.png to /storage/emulated/0/Pictures/Shiftrovia-QA/ko-KR/01-dashboard.png
+11-27 21:35:42.813  1717  1752 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/ko-KR/.pending-1796420142-02-calendar.png
+11-27 21:35:42.911  1717  1752 D MediaProvider: Moving /storage/emulated/0/Pictures/Shiftrovia-QA/ko-KR/.pending-1796420142-02-calendar.png to /storage/emulated/0/Pictures/Shiftrovia-QA/ko-KR/02-calendar.png
+11-27 21:35:43.540  1717  1752 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/ko-KR/.pending-1796420143-03-earnings.png
+11-27 21:35:43.648  1717  1752 D MediaProvider: Moving /storage/emulated/0/Pictures/Shiftrovia-QA/ko-KR/.pending-1796420143-03-earnings.png to /storage/emulated/0/Pictures/Shiftrovia-QA/ko-KR/03-earnings.png
+11-27 21:35:43.804  1717  1752 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/ko-KR/.pending-1796420143-04-payslips.png
+11-27 21:35:43.911  1717  1752 D MediaProvider: Moving /storage/emulated/0/Pictures/Shiftrovia-QA/ko-KR/.pending-1796420143-04-payslips.png to /storage/emulated/0/Pictures/Shiftrovia-QA/ko-KR/04-payslips.png
+11-27 21:35:44.227  1717  5506 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/ko-KR/.pending-1796420144-05-comparison.png
+11-27 21:35:44.334  1717  5506 D MediaProvider: Moving /storage/emulated/0/Pictures/Shiftrovia-QA/ko-KR/.pending-1796420144-05-comparison.png to /storage/emulated/0/Pictures/Shiftrovia-QA/ko-KR/05-comparison.png
+11-27 21:35:44.522  1717  5506 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/ko-KR/.pending-1796420144-06-breakdown.png
+11-27 21:35:44.619  1717  5506 D MediaProvider: Moving /storage/emulated/0/Pictures/Shiftrovia-QA/ko-KR/.pending-1796420144-06-breakdown.png to /storage/emulated/0/Pictures/Shiftrovia-QA/ko-KR/06-breakdown.png
+11-27 21:35:44.686  1392  6105 I Vision  : Requesting optional module download of ocr.
+11-27 21:35:44.686  1392  6105 I Vision  : Checking for download completion for 289163 -- ocr
+11-27 21:35:44.769  1717  5506 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/ko-KR/.pending-1796420144-07-ledger.png
+11-27 21:35:44.871  1717  5506 D MediaProvider: Moving /storage/emulated/0/Pictures/Shiftrovia-QA/ko-KR/.pending-1796420144-07-ledger.png to /storage/emulated/0/Pictures/Shiftrovia-QA/ko-KR/07-ledger.png
+11-27 21:35:45.062  5777  5777 I TextToSpeech: Sucessfully bound to com.google.android.tts
+11-27 21:35:46.064  5777  5777 I TextToSpeech: Connected to ComponentInfo{com.google.android.tts/com.google.android.tts.service.GoogleTTSService}
+11-27 21:35:46.066  5827  5844 W TTS.Dispatcher: The requested voice is not available for this app identifier
+11-27 21:35:46.067  5827  5844 I TTS.GoogleTTSServiceImp: currentLocale = en-US
+11-27 21:35:46.071  5827  5844 W TTS.Dispatcher: The requested voice is not available for this app identifier
+11-27 21:35:46.071  5827  5844 I TTS.GoogleTTSServiceImp: For default lang en-us is name en-US-language (en-us-x-sfg-server)
+11-27 21:35:46.073  5777  5979 I TextToSpeech: Set up connection to ComponentInfo{com.google.android.tts/com.google.android.tts.service.GoogleTTSService}
+11-27 21:35:46.229  1717  5506 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/ko-KR/.pending-1796420146-08-planning.png
+11-27 21:35:46.330  1717  5506 D MediaProvider: Moving /storage/emulated/0/Pictures/Shiftrovia-QA/ko-KR/.pending-1796420146-08-planning.png to /storage/emulated/0/Pictures/Shiftrovia-QA/ko-KR/08-planning.png
+11-27 21:35:47.079  1717  6103 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/tr-TR/.pending-1796420147-01-dashboard.png
+11-27 21:35:47.186  1717  6103 D MediaProvider: Moving /storage/emulated/0/Pictures/Shiftrovia-QA/tr-TR/.pending-1796420147-01-dashboard.png to /storage/emulated/0/Pictures/Shiftrovia-QA/tr-TR/01-dashboard.png
+11-27 21:35:47.489  1717  5506 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/tr-TR/.pending-1796420147-02-calendar.png
+11-27 21:35:47.589  1717  5506 D MediaProvider: Moving /storage/emulated/0/Pictures/Shiftrovia-QA/tr-TR/.pending-1796420147-02-calendar.png to /storage/emulated/0/Pictures/Shiftrovia-QA/tr-TR/02-calendar.png
+11-27 21:35:48.225  1717  5506 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/tr-TR/.pending-1796420148-03-earnings.png
+11-27 21:35:48.332  1717  5506 D MediaProvider: Moving /storage/emulated/0/Pictures/Shiftrovia-QA/tr-TR/.pending-1796420148-03-earnings.png to /storage/emulated/0/Pictures/Shiftrovia-QA/tr-TR/03-earnings.png
+11-27 21:35:48.494  1717  5506 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/tr-TR/.pending-1796420148-04-payslips.png
+11-27 21:35:48.595  1717  5506 D MediaProvider: Moving /storage/emulated/0/Pictures/Shiftrovia-QA/tr-TR/.pending-1796420148-04-payslips.png to /storage/emulated/0/Pictures/Shiftrovia-QA/tr-TR/04-payslips.png
+11-27 21:35:48.889  1717  6103 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/tr-TR/.pending-1796420148-05-comparison.png
+11-27 21:35:48.987  1717  6103 D MediaProvider: Moving /storage/emulated/0/Pictures/Shiftrovia-QA/tr-TR/.pending-1796420148-05-comparison.png to /storage/emulated/0/Pictures/Shiftrovia-QA/tr-TR/05-comparison.png
+11-27 21:35:49.124  1717  6103 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/tr-TR/.pending-1796420149-06-breakdown.png
+11-27 21:35:49.173  2952  2986 I oid.apps.photo: Waiting for a blocking GC ProfileSaver
+11-27 21:35:49.182  2952  2986 I oid.apps.photo: WaitForGcToComplete blocked ProfileSaver on HeapTrim for 9.403ms
+11-27 21:35:49.204  2952  6073 I XmpUtil : XMP parse: only JPEG file is supported
+11-27 21:35:49.204  2952  6071 I XmpUtil : XMP parse: only JPEG file is supported
+11-27 21:35:49.207  1717  5506 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/tr-TR/04-payslips.png
+11-27 21:35:49.210  1717  5956 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/tr-TR/04-payslips.png
+11-27 21:35:49.212  1717  5506 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/tr-TR/04-payslips.png
+11-27 21:35:49.216  2952  6072 I XmpUtil : XMP parse: only JPEG file is supported
+11-27 21:35:49.228  1717  6103 D MediaProvider: Moving /storage/emulated/0/Pictures/Shiftrovia-QA/tr-TR/.pending-1796420149-06-breakdown.png to /storage/emulated/0/Pictures/Shiftrovia-QA/tr-TR/06-breakdown.png
+11-27 21:35:49.229  1717  5956 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/tr-TR/03-earnings.png
+11-27 21:35:49.229  1717  5506 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/tr-TR/05-comparison.png
+11-27 21:35:49.245  1717  6092 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/tr-TR/03-earnings.png
+11-27 21:35:49.248  1717  5956 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/tr-TR/03-earnings.png
+11-27 21:35:49.268  1717  6103 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/tr-TR/05-comparison.png
+11-27 21:35:49.274  1717  6103 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/tr-TR/05-comparison.png
+11-27 21:35:49.291  2952  6073 I XmpUtil : XMP parse: only JPEG file is supported
+11-27 21:35:49.296  2952  6072 I XmpUtil : XMP parse: only JPEG file is supported
+11-27 21:35:49.301  1717  5956 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/tr-TR/01-dashboard.png
+11-27 21:35:49.305  1717  6103 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/tr-TR/02-calendar.png
+11-27 21:35:49.318  1717  6103 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/tr-TR/01-dashboard.png
+11-27 21:35:49.319  1717  5506 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/tr-TR/02-calendar.png
+11-27 21:35:49.322  1717  6092 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/tr-TR/02-calendar.png
+11-27 21:35:49.325  1717  5956 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/tr-TR/01-dashboard.png
+11-27 21:35:49.331  2952  6071 I XmpUtil : XMP parse: only JPEG file is supported
+11-27 21:35:49.332  2952  6073 I XmpUtil : XMP parse: only JPEG file is supported
+11-27 21:35:49.336  1717  5956 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/ko-KR/07-ledger.png
+11-27 21:35:49.336  1717  6092 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/ko-KR/08-planning.png
+11-27 21:35:49.342  1717  5956 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/ko-KR/07-ledger.png
+11-27 21:35:49.351  1717  6092 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/ko-KR/07-ledger.png
+11-27 21:35:49.354  1717  5956 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/ko-KR/08-planning.png
+11-27 21:35:49.358  1717  6092 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/ko-KR/08-planning.png
+11-27 21:35:49.367  2952  6072 I XmpUtil : XMP parse: only JPEG file is supported
+11-27 21:35:49.374  1717  6092 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/ko-KR/06-breakdown.png
+11-27 21:35:49.394  2952  6073 I XmpUtil : XMP parse: only JPEG file is supported
+11-27 21:35:49.398  1717  5956 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/tr-TR/.pending-1796420149-07-ledger.png
+11-27 21:35:49.407  1717  5506 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/ko-KR/05-comparison.png
+11-27 21:35:49.408  1717  6103 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/ko-KR/06-breakdown.png
+11-27 21:35:49.413  1717  6103 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/ko-KR/06-breakdown.png
+11-27 21:35:49.420  1717  6103 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/ko-KR/05-comparison.png
+11-27 21:35:49.422  1717  5506 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/ko-KR/05-comparison.png
+11-27 21:35:49.425  2952  6071 I XmpUtil : XMP parse: only JPEG file is supported
+11-27 21:35:49.433  1717  5506 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/ko-KR/04-payslips.png
+11-27 21:35:49.434  2952  6072 I XmpUtil : XMP parse: only JPEG file is supported
+11-27 21:35:49.438  1717  5956 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/ko-KR/04-payslips.png
+11-27 21:35:49.439  1717  6103 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/ko-KR/03-earnings.png
+11-27 21:35:49.443  1717  6092 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/ko-KR/04-payslips.png
+11-27 21:35:49.444  1717  5956 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/ko-KR/03-earnings.png
+11-27 21:35:49.448  1717  6092 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/ko-KR/03-earnings.png
+11-27 21:35:49.449  2952  6073 I XmpUtil : XMP parse: only JPEG file is supported
+11-27 21:35:49.453  1717  6092 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/ko-KR/02-calendar.png
+11-27 21:35:49.453  2952  6071 I XmpUtil : XMP parse: only JPEG file is supported
+11-27 21:35:49.457  1717  5506 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/ko-KR/01-dashboard.png
+11-27 21:35:49.458  1717  6103 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/ko-KR/02-calendar.png
+11-27 21:35:49.461  1717  6092 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/ko-KR/02-calendar.png
+11-27 21:35:49.465  1717  5506 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/ko-KR/01-dashboard.png
+11-27 21:35:49.471  2952  6072 I XmpUtil : XMP parse: only JPEG file is supported
+11-27 21:35:49.473  1717  6092 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/ko-KR/01-dashboard.png
+11-27 21:35:49.474  1717  5506 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/ja-JP/08-planning.png
+11-27 21:35:49.478  2952  6073 I XmpUtil : XMP parse: only JPEG file is supported
+11-27 21:35:49.481  1717  5956 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/ja-JP/08-planning.png
+11-27 21:35:49.482  1717  6103 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/ja-JP/07-ledger.png
+11-27 21:35:49.486  1717  6092 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/ja-JP/08-planning.png
+11-27 21:35:49.487  1717  5506 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/ja-JP/07-ledger.png
+11-27 21:35:49.490  2952  6071 I XmpUtil : XMP parse: only JPEG file is supported
+11-27 21:35:49.492  1717  6092 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/ja-JP/07-ledger.png
+11-27 21:35:49.494  1717  5506 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/ja-JP/06-breakdown.png
+11-27 21:35:49.498  1717  5956 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/ja-JP/06-breakdown.png
+11-27 21:35:49.500  2952  6072 I XmpUtil : XMP parse: only JPEG file is supported
+11-27 21:35:49.502  1717  6092 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/ja-JP/06-breakdown.png
+11-27 21:35:49.505  1717  5956 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/ja-JP/05-comparison.png
+11-27 21:35:49.509  1717  5506 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/ja-JP/05-comparison.png
+11-27 21:35:49.511  1717  5956 D MediaProvider: Moving /storage/emulated/0/Pictures/Shiftrovia-QA/tr-TR/.pending-1796420149-07-ledger.png to /storage/emulated/0/Pictures/Shiftrovia-QA/tr-TR/07-ledger.png
+11-27 21:35:49.511  1717  6092 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/ja-JP/05-comparison.png
+11-27 21:35:49.576  2952  3529 I XmpUtil : XMP parse: only JPEG file is supported
+11-27 21:35:49.578  1717  5503 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/tr-TR/07-ledger.png
+11-27 21:35:49.585  1717  5503 I chatty  : uid=10161(com.google.android.providers.media.module) Binder:1717_5 identical 1 line
+11-27 21:35:49.587  1717  5503 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/tr-TR/07-ledger.png
+11-27 21:35:49.593  2952  3529 I XmpUtil : XMP parse: only JPEG file is supported
+11-27 21:35:49.596  1717  5503 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/tr-TR/06-breakdown.png
+11-27 21:35:49.599  1717  5503 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/tr-TR/06-breakdown.png
+11-27 21:35:49.601  1717  1737 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/tr-TR/06-breakdown.png
+11-27 21:35:49.683  5777  5777 I TextToSpeech: Sucessfully bound to com.google.android.tts
+11-27 21:35:50.685  5777  5777 I TextToSpeech: Connected to ComponentInfo{com.google.android.tts/com.google.android.tts.service.GoogleTTSService}
+11-27 21:35:50.687  5827  5844 W TTS.Dispatcher: The requested voice is not available for this app identifier
+11-27 21:35:50.688  5827  5844 I TTS.GoogleTTSServiceImp: currentLocale = en-US
+11-27 21:35:50.691  5827  5844 W TTS.Dispatcher: The requested voice is not available for this app identifier
+11-27 21:35:50.691  5827  5844 I TTS.GoogleTTSServiceImp: For default lang en-us is name en-US-language (en-us-x-sfg-server)
+11-27 21:35:50.692  5777  5979 I TextToSpeech: Set up connection to ComponentInfo{com.google.android.tts/com.google.android.tts.service.GoogleTTSService}
+11-27 21:35:50.845  1717  5960 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/tr-TR/.pending-1796420150-08-planning.png
+11-27 21:35:50.948  1717  5960 D MediaProvider: Moving /storage/emulated/0/Pictures/Shiftrovia-QA/tr-TR/.pending-1796420150-08-planning.png to /storage/emulated/0/Pictures/Shiftrovia-QA/tr-TR/08-planning.png
+11-27 21:35:51.027  1392  6105 I GmscoreIpa: Starting mediastore instant index
+11-27 21:35:51.678  1717  5960 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/id-ID/.pending-1796420151-01-dashboard.png
+11-27 21:35:51.785  1717  5960 D MediaProvider: Moving /storage/emulated/0/Pictures/Shiftrovia-QA/id-ID/.pending-1796420151-01-dashboard.png to /storage/emulated/0/Pictures/Shiftrovia-QA/id-ID/01-dashboard.png
+11-27 21:35:52.055  1717  5960 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/id-ID/.pending-1796420152-02-calendar.png
+11-27 21:35:52.158  1717  5960 D MediaProvider: Moving /storage/emulated/0/Pictures/Shiftrovia-QA/id-ID/.pending-1796420152-02-calendar.png to /storage/emulated/0/Pictures/Shiftrovia-QA/id-ID/02-calendar.png
+11-27 21:35:52.809  1717  5956 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/id-ID/.pending-1796420152-03-earnings.png
+11-27 21:35:52.909  1717  5956 D MediaProvider: Moving /storage/emulated/0/Pictures/Shiftrovia-QA/id-ID/.pending-1796420152-03-earnings.png to /storage/emulated/0/Pictures/Shiftrovia-QA/id-ID/03-earnings.png
+11-27 21:35:53.066  1717  5960 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/id-ID/.pending-1796420153-04-payslips.png
+11-27 21:35:53.168  1717  5960 D MediaProvider: Moving /storage/emulated/0/Pictures/Shiftrovia-QA/id-ID/.pending-1796420153-04-payslips.png to /storage/emulated/0/Pictures/Shiftrovia-QA/id-ID/04-payslips.png
+11-27 21:35:53.475  1717  5960 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/id-ID/.pending-1796420153-05-comparison.png
+11-27 21:35:53.573  1717  5960 D MediaProvider: Moving /storage/emulated/0/Pictures/Shiftrovia-QA/id-ID/.pending-1796420153-05-comparison.png to /storage/emulated/0/Pictures/Shiftrovia-QA/id-ID/05-comparison.png
+11-27 21:35:53.713  1717  5960 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/id-ID/.pending-1796420153-06-breakdown.png
+11-27 21:35:53.820  1717  5960 D MediaProvider: Moving /storage/emulated/0/Pictures/Shiftrovia-QA/id-ID/.pending-1796420153-06-breakdown.png to /storage/emulated/0/Pictures/Shiftrovia-QA/id-ID/06-breakdown.png
+11-27 21:35:53.962  1717  5960 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/id-ID/.pending-1796420153-07-ledger.png
+11-27 21:35:54.064  1717  5960 D MediaProvider: Moving /storage/emulated/0/Pictures/Shiftrovia-QA/id-ID/.pending-1796420153-07-ledger.png to /storage/emulated/0/Pictures/Shiftrovia-QA/id-ID/07-ledger.png
+11-27 21:35:54.221  5777  5777 I TextToSpeech: Sucessfully bound to com.google.android.tts
+11-27 21:35:54.688  1392  6105 I Vision  : Requesting optional module download of ocr.
+11-27 21:35:54.689  1392  6105 I Vision  : Checking for download completion for 299165 -- ocr
+11-27 21:35:55.218  1189  1189 I NearbyDiscovery: DiscoveryService destroyed [CONTEXT service_id=49 ]
+11-27 21:35:55.223  1189  2576 I NearbyDiscovery: Show notifications: 0 total, no changes since last shown, no-op. [CONTEXT service_id=49 ]
+11-27 21:35:55.226  1189  1581 D BluetoothHeadset: Proxy object disconnected
+11-27 21:35:55.229  1189  2576 D BluetoothA2dp: Unbinding service...
+11-27 21:35:55.230  1189  2576 I NearbyDiscovery: EventStreamLoggingManager: destroy, unbind service [CONTEXT service_id=49 ]
+11-27 21:35:55.235  1189  2576 I NearbyDiscovery: DiscoveryService destroy EventLoop [CONTEXT service_id=49 ]
+11-27 21:35:55.277  5777  5777 I TextToSpeech: Connected to ComponentInfo{com.google.android.tts/com.google.android.tts.service.GoogleTTSService}
+11-27 21:35:55.279  5827  5844 W TTS.Dispatcher: The requested voice is not available for this app identifier
+11-27 21:35:55.279  5827  5844 I TTS.GoogleTTSServiceImp: currentLocale = en-US
+11-27 21:35:55.281  5827  5844 W TTS.Dispatcher: The requested voice is not available for this app identifier
+11-27 21:35:55.281  5827  5844 I TTS.GoogleTTSServiceImp: For default lang en-us is name en-US-language (en-us-x-sfg-server)
+11-27 21:35:55.283  5777  5979 I TextToSpeech: Set up connection to ComponentInfo{com.google.android.tts/com.google.android.tts.service.GoogleTTSService}
+11-27 21:35:55.439  1717  5956 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/id-ID/.pending-1796420155-08-planning.png
+11-27 21:35:55.535  1717  5956 D MediaProvider: Moving /storage/emulated/0/Pictures/Shiftrovia-QA/id-ID/.pending-1796420155-08-planning.png to /storage/emulated/0/Pictures/Shiftrovia-QA/id-ID/08-planning.png
+11-27 21:35:56.293  1717  5956 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/zh-CN/.pending-1796420156-01-dashboard.png
+11-27 21:35:56.392  1717  5956 D MediaProvider: Moving /storage/emulated/0/Pictures/Shiftrovia-QA/zh-CN/.pending-1796420156-01-dashboard.png to /storage/emulated/0/Pictures/Shiftrovia-QA/zh-CN/01-dashboard.png
+11-27 21:35:56.655  1717  5956 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/zh-CN/.pending-1796420156-02-calendar.png
+11-27 21:35:56.753  1717  5956 D MediaProvider: Moving /storage/emulated/0/Pictures/Shiftrovia-QA/zh-CN/.pending-1796420156-02-calendar.png to /storage/emulated/0/Pictures/Shiftrovia-QA/zh-CN/02-calendar.png
+11-27 21:35:57.010  5777  5789 I .shiftrovia.ap: Background young concurrent copying GC freed 661205(16MB) AllocSpace objects, 4(316KB) LOS objects, 23% free, 38MB/50MB, paused 160us total 101.146ms
+11-27 21:35:57.436  1717  5956 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/zh-CN/.pending-1796420157-03-earnings.png
+11-27 21:35:57.542  1717  5956 D MediaProvider: Moving /storage/emulated/0/Pictures/Shiftrovia-QA/zh-CN/.pending-1796420157-03-earnings.png to /storage/emulated/0/Pictures/Shiftrovia-QA/zh-CN/03-earnings.png
+11-27 21:35:57.693  1717  5956 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/zh-CN/.pending-1796420157-04-payslips.png
+11-27 21:35:57.790  1717  5956 D MediaProvider: Moving /storage/emulated/0/Pictures/Shiftrovia-QA/zh-CN/.pending-1796420157-04-payslips.png to /storage/emulated/0/Pictures/Shiftrovia-QA/zh-CN/04-payslips.png
+11-27 21:35:58.075  1717  5960 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/zh-CN/.pending-1796420158-05-comparison.png
+11-27 21:35:58.185  1717  5960 D MediaProvider: Moving /storage/emulated/0/Pictures/Shiftrovia-QA/zh-CN/.pending-1796420158-05-comparison.png to /storage/emulated/0/Pictures/Shiftrovia-QA/zh-CN/05-comparison.png
+11-27 21:35:58.332  1717  5960 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/zh-CN/.pending-1796420158-06-breakdown.png
+11-27 21:35:58.429  1717  5960 D MediaProvider: Moving /storage/emulated/0/Pictures/Shiftrovia-QA/zh-CN/.pending-1796420158-06-breakdown.png to /storage/emulated/0/Pictures/Shiftrovia-QA/zh-CN/06-breakdown.png
+11-27 21:35:58.575  1717  5956 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/zh-CN/.pending-1796420158-07-ledger.png
+11-27 21:35:58.677  1717  5956 D MediaProvider: Moving /storage/emulated/0/Pictures/Shiftrovia-QA/zh-CN/.pending-1796420158-07-ledger.png to /storage/emulated/0/Pictures/Shiftrovia-QA/zh-CN/07-ledger.png
+11-27 21:35:58.853  5777  5777 I TextToSpeech: Sucessfully bound to com.google.android.tts
+11-27 21:35:59.891  5777  5777 I TextToSpeech: Connected to ComponentInfo{com.google.android.tts/com.google.android.tts.service.GoogleTTSService}
+11-27 21:35:59.893  5827  5844 W TTS.Dispatcher: The requested voice is not available for this app identifier
+11-27 21:35:59.894  5827  5844 I TTS.GoogleTTSServiceImp: currentLocale = en-US
+11-27 21:35:59.896  5827  5844 W TTS.Dispatcher: The requested voice is not available for this app identifier
+11-27 21:35:59.896  5827  5844 I TTS.GoogleTTSServiceImp: For default lang en-us is name en-US-language (en-us-x-sfg-server)
+11-27 21:35:59.898  5777  5979 I TextToSpeech: Set up connection to ComponentInfo{com.google.android.tts/com.google.android.tts.service.GoogleTTSService}
+11-27 21:36:00.002   702   702 D KeyguardClockSwitch: Updating clock: 936
+11-27 21:36:00.061  1717  5960 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/zh-CN/.pending-1796420160-08-planning.png
+11-27 21:36:00.157  1717  5960 D MediaProvider: Moving /storage/emulated/0/Pictures/Shiftrovia-QA/zh-CN/.pending-1796420160-08-planning.png to /storage/emulated/0/Pictures/Shiftrovia-QA/zh-CN/08-planning.png
+11-27 21:36:00.881  1717  5960 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/zh-TW/.pending-1796420160-01-dashboard.png
+11-27 21:36:00.985  1717  6103 D MediaProvider: Moving /storage/emulated/0/Pictures/Shiftrovia-QA/zh-TW/.pending-1796420160-01-dashboard.png to /storage/emulated/0/Pictures/Shiftrovia-QA/zh-TW/01-dashboard.png
+11-27 21:36:01.005  2952  6071 I XmpUtil : XMP parse: only JPEG file is supported
+11-27 21:36:01.006  2952  6072 I XmpUtil : XMP parse: only JPEG file is supported
+11-27 21:36:01.008  1717  6103 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/zh-CN/08-planning.png
+11-27 21:36:01.024  1717  5506 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/zh-TW/01-dashboard.png
+11-27 21:36:01.027  1717  1752 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/zh-CN/08-planning.png
+11-27 21:36:01.037  1717  5506 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/zh-CN/08-planning.png
+11-27 21:36:01.041  1717  5506 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/zh-TW/01-dashboard.png
+11-27 21:36:01.043  1717  1752 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/zh-TW/01-dashboard.png
+11-27 21:36:01.047  2952  6073 I XmpUtil : XMP parse: only JPEG file is supported
+11-27 21:36:01.049  1717  1752 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/zh-CN/07-ledger.png
+11-27 21:36:01.053  1717  6103 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/zh-CN/07-ledger.png
+11-27 21:36:01.054  1717  5506 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/zh-CN/07-ledger.png
+11-27 21:36:01.057  2952  6072 I XmpUtil : XMP parse: only JPEG file is supported
+11-27 21:36:01.061  1717  5506 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/zh-CN/06-breakdown.png
+11-27 21:36:01.062  2952  6071 I XmpUtil : XMP parse: only JPEG file is supported
+11-27 21:36:01.066  1717  1752 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/zh-CN/05-comparison.png
+11-27 21:36:01.069  1717  5506 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/zh-CN/05-comparison.png
+11-27 21:36:01.071  1717  6103 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/zh-CN/05-comparison.png
+11-27 21:36:01.074  2952  6073 I XmpUtil : XMP parse: only JPEG file is supported
+11-27 21:36:01.077  1717  6103 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/zh-CN/04-payslips.png
+11-27 21:36:01.080  1717  1752 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/zh-CN/04-payslips.png
+11-27 21:36:01.081  1717  5506 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/zh-CN/04-payslips.png
+11-27 21:36:01.085  2952  6071 I XmpUtil : XMP parse: only JPEG file is supported
+11-27 21:36:01.087  1717  5506 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/zh-CN/03-earnings.png
+11-27 21:36:01.090  1717  6103 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/zh-CN/03-earnings.png
+11-27 21:36:01.092  1717  1752 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/zh-CN/03-earnings.png
+11-27 21:36:01.095  2952  6073 I XmpUtil : XMP parse: only JPEG file is supported
+11-27 21:36:01.097  1717  1752 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/zh-CN/02-calendar.png
+11-27 21:36:01.100  1717  5503 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/zh-CN/06-breakdown.png
+11-27 21:36:01.103  1717  1752 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/zh-CN/06-breakdown.png
+11-27 21:36:01.109  1717  1737 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/zh-CN/02-calendar.png
+11-27 21:36:01.111  2952  6071 I XmpUtil : XMP parse: only JPEG file is supported
+11-27 21:36:01.113  1717  1752 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/zh-CN/01-dashboard.png
+11-27 21:36:01.117  1717  5503 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/zh-CN/01-dashboard.png
+11-27 21:36:01.119  1717  1737 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/zh-CN/02-calendar.png
+11-27 21:36:01.122  2952  6072 I XmpUtil : XMP parse: only JPEG file is supported
+11-27 21:36:01.123  1717  6103 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/zh-CN/01-dashboard.png
+11-27 21:36:01.131  2952  6073 I XmpUtil : XMP parse: only JPEG file is supported
+11-27 21:36:01.133  1717  6103 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/id-ID/08-planning.png
+11-27 21:36:01.137  1717  1737 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/id-ID/07-ledger.png
+11-27 21:36:01.138  1717  1752 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/id-ID/08-planning.png
+11-27 21:36:01.140  1717  6103 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/id-ID/08-planning.png
+11-27 21:36:01.144  1717  1752 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/id-ID/07-ledger.png
+11-27 21:36:01.147  2952  6071 I XmpUtil : XMP parse: only JPEG file is supported
+11-27 21:36:01.148  1717  5503 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/id-ID/07-ledger.png
+11-27 21:36:01.156  1717  1752 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/id-ID/06-breakdown.png
+11-27 21:36:01.160  1717  1737 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/id-ID/06-breakdown.png
+11-27 21:36:01.162  2952  6072 I XmpUtil : XMP parse: only JPEG file is supported
+11-27 21:36:01.165  1717  5503 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/id-ID/06-breakdown.png
+11-27 21:36:01.166  1717  1752 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/id-ID/05-comparison.png
+11-27 21:36:01.171  2952  6073 I XmpUtil : XMP parse: only JPEG file is supported
+11-27 21:36:01.173  1717  1752 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/id-ID/05-comparison.png
+11-27 21:36:01.174  1717  1737 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/id-ID/04-payslips.png
+11-27 21:36:01.178  1717  5503 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/id-ID/05-comparison.png
+11-27 21:36:01.180  1717  6103 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/id-ID/04-payslips.png
+11-27 21:36:01.183  1717  5503 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/id-ID/04-payslips.png
+11-27 21:36:01.186  2952  6071 I XmpUtil : XMP parse: only JPEG file is supported
+11-27 21:36:01.191  1717  6103 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/id-ID/03-earnings.png
+11-27 21:36:01.192  2952  6072 I XmpUtil : XMP parse: only JPEG file is supported
+11-27 21:36:01.194  1717  6103 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/id-ID/02-calendar.png
+11-27 21:36:01.198  1717  5503 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/id-ID/02-calendar.png
+11-27 21:36:01.200  1717  1752 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/id-ID/02-calendar.png
+11-27 21:36:01.216  2952  6073 I XmpUtil : XMP parse: only JPEG file is supported
+11-27 21:36:01.217  1717  6103 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/id-ID/03-earnings.png
+11-27 21:36:01.220  1717  6103 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/id-ID/03-earnings.png
+11-27 21:36:01.223  1717  5503 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/id-ID/01-dashboard.png
+11-27 21:36:01.237  2952  6072 I XmpUtil : XMP parse: only JPEG file is supported
+11-27 21:36:01.240  1717  5503 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/id-ID/01-dashboard.png
+11-27 21:36:01.240  1717  6103 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/tr-TR/08-planning.png
+11-27 21:36:01.251  1717  1752 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/id-ID/01-dashboard.png
+11-27 21:36:01.253  1717  6103 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/tr-TR/08-planning.png
+11-27 21:36:01.255  1717  1752 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/tr-TR/08-planning.png
+11-27 21:36:01.301  1717  6092 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/zh-TW/.pending-1796420161-02-calendar.png
+11-27 21:36:01.304  1189  2677 E NetworkScheduler.ATC: Called cancelTask for already completed task com.google.android.gms/.phenotype.service.sync.PhenotypeConfigurator{u=0 tag="PhenotypeSyncImmediately" trigger=window{start=1s,end=2s,earliest=-193s,latest=-192s} requirements=[NET_CONNECTED] attributes=[PERSISTED] scheduled=-194s last_run=-190s jid=N/A status=ACTIVE retries=0 client_lib=GMS_TASK_SCHEDULER-201817000} :2
+11-27 21:36:01.426  1717  6092 D MediaProvider: Moving /storage/emulated/0/Pictures/Shiftrovia-QA/zh-TW/.pending-1796420161-02-calendar.png to /storage/emulated/0/Pictures/Shiftrovia-QA/zh-TW/02-calendar.png
+11-27 21:36:01.530  5777  5789 I .shiftrovia.ap: Background young concurrent copying GC freed 659358(16MB) AllocSpace objects, 4(316KB) LOS objects, 23% free, 38MB/49MB, paused 5.807ms total 71.826ms
+11-27 21:36:02.073  1717  6092 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/zh-TW/.pending-1796420162-03-earnings.png
+11-27 21:36:02.177  1717  6092 D MediaProvider: Moving /storage/emulated/0/Pictures/Shiftrovia-QA/zh-TW/.pending-1796420162-03-earnings.png to /storage/emulated/0/Pictures/Shiftrovia-QA/zh-TW/03-earnings.png
+11-27 21:36:02.325  1717  6092 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/zh-TW/.pending-1796420162-04-payslips.png
+11-27 21:36:02.431  1717  6111 D MediaProvider: Moving /storage/emulated/0/Pictures/Shiftrovia-QA/zh-TW/.pending-1796420162-04-payslips.png to /storage/emulated/0/Pictures/Shiftrovia-QA/zh-TW/04-payslips.png
+11-27 21:36:02.740  1717  6111 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/zh-TW/.pending-1796420162-05-comparison.png
+11-27 21:36:02.840  1717  6111 D MediaProvider: Moving /storage/emulated/0/Pictures/Shiftrovia-QA/zh-TW/.pending-1796420162-05-comparison.png to /storage/emulated/0/Pictures/Shiftrovia-QA/zh-TW/05-comparison.png
+11-27 21:36:02.979  1717  6111 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/zh-TW/.pending-1796420162-06-breakdown.png
+11-27 21:36:03.075  1717  6111 D MediaProvider: Moving /storage/emulated/0/Pictures/Shiftrovia-QA/zh-TW/.pending-1796420162-06-breakdown.png to /storage/emulated/0/Pictures/Shiftrovia-QA/zh-TW/06-breakdown.png
+11-27 21:36:03.214  1717  6111 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/zh-TW/.pending-1796420163-07-ledger.png
+11-27 21:36:03.317  1717  6111 D MediaProvider: Moving /storage/emulated/0/Pictures/Shiftrovia-QA/zh-TW/.pending-1796420163-07-ledger.png to /storage/emulated/0/Pictures/Shiftrovia-QA/zh-TW/07-ledger.png
+11-27 21:36:03.451  5777  5777 I TextToSpeech: Sucessfully bound to com.google.android.tts
+11-27 21:36:04.460  5777  5777 I TextToSpeech: Connected to ComponentInfo{com.google.android.tts/com.google.android.tts.service.GoogleTTSService}
+11-27 21:36:04.466  5827  5844 W TTS.Dispatcher: The requested voice is not available for this app identifier
+11-27 21:36:04.491  5827  5844 I TTS.GoogleTTSServiceImp: currentLocale = en-US
+11-27 21:36:04.494  5827  5844 W TTS.Dispatcher: The requested voice is not available for this app identifier
+11-27 21:36:04.495  5827  5844 I TTS.GoogleTTSServiceImp: For default lang en-us is name en-US-language (en-us-x-sfg-server)
+11-27 21:36:04.495  5777  5979 I TextToSpeech: Set up connection to ComponentInfo{com.google.android.tts/com.google.android.tts.service.GoogleTTSService}
+11-27 21:36:04.632  1717  6111 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/zh-TW/.pending-1796420164-08-planning.png
+11-27 21:36:04.691  1392  6113 I Vision  : Requesting optional module download of ocr.
+11-27 21:36:04.691  1392  6113 I Vision  : Checking for download completion for 309168 -- ocr
+11-27 21:36:04.737  1717  6111 D MediaProvider: Moving /storage/emulated/0/Pictures/Shiftrovia-QA/zh-TW/.pending-1796420164-08-planning.png to /storage/emulated/0/Pictures/Shiftrovia-QA/zh-TW/08-planning.png
+11-27 21:36:04.743   499   534 D EventSequenceValidator: Transition from ACTIVITY_FINISHED to INTENT_STARTED
+11-27 21:36:04.748   499   534 D EventSequenceValidator: Transition from INTENT_STARTED to ACTIVITY_LAUNCHED
+11-27 21:36:04.749  5777  5777 D LifecycleMonitor: Lifecycle status change: com.shiftrovia.app.MainActivity@1e2863b in: PAUSED
+11-27 21:36:04.749  5777  5777 V ActivityScenario: Update currentActivityStage to PAUSED, currentActivity=com.shiftrovia.app.MainActivity@1e2863b
+11-27 21:36:04.805   499   534 D EventSequenceValidator: Transition from ACTIVITY_LAUNCHED to ACTIVITY_CANCELLED
+11-27 21:36:04.913  2081  2323 W ThreadPoolDumper: Queue length for executor EventBus is now 11. Perhaps some tasks are too long, or the pool is too small.
+11-27 21:36:04.919  2081  2337 W LocationOracle: No location history returned by ContextManager
+11-27 21:36:04.931   499  5899 D HostConnection: HostConnection::get() New Host Connection established 0x782089d7e150, tid 5899
+11-27 21:36:04.935   499  5899 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID_EMU_vulkan ANDROID_EMU_deferred_vulkan_commands ANDROID_EMU_vulkan_null_optional_strings ANDROID_EMU_vulkan_create_resources_with_requirements ANDROID_EMU_YUV_Cache ANDROID_EMU_vulkan_ignored_handles ANDROID_EMU_has_shared_slots_host_memory_allocator ANDROID_EMU_vulkan_free_memory_sync ANDROID_EMU_vulkan_shader_float16_int8 ANDROID_EMU_vulkan_async_queue_submit ANDROID_EMU_sync_buffer_data ANDROID_EMU_vulkan_async_qsri ANDROID_EMU_read_color_buffer_dma ANDROID_EMU_hwc_color_transform ANDROID_EMU_hwc_display_power_mode GL_OES_EGL_image_external_essl3 GL_OES_vertex_array_object GL_KHR_texture_compression_astc_ldr ANDROID_EMU_host_side_tracing ANDROID_EMU_gles_max_version_3_0
+11-27 21:36:04.937   499  5899 D EGL_emulation: eglCreateContext: 0x782079e4c250: maj 3 min 0 rcv 3
+11-27 21:36:04.938   499  5899 D EGL_emulation: eglMakeCurrent: 0x782079e4c250: ver 3 0 (tinfo 0x782019dfbda0) (first time)
+11-27 21:36:04.943   359   359 E Layer   : [Surface(name=Task=17)/@0xf306f34 - animation-leash#0] No local sync point found
+11-27 21:36:04.943   359   359 E Layer   : [Surface(name=Task=1)/@0xfa88d7 - animation-leash#0] No local sync point found
+11-27 21:36:04.960   359   359 E Layer   : [Surface(name=Task=17)/@0xf306f34 - animation-leash#0] No local sync point found
+11-27 21:36:04.960   359   359 E Layer   : [Surface(name=Task=1)/@0xfa88d7 - animation-leash#0] No local sync point found
+11-27 21:36:05.025  5777  5777 D LifecycleMonitor: Lifecycle status change: com.shiftrovia.app.MainActivity@1e2863b in: STOPPED
+11-27 21:36:05.025  5777  5777 V ActivityScenario: Update currentActivityStage to STOPPED, currentActivity=com.shiftrovia.app.MainActivity@1e2863b
+11-27 21:36:05.036  2081  2081 I BgTaskExecutorImpl: Starting EXCLUSIVE background task TNG_MINUS_ONE_SYNC.
+11-27 21:36:05.060  2081  2323 I TngMinusOneSync: Syncing TNG:-1
+11-27 21:36:05.064  2081  2383 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.googlequicksearchbox/files/sharedminusonemodule/shared/SharedMinusOneData.pb.tmp
+11-27 21:36:05.079   902   920 I s.nexuslaunche: NativeAlloc concurrent copying GC freed 6453(390KB) AllocSpace objects, 0(0B) LOS objects, 49% free, 3743KB/7486KB, paused 13us total 138.519ms
+11-27 21:36:05.079   902   922 W System  : A resource failed to call release.
+11-27 21:36:05.080   902   922 I chatty  : uid=10155(com.google.android.apps.nexuslauncher) FinalizerDaemon identical 4 lines
+11-27 21:36:05.080   902   922 W System  : A resource failed to call release.
+11-27 21:36:05.098  5777  5777 D LifecycleMonitor: Lifecycle status change: com.shiftrovia.app.MainActivity@1e2863b in: DESTROYED
+11-27 21:36:05.098  5777  5777 V ActivityScenario: Update currentActivityStage to DESTROYED, currentActivity=null
+11-27 21:36:05.163  5777  5797 D IdlingRegistry: Unregistering idling resources: [androidx.compose.ui.test.EspressoLink@9c7f44b]
+11-27 21:36:05.165  5777  5797 I TestRunner: finished: captureEightActualScreensPerLocale(com.shiftrovia.app.StoreCaptureTest)

@@ -1,0 +1,18 @@
+11-27 21:02:54.171  5891  5911 I TestRunner: started: salaryMigrationKeepsJobsAndAllowsSalaryRecords(com.shiftrovia.app.MigrationTest)
+11-27 21:02:54.176   897   897 E libprocessgroup: set_timerslack_ns write failed: Operation not permitted
+11-27 21:02:54.179   897   897 E libprocessgroup: set_timerslack_ns write failed: Operation not permitted
+11-27 21:02:54.193   897   897 D RecentsOrientedState: current RecentsOrientedState: [this=RecentsOrientedState@adc826f mOrientationHandler=PortraitPagedViewHandler@769aa54 mDisplayRotation=0 mTouchRotation=0 mRecentsActivityRotation=0 isRecentsActivityRotationAllowed=false mSystemRotation=true mFlags=299]
+11-27 21:02:54.193   897   897 D RecentsOrientedState: current RecentsOrientedState: [this=RecentsOrientedState@adc826f mOrientationHandler=PortraitPagedViewHandler@769aa54 mDisplayRotation=0 mTouchRotation=0 mRecentsActivityRotation=0 isRecentsActivityRotationAllowed=false mSystemRotation=true mFlags=299]
+11-27 21:02:54.208   700   721 I ndroid.systemu: NativeAlloc concurrent copying GC freed 33970(1651KB) AllocSpace objects, 2(40KB) LOS objects, 49% free, 7829KB/15MB, paused 32us total 386.894ms
+11-27 21:02:54.322   897   897 E libprocessgroup: set_timerslack_ns write failed: Operation not permitted
+11-27 21:02:54.334   286   286 I Zygote  : Process 5274 exited due to signal 9 (Killed)
+11-27 21:02:54.345   496   538 I libprocessgroup: Successfully killed process cgroup uid 10140 pid 5274 in 328ms
+11-27 21:02:54.502   496  6063 D HostConnection: HostConnection::get() New Host Connection established 0x786412c945d0, tid 6063
+11-27 21:02:54.529   347   347 E Layer   : [Surface(name=Task=1)/@0x1eee8c - animation-leash#0] No local sync point found
+11-27 21:02:54.529   347   347 I chatty  : uid=1000(system) /system/bin/surfaceflinger identical 1 line
+11-27 21:02:54.529   347   347 E Layer   : [Surface(name=Task=1)/@0x1eee8c - animation-leash#0] No local sync point found
+11-27 21:02:54.529   347   347 E Layer   : [Surface(name=Task=10)/@0x62269d5 - animation-leash#0] No local sync point found
+11-27 21:02:54.529   347   347 I chatty  : uid=1000(system) /system/bin/surfaceflinger identical 1 line
+11-27 21:02:54.529   347   347 E Layer   : [Surface(name=Task=10)/@0x62269d5 - animation-leash#0] No local sync point found
+11-27 21:02:54.595   496  6063 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID_EMU_vulkan ANDROID_EMU_deferred_vulkan_commands ANDROID_EMU_vulkan_null_optional_strings ANDROID_EMU_vulkan_create_resources_with_requirements ANDROID_EMU_YUV_Cache ANDROID_EMU_vulkan_ignored_handles ANDROID_EMU_has_shared_slots_host_memory_allocator ANDROID_EMU_vulkan_free_memory_sync ANDROID_EMU_vulkan_shader_float16_int8 ANDROID_EMU_vulkan_async_queue_submit ANDROID_EMU_sync_buffer_data ANDROID_EMU_vulkan_async_qsri ANDROID_EMU_read_color_buffer_dma ANDROID_EMU_hwc_color_transform ANDROID_EMU_hwc_display_power_mode GL_OES_EGL_image_external_essl3 GL_OES_vertex_array_object GL_KHR_texture_compression_astc_ldr ANDROID_EMU_host_side_tracing ANDROID_EMU_gles_max_version_3_0
+11-27 21:02:54.626  5891  5911 I TestRunner: finished: salaryMigrationKeepsJobsAndAllowsSalaryRecords(com.shiftrovia.app.MigrationTest)

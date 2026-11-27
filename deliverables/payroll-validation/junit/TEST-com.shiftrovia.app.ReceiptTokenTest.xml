@@ -1,13 +1,13 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testsuite name="com.shiftrovia.app.ReceiptTokenTest" tests="7" skipped="0" failures="0" errors="0" timestamp="2026-11-27T19:22:26.141Z" hostname="DESKTOP-MAKK9CA" time="1.644">
+<testsuite name="com.shiftrovia.app.ReceiptTokenTest" tests="7" skipped="0" failures="0" errors="0" timestamp="2026-11-27T21:31:25.773Z" hostname="DESKTOP-MAKK9CA" time="1.125">
   <properties/>
-  <testcase name="wrongUserIsRejected" classname="com.shiftrovia.app.ReceiptTokenTest" time="0.256"/>
-  <testcase name="verifiedActiveReceipt" classname="com.shiftrovia.app.ReceiptTokenTest" time="0.238"/>
-  <testcase name="sandboxIsNotProductionEntitlement" classname="com.shiftrovia.app.ReceiptTokenTest" time="0.302"/>
-  <testcase name="cancellationCannotRemainActive" classname="com.shiftrovia.app.ReceiptTokenTest" time="0.322"/>
-  <testcase name="expiredProofIsNotGranted" classname="com.shiftrovia.app.ReceiptTokenTest" time="0.152"/>
-  <testcase name="wrongSkuIsRejected" classname="com.shiftrovia.app.ReceiptTokenTest" time="0.135"/>
-  <testcase name="alteredPayloadFailsSignature" classname="com.shiftrovia.app.ReceiptTokenTest" time="0.237"/>
+  <testcase name="wrongUserIsRejected" classname="com.shiftrovia.app.ReceiptTokenTest" time="0.277"/>
+  <testcase name="verifiedActiveReceipt" classname="com.shiftrovia.app.ReceiptTokenTest" time="0.243"/>
+  <testcase name="sandboxIsNotProductionEntitlement" classname="com.shiftrovia.app.ReceiptTokenTest" time="0.112"/>
+  <testcase name="cancellationCannotRemainActive" classname="com.shiftrovia.app.ReceiptTokenTest" time="0.156"/>
+  <testcase name="expiredProofIsNotGranted" classname="com.shiftrovia.app.ReceiptTokenTest" time="0.079"/>
+  <testcase name="wrongSkuIsRejected" classname="com.shiftrovia.app.ReceiptTokenTest" time="0.109"/>
+  <testcase name="alteredPayloadFailsSignature" classname="com.shiftrovia.app.ReceiptTokenTest" time="0.147"/>
   <system-out><![CDATA[]]></system-out>
   <system-err><![CDATA[]]></system-err>
 </testsuite>

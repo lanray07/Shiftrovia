@@ -1,0 +1,5 @@
+11-27 21:34:01.436  5777  5797 I TestRunner: started: generatedMultilingualPdfOpensAndPaginatesInAndroid(com.shiftrovia.app.PersistenceTest)
+11-27 21:34:01.513  5777  5789 I .shiftrovia.ap: Background concurrent copying GC freed 833361(25MB) AllocSpace objects, 4(196KB) LOS objects, 49% free, 15MB/30MB, paused 18us total 146.867ms
+11-27 21:34:01.524  5777  5791 W System  : A resource failed to call release.
+11-27 21:34:01.525  5777  5791 W System  : A resource failed to call dispose.
+11-27 21:34:01.759  5777  5797 I TestRunner: finished: generatedMultilingualPdfOpensAndPaginatesInAndroid(com.shiftrovia.app.PersistenceTest)

@@ -1,0 +1,8 @@
+11-27 21:02:41.496  5891  5911 I TestRunner: started: encryptedRestorePreservesFinancialSnapshotsAndRekeysDocuments(com.shiftrovia.app.BackupTest)
+11-27 21:02:41.552   427   427 I keystore: del USRPKEY_shiftrovia_documents 10167
+11-27 21:02:41.553   427   427 I keystore: del USRSKEY_shiftrovia_documents 10167
+11-27 21:02:41.553   427   427 I keystore: del USRCERT_shiftrovia_documents 10167
+11-27 21:02:41.554   427   427 I keystore: del CACERT_shiftrovia_documents 10167
+11-27 21:02:41.685  5891  5902 I .shiftrovia.ap: JIT allocated 59KB for compiled code of com.shiftrovia.core.Estimate com.shiftrovia.core.EarningsEngine.calculate(com.shiftrovia.core.PayPeriod, java.util.List, boolean, com.shiftrovia.core.SalaryPayment)
+11-27 21:02:41.685  5891  5902 I .shiftrovia.ap: Compiler allocated 5232KB to compile com.shiftrovia.core.Estimate com.shiftrovia.core.EarningsEngine.calculate(com.shiftrovia.core.PayPeriod, java.util.List, boolean, com.shiftrovia.core.SalaryPayment)
+11-27 21:02:44.153  5891  5911 I TestRunner: finished: encryptedRestorePreservesFinancialSnapshotsAndRekeysDocuments(com.shiftrovia.app.BackupTest)

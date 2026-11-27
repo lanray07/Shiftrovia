@@ -1,11 +1,13 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testsuite name="com.shiftrovia.app.SnapshotTest" tests="8" skipped="0" failures="0" errors="0" timestamp="2026-11-27T19:22:27.791Z" hostname="DESKTOP-MAKK9CA" time="0.2">
+<testsuite name="com.shiftrovia.app.SnapshotTest" tests="10" skipped="0" failures="0" errors="0" timestamp="2026-11-27T21:31:26.905Z" hostname="DESKTOP-MAKK9CA" time="0.264">
   <properties/>
-  <testcase name="csvEscapesQuotationMarksAndFormulaStarts" classname="com.shiftrovia.app.SnapshotTest" time="0.08"/>
-  <testcase name="repeatingFractionLedgerAmountsPersistAsStrings" classname="com.shiftrovia.app.SnapshotTest" time="0.069"/>
-  <testcase name="futureRateEditCannotMutateSerializedSnapshot" classname="com.shiftrovia.app.SnapshotTest" time="0.015"/>
-  <testcase name="fixedPaymentAndSelectedRoundingSurviveSnapshot" classname="com.shiftrovia.app.SnapshotTest" time="0.015"/>
-  <testcase name="savedComparisonRetainsAllRowsAndFindings" classname="com.shiftrovia.app.SnapshotTest" time="0.011"/>
+  <testcase name="csvEscapesQuotationMarksAndFormulaStarts" classname="com.shiftrovia.app.SnapshotTest" time="0.075"/>
+  <testcase name="repeatingFractionLedgerAmountsPersistAsStrings" classname="com.shiftrovia.app.SnapshotTest" time="0.076"/>
+  <testcase name="futureRateEditCannotMutateSerializedSnapshot" classname="com.shiftrovia.app.SnapshotTest" time="0.031"/>
+  <testcase name="fixedPaymentAndSelectedRoundingSurviveSnapshot" classname="com.shiftrovia.app.SnapshotTest" time="0.023"/>
+  <testcase name="unknownLedgerAmountsDoNotBecomeZeroAfterSerialization" classname="com.shiftrovia.app.SnapshotTest" time="0.009"/>
+  <testcase name="salarySnapshotKeepsAnnualInputsAndConfirmedPeriod" classname="com.shiftrovia.app.SnapshotTest" time="0.017"/>
+  <testcase name="savedComparisonRetainsAllRowsAndFindings" classname="com.shiftrovia.app.SnapshotTest" time="0.02"/>
   <testcase name="shiftRateAndRulesRoundTripExactly" classname="com.shiftrovia.app.SnapshotTest" time="0.002"/>
   <testcase name="historicalSnapshotsDefaultToOriginalRounding" classname="com.shiftrovia.app.SnapshotTest" time="0.006"/>
   <testcase name="optionalPayslipAmountsRetainNullAndScale" classname="com.shiftrovia.app.SnapshotTest" time="0.001"/>

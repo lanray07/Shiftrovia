@@ -140,6 +140,37 @@ Tests: 3; failures: 0; errors: 0; skipped: 0.
 | localNineSurvivesDstAndUsesRequestedFrequency | PASS |
 | monthEndDoesNotSkipFebruaryOrDrift | PASS |
 
+## com.shiftrovia.core.SalaryAssistantTest
+
+Tests: 24; failures: 0; errors: 0; skipped: 0.
+
+| Test | Status |
+|---|---|
+| missingHourlyRatesRemainUnknownWhileKnownAllowancesStayVisible | PASS |
+| exactDraftAndOvernightAreReviewable | PASS |
+| salaryWorksWithoutInventedWorkOrHourlyRate | PASS |
+| conflictingDatesRejected | PASS |
+| adjustmentsRequireExplanation | PASS |
+| recordedBonusAndExplainedAdjustmentHaveSeparateLedgerCategories | PASS |
+| explicitExtrasUseRecordedRates | PASS |
+| salaryRetainsRecordedWorkValidationGuards | PASS |
+| salaryCannotCrossEmployerOrCurrencyScope | PASS |
+| dstAmbiguityRequiresClarification | PASS |
+| summariesRespectScope | PASS |
+| annualCalculatorUsesExplicitPaymentCount | PASS |
+| salaryDoesNotDoubleCountHourlyBaseOrExtras | PASS |
+| overlappingAndPartialPeriodsBlock | PASS |
+| missingSalaryMoneyStaysUnknownInTheComparisonRows | PASS |
+| localeCaseFoldingAndArabicDiacriticsAreHandled | PASS |
+| ambiguousDateRejected | PASS |
+| adjustedSalaryNeedsExplanation | PASS |
+| annualSnapshotIsIndependentOfFutureChanges | PASS |
+| missingNextSalaryPeriodCannotSilentlyRevertToHourly | PASS |
+| missingExtraRateBlocksComparison | PASS |
+| unsupportedCompoundsDoNotMatchEmbeddedRelativeWords | PASS |
+| localizedRelativeDate | PASS |
+| unconfirmedSalaryCannotMatch | PASS |
+
 ## com.shiftrovia.core.WorkloadTest
 
 Tests: 3; failures: 0; errors: 0; skipped: 0.
@@ -179,7 +210,7 @@ Tests: 7; failures: 0; errors: 0; skipped: 0.
 
 ## com.shiftrovia.app.SnapshotTest
 
-Tests: 8; failures: 0; errors: 0; skipped: 0.
+Tests: 10; failures: 0; errors: 0; skipped: 0.
 
 | Test | Status |
 |---|---|
@@ -187,6 +218,8 @@ Tests: 8; failures: 0; errors: 0; skipped: 0.
 | repeatingFractionLedgerAmountsPersistAsStrings | PASS |
 | futureRateEditCannotMutateSerializedSnapshot | PASS |
 | fixedPaymentAndSelectedRoundingSurviveSnapshot | PASS |
+| unknownLedgerAmountsDoNotBecomeZeroAfterSerialization | PASS |
+| salarySnapshotKeepsAnnualInputsAndConfirmedPeriod | PASS |
 | savedComparisonRetainsAllRowsAndFindings | PASS |
 | shiftRateAndRulesRoundTripExactly | PASS |
 | historicalSnapshotsDefaultToOriginalRounding | PASS |

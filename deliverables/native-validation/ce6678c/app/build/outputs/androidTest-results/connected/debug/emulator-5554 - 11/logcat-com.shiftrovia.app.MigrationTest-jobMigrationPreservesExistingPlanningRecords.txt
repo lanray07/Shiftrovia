@@ -1,0 +1,9 @@
+11-27 21:33:49.536  5777  5797 I TestRunner: started: jobMigrationPreservesExistingPlanningRecords(com.shiftrovia.app.MigrationTest)
+11-27 21:33:49.577   359   359 E Layer   : [Surface(name=Task=10)/@0x47848b8 - animation-leash#0] No local sync point found
+11-27 21:33:49.577   359   359 E Layer   : [Surface(name=Task=10)/@0x47848b8 - animation-leash#0] No local sync point found
+11-27 21:33:49.577   359   359 E Layer   : [Surface(name=Task=1)/@0xfa88d7 - animation-leash#0] No local sync point found
+11-27 21:33:49.577   359   359 E Layer   : [Surface(name=Task=1)/@0xfa88d7 - animation-leash#0] No local sync point found
+11-27 21:33:49.648  2081  2323 W ThreadPoolDumper: Queue length for executor EventBus is now 11. Perhaps some tasks are too long, or the pool is too small.
+11-27 21:33:49.739  2081  2337 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.googlequicksearchbox/files/sharedminusonemodule/shared/SharedMinusOneData.pb.tmp
+11-27 21:33:49.740  2081  2081 I BgTaskExecutorImpl: Starting EXCLUSIVE background task TNG_MINUS_ONE_SYNC.
+11-27 21:33:49.763  5777  5797 I TestRunner: finished: jobMigrationPreservesExistingPlanningRecords(com.shiftrovia.app.MigrationTest)

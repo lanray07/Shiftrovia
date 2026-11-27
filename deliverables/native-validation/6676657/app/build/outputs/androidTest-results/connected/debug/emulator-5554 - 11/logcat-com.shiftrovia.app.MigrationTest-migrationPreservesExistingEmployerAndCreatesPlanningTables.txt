@@ -1,0 +1,10 @@
+11-27 21:02:54.729  5891  5911 I TestRunner: started: migrationPreservesExistingEmployerAndCreatesPlanningTables(com.shiftrovia.app.MigrationTest)
+11-27 21:02:54.749   416   416 I perfetto: probes_producer.cc:329  Producer stop (id=2)
+11-27 21:02:54.749   417   417 E libc    : The property "ro.build.fingerprint" has a value with length 92 that is too large for __system_property_get()/__system_property_read(); use __system_property_read_callback() instead.
+11-27 21:02:54.768   496  6063 D EGL_emulation: eglCreateContext: 0x786402d4bbc0: maj 3 min 0 rcv 3
+11-27 21:02:54.776   496  6063 D EGL_emulation: eglMakeCurrent: 0x786402d4bbc0: ver 3 0 (tinfo 0x7863a2d911e0) (first time)
+11-27 21:02:54.780   347   347 E Layer   : [Surface(name=Task=1)/@0x1eee8c - animation-leash#0] No local sync point found
+11-27 21:02:54.780   347   347 E Layer   : [Surface(name=Task=10)/@0x62269d5 - animation-leash#0] No local sync point found
+11-27 21:02:54.781   417   417 I perfetto: ng_service_impl.cc:1948 Tracing session 2 ended, total sessions:1
+11-27 21:02:54.850  1883  2215 W ThreadPoolDumper: Queue length for executor EventBus is now 11. Perhaps some tasks are too long, or the pool is too small.
+11-27 21:02:54.854  5891  5911 I TestRunner: finished: migrationPreservesExistingEmployerAndCreatesPlanningTables(com.shiftrovia.app.MigrationTest)
