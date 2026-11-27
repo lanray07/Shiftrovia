@@ -271,6 +271,10 @@
     <string name="hourly_allowance">Acesso por hora paga</string>
     <string name="allowance_include_ot">Aplique melhorias para minutos de tempo excedente</string>
     <string name="rate_precision">As taxas mantêm a sua precisão introduzida; os totos pagos usam a precisão da moeda.</string>
+    <string name="premium_active">Principais direitos verificados</string>
+    <string name="buy_premium">Desbloqueio Premium</string>
+    <string name="restore_purchases">Restaurar compras</string>
+    <string name="purchase_error">A verificação do armazém ou receita não poderia ser concluída. um pagamento ainda pode precisar de verificação. tente restaurar compras; seus registros de trabalho permanecem disponíveis.</string>
     <string-array name="voice_commands">
         <item>dashboard em</item>
         <item>calendário</item>

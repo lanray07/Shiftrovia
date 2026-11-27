@@ -271,6 +271,10 @@
     <string name="hourly_allowance">給料時間ごとに</string>
     <string name="allowance_include_ot">過剰時間の改善を数分に適用</string>
     <string name="rate_precision">利率は正確性を維持し、支払い合計は通貨の正確性を使用する。</string>
+    <string name="premium_active">プレミアム認定</string>
+    <string name="buy_premium">プレミアム 解除</string>
+    <string name="restore_purchases">購入回復</string>
+    <string name="purchase_error">ストアまたは受信確認は完了できませんでした 支払いはまだ確認が必要かもしれません 購入を復元しようとします あなたの作業記録は利用可能です。</string>
     <string-array name="voice_commands">
         <item>ダッシュボード</item>
         <item>日程</item>

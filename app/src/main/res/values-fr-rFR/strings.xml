@@ -271,6 +271,10 @@
     <string name="hourly_allowance">Les crédits par heure payée</string>
     <string name="allowance_include_ot">Application de renforcements à des minutes de surtime</string>
     <string name="rate_precision">Les taux maintiennent leur précision entrée; les totalités payées utilisent la précision de la monnaie.</string>
+    <string name="premium_active">Les droits de prémium vérifiés</string>
+    <string name="buy_premium">Débarquement Premium</string>
+    <string name="restore_purchases">Restaurer les achats</string>
+    <string name="purchase_error">La vérification de l\'entrepôt ou de la réception ne pouvait pas être complétée. Un paiement peut encore nécessiter une vérification. Essayez de restaurer les achats; vos dossiers de travail restent disponibles.</string>
     <string-array name="voice_commands">
         <item>tableau de bord</item>
         <item>calendrier</item>

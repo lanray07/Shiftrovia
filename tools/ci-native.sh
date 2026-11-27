@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 set -euo pipefail
 collect() {
-  adb pull /sdcard/Android/data/com.shiftrovia.app/files/qa native-captures || true
+  adb pull /sdcard/Pictures/Shiftrovia-QA native-captures || true
   adb logcat -d -t 500 > native-logcat.txt || true
 }
 trap collect EXIT

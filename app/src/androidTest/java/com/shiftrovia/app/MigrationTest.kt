@@ -19,4 +19,10 @@ class MigrationTest {
         migrated.execSQL("INSERT INTO leave_policies(employerId,start,endInclusive,entitlementMinutes) VALUES('retained','2026-01-01','2026-12-31',12000)")
         migrated.close()
     }
+    @Test fun jobMigrationPreservesExistingPlanningRecords(){
+        helper.createDatabase("migration-2-3",2).apply{execSQL("INSERT INTO employers(id,name,currency,rate,archived) VALUES('retained','Existing employer','GBP','15',0)");execSQL("INSERT INTO leave_policies(employerId,start,endInclusive,entitlementMinutes) VALUES('retained','2026-01-01','2026-12-31',12000)");close()}
+        val migrated=helper.runMigrationsAndValidate("migration-2-3",3,true,MIGRATION_2_3)
+        migrated.query("SELECT entitlementMinutes FROM leave_policies").use{assertTrue(it.moveToFirst());assertEquals(12000L,it.getLong(0))}
+        migrated.close()
+    }
 }

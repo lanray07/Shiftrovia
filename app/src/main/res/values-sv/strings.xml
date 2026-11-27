@@ -271,6 +271,10 @@
     <string name="hourly_allowance">Tillstånd per betald timme</string>
     <string name="allowance_include_ot">Applicera förbättringar till övertid minuter</string>
     <string name="rate_precision">Räntorna håller sin inskrivna noggrannhet; betalda totaler använder valutan noggrannhet.</string>
+    <string name="premium_active">Premium-rättigheter verifierade</string>
+    <string name="buy_premium">Överlåt Premium</string>
+    <string name="restore_purchases">Återställ köp</string>
+    <string name="purchase_error">Försäljnings- eller mottagningsverifiering kunde inte slutföras. En betalning kan fortfarande behöva verifiering. Försök att återställa inköp; dina arbetsuppgifter förblir tillgängliga.</string>
     <string-array name="voice_commands">
         <item>dashboard</item>
         <item>kalender</item>

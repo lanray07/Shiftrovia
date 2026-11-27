@@ -271,6 +271,10 @@
     <string name="hourly_allowance">Opłata za godzinę</string>
     <string name="allowance_include_ot">Wprowadź poprawki do minut nadmiernego czasu</string>
     <string name="rate_precision">Kursy zachowują ich dokładność; płatne sumy wykorzystują dokładność waluty.</string>
+    <string name="premium_active">Przekonane prawa premium</string>
+    <string name="buy_premium">Wyłączanie Premium</string>
+    <string name="restore_purchases">Przywrócenie zakupów</string>
+    <string name="purchase_error">Spółka lub weryfikacja odbioru nie mogła być zakończona. płatność może nadal wymagać weryfikacji. spróbuj odzyskać zakupy; Twoje rekordy pracy pozostają dostępne.</string>
     <string-array name="voice_commands">
         <item>dashboardy</item>
         <item>kalendarz</item>

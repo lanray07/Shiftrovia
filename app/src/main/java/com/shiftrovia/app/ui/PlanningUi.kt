@@ -23,9 +23,12 @@ import org.json.JSONObject
     var patternEditor by remember { mutableStateOf<PatternEntity?>(null) }; var addPattern by remember { mutableStateOf(false) }
     var leaveEditor by remember { mutableStateOf<LeaveEntity?>(null) }; var addLeave by remember { mutableStateOf(false) }
     var policy by remember { mutableStateOf(false) }; var pay by remember { mutableStateOf(false) }
+    var jobEditor by remember{mutableStateOf<JobEntity?>(null)};var addJob by remember{mutableStateOf(false)}
     TextButton(back) { Text(tr(R.string.back)) }
     PageTitle(tr(R.string.planning_title), tr(R.string.planning_intro))
     EmployerChoice(state, employer) { employer = it }
+    Panel{Text(tr(R.string.local_assistant),style=MaterialTheme.typography.titleLarge);Text(tr(R.string.local_assistant_note));Text(tr(R.string.assistant_summary).format(locale(),state.shifts.count{it.employerId==employer&&it.status==ShiftStatus.COMPLETED},state.shifts.count{it.employerId==employer&&it.status==ShiftStatus.SCHEDULED}))}
+    Panel {Text(tr(R.string.jobs),style=MaterialTheme.typography.titleLarge);Action(R.string.add_job){addJob=true};state.jobs.filter{it.employerId==employer}.forEach{job->TextButton({jobEditor=job;addJob=true}){Text(job.title+" · "+job.effectiveFrom)}}}
     Panel {
         Text(tr(R.string.pay_settings), style = MaterialTheme.typography.titleLarge)
         state.planning.pay.find { it.employerId == employer }?.let { config ->
@@ -63,6 +66,12 @@ import org.json.JSONObject
     if (addLeave) LeaveDialog(employer, leaveEditor, model) { addLeave = false; leaveEditor = null }
     if (policy) LeavePolicyDialog(state, employer, model) { policy = false }
     if (pay) PaySettingsDialog(state, employer, model) { pay = false }
+    if(addJob)JobDialog(state,employer,jobEditor,model){addJob=false;jobEditor=null}
+}
+
+@Composable fun JobDialog(state:AppState,employer:String,previous:JobEntity?,model:AppModel,dismiss:()->Unit){
+    var title by rememberSaveable{mutableStateOf(previous?.title ?: "")};var rate by rememberSaveable{mutableStateOf(previous?.rate ?: "")};var from by rememberSaveable{mutableStateOf(previous?.effectiveFrom ?: LocalDate.now().toString())};var archived by rememberSaveable{mutableStateOf(previous?.archived ?: false)};var invalid by remember{mutableStateOf(false)}
+    FormDialog(R.string.jobs,dismiss){Field(R.string.job_title,title,{title=it});Field(R.string.hourly_rate,rate,{rate=it});DateField(R.string.effective_date,from){from=it};Toggle(R.string.archived,archived,{archived=it});Text(tr(R.string.job_rate_note));if(invalid)Text(tr(R.string.invalid_input));Action(R.string.save){runCatching{require(title.isNotBlank());LocalDate.parse(from);val amount=rate.takeIf{it.isNotBlank()}?.let(::decimal);amount?.let{validateAmount(it);require(it>=ZERO)};val currency=state.employers.first{it.id==employer}.currency;model.job(JobEntity(previous?.id?:UUID.randomUUID().toString(),employer,title,amount?.toPlainString(),currency,from,archived));dismiss()}.onFailure{invalid=true}}}
 }
 
 @Composable fun PatternDialog(state: AppState, employer: String, previous: PatternEntity?, model: AppModel, dismiss: () -> Unit) {

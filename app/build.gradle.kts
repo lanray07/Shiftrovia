@@ -14,17 +14,27 @@ android {
         versionCode = 1
         versionName = "0.1.0"
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
+        fun literal(value:String)="\""+value.replace("\\","\\\\").replace("\"","\\\"").replace("\n","\\n")+"\""
+        val approvedSku=providers.gradleProperty("amazonSku").orElse("").get()
+        val verifierUrl=providers.gradleProperty("receiptVerifierUrl").orElse("").get()
+        buildConfigField("String","AMAZON_SKU",literal(approvedSku))
+        buildConfigField("String","RECEIPT_VERIFIER_URL",literal(verifierUrl))
+        buildConfigField("boolean","RECEIPT_SANDBOX","false")
     }
-    buildFeatures { compose = true }
+    buildFeatures { compose = true; buildConfig = true }
     sourceSets["androidTest"].assets.srcDir("$projectDir/schemas")
     bundle { language { enableSplit = false } }
     compileOptions { sourceCompatibility = JavaVersion.VERSION_17; targetCompatibility = JavaVersion.VERSION_17 }
     kotlinOptions { jvmTarget = "17" }
-    buildTypes { release { isMinifyEnabled = false } }
+    buildTypes {
+        debug { buildConfigField("boolean","RECEIPT_SANDBOX",(providers.gradleProperty("receiptSandbox").orNull?.toBooleanStrictOrNull() ?: false).toString()) }
+        release { isMinifyEnabled = false;buildConfigField("boolean","RECEIPT_SANDBOX","false") }
+    }
 }
 ksp { arg("room.schemaLocation", "$projectDir/schemas") }
 dependencies {
     implementation(project(":core"))
+    implementation("com.amazon.device:amazon-appstore-sdk:3.0.9")
     implementation(platform("androidx.compose:compose-bom:2024.12.01"))
     implementation("androidx.activity:activity-compose:1.10.1")
     implementation("androidx.compose.material3:material3")

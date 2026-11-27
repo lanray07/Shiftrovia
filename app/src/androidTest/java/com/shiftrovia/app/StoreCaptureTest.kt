@@ -29,18 +29,17 @@ class StoreCaptureTest {
             val period=PayPeriod("capture",LocalDate.parse("2026-11-01"),LocalDate.parse("2026-11-30"),ZoneId.of("Europe/London"),"GBP")
             val e=EarningsEngine.calculate(period,shifts)
             val slip=Payslip("capture-slip","capture",period.start,period.endInclusive,"GBP",null,decimal("128"),decimal("24"),decimal("1920"),decimal("510"),decimal("8"),ZERO,ZERO,decimal("2438"),decimal("438"),decimal("2000"),true,true)
-            db.records().insertRevision(PayslipRevision("capture-revision",slip.id,1,"capture",Instant.now().toString(),Codec.payslip(slip),Codec.estimate(e),"[]",Codec.comparison(ComparisonEngine.compare(e,slip))))
+            db.records().insertRevision(PayslipRevision("capture-revision",slip.id,1,"capture",Instant.now().toString(),Codec.payslip(slip),Codec.estimate(e),org.json.JSONArray(shifts.map(Codec::shift)).toString(),Codec.comparison(ComparisonEngine.compare(e,slip))))
             db.records().saveLeavePolicy(LeavePolicy("capture","2026-01-01","2026-12-31",12000))
             db.records().saveLeave(LeaveEntity("leave","capture","2026-11-25",480,true,""))
             db.records().savePayConfig(PayConfig("capture",PayFrequency.MONTHLY.name,"2026-01-01","2026-12-01","Europe/London",Allocation.SPLIT.name))
         }
         val locales=listOf("en-GB","en-US","en-AU","fr-FR","fr-CA","es-ES","es-419","de-DE","it-IT","pt-BR","pt-PT","nl-NL","pl-PL","sv-SE","ar","hi-IN","ja-JP","ko-KR","tr-TR","id-ID","zh-CN","zh-TW")
-        val directory=java.io.File(context.getExternalFilesDir(null),"qa/store").apply{mkdirs()}
         ActivityScenario.launch(MainActivity::class.java).use { scenario ->
             locales.forEach { locale ->
                 scenario.onActivity{ViewModelProvider(it)[AppModel::class.java].locale(locale)}
                 compose.waitUntil(15000){compose.onAllNodesWithTag("locale:$locale").fetchSemanticsNodes().isNotEmpty()}
-                fun capture(name:String){compose.waitForIdle();val file=java.io.File(directory,"$locale/$name.png");file.parentFile!!.mkdirs();file.outputStream().use{compose.onRoot().captureToImage().asAndroidBitmap().compress(android.graphics.Bitmap.CompressFormat.PNG,100,it)}}
+                fun capture(name:String){compose.waitForIdle();saveQaCapture(context,locale,name,compose.onRoot().captureToImage().asAndroidBitmap())}
                 for((tab,name) in listOf(0 to "01-dashboard",1 to "02-calendar",2 to "03-earnings",3 to "04-payslips")){compose.onNodeWithTag("nav:$tab").performClick();capture(name)}
                 // Period dates and the saved revision identify the actual record independently of language.
                 val localeContext=context.createConfigurationContext(android.content.res.Configuration(context.resources.configuration).apply{setLocale(Locale.forLanguageTag(locale))})

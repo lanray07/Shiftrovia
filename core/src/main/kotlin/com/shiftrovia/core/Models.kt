@@ -51,7 +51,7 @@ data class Shift(val id: String, val employerId: String, val start: ZonedDateTim
     val currency: String, val hourlyRate: BigDecimal?, val status: ShiftStatus = ShiftStatus.COMPLETED,
     val breaks: List<Break> = emptyList(), val manualOvertimeMinutes: Long = 0,
     val overtimeMultiplier: BigDecimal = BigDecimal.ONE, val rules: List<OvertimeRule> = emptyList(),
-    val allowances: List<Allowance> = emptyList(), val method: ClockMethod = ClockMethod.ELAPSED) {
+    val allowances: List<Allowance> = emptyList(), val method: ClockMethod = ClockMethod.ELAPSED,val jobId:String?=null) {
     init {
         MoneyPolicy(currency)
         require(end.toInstant() > start.toInstant())

@@ -271,6 +271,10 @@
     <string name="hourly_allowance">Subvenciones por hora pagada</string>
     <string name="allowance_include_ot">Aplique mejoras a minutos de tiempo excesivo</string>
     <string name="rate_precision">Los tipos de interés mantienen su precisión introducida; los totales pagados utilizan la precisión de la moneda.</string>
+    <string name="premium_active">El derecho de prémios confirmado</string>
+    <string name="buy_premium">Desbloqueo Premium</string>
+    <string name="restore_purchases">Restaurar las compras</string>
+    <string name="purchase_error">La verificación del almacenamiento o de la recepción no podría ser completa. Un pago puede seguir necesitando verificación. Trate de restaurar las compras; sus registros de trabajo permanecen disponibles.</string>
     <string-array name="voice_commands">
         <item>inicio</item>
         <item>calendario</item>

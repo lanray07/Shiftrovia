@@ -269,5 +269,9 @@
   "night_window_end": "Enhancement window end · optional HH:MM",
   "hourly_allowance": "Allowance per paid hour",
   "allowance_include_ot": "Apply enhancements to overtime minutes",
-  "rate_precision": "Rates keep their entered precision; paid totals use the currency’s precision."
+  "rate_precision": "Rates keep their entered precision; paid totals use the currency’s precision.",
+  "premium_active": "Premium entitlement verified",
+  "buy_premium": "Unlock Premium",
+  "restore_purchases": "Restore purchases",
+  "purchase_error": "The store or receipt verification could not complete. A payment may still need verification. Try restoring purchases; your work records remain available."
 }

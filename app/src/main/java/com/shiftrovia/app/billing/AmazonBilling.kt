@@ -1,0 +1,80 @@
+package com.shiftrovia.app.billing
+
+import android.content.Context
+import com.amazon.device.iap.*
+import com.amazon.device.iap.model.*
+import com.shiftrovia.app.BuildConfig
+import kotlinx.coroutines.*
+import kotlinx.coroutines.flow.MutableStateFlow
+import org.json.JSONObject
+import java.net.URI
+import java.net.HttpURLConnection
+import java.util.concurrent.ConcurrentHashMap
+
+data class StoreState(val configured:Boolean=false,val price:String?=null,val title:String?=null,val active:Boolean=false,val busy:Boolean=false,val error:Boolean=false)
+/** SDK callbacks are never sufficient to grant Premium; a pinned server signature is required. */
+class AmazonBilling(private val context:Context,private val scope:CoroutineScope):PurchasingListener {
+    private val preferences=context.getSharedPreferences("verified_entitlements",Context.MODE_PRIVATE)
+    private val sku=BuildConfig.AMAZON_SKU
+    private val endpoint=BuildConfig.RECEIPT_VERIFIER_URL
+    private val publicPem=runCatching{context.assets.open("receipt-verifier-public.pem").bufferedReader().use{it.readText()}}.getOrDefault("")
+    private val configured=sku.isNotBlank()&&runCatching{URI(endpoint).scheme=="https"&&URI(endpoint).host!=null}.getOrDefault(false)&&publicPem.isNotBlank()&&runCatching{context.assets.open("AppstoreAuthenticationKey.pem").close()}.isSuccess
+    val state=MutableStateFlow(StoreState(configured=configured))
+    private val pending=ConcurrentHashMap.newKeySet<String>()
+    private var registered=false
+    private var restoreFound=false
+    fun clearLocalProof(){preferences.edit().clear().apply();state.value=state.value.copy(active=false)}
+    private fun register():Boolean {
+        if(!configured)return false
+        return runCatching{if(!registered){PurchasingService.registerListener(context.applicationContext,this);registered=true};true}.getOrElse{state.value=state.value.copy(error=true,busy=false);false}
+    }
+    fun load(){if(register()){state.value=state.value.copy(busy=true,error=false);PurchasingService.getProductData(setOf(sku));PurchasingService.getUserData()}}
+    fun purchase(){if(!configured||state.value.price==null||!register())return;state.value=state.value.copy(busy=true,error=false);PurchasingService.purchase(sku)}
+    fun restore(){if(!register())return;restoreFound=false;state.value=state.value.copy(busy=true,error=false);PurchasingService.getPurchaseUpdates(true)}
+    override fun onUserDataResponse(response:UserDataResponse){
+        if(response.requestStatus!=UserDataResponse.RequestStatus.SUCCESSFUL){state.value=state.value.copy(active=false,busy=false,error=true);return}
+        val user=response.userData.userId
+        val receipt=preferences.getString("receipt",null)
+        val payload=preferences.getString("payload",null);val signature=preferences.getString("signature",null)
+        val verified=if(receipt!=null&&payload!=null&&signature!=null)ReceiptToken.verify(payload,signature,publicPem,sku,user,receipt,allowSandbox=BuildConfig.RECEIPT_SANDBOX)else null
+        state.value=state.value.copy(active=verified?.active==true)
+    }
+    override fun onProductDataResponse(response:ProductDataResponse){
+        val product=(if(response.requestStatus==ProductDataResponse.RequestStatus.SUCCESSFUL)response.productData[sku]else null)?.takeIf{it.productType==ProductType.ENTITLED}
+        state.value=state.value.copy(price=product?.price,title=product?.title,busy=false,error=product==null)
+    }
+    override fun onPurchaseResponse(response:PurchaseResponse){
+        when(response.requestStatus){
+            PurchaseResponse.RequestStatus.SUCCESSFUL->verify(response.userData.userId,response.receipt,true)
+            PurchaseResponse.RequestStatus.ALREADY_PURCHASED->restore()
+            else->state.value=state.value.copy(busy=false,error=true)
+        }
+    }
+    override fun onPurchaseUpdatesResponse(response:PurchaseUpdatesResponse){
+        if(response.requestStatus!=PurchaseUpdatesResponse.RequestStatus.SUCCESSFUL){state.value=state.value.copy(busy=false,error=true);return}
+        val receipts=response.receipts.filter{it.sku==sku}
+        if(receipts.isNotEmpty())restoreFound=true
+        receipts.forEach{verify(response.userData.userId,it,false)}
+        if(response.hasMore())PurchasingService.getPurchaseUpdates(false)
+        else if(!restoreFound){clearLocalProof();state.value=state.value.copy(busy=false)}
+    }
+    private fun verify(user:String,receipt:Receipt,fulfill:Boolean){
+        if(receipt.sku!=sku||receipt.productType!=ProductType.ENTITLED){state.value=state.value.copy(busy=false,error=true);return}
+        if(receipt.isCanceled)clearLocalProof()
+        if(!pending.add(receipt.receiptId))return
+        scope.launch{
+            try{
+                val result=withContext(Dispatchers.IO){
+                    val connection=URI(endpoint).toURL().openConnection() as HttpURLConnection
+                    try{connection.requestMethod="POST";connection.instanceFollowRedirects=false;connection.connectTimeout=8000;connection.readTimeout=8000;connection.doOutput=true;connection.setRequestProperty("Content-Type","application/json");connection.outputStream.use{it.write(JSONObject().put("userId",user).put("receiptId",receipt.receiptId).toString().toByteArray(Charsets.UTF_8))};require(connection.responseCode==200);val input=connection.inputStream.bufferedReader().use{reader->val out=StringBuilder();val buffer=CharArray(2048);while(true){val count=reader.read(buffer);if(count<0)break;require(out.length+count<=16384);out.append(buffer,0,count)};out.toString()};JSONObject(input)}finally{connection.disconnect()}
+                }
+                val payload=result.getString("payload");val signature=result.getString("signature")
+                val entitlement=ReceiptToken.verify(payload,signature,publicPem,sku,user,receipt.receiptId,allowSandbox=BuildConfig.RECEIPT_SANDBOX)?:error("Receipt not verified")
+                preferences.edit().putString("receipt",receipt.receiptId).putString("payload",payload).putString("signature",signature).apply()
+                state.value=state.value.copy(active=entitlement.active,busy=false,error=false)
+                val fulfilled=preferences.getStringSet("fulfilled",emptySet())!!.toMutableSet()
+                if(fulfill&&entitlement.active&&fulfilled.add(entitlement.receiptHash)){PurchasingService.notifyFulfillment(receipt.receiptId,FulfillmentResult.FULFILLED);preferences.edit().putStringSet("fulfilled",fulfilled).apply()}
+            }catch(_:Exception){state.value=state.value.copy(busy=false,error=true)}finally{pending.remove(receipt.receiptId)}
+        }
+    }
+}

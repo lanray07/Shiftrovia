@@ -19,8 +19,9 @@ import java.time.ZonedDateTime
 import java.util.UUID
 
 private val Application.preferences by preferencesDataStore("settings")
-data class AppState(val employers: List<EmployerEntity> = emptyList(), val shifts: List<Shift> = emptyList(), val revisions: List<PayslipRevision> = emptyList(), val timer: TimerEntity? = null, val loaded: Boolean = false, val planning: PlanningState = PlanningState())
+data class AppState(val employers: List<EmployerEntity> = emptyList(), val shifts: List<Shift> = emptyList(), val revisions: List<PayslipRevision> = emptyList(), val timer: TimerEntity? = null, val loaded: Boolean = false, val planning: PlanningState = PlanningState(),val jobs:List<JobEntity> = emptyList())
 class AppModel(app: Application) : AndroidViewModel(app) {
+    val billing=com.shiftrovia.app.billing.AmazonBilling(app,viewModelScope)
     val database = ShiftroviaDatabase.open(app)
     private val dao = database.records()
     private val vault = DocumentVault(app)
@@ -28,11 +29,12 @@ class AppModel(app: Application) : AndroidViewModel(app) {
     private val planning = combine(dao.patterns(), dao.leave(), dao.policies(), dao.payConfigs()) { patterns, leave, policies, pay -> PlanningState(patterns, leave, policies, pay) }
     val state = combine(combine(dao.employers(), dao.shifts(), dao.revisions(), dao.timer()) { employers, shifts, revisions, timer ->
         AppState(employers, shifts.map { Codec.readShift(it.payload) }, revisions, timer, true)
-    }, planning) { base, planning -> base.copy(planning = planning) }.catch { error.value = true }.stateIn(viewModelScope, SharingStarted.WhileSubscribed(5000), AppState())
+    }, planning,dao.jobs()) { base, planning,jobs -> base.copy(planning = planning,jobs=jobs) }.catch { error.value = true }.stateIn(viewModelScope, SharingStarted.WhileSubscribed(5000), AppState())
     val settings = app.preferences.data.catch { emit(emptyPreferences()) }.map { it[stringPreferencesKey("locale")] ?: "" }.stateIn(viewModelScope, SharingStarted.Eagerly, "")
     fun run(action: suspend () -> Unit) { viewModelScope.launch { try { action() } catch (_: Exception) { error.value = true } } }
-    fun locale(tag: String) = run { getApplication<Application>().preferences.edit { it[stringPreferencesKey("locale")] = tag } }
+    fun locale(tag: String) = run { getApplication<Application>().preferences.edit { it[stringPreferencesKey("locale")] = tag };getApplication<Application>().getSharedPreferences("device_options",android.content.Context.MODE_PRIVATE).edit().putString("locale",tag).apply() }
     fun employer(value: EmployerEntity) = run { dao.saveEmployer(value) }
+    fun job(value:JobEntity)=run{require(value.title.isNotBlank());java.time.LocalDate.parse(value.effectiveFrom);MoneyPolicy(value.currency);value.rate?.let{val amount=decimal(it);validateAmount(amount);require(amount>=ZERO)};dao.saveJob(value)}
     fun shift(value: Shift) = run { val previous = dao.findShift(value.id); dao.saveShift(ShiftEntity(value.id, value.employerId, Codec.shift(value), previous?.patternId)); Reminders.schedule(getApplication(),value) }
     fun finishTimer(value: Shift) = run { database.withTransaction { dao.saveShift(ShiftEntity(value.id, value.employerId, Codec.shift(value))); dao.clearTimer() } }
     fun deleteShift(id: String) = run { database.withTransaction { dao.findShift(id)?.patternId?.let { dao.skip(SkippedOccurrence(id, it)) }; dao.deleteShift(id) }; Reminders.cancel(getApplication(),id) }
@@ -89,6 +91,6 @@ class AppModel(app: Application) : AndroidViewModel(app) {
         }
     }
     fun clearTimer() = run { dao.clearTimer() }
-    fun erase() = run { state.value.shifts.forEach{Reminders.cancel(getApplication(),it.id)}; database.withTransaction { dao.eraseRecords() }; withContext(Dispatchers.IO) { vault.erase() } }
+    fun erase() = run { state.value.shifts.forEach{Reminders.cancel(getApplication(),it.id)}; database.withTransaction { dao.eraseRecords() }; withContext(Dispatchers.IO) { vault.erase() };billing.clearLocalProof() }
     override fun onCleared() { database.close() }
 }

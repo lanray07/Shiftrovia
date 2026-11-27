@@ -271,6 +271,10 @@
     <string name="hourly_allowance">Permesso per ora pagata</string>
     <string name="allowance_include_ot">Applicare miglioramenti per minuti di tempo in eccesso</string>
     <string name="rate_precision">Le tariffe mantengono la loro precisione inserita; i totali pagati utilizzano la precisione della valuta.</string>
+    <string name="premium_active">Il diritto di premiazione confermato</string>
+    <string name="buy_premium">Raccogliere il Premium</string>
+    <string name="restore_purchases">Ristrutturare gli acquisti</string>
+    <string name="purchase_error">La verifica del negozio o del ricevimento non poteva essere completata. un pagamento potrebbe ancora richiedere la verifica. Prova a ripristinare gli acquisti; i tuoi registri di lavoro rimangono disponibili.</string>
     <string-array name="voice_commands">
         <item>il dashboard</item>
         <item>calendario</item>

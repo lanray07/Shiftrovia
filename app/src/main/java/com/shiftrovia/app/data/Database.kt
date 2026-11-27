@@ -19,6 +19,9 @@ data class TimerEntity(@PrimaryKey val id: Int = 1, val employerId: String, val 
 
 @Dao
 interface RecordsDao {
+    @Query("SELECT * FROM jobs ORDER BY title,effectiveFrom DESC") fun jobs():Flow<List<JobEntity>>
+    @Upsert suspend fun saveJob(value:JobEntity)
+    @Query("DELETE FROM jobs") suspend fun deleteJobs()
     @Query("SELECT * FROM patterns ORDER BY name") fun patterns(): Flow<List<PatternEntity>>
     @Query("SELECT * FROM leave_records ORDER BY date DESC") fun leave(): Flow<List<LeaveEntity>>
     @Query("SELECT * FROM leave_policies") fun policies(): Flow<List<LeavePolicy>>
@@ -55,12 +58,12 @@ interface RecordsDao {
     @Query("DELETE FROM attachments") suspend fun deleteAttachments()
     @Query("DELETE FROM shifts") suspend fun deleteShifts()
     @Query("DELETE FROM employers") suspend fun deleteEmployers()
-    @Transaction suspend fun eraseRecords() { clearTimer(); deleteRevisions(); deleteAttachments(); deleteShifts(); deleteSkips(); deletePatterns(); deleteLeaveRecords(); deleteLeavePolicies(); deletePayConfigs(); deleteEmployers() }
+    @Transaction suspend fun eraseRecords() { clearTimer(); deleteRevisions(); deleteAttachments(); deleteShifts(); deleteSkips(); deletePatterns(); deleteLeaveRecords(); deleteLeavePolicies(); deletePayConfigs(); deleteJobs(); deleteEmployers() }
 }
-@Database(entities = [EmployerEntity::class, ShiftEntity::class, PayslipRevision::class, AttachmentEntity::class, TimerEntity::class, PatternEntity::class, SkippedOccurrence::class, LeaveEntity::class, LeavePolicy::class, PayConfig::class], version = 2, exportSchema = true)
+@Database(entities = [EmployerEntity::class, ShiftEntity::class, PayslipRevision::class, AttachmentEntity::class, TimerEntity::class, PatternEntity::class, SkippedOccurrence::class, LeaveEntity::class, LeavePolicy::class, PayConfig::class, JobEntity::class], version = 3, exportSchema = true)
 abstract class ShiftroviaDatabase : RoomDatabase() {
     abstract fun records(): RecordsDao
     companion object {
-        fun open(context: Context) = Room.databaseBuilder(context, ShiftroviaDatabase::class.java, "shiftrovia.db").addMigrations(MIGRATION_1_2).build()
+        fun open(context: Context) = Room.databaseBuilder(context, ShiftroviaDatabase::class.java, "shiftrovia.db").addMigrations(MIGRATION_1_2,MIGRATION_2_3).build()
     }
 }

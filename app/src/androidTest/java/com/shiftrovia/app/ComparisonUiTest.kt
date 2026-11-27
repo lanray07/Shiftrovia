@@ -34,7 +34,7 @@ class ComparisonUiTest {
             val period = PayPeriod(employer, LocalDate.parse("2026-11-01"), LocalDate.parse("2026-11-30"), ZoneId.of("Europe/London"), "GBP")
             val expected = EarningsEngine.calculate(period, shifts)
             val slip = Payslip("example-payslip", employer, period.start, period.endInclusive, "GBP", LocalDate.parse("2026-12-01"), decimal("128"), decimal("24"), decimal("1920"), decimal("510"), decimal("8"), ZERO, ZERO, decimal("2438"), decimal("438"), decimal("2000"), true, true)
-            db.records().insertRevision(PayslipRevision("ui-revision", slip.id, 1, employer, Instant.now().toString(), Codec.payslip(slip), Codec.estimate(expected), "[]", Codec.comparison(ComparisonEngine.compare(expected, slip))))
+            db.records().insertRevision(PayslipRevision("ui-revision", slip.id, 1, employer, Instant.now().toString(), Codec.payslip(slip), Codec.estimate(expected), org.json.JSONArray(shifts.map(Codec::shift)).toString(), Codec.comparison(ComparisonEngine.compare(expected, slip))))
         }
         db.close()
         ActivityScenario.launch(MainActivity::class.java).use { scenario ->
@@ -44,8 +44,7 @@ class ComparisonUiTest {
             compose.onNodeWithText("Saved revision 1").performClick()
             compose.onNodeWithText("Difference to review").assertExists()
             compose.onAllNodesWithText("£70.00").assertCountEquals(2)
-            val directory = java.io.File(context.getExternalFilesDir(null), "qa").apply { mkdirs() }
-            java.io.File(directory, "comparison-en.png").outputStream().use { compose.onRoot().captureToImage().asAndroidBitmap().compress(android.graphics.Bitmap.CompressFormat.PNG, 100, it) }
+            saveQaCapture(context,"en-GB","comparison-native",compose.onRoot().captureToImage().asAndroidBitmap())
             val originalSnapshot = "£2,508.00"
             compose.onAllNodesWithText(originalSnapshot).assertCountEquals(2)
         }

@@ -11,9 +11,9 @@ import java.util.UUID
 
 /** Schema-scoped snapshots; validation precedes any replacement of the current records. */
 class BackupStore(private val database:ShiftroviaDatabase,private val vault:DocumentVault) {
-    private val tables=listOf("employers","patterns","skipped_occurrences","shifts","leave_records","leave_policies","pay_configs","timers","attachments","payslip_revisions")
+    private val tables=listOf("employers","jobs","patterns","skipped_occurrences","shifts","leave_records","leave_policies","pay_configs","timers","attachments","payslip_revisions")
     suspend fun export(password:CharArray):ByteArray=database.withTransaction {
-        val db=database.openHelper.writableDatabase;val body=JSONObject().put("version",2);val rows=JSONObject();var count=0
+        val db=database.openHelper.writableDatabase;val body=JSONObject().put("version",3);val rows=JSONObject();var count=0
         for(table in tables){val array=JSONArray();db.query("SELECT * FROM $table").use{cursor->while(cursor.moveToNext()) {require(++count<=20000);val row=JSONObject();cursor.columnNames.forEachIndexed{i,name->row.put(name,when(cursor.getType(i)){Cursor.FIELD_TYPE_NULL->JSONObject.NULL;Cursor.FIELD_TYPE_INTEGER->cursor.getLong(i);Cursor.FIELD_TYPE_STRING->cursor.getString(i);else->error("Unsupported data type")})};array.put(row)}};rows.put(table,array)}
         body.put("tables",rows)
         val documents=JSONArray();val metadata=rows.getJSONArray("attachments");var documentBytes=0L
@@ -23,8 +23,8 @@ class BackupStore(private val database:ShiftroviaDatabase,private val vault:Docu
     }
     suspend fun restore(encrypted:ByteArray,password:CharArray) {
         val plain=EncryptedBackup.decrypt(encrypted,password)
-        val body=JSONObject(plain.toString(Charsets.UTF_8));require(body.getInt("version")==2)
-        val rows=body.getJSONObject("tables");require(rows.keys().asSequence().toSet()==tables.toSet())
+        val body=JSONObject(plain.toString(Charsets.UTF_8));require(body.getInt("version") in 2..3)
+        val rows=body.getJSONObject("tables");if(body.getInt("version")==2)rows.put("jobs",JSONArray());require(rows.keys().asSequence().toSet()==tables.toSet())
         var count=0
         tables.forEach{table->val a=rows.getJSONArray(table);count+=a.length();require(count<=20000);for(i in 0 until a.length())validate(table,a.getJSONObject(i))}
         val newFiles=mutableListOf<AttachmentEntity>();val mapping=mutableMapOf<String,String>()
@@ -55,6 +55,7 @@ class BackupStore(private val database:ShiftroviaDatabase,private val vault:Docu
         when(table){
             "employers"->{MoneyPolicy(row.getString("currency"));require(row.getString("name").isNotBlank());if(!row.isNull("rate")){val rate=decimal(row.getString("rate"));validateAmount(rate);require(rate>=ZERO)}}
             "shifts"->{val shift=Codec.readShift(row.getString("payload"));require(shift.id==row.getString("id")&&shift.employerId==row.getString("employerId"))}
+            "jobs"->{require(row.getString("title").isNotBlank());LocalDate.parse(row.getString("effectiveFrom"));MoneyPolicy(row.getString("currency"));if(!row.isNull("rate")){val rate=decimal(row.getString("rate"));validateAmount(rate);require(rate>=ZERO)}}
             "payslip_revisions"->{val slip=Codec.readPayslip(row.getString("slipJson"));val estimate=Codec.readEstimate(row.getString("estimateJson"));Codec.readComparison(row.getString("comparisonJson"));require(slip.id==row.getString("payslipId")&&slip.employerId==row.getString("employerId")&&estimate.period.employerId==slip.employerId);require(row.getInt("revision")>0);Instant.parse(row.getString("createdAt"))}
             "leave_records"->{require(row.getLong("minutes")>0);LocalDate.parse(row.getString("date"))}
             "leave_policies"->{require(row.getLong("entitlementMinutes")>=0&&LocalDate.parse(row.getString("endInclusive"))>=LocalDate.parse(row.getString("start")))}

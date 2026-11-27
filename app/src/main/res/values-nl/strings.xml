@@ -271,6 +271,10 @@
     <string name="hourly_allowance">Vergoeding per betaalde uur</string>
     <string name="allowance_include_ot">Verbeteren van overtijdsminuten</string>
     <string name="rate_precision">Raten houden hun ingebouwde nauwkeurigheid; betaalde totaal gebruik maken van de nauwkeurigheid van de valuta.</string>
+    <string name="premium_active">Premium-recht gecontroleerd</string>
+    <string name="buy_premium">Premium opzeggen</string>
+    <string name="restore_purchases">Herstel aankopen</string>
+    <string name="purchase_error">De winkel of ontvangst verifie kan niet voltooid worden. een betaling kan nog steeds een verifie vereisen. probeer de aankopen te herstellen; uw werkregister blijft beschikbaar.</string>
     <string-array name="voice_commands">
         <item>dashboards</item>
         <item>kalender</item>

@@ -271,6 +271,10 @@
     <string name="hourly_allowance">Zuschuss pro bezahlte Stunde</string>
     <string name="allowance_include_ot">Verbesserungen auf Überzeitminuten anwenden</string>
     <string name="rate_precision">Die Preise halten ihre eingegebenen Genauigkeit; bezahlte Gesamtzahlungen nutzen die Genauigkeit der Währung.</string>
+    <string name="premium_active">Premium-Recht überprüft</string>
+    <string name="buy_premium">Premium Unlock</string>
+    <string name="restore_purchases">Wiederherstellen von Einkaufs</string>
+    <string name="purchase_error">Die Ware oder Empfangskontrolle konnte nicht abgeschlossen werden. Eine Zahlung kann noch eine Verifizierung benötigen. Versuchen Sie, die Einkaufsreparate zu erlangen; Ihre Arbeitsabschriften bleiben verfügbar.</string>
     <string-array name="voice_commands">
         <item>übersicht</item>
         <item>kalender</item>

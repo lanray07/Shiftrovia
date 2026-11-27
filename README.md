@@ -54,7 +54,7 @@ Python dependencies for translation: `ctranslate2`, `sentencepiece`, `opencc-pyt
 
 ## Privacy
 
-There is no INTERNET permission, account requirement, advertising or analytics SDK in this build. Room stores records in app-private storage; this database is not separately encrypted. PDF/JPEG/PNG attachments (15 MB maximum) use AES-GCM with a device-bound Android Keystore key. Automatic backup is disabled. Deletion removes local records and document keys. Exports and clipboard copies leave the app's protection, and exports require confirmation. An installed speech provider can use its own network service after the user opts in. No payslip contents are supplied to that provider.
+Core records and comparison run offline without an account, advertising or analytics SDK. The app includes network permission for optional, explicitly configured purchase-receipt verification; purchases are disabled without the approved product, public keys and HTTPS verifier. No shift, payslip, employer or tax records are sent to that service. Room stores records in app-private storage; this database is not separately encrypted. PDF/JPEG/PNG attachments (15 MB maximum) use AES-GCM with a device-bound Android Keystore key. Automatic backup is disabled; manual password-encrypted backup is available. Deletion removes local records and document keys. Exports and clipboard copies leave the app's protection, and exports require confirmation. An installed speech provider can use its own network service after the user opts in. No payslip contents are supplied to that provider.
 
 ## Release
 

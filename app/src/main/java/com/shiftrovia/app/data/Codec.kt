@@ -17,7 +17,7 @@ object Codec {
     fun readBreaks(value: String) = JSONArray(value).objects().map { Break(Instant.parse(it.getString("start")), Instant.parse(it.getString("end")), it.getBoolean("paid")) }
     fun shift(s: Shift): String = obj("id" to s.id, "employer" to s.employerId, "start" to s.start, "end" to s.end,
         "currency" to s.currency, "rate" to s.hourlyRate, "status" to s.status, "breaks" to JSONArray(breaks(s.breaks)),
-        "otMinutes" to s.manualOvertimeMinutes, "multiplier" to s.overtimeMultiplier, "method" to s.method,
+        "otMinutes" to s.manualOvertimeMinutes, "multiplier" to s.overtimeMultiplier, "method" to s.method,"job" to s.jobId,
         "rules" to JSONArray(s.rules.map { obj("id" to it.id, "threshold" to it.threshold, "after" to it.afterMinutes, "multiplier" to it.multiplier, "priority" to it.priority) }),
         "allowances" to JSONArray(s.allowances.map { obj("id" to it.id, "kind" to it.kind, "value" to it.value, "start" to it.startTime, "end" to it.endTime, "days" to JSONArray(it.days.map { d -> d.name }), "includeOt" to it.includeOvertime) })).toString()
     fun readShift(raw: String): Shift {
@@ -26,7 +26,7 @@ object Codec {
             readBreaks(j.getJSONArray("breaks").toString()), j.getLong("otMinutes"), j.amount("multiplier")!!,
             j.getJSONArray("rules").objects().map { OvertimeRule(it.getString("id"), Threshold.valueOf(it.getString("threshold")), it.getLong("after"), it.amount("multiplier")!!, it.getInt("priority")) },
             j.getJSONArray("allowances").objects().map { a -> Allowance(a.getString("id"), AllowanceKind.valueOf(a.getString("kind")), a.amount("value")!!, a.optional("start")?.let(LocalTime::parse), a.optional("end")?.let(LocalTime::parse),
-                (0 until a.getJSONArray("days").length()).map { DayOfWeek.valueOf(a.getJSONArray("days").getString(it)) }.toSet(), a.getBoolean("includeOt")) }, ClockMethod.valueOf(j.getString("method")))
+                (0 until a.getJSONArray("days").length()).map { DayOfWeek.valueOf(a.getJSONArray("days").getString(it)) }.toSet(), a.getBoolean("includeOt")) }, ClockMethod.valueOf(j.getString("method")),j.optional("job"))
     }
     fun payslip(s: Payslip) = obj("id" to s.id, "employer" to s.employerId, "start" to s.periodStart, "end" to s.periodEnd, "currency" to s.currency,
         "payment" to s.paymentDate, "regularHours" to s.regularHours, "overtimeHours" to s.overtimeHours, "basic" to s.basicPay, "ot" to s.overtimePay,

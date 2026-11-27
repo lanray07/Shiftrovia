@@ -16,7 +16,7 @@ import com.shiftrovia.app.AppState
 @Composable fun ReminderControls(state:AppState) {
     val context=LocalContext.current
     var enabled by remember{mutableStateOf(Reminders.enabled(context))};var denied by remember{mutableStateOf(false)}
-    fun apply(value:Boolean){enabled=value;Reminders.setEnabled(context,value);state.shifts.forEach{if(value)Reminders.schedule(context,it)else Reminders.cancel(context,it.id)}}
+    fun apply(value:Boolean){enabled=value;Reminders.setEnabled(context,value);state.shifts.forEach{if(value){if(!Reminders.schedule(context,it))denied=true}else Reminders.cancel(context,it.id)}}
     val permission=rememberLauncherForActivityResult(ActivityResultContracts.RequestPermission()){granted->if(granted)apply(true)else denied=true}
     Panel {Text(tr(R.string.reminders),style=MaterialTheme.typography.titleLarge);Toggle(R.string.reminder_enable,enabled){value->if(value&&Build.VERSION.SDK_INT>=33)permission.launch(Manifest.permission.POST_NOTIFICATIONS)else apply(value)};Text(tr(R.string.reminder_note));if(denied)Text(tr(R.string.notification_denied),color=MaterialTheme.colorScheme.error)}
 }

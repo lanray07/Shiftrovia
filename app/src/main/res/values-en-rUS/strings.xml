@@ -271,6 +271,10 @@
     <string name="hourly_allowance">Allowance per paid hour</string>
     <string name="allowance_include_ot">Apply enhancements to overtime minutes</string>
     <string name="rate_precision">Rates keep their entered precision; paid totals use the currency’s precision.</string>
+    <string name="premium_active">Premium entitlement verified</string>
+    <string name="buy_premium">Unlock Premium</string>
+    <string name="restore_purchases">Restore purchases</string>
+    <string name="purchase_error">The store or receipt verification could not complete. A payment may still need verification. Try restoring purchases; your work records remain available.</string>
     <string-array name="voice_commands">
         <item>dashboard</item>
         <item>calendar</item>
