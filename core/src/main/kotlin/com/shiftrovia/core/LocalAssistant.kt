@@ -22,7 +22,7 @@ object LocalAssistant {
         val normalized=normalize(request)
         val relativeDays=(relative[language] ?: emptyList()).mapIndexedNotNull{i,word->
             val token=normalize(word)
-            val matched=if(language in setOf("zh","ja","ko"))normalized.contains(token)else Regex("(?<![\\p{L}\\p{M}])"+Regex.escape(token)+"(?![\\p{L}\\p{M}])").containsMatchIn(normalized)
+            val matched=Regex("(?<![\\p{L}\\p{M}'-])"+Regex.escape(token)+"(?![\\p{L}\\p{M}'-])").containsMatchIn(normalized)
             if(matched)i-1 else null
         }
         require(dates.size+relativeDays.size==1){"Use one unambiguous date"}
