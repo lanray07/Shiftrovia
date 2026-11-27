@@ -67,6 +67,8 @@ class SalaryAssistantUiTest {
             // An unprepared continuing salary period must render unknown money, never hourly fallback or zero.
             compose.onNodeWithTag("nav:3").performClick();compose.onNodeWithText("Compare a payslip").performClick()
             val next=first.plusMonths(1);field("period_start",next.toString());field("period_end",next.withDayOfMonth(next.lengthOfMonth()).toString())
+            compose.waitUntil(10000){compose.onAllNodesWithTag("payslip:preview-gross").fetchSemanticsNodes().isNotEmpty()}
+            compose.onNodeWithTag("payslip:preview-gross").performScrollTo().assertTextEquals("—")
             field("regular_hours","0");field("overtime_hours","0");field("basic_pay","3000");field("overtime_pay","0");field("allowances","0");field("bonuses","0");field("adjustments","0");field("gross","3000");field("deductions","0");field("net","3000")
             compose.onNodeWithTag("toggle:confirm_payslip").performScrollTo().performClick();compose.onNodeWithTag("toggle:complete_breakdown").performScrollTo().performClick();compose.onNodeWithText("Save comparison").performScrollTo().performClick()
             compose.waitUntil(10000){runBlocking{db.records().revisions().first().size==2}}
