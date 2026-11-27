@@ -1,0 +1,61 @@
+# Shiftrovia
+
+Native Kotlin / Jetpack Compose application for private shift records and evidence-based payslip reconciliation. This is a development build, not a submission-ready product. The initial implementation prioritises the Payslip Comparison Engine.
+
+## Run
+
+Requires JDK 17 and Android SDK platform 35 / build tools 35.0.0. Create `local.properties` containing `sdk.dir=/absolute/path/to/Android/Sdk` (on Windows, forward slashes work). No API keys are required. See `.env.example`.
+
+Git was initialised locally; no remote was configured or publication performed. This workspace filesystem does not record ownership, so Git may require a command-scoped trust setting, for example `git -c safe.directory="D:/App Projects/Shiftrovia" status`. No global Git trust settings were changed.
+
+```powershell
+.\gradlew.bat :core:test :app:assembleDebug :app:assembleRelease :app:lintDebug --console=plain
+adb install -r app/build/outputs/apk/debug/app-debug.apk
+```
+
+The release task builds an **unsigned** artifact. It is not signed for distribution. Use your own release key outside this repository, align and sign using Android build tools, then verify the certificate. Never sign a commercial release with a debug key or another application's key.
+
+Instrumentation must run only on an isolated QA installation/device: its fictional UI fixture deletes the target app's records. No connected device or successful native runtime test is included in this delivery.
+
+## Modules
+
+* `core`: framework-independent financial, time and planning models; deterministic decimal arithmetic; immutable results and comparison classifications. JUnit tests run without a device.
+* `app`: Compose presentation, AndroidViewModel / Flow, Room records, DataStore language selection, private encrypted document vault, speech-provider navigation, Android PDF / CSV exports.
+* `tools`: offline translation generation, controlled payroll terminology and validation.
+* `deliverables`: actual assets, test evidence and release-readiness reports. Consult the report rather than assuming every master-brief requirement is implemented.
+
+## Working flow
+
+1. Add an employer, currency and optional rate.
+2. Record shifts and explicitly confirm completed work. Enter actual start/end offsets and the named time zone. Scheduled work is never automatically counted as completed.
+3. Add overtime minutes or a threshold rule, breaks and allowances as appropriate to your own arrangements.
+4. Compare a payslip using the same employer, currency and inclusive date range. Select the allocation of overnight work at period boundaries.
+5. Leave unknown payslip amounts blank; enter zero only when confirmed. Confirm the transcription before using the result.
+6. Review hours and pay components separately, follow the ledger, and correct records if needed. Saved comparisons are immutable; corrections create another revision.
+
+The difference always means **recorded estimate minus payslip gross**. A discrepancy is not a determination of underpayment. Recorded deductions/net pay are never substituted for gross earnings, and tax is not estimated.
+
+## Financial assumptions
+
+Rates and rules are saved with each shift. Editing an employer's default rate does not recalculate historical shifts. Minutes stay exact until category totals are rounded using the currency's precision and HALF_UP. Categories are then summed to gross. Overtime uses the highest-priority matching rule, with a stable ID tie-break; manual overtime overrides threshold rules. No implicit rule stacking is performed. Breaks are unioned and unpaid intervals override overlapping paid breaks.
+
+The default time basis is actual elapsed time. Contractual wall-clock time is an explicit option. End-date allocation uses the last working instant, so an exact midnight finish belongs to the previous date. Fixed allowances are assigned once, at the first eligible paid minute. Weekly calculations require all affected weekly records and explicit confirmation of that context.
+
+## Localisation
+
+Resource generation supports the requested language families, English regional variants, French/Spanish regional fallbacks and Traditional Chinese conversion. Non-English resources are **translation previews**, with a controlled financial glossary. Structural completeness and placeholders are machine-verifiable; professional terminology and device layout review remain separate release gates. Regional adaptation is not certified by sharing a translation.
+
+```powershell
+python tools/localize.py
+python tools/localize.py --translate --model /path/to/local/m2m100-ctranslate2-model
+```
+
+Python dependencies for translation: `ctranslate2`, `sentencepiece`, `opencc-python-reimplemented`. Model files are not bundled in the APK. Translation runs locally, without uploading any app records. Do not run resource generation during an Android resource merge; generate first, then build.
+
+## Privacy
+
+There is no INTERNET permission, account requirement, advertising or analytics SDK in this build. Room stores records in app-private storage; this database is not separately encrypted. PDF/JPEG/PNG attachments (15 MB maximum) use AES-GCM with a device-bound Android Keystore key. Automatic backup is disabled. Deletion removes local records and document keys. Exports and clipboard copies leave the app's protection, and exports require confirmation. An installed speech provider can use its own network service after the user opts in. No payslip contents are supplied to that provider.
+
+## Release
+
+See `deliverables/reports/RELEASE_READINESS.md` for verified artifacts, test results, blockers and outstanding product requirements. Amazon distribution, purchasing, translations and physical Fire compatibility must pass their own release gates before submission. No publication has been performed.

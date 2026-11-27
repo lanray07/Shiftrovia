@@ -1,0 +1,354 @@
+[
+  {
+    "name": "com.shiftrovia.core.PayrollTest",
+    "tests": 59,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "timestamp": "2026-11-27T17:55:05.980Z",
+    "cases": [
+      {
+        "name": "unpaidOverridesOverlappingPaidBreak",
+        "status": "PASS"
+      },
+      {
+        "name": "partialMinutesNotRoundedPrematurely",
+        "status": "PASS"
+      },
+      {
+        "name": "negativeRateRejected",
+        "status": "PASS"
+      },
+      {
+        "name": "effectiveRatePreservesPast",
+        "status": "PASS"
+      },
+      {
+        "name": "requiredSeventyPoundDifference",
+        "status": "PASS"
+      },
+      {
+        "name": "bonusIsNotAssumedExpected",
+        "status": "PASS"
+      },
+      {
+        "name": "unpaidBreak",
+        "status": "PASS"
+      },
+      {
+        "name": "knownAllowanceSurvivesMissingRate",
+        "status": "PASS"
+      },
+      {
+        "name": "weeklyThresholdIncludesWorkBeforePeriodStart",
+        "status": "PASS"
+      },
+      {
+        "name": "springForwardContractual",
+        "status": "PASS"
+      },
+      {
+        "name": "endAtMidnightBelongsToPriorDay",
+        "status": "PASS"
+      },
+      {
+        "name": "offsettingComponentsStillRequireReview",
+        "status": "PASS"
+      },
+      {
+        "name": "weeklyOvertimeUsesPriorDays",
+        "status": "PASS"
+      },
+      {
+        "name": "springForwardElapsed",
+        "status": "PASS"
+      },
+      {
+        "name": "allowanceCanExcludeOvertime",
+        "status": "PASS"
+      },
+      {
+        "name": "autumnElapsed",
+        "status": "PASS"
+      },
+      {
+        "name": "additionalOvertimeNotDoubleCounted",
+        "status": "PASS"
+      },
+      {
+        "name": "missingRateIsIncomplete",
+        "status": "PASS"
+      },
+      {
+        "name": "weeklyContextMustBeConfirmed",
+        "status": "PASS"
+      },
+      {
+        "name": "wrongCurrencyBlocked",
+        "status": "PASS"
+      },
+      {
+        "name": "scheduledIsNotWorked",
+        "status": "PASS"
+      },
+      {
+        "name": "aboveEstimateIsNegativeDifference",
+        "status": "PASS"
+      },
+      {
+        "name": "unconfirmedSlipIsNotTrusted",
+        "status": "PASS"
+      },
+      {
+        "name": "invalidBreakRejected",
+        "status": "PASS"
+      },
+      {
+        "name": "wrongPeriodBlocked",
+        "status": "PASS"
+      },
+      {
+        "name": "negativeAdjustmentsAllowed",
+        "status": "PASS"
+      },
+      {
+        "name": "jpyPrecision",
+        "status": "PASS"
+      },
+      {
+        "name": "sameCurrencyEmployersRemainSeparated",
+        "status": "PASS"
+      },
+      {
+        "name": "regularPay",
+        "status": "PASS"
+      },
+      {
+        "name": "kwdPrecision",
+        "status": "PASS"
+      },
+      {
+        "name": "deductionsAreRecordedOnly",
+        "status": "PASS"
+      },
+      {
+        "name": "percentageAllowance",
+        "status": "PASS"
+      },
+      {
+        "name": "sameGrossWithMissingRateIsIncomplete",
+        "status": "PASS"
+      },
+      {
+        "name": "wrongEmployerBlocked",
+        "status": "PASS"
+      },
+      {
+        "name": "extremeExponentRejected",
+        "status": "PASS"
+      },
+      {
+        "name": "currencyCannotBeMixed",
+        "status": "PASS"
+      },
+      {
+        "name": "hoursMismatchIndependentOfPay",
+        "status": "PASS"
+      },
+      {
+        "name": "overlappingWorkNeedsReview",
+        "status": "PASS"
+      },
+      {
+        "name": "netReconciliationFlag",
+        "status": "PASS"
+      },
+      {
+        "name": "boundaryStartAllocation",
+        "status": "PASS"
+      },
+      {
+        "name": "fixedAllowance",
+        "status": "PASS"
+      },
+      {
+        "name": "cancelledDoesNotCount",
+        "status": "PASS"
+      },
+      {
+        "name": "allowanceWindowAcrossMidnight",
+        "status": "PASS"
+      },
+      {
+        "name": "boundaryEndAllocation",
+        "status": "PASS"
+      },
+      {
+        "name": "payPeriodSplitAndFixedAllowanceDoesNotDuplicate",
+        "status": "PASS"
+      },
+      {
+        "name": "excessiveDecimalPrecisionRejected",
+        "status": "PASS"
+      },
+      {
+        "name": "missingBreakdownIsNotFullMatch",
+        "status": "PASS"
+      },
+      {
+        "name": "paidBreakRemainsPaid",
+        "status": "PASS"
+      },
+      {
+        "name": "componentsNeedReconciliation",
+        "status": "PASS"
+      },
+      {
+        "name": "comparisonIsDeterministic",
+        "status": "PASS"
+      },
+      {
+        "name": "netNeverReplacesGross",
+        "status": "PASS"
+      },
+      {
+        "name": "autumnContractual",
+        "status": "PASS"
+      },
+      {
+        "name": "negativeHoursRejected",
+        "status": "PASS"
+      },
+      {
+        "name": "overlappingUnpaidBreaksAreUnioned",
+        "status": "PASS"
+      },
+      {
+        "name": "overtimeCannotExceedPaidWork",
+        "status": "PASS"
+      },
+      {
+        "name": "currencyPrecisionValidated",
+        "status": "PASS"
+      },
+      {
+        "name": "duplicateShiftRejected",
+        "status": "PASS"
+      },
+      {
+        "name": "overlappingOvertimeRulesChoosePriority",
+        "status": "PASS"
+      },
+      {
+        "name": "exactMatch",
+        "status": "PASS"
+      }
+    ]
+  },
+  {
+    "name": "com.shiftrovia.core.PlanningTest",
+    "tests": 7,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "timestamp": "2026-11-27T17:55:08.183Z",
+    "cases": [
+      {
+        "name": "requestedLeaveDoesNotReduceApprovedBalance",
+        "status": "PASS"
+      },
+      {
+        "name": "ambiguousRotaTimeRequiresCorrection",
+        "status": "PASS"
+      },
+      {
+        "name": "fourDayRotationProducesFourShiftsInEightDays",
+        "status": "PASS"
+      },
+      {
+        "name": "regenerationPreservesEditedOccurrences",
+        "status": "PASS"
+      },
+      {
+        "name": "leapYearBoundary",
+        "status": "PASS"
+      },
+      {
+        "name": "hourlyLeaveAndEmployerIsolation",
+        "status": "PASS"
+      },
+      {
+        "name": "datesBeforeAnchorUseCycleCorrectly",
+        "status": "PASS"
+      }
+    ]
+  },
+  {
+    "name": "com.shiftrovia.app.FormatsTest",
+    "tests": 6,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "timestamp": "2026-11-27T18:00:31.537Z",
+    "cases": [
+      {
+        "name": "yenUsesNoFractionalDigits",
+        "status": "PASS"
+      },
+      {
+        "name": "preciseRateIsNotRoundedToTwoDecimals",
+        "status": "PASS"
+      },
+      {
+        "name": "kwdKeepsThreeDecimalsInAnEnglishLocale",
+        "status": "PASS"
+      },
+      {
+        "name": "grossDifferenceKeepsItsSign",
+        "status": "PASS"
+      },
+      {
+        "name": "unknownIsNeverRenderedAsZero",
+        "status": "PASS"
+      },
+      {
+        "name": "germanFormattingUsesCommaForCurrencyFraction",
+        "status": "PASS"
+      }
+    ]
+  },
+  {
+    "name": "com.shiftrovia.app.SnapshotTest",
+    "tests": 6,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "timestamp": "2026-11-27T18:00:31.632Z",
+    "cases": [
+      {
+        "name": "csvEscapesQuotationMarksAndFormulaStarts",
+        "status": "PASS"
+      },
+      {
+        "name": "repeatingFractionLedgerAmountsPersistAsStrings",
+        "status": "PASS"
+      },
+      {
+        "name": "futureRateEditCannotMutateSerializedSnapshot",
+        "status": "PASS"
+      },
+      {
+        "name": "savedComparisonRetainsAllRowsAndFindings",
+        "status": "PASS"
+      },
+      {
+        "name": "shiftRateAndRulesRoundTripExactly",
+        "status": "PASS"
+      },
+      {
+        "name": "optionalPayslipAmountsRetainNullAndScale",
+        "status": "PASS"
+      }
+    ]
+  }
+]

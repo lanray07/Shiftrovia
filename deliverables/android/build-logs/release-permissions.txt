@@ -1,0 +1,4 @@
+package: com.shiftrovia.app
+uses-permission: name='android.permission.RECORD_AUDIO'
+permission: com.shiftrovia.app.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+uses-permission: name='com.shiftrovia.app.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION'

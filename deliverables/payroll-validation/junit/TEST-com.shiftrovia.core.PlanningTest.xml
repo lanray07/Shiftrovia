@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.shiftrovia.core.PlanningTest" tests="7" skipped="0" failures="0" errors="0" timestamp="2026-11-27T17:55:08.183Z" hostname="DESKTOP-MAKK9CA" time="0.121">
+  <properties/>
+  <testcase name="requestedLeaveDoesNotReduceApprovedBalance" classname="com.shiftrovia.core.PlanningTest" time="0.01"/>
+  <testcase name="ambiguousRotaTimeRequiresCorrection" classname="com.shiftrovia.core.PlanningTest" time="0.046"/>
+  <testcase name="fourDayRotationProducesFourShiftsInEightDays" classname="com.shiftrovia.core.PlanningTest" time="0.011"/>
+  <testcase name="regenerationPreservesEditedOccurrences" classname="com.shiftrovia.core.PlanningTest" time="0.008"/>
+  <testcase name="leapYearBoundary" classname="com.shiftrovia.core.PlanningTest" time="0.028"/>
+  <testcase name="hourlyLeaveAndEmployerIsolation" classname="com.shiftrovia.core.PlanningTest" time="0.0"/>
+  <testcase name="datesBeforeAnchorUseCycleCorrectly" classname="com.shiftrovia.core.PlanningTest" time="0.003"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

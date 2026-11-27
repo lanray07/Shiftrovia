@@ -1,0 +1,17 @@
+{
+  "fr": ["Bulletins de paie", "Salaire brut", "Salaire net", "Salaire de base", "Rémunération des heures supplémentaires", "Primes et indemnités", "Retenues", "Heures normales", "Heures supplémentaires", "À vérifier", "Montants identiques", "Informations incomplètes"],
+  "es": ["Nóminas", "Salario bruto", "Salario neto", "Salario base", "Pago de horas extra", "Complementos", "Deducciones", "Horas ordinarias", "Horas extra", "Diferencia para revisar", "Los importes coinciden", "Falta información"],
+  "de": ["Gehaltsabrechnungen", "Bruttoentgelt", "Nettoentgelt", "Grundentgelt", "Überstundenvergütung", "Zulagen", "Abzüge", "Reguläre Arbeitsstunden", "Überstunden", "Differenz prüfen", "Beträge stimmen überein", "Weitere Angaben erforderlich"],
+  "it": ["Buste paga", "Retribuzione lorda", "Retribuzione netta", "Retribuzione base", "Retribuzione straordinari", "Indennità", "Trattenute", "Ore ordinarie", "Ore di straordinario", "Differenza da verificare", "Gli importi coincidono", "Servono altre informazioni"],
+  "pt": ["Recibos de pagamento", "Remuneração bruta", "Remuneração líquida", "Remuneração base", "Pagamento de horas extras", "Adicionais", "Descontos", "Horas normais", "Horas extras", "Diferença a verificar", "Valores correspondem", "Faltam informações"],
+  "nl": ["Loonstroken", "Brutoloon", "Nettoloon", "Basisloon", "Overwerkvergoeding", "Toeslagen", "Inhoudingen", "Reguliere uren", "Overuren", "Verschil controleren", "Bedragen komen overeen", "Meer informatie nodig"],
+  "pl": ["Paski wynagrodzeń", "Wynagrodzenie brutto", "Wynagrodzenie netto", "Wynagrodzenie podstawowe", "Wynagrodzenie za nadgodziny", "Dodatki", "Potrącenia", "Godziny podstawowe", "Nadgodziny", "Różnica do sprawdzenia", "Kwoty są zgodne", "Potrzebne dodatkowe informacje"],
+  "sv": ["Lönespecifikationer", "Bruttolön", "Nettolön", "Grundlön", "Övertidsersättning", "Tillägg", "Avdrag", "Ordinarie timmar", "Övertidstimmar", "Skillnad att granska", "Beloppen stämmer", "Mer information behövs"],
+  "ar": ["كشوف الرواتب", "الأجر الإجمالي", "الأجر الصافي", "الأجر الأساسي", "أجر العمل الإضافي", "البدلات", "الاستقطاعات", "ساعات العمل العادية", "ساعات العمل الإضافي", "فرق يحتاج إلى مراجعة", "المبالغ متطابقة", "معلومات إضافية مطلوبة"],
+  "hi": ["वेतन पर्चियाँ", "सकल वेतन", "शुद्ध वेतन", "मूल वेतन", "ओवरटाइम का वेतन", "भत्ते", "कटौतियाँ", "सामान्य काम के घंटे", "ओवरटाइम के घंटे", "अंतर की समीक्षा करें", "राशियाँ मेल खाती हैं", "अधिक जानकारी आवश्यक है"],
+  "ja": ["給与明細", "総支給額", "差引支給額", "基本給", "時間外手当", "諸手当", "控除", "通常勤務時間", "時間外勤務時間", "差額を確認", "金額が一致", "追加情報が必要"],
+  "ko": ["급여 명세서", "총급여", "실수령액", "기본급", "초과 근무 수당", "수당", "공제액", "정규 근무 시간", "초과 근무 시간", "차이 확인 필요", "금액 일치", "추가 정보 필요"],
+  "tr": ["Maaş bordroları", "Brüt ücret", "Net ücret", "Temel ücret", "Fazla mesai ücreti", "Ek ödemeler", "Kesintiler", "Normal çalışma saatleri", "Fazla mesai saatleri", "Farkı inceleyin", "Tutarlar eşleşiyor", "Daha fazla bilgi gerekli"],
+  "id": ["Slip gaji", "Gaji bruto", "Gaji bersih", "Gaji pokok", "Upah lembur", "Tunjangan", "Potongan", "Jam kerja biasa", "Jam lembur", "Selisih perlu ditinjau", "Jumlah cocok", "Informasi tambahan diperlukan"],
+  "zh": ["工资单", "税前工资", "实发工资", "基本工资", "加班工资", "津贴", "扣款", "正常工作小时", "加班小时", "差额需要核查", "金额一致", "需要更多信息"]
+}

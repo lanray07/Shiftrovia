@@ -1,0 +1,47 @@
+"""Collect only real build artifacts and test evidence. Run after verification finishes."""
+import csv, hashlib, json, shutil, xml.etree.ElementTree as ET
+from pathlib import Path
+
+root = Path(__file__).resolve().parents[1]
+out = root / "deliverables"
+def copy(source, destination):
+    source = root / source; destination = out / destination
+    if not source.exists(): return False
+    destination.parent.mkdir(parents=True, exist_ok=True)
+    if source.is_dir(): shutil.copytree(source, destination, dirs_exist_ok=True)
+    else: shutil.copy2(source, destination)
+    return True
+
+copy("app/build/outputs/apk/debug/app-debug.apk", "android/debug/Shiftrovia-0.1.0-debug.apk")
+copy("app/build/outputs/apk/release/app-release-unsigned.apk", "android/release/Shiftrovia-0.1.0-release-unsigned.apk")
+copy("app/build/outputs/apk/androidTest/debug/app-debug-androidTest.apk", "android/tests/Shiftrovia-0.1.0-androidTest.apk")
+for name in ["verification-build.log", "final-build.log", "core-tests-verified.log", "localization-final.log", "emulator-final-attempt.log", "emulator.log"]:
+    copy(name, "android/build-logs/" + name)
+copy("app/build/reports/lint-results-debug.html", "reports/lint-results-debug.html")
+copy("app/build/reports/lint-results-debug.xml", "reports/lint-results-debug.xml")
+copy("core/build/reports/tests/test", "payroll-validation/core-test-report")
+copy("app/build/reports/tests/testDebugUnitTest", "payroll-validation/snapshot-test-report")
+
+suites = []
+for pattern in ["core/build/test-results/test/TEST-*.xml", "app/build/test-results/testDebugUnitTest/TEST-*.xml"]:
+    for path in sorted(root.glob(pattern)):
+        suite = ET.parse(path).getroot()
+        suites.append({"name": suite.attrib["name"], "tests": int(suite.attrib["tests"]), "failures": int(suite.attrib["failures"]),
+                       "errors": int(suite.attrib["errors"]), "skipped": int(suite.attrib["skipped"]), "timestamp": suite.attrib["timestamp"],
+                       "cases": [{"name": case.attrib["name"], "status": "FAIL" if case.find("failure") is not None or case.find("error") is not None else "NOT TESTED" if case.find("skipped") is not None else "PASS"} for case in suite.findall("testcase")]})
+        copy(path.relative_to(root), "payroll-validation/junit/" + path.name)
+validation = out / "payroll-validation"; validation.mkdir(parents=True, exist_ok=True)
+(validation / "test-results.json").write_text(json.dumps(suites, indent=2), encoding="utf-8")
+report = ["# Calculation and snapshot test evidence", "", "Only executed JUnit results are listed. Device instrumentation is separate and has not been passed.", ""]
+for suite in suites:
+    report += [f'## {suite["name"]}', "", f'Tests: {suite["tests"]}; failures: {suite["failures"]}; errors: {suite["errors"]}; skipped: {suite["skipped"]}.', "", "| Test | Status |", "|---|---|"]
+    report += [f'| {case["name"]} | {case["status"]} |' for case in suite["cases"]]
+    report += [""]
+(validation / "CALCULATION_TESTS.md").write_text("\n".join(report), encoding="utf-8")
+
+paths = sorted(p for p in out.rglob("*") if p.is_file() and p.name != "DELIVERABLES_MANIFEST.csv")
+with (out / "DELIVERABLES_MANIFEST.csv").open("w", encoding="utf-8", newline="") as stream:
+    writer = csv.writer(stream); writer.writerow(["path", "bytes", "sha256"])
+    for path in paths:
+        writer.writerow([path.relative_to(out).as_posix(), path.stat().st_size, hashlib.sha256(path.read_bytes()).hexdigest()])
+print(json.dumps({"tests": sum(s["tests"] for s in suites), "failures": sum(s["failures"]+s["errors"] for s in suites), "manifest_files": len(paths)}))
