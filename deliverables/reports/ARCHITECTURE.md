@@ -4,7 +4,7 @@
 
 The pure Kotlin `core` module accepts historical shift snapshots and an employer/currency/pay-period scope. It unions unpaid breaks, includes paid breaks, assigns paid minutes to regular or overtime earnings, evaluates allowances and produces a traceable ledger. Each ledger entry retains its shift ID, category, rule ID, paid minutes, applied rate and pre-rounding amount.
 
-All money uses `BigDecimal`; financial persistence uses decimal strings. Category totals are rounded once to the currency fraction digits with HALF_UP, then summed to gross. The engine never mixes currencies or fabricates missing rates. Known fixed/hourly allowances can remain in a partial estimate when the hourly rate is missing.
+All money uses `BigDecimal`; financial persistence uses decimal strings. Category totals are rounded once to currency fraction digits with the explicitly selected rounding mode (HALF_UP by default), then summed to gross. Fixed shift payments are allocated using differences of cumulative paid-minute shares, preserving the exact payment across split periods. Fixed payments cannot also contain hourly base pay or overtime rules. The engine never mixes currencies or fabricates missing rates. Known fixed/hourly allowances can remain in a partial estimate when the hourly rate is missing.
 
 Gross comparison is unavailable for incomplete work estimates or unconfirmed payslip transcription. Employer, currency or period mismatch blocks comparison. Missing breakdown fields remain unknown. Hours and monetary components are reviewed independently, including offsetting differences that leave gross unchanged. Net reconciliation checks only manually recorded gross minus deductions, without estimating tax. A positive difference always means estimate minus payslip gross.
 
@@ -12,7 +12,7 @@ The comparison result and its complete expected ledger, source records, assumpti
 
 ## Android
 
-Compose uses an adaptive navigation rail on wide displays and bottom navigation on narrower displays. The AndroidViewModel observes Room through Flow. DataStore persists language selection. No account or remote service is needed for the calculation path. This architecture is implemented but real-device behaviour requires the runtime verification reported separately.
+Compose uses an adaptive navigation rail on wide displays and bottom navigation on narrower displays. The AndroidViewModel observes Room through Flow. DataStore persists language selection. Localized configuration contexts explicitly retain the host Activity and ActivityResultRegistryOwner for file pickers and credential results. No account or remote service is needed for the calculation path. Actual API 30 emulator instrumentation passes; physical Fire verification remains separate.
 
 Room schema version 1 is exported in `app/schemas`. Employers are referenced with foreign-key constraints. Updates use Upsert rather than REPLACE to avoid deleting referenced parents. No destructive-migration fallback is enabled. Before changing schema version, add and verify a migration; no migration from a previously released product exists yet.
 
@@ -32,4 +32,12 @@ Payroll enquiry drafting is a local neutral template copied only at the user's r
 
 ## Operations
 
-GitHub Actions configuration builds and runs local JVM tests/lint when a repository is connected. No remote workflow execution has been verified. No paid monitoring, cloud backup or analytics service is configured. Release signing and publishing remain external, explicitly authorised release steps.
+GitHub Actions builds APKs, runs JVM/lint and Node receipt tests, and runs isolated native API 30 instrumentation with KVM. Public MediaStore test-only captures survive test-app uninstall and are uploaded with JUnit evidence. No paid monitoring, automatic cloud backup or analytics service is configured. Release signing and publishing remain external, explicitly authorised release steps.
+
+## Planning, protection and billing
+
+Room schema 3 adds patterns, skipped occurrence tombstones, leave/policies, pay settings and effective-dated job profiles. Migrations 1→2 and 2→3 are explicit. Generated occurrences use stable IDs and IGNORE insertion so later generation preserves edits/deletions. Timer state persists in Room. Reminder options persist locally; inexact alarms are rescheduled after boot, changes and restore. Pay/timesheet reminders follow the user-selected cadence, not employer connectivity.
+
+Portable backups use PBKDF2-HMAC-SHA256 (310,000 iterations), random salt and AES-256-GCM with authenticated headers. Restore validates bounded records/attachments, rekeys document ciphertext, then replaces records transactionally. Incorrect passwords preserve current records. Device credential locking is optional; OS credential availability and lifecycle behavior require physical-device checks.
+
+The optional Amazon SDK adapter requests store products, handles purchase/restore callbacks and requires RSA-signed entitlement proofs from an HTTPS verifier. Claims bind the app, SKU, user/receipt hashes, test environment and expiry. Production builds reject sandbox proofs. The undeployed Node service verifies receipt status with Amazon before signing. Store secrets/private keys never belong in the APK. Without approved SKU, HTTPS endpoint and both public-key assets, purchasing remains disabled. Sandbox and commercial activation are blocked on those external inputs.

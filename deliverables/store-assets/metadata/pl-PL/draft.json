@@ -1,0 +1,31 @@
+{
+  "locale": "pl-PL",
+  "reviewStatus": "NOT TESTED",
+  "publication": "Do not publish. Financial terminology, regional wording, trademark and physical Fire compatibility require approval.",
+  "displayTitle": "Shiftrovia · Kalendarz · Paski wynagrodzeń",
+  "shortDescription": "Zapisuj godziny pracy, nadgodziny i dodatki. Porównuj szacowane wynagrodzenie brutto z kwotami na pasku płacowym.",
+  "longDescription": "Zapisuj godziny pracy, nadgodziny i dodatki. Porównuj szacowane wynagrodzenie brutto z kwotami na pasku płacowym.\n\nPlanuj każdą zmianę przejrzyście\nGodziny, nadgodziny i dodatki\nZrozum różnice w wynagrodzeniu\nSprawdź obliczenia wynagrodzenia\nPlanuj cykle zmian i urlopy\n\nRóżnica jest powodem, aby przeglądać swoje rekordy, a nie dowód niewypłacalności lub nieprawidłowości.\n\nGłos używa zainstalowanego dostawcy mowy, który może wysłać mowę do własnej usługi. Zacznij od niego tylko wtedy, gdy zgadzasz się na obsługę tego dostawcy. Rejestracje przesyłek i plików nie są dostarczane. Kontrole dotykowe pozostają dostępne.\n\nWypłaty z tablicy czasowej są wykorzystywane tylko w zapisach zakończonych i pozostają szacunkami. eksportowanie kalendarza obejmuje zapisane przyszłe zmiany. eksportowanie może zawierać prywatne informacje o pracy.",
+  "featureBullets": [
+    "Planuj każdą zmianę przejrzyście",
+    "Godziny, nadgodziny i dodatki",
+    "Zrozum różnice w wynagrodzeniu",
+    "Sprawdź obliczenia wynagrodzenia",
+    "Planuj cykle zmian i urlopy"
+  ],
+  "keywordCandidates": [
+    "Kalendarz",
+    "Godziny podstawowe",
+    "Nadgodziny",
+    "Dodatki",
+    "Paski wynagrodzeń"
+  ],
+  "keywordValidation": "NOT TESTED: intent candidates; no search volume or ranking claims.",
+  "categoryCandidate": "Productivity — confirm in the submission console.",
+  "screenshots": "../../screenshots/pl-PL/ — eight actual native compositions; editorial approval pending.",
+  "limitsChecked": {
+    "shortDescriptionBytes": 115,
+    "longDescriptionCharacters": 837,
+    "featureBullets": 5
+  },
+  "requirementsSource": "https://developer.amazon.com/docs/app-submission/add-store-listing-information"
+}

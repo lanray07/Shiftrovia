@@ -51,7 +51,8 @@ data class Shift(val id: String, val employerId: String, val start: ZonedDateTim
     val currency: String, val hourlyRate: BigDecimal?, val status: ShiftStatus = ShiftStatus.COMPLETED,
     val breaks: List<Break> = emptyList(), val manualOvertimeMinutes: Long = 0,
     val overtimeMultiplier: BigDecimal = BigDecimal.ONE, val rules: List<OvertimeRule> = emptyList(),
-    val allowances: List<Allowance> = emptyList(), val method: ClockMethod = ClockMethod.ELAPSED,val jobId:String?=null) {
+    val allowances: List<Allowance> = emptyList(), val method: ClockMethod = ClockMethod.ELAPSED,val jobId:String?=null,
+    val fixedPayment:BigDecimal?=null) {
     init {
         MoneyPolicy(currency)
         require(end.toInstant() > start.toInstant())
@@ -59,6 +60,7 @@ data class Shift(val id: String, val employerId: String, val start: ZonedDateTim
         require(start.second == 0 && start.nano == 0 && end.second == 0 && end.nano == 0) { "Use minute precision" }
         require(hourlyRate == null || hourlyRate >= ZERO)
         hourlyRate?.let(::validateAmount)
+        fixedPayment?.let{validateAmount(it);require(it>=ZERO);require(hourlyRate==null && manualOvertimeMinutes==0L && rules.isEmpty()){"Fixed shift payments require a separate explicitly agreed overtime arrangement"}}
         validateAmount(overtimeMultiplier)
         require(manualOvertimeMinutes >= 0 && overtimeMultiplier >= BigDecimal.ONE)
         require(rules.map { it.id }.distinct().size == rules.size)
@@ -71,8 +73,9 @@ data class Shift(val id: String, val employerId: String, val start: ZonedDateTim
     }
 }
 data class PayPeriod(val employerId: String, val start: LocalDate, val endInclusive: LocalDate,
-    val zone: ZoneId, val currency: String, val allocation: Allocation = Allocation.SPLIT) {
-    init { require(endInclusive >= start); MoneyPolicy(currency) }
+    val zone: ZoneId, val currency: String, val allocation: Allocation = Allocation.SPLIT,
+    val rounding:RoundingMode=RoundingMode.HALF_UP) {
+    init { require(endInclusive >= start); require(rounding in setOf(RoundingMode.HALF_UP,RoundingMode.HALF_EVEN,RoundingMode.DOWN));MoneyPolicy(currency,rounding) }
     fun contains(date: LocalDate) = date >= start && date <= endInclusive
 }
 data class LedgerLine(val shiftId: String, val category: Category, val ruleId: String?,
@@ -81,7 +84,7 @@ enum class Issue { MISSING_RATE, UNCONFIRMED_SHIFT, OVERLAPPING_WORK, NO_COMPLET
 data class Estimate(val period: PayPeriod, val lines: List<LedgerLine>, val issues: Set<Issue>,
     val regularMinutes: Long, val overtimeMinutes: Long, val unpaidMinutes: Long, val paidBreakMinutes: Long,
     val sourceShiftIds: List<String>, val assumptions: List<String>) {
-    val policy = MoneyPolicy(period.currency)
+    val policy = MoneyPolicy(period.currency,period.rounding)
     val complete get() = issues.isEmpty()
     // Round categories once; displayed category totals always add up to displayed gross.
     fun total(category: Category) = policy.round(lines.filter { it.category == category }.fold(ZERO) { a, b -> a + b.exactAmount })

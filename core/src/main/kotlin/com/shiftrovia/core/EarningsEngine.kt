@@ -7,7 +7,7 @@ import java.time.temporal.TemporalAdjusters
 
 /** Pure deterministic engine. Input rates/rules are historical snapshots, never live employer defaults. */
 object EarningsEngine {
-    const val VERSION = "1.0.0"
+    const val VERSION = "1.1.0"
     private val mc = MathContext.DECIMAL128
     private data class Minute(val instant: Instant, val local: LocalDateTime, val sourceWall: LocalDateTime)
     fun calculate(period: PayPeriod, shifts: List<Shift>, weeklyContextConfirmed: Boolean = false): Estimate {
@@ -66,10 +66,11 @@ object EarningsEngine {
             }
             val paid = ticks.filter { t -> s.breaks.none { !it.paid && inBreak(t, it) } }
             val paidSet = paid.toHashSet()
+            require(s.fixedPayment==null || paid.isNotEmpty()){"Fixed shift payment requires paid minutes"}
             require(s.manualOvertimeMinutes <= paid.size) { "Overtime exceeds paid work" }
             if (touches(s)) {
                 ids += s.id
-                if (s.hourlyRate == null) issues += Issue.MISSING_RATE
+                if (s.hourlyRate == null && s.fixedPayment==null) issues += Issue.MISSING_RATE
                 unpaid += ticks.count { allocated(it) && it !in paidSet }
                 paidBreak += paid.count { t -> allocated(t) && s.breaks.any { it.paid && inBreak(t, it) } }
                 if (s.rules.any { it.threshold == Threshold.WEEKLY } && !weeklyContextConfirmed) issues += Issue.CONTEXT_REQUIRED
@@ -98,16 +99,18 @@ object EarningsEngine {
                 if (applies) periodMinutes++
                 if (applies) {
                     if (isOt) overtime++ else regular++
-                    val rate = s.hourlyRate
+                    val rate = s.hourlyRate ?: s.fixedPayment?.multiply(BigDecimal(60))?.divide(BigDecimal(paid.size),mc)
+                    // Difference of cumulative shares preserves the exact fixed amount across split periods.
+                    val baseMinute=s.fixedPayment?.let{amount->amount.multiply(BigDecimal(index+1)).divide(BigDecimal(paid.size),mc)-amount.multiply(BigDecimal(index)).divide(BigDecimal(paid.size),mc)}
                     if (rate != null) {
                         add(if (isOt) Category.OVERTIME else Category.REGULAR, if (manual) "manual" else rule?.id,
-                            rate.multiply(multiplier), rate.multiply(multiplier).divide(BigDecimal(60), mc), 1)
+                            rate.multiply(multiplier), baseMinute ?: rate.multiply(multiplier).divide(BigDecimal(60), mc), 1)
                     }
                     s.allowances.filter { it.applies(tick.local, isOt) }.forEach { a ->
                         val amount = when (a.kind) {
                             AllowanceKind.FIXED_SHIFT -> if (fixedApplied.add(a.id)) a.value else ZERO
                             AllowanceKind.PER_HOUR -> a.value.divide(BigDecimal(60), mc)
-                            AllowanceKind.PERCENT_BASE -> rate?.multiply(a.value)?.divide(BigDecimal(6000), mc) ?: return@forEach
+                            AllowanceKind.PERCENT_BASE -> if(baseMinute!=null)baseMinute.multiply(a.value).divide(BigDecimal(100),mc)else rate?.multiply(a.value)?.divide(BigDecimal(6000), mc) ?: return@forEach
                         }
                         // Fixed and hourly allowances remain known even when the base rate is missing.
                         if (a.kind != AllowanceKind.FIXED_SHIFT || amount != ZERO) add(Category.ALLOWANCE, a.id, null, amount, if (a.kind == AllowanceKind.FIXED_SHIFT) 0 else 1)
@@ -118,10 +121,10 @@ object EarningsEngine {
                 }
             }
             groups.forEach { (key, value) -> lines += LedgerLine(s.id, key.category, key.ruleId, value.first, value.second, key.rate,
-                "${s.method.name}; ${period.allocation.name}; ${key.ruleId ?: "base"}") }
+                "${s.method.name}; ${period.allocation.name}; ${if(s.fixedPayment!=null)"fixed shift prorated by paid minute" else key.ruleId ?: "base"}") }
         }
         return Estimate(period, lines, issues, regular, overtime, unpaid, paidBreak, ids,
-            listOf("engine=$VERSION", "completed shifts only", "expected minus payslip", "category rounding=${MoneyPolicy(period.currency).rounding}",
+            listOf("engine=$VERSION", "completed shifts only", "expected minus payslip", "category rounding=${period.rounding}",
                 "currency=${period.currency}", "allocation=${period.allocation}", "overtime=highest priority; manual overrides; no stacking", "weekly context confirmed=$weeklyContextConfirmed"))
     }
 }

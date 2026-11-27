@@ -78,4 +78,22 @@ class PersistenceTest {
     @Test fun documentVaultRejectsMislabeledContent() {
         assertTrue(runCatching { DocumentVault(context).seal("<html>unsafe</html>".toByteArray(), "application/pdf") }.isFailure)
     }
+    @Test fun generatedMultilingualPdfOpensAndPaginatesInAndroid(){
+        val file=java.io.File.createTempFile("report-qa-",".pdf",context.cacheDir)
+        try{
+            file.outputStream().use{writePdf(it,(1..120).joinToString("\n"){"SHIFTROVIA $it · £2,508.00 · 給与 · الراتب · वेतन"})}
+            android.os.ParcelFileDescriptor.open(file,android.os.ParcelFileDescriptor.MODE_READ_ONLY).use{descriptor->
+                android.graphics.pdf.PdfRenderer(descriptor).use{pdf->
+                    assertTrue(pdf.pageCount>1)
+                    pdf.openPage(0).use{page->
+                        assertEquals(595,page.width);assertEquals(842,page.height)
+                        val image=android.graphics.Bitmap.createBitmap(page.width,page.height,android.graphics.Bitmap.Config.ARGB_8888)
+                        image.eraseColor(android.graphics.Color.WHITE);page.render(image,null,null,android.graphics.pdf.PdfRenderer.Page.RENDER_MODE_FOR_DISPLAY)
+                        val pixels=IntArray(image.width*image.height);image.getPixels(pixels,0,image.width,0,0,image.width,image.height)
+                        assertTrue(pixels.count{it!=android.graphics.Color.WHITE}>100);image.recycle()
+                    }
+                }
+            }
+        }finally{file.delete()}
+    }
 }

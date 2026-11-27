@@ -1,0 +1,51 @@
+package com.shiftrovia.app
+
+import androidx.compose.ui.test.*
+import androidx.compose.ui.test.junit4.createEmptyComposeRule
+import androidx.lifecycle.ViewModelProvider
+import androidx.test.core.app.ActivityScenario
+import androidx.test.ext.junit.runners.AndroidJUnit4
+import androidx.test.platform.app.InstrumentationRegistry
+import com.shiftrovia.app.data.*
+import com.shiftrovia.core.*
+import kotlinx.coroutines.flow.first
+import kotlinx.coroutines.runBlocking
+import org.junit.Assert.*
+import org.junit.Rule
+import org.junit.Test
+import org.junit.runner.RunWith
+
+@RunWith(AndroidJUnit4::class)
+class PlanningControlsTest {
+    @get:Rule val compose=createEmptyComposeRule()
+    @Test fun fixedShiftAndCustomRotaSaveThroughRealForms(){
+        val context=InstrumentationRegistry.getInstrumentation().targetContext;val db=ShiftroviaDatabase.open(context)
+        runBlocking{db.records().eraseRecords();db.records().saveEmployer(EmployerEntity("controls","Fictional studio","GBP","15"))}
+        ActivityScenario.launch(MainActivity::class.java).use{scenario->
+            scenario.onActivity{ViewModelProvider(it)[AppModel::class.java].locale("en-GB")}
+            compose.waitUntil(20000){compose.onAllNodesWithText("Your work, at a glance").fetchSemanticsNodes().isNotEmpty()}
+            compose.onNodeWithText("Add shift").performClick()
+            compose.onNodeWithTag("toggle:use_fixed_payment").performScrollTo().performClick()
+            compose.onNodeWithTag("field:fixed_shift_payment").performScrollTo().performTextReplacement("175.05")
+            compose.onNodeWithTag("toggle:completed").performScrollTo().performClick()
+            compose.onNodeWithText("Save").performScrollTo().performClick()
+            compose.waitUntil(10000){runBlocking{db.records().shifts().first().size==1}}
+            val shift=Codec.readShift(runBlocking{db.records().shifts().first().single().payload})
+            assertEquals(decimal("175.05"),shift.fixedPayment);assertNull(shift.hourlyRate);assertEquals(ShiftStatus.COMPLETED,shift.status)
+            compose.onNodeWithTag("nav:4").performClick()
+            compose.onNodeWithText("Plan, leave and reports").performScrollTo().performClick()
+            compose.onNodeWithText("Create a pattern").performScrollTo().performClick()
+            compose.onNodeWithTag("field:pattern_name").performScrollTo().performTextReplacement("Studio cycle")
+            compose.onNodeWithText("Edit cycle days").performScrollTo().performClick()
+            compose.onNodeWithText("Add rest day").performScrollTo().performClick()
+            compose.onAllNodesWithText("Save").onLast().performScrollTo().performClick()
+            compose.onNodeWithText("Preview schedule").performScrollTo().performClick()
+            compose.onNodeWithText("Confirm and generate").performScrollTo().performClick()
+            compose.waitUntil(10000){runBlocking{db.records().patterns().first().isNotEmpty()}}
+            val pattern=runBlocking{db.records().patterns().first().single()}
+            assertEquals(3,org.json.JSONArray(pattern.cycleJson).length())
+            assertTrue(runBlocking{db.records().shifts().first().size}>1)
+        }
+        db.close()
+    }
+}

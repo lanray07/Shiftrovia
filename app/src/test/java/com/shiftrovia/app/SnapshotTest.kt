@@ -13,6 +13,19 @@ class SnapshotTest {
         manualOvertimeMinutes = 30, overtimeMultiplier = decimal("1.5"), allowances = listOf(Allowance("enhancement", AllowanceKind.PERCENT_BASE, decimal("25.12345678"))))
     private val period = PayPeriod("a", LocalDate.parse("2026-11-01"), LocalDate.parse("2026-11-30"), start.zone, "GBP")
     @Test fun shiftRateAndRulesRoundTripExactly() { assertEquals(shift, Codec.readShift(Codec.shift(shift))) }
+    @Test fun fixedPaymentAndSelectedRoundingSurviveSnapshot(){
+        val s=shift.copy(hourlyRate=null,manualOvertimeMinutes=0,allowances=emptyList(),fixedPayment=decimal("175.005"))
+        assertEquals(s,Codec.readShift(Codec.shift(s)))
+        val estimate=EarningsEngine.calculate(period.copy(rounding=java.math.RoundingMode.HALF_EVEN),listOf(s))
+        assertEquals(estimate,Codec.readEstimate(Codec.estimate(estimate)))
+        assertEquals(decimal("175.00"),estimate.gross)
+    }
+    @Test fun historicalSnapshotsDefaultToOriginalRounding(){
+        val e=EarningsEngine.calculate(period,listOf(shift));val json=JSONObject(Codec.estimate(e));json.remove("rounding")
+        assertEquals(e,Codec.readEstimate(json.toString()))
+        val old=JSONObject(Codec.shift(shift));old.remove("fixedPayment");old.remove("job")
+        assertEquals(shift,Codec.readShift(old.toString()))
+    }
     @Test fun repeatingFractionLedgerAmountsPersistAsStrings() {
         val e = EarningsEngine.calculate(period, listOf(shift))
         val raw = Codec.estimate(e)

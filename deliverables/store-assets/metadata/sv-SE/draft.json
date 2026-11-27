@@ -1,0 +1,31 @@
+{
+  "locale": "sv-SE",
+  "reviewStatus": "NOT TESTED",
+  "publication": "Do not publish. Financial terminology, regional wording, trademark and physical Fire compatibility require approval.",
+  "displayTitle": "Shiftrovia · Kalender · Lönespecifikationer",
+  "shortDescription": "Registrera arbetstid, övertid och tillägg. Jämför din beräknade bruttolön med beloppen på ditt lönebesked.",
+  "longDescription": "Registrera arbetstid, övertid och tillägg. Jämför din beräknade bruttolön med beloppen på ditt lönebesked.\n\nPlanera varje arbetspass med överblick\nTimmar, övertid och tillägg\nFörstå skillnader i din lön\nFölj beräkningen bakom din lön\nPlanera återkommande pass och ledighet\n\nEn skillnad är en anledning att granska dina register, inte bevis på underbetalning eller missförstånd.\n\nVoice använder en installerad talleverantör, som kan skicka ditt tal till sin egen tjänst. Börja det endast om du håller med om den leverantörens hantering. Shift och payslip-registret levereras inte. Touch kontroller förblir tillgängliga.\n\nTidslistan intäkter används endast färdiga register och förblir beräkningar. kalenderexport inkluderar registrerade kommande skift. Export kan innehålla privat arbetsinformation.",
+  "featureBullets": [
+    "Planera varje arbetspass med överblick",
+    "Timmar, övertid och tillägg",
+    "Förstå skillnader i din lön",
+    "Följ beräkningen bakom din lön",
+    "Planera återkommande pass och ledighet"
+  ],
+  "keywordCandidates": [
+    "Kalender",
+    "Ordinarie timmar",
+    "Övertidstimmar",
+    "Tillägg",
+    "Lönespecifikationer"
+  ],
+  "keywordValidation": "NOT TESTED: intent candidates; no search volume or ranking claims.",
+  "categoryCandidate": "Productivity — confirm in the submission console.",
+  "screenshots": "../../screenshots/sv-SE/ — eight actual native compositions; editorial approval pending.",
+  "limitsChecked": {
+    "shortDescriptionBytes": 114,
+    "longDescriptionCharacters": 798,
+    "featureBullets": 5
+  },
+  "requirementsSource": "https://developer.amazon.com/docs/app-submission/add-store-listing-information"
+}

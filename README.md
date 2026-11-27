@@ -6,16 +6,18 @@ Native Kotlin / Jetpack Compose application for private shift records and eviden
 
 Requires JDK 17 and Android SDK platform 35 / build tools 35.0.0. Create `local.properties` containing `sdk.dir=/absolute/path/to/Android/Sdk` (on Windows, forward slashes work). No API keys are required. See `.env.example`.
 
-Git was initialised locally; no remote was configured or publication performed. This workspace filesystem does not record ownership, so Git may require a command-scoped trust setting, for example `git -c safe.directory="D:/App Projects/Shiftrovia" status`. No global Git trust settings were changed.
+Source is pushed to https://github.com/lanray07/Shiftrovia. Pushing source does not publish an app or submit it to a store. This workspace filesystem does not record ownership, so Git may require a command-scoped trust setting, for example `git -c safe.directory="D:/App Projects/Shiftrovia" status`. No global Git trust settings were changed.
 
 ```powershell
-.\gradlew.bat :core:test :app:assembleDebug :app:assembleRelease :app:lintDebug --console=plain
+.\gradlew.bat :core:test :app:testDebugUnitTest :app:assembleDebug :app:assembleRelease :app:assembleDebugAndroidTest :app:lintDebug --console=plain
+node --test backend/receipt-verifier/verify.test.mjs
+python tools/validate_localization.py
 adb install -r app/build/outputs/apk/debug/app-debug.apk
 ```
 
 The release task builds an **unsigned** artifact. It is not signed for distribution. Use your own release key outside this repository, align and sign using Android build tools, then verify the certificate. Never sign a commercial release with a debug key or another application's key.
 
-Instrumentation must run only on an isolated QA installation/device: its fictional UI fixture deletes the target app's records. No connected device or successful native runtime test is included in this delivery.
+Instrumentation must run only on an isolated QA installation/device: its fictional UI fixture deletes the target app's records. GitHub Actions runs actual Android API 30 emulator tests using KVM, with native screenshots and JUnit artifacts. Physical Fire hardware is not yet verified. The local Windows software emulator exits with a native access violation; see the device report.
 
 ## Modules
 
@@ -37,7 +39,7 @@ The difference always means **recorded estimate minus payslip gross**. A discrep
 
 ## Financial assumptions
 
-Rates and rules are saved with each shift. Editing an employer's default rate does not recalculate historical shifts. Minutes stay exact until category totals are rounded using the currency's precision and HALF_UP. Categories are then summed to gross. Overtime uses the highest-priority matching rule, with a stable ID tie-break; manual overtime overrides threshold rules. No implicit rule stacking is performed. Breaks are unioned and unpaid intervals override overlapping paid breaks.
+Rates and rules are saved with each shift. Editing an employer's default rate does not recalculate historical shifts. Minutes stay exact until category totals are rounded using the currency's precision; HALF_UP is the default, with explicit HALF_EVEN and towards-zero options. Categories are then summed to gross. Overtime uses the highest-priority matching rule, with a stable ID tie-break; manual overtime overrides threshold rules. No implicit rule stacking is performed. Breaks are unioned and unpaid intervals override overlapping paid breaks. An agreed fixed shift payment replaces hourly base pay and is apportioned by paid minutes across periods; it rejects automatic/manual overtime rather than inventing the contractual treatment.
 
 The default time basis is actual elapsed time. Contractual wall-clock time is an explicit option. End-date allocation uses the last working instant, so an exact midnight finish belongs to the previous date. Fixed allowances are assigned once, at the first eligible paid minute. Weekly calculations require all affected weekly records and explicit confirmation of that context.
 
@@ -59,3 +61,7 @@ Core records and comparison run offline without an account, advertising or analy
 ## Release
 
 See `deliverables/reports/RELEASE_READINESS.md` for verified artifacts, test results, blockers and outstanding product requirements. Amazon distribution, purchasing, translations and physical Fire compatibility must pass their own release gates before submission. No publication has been performed.
+
+Optional Amazon purchasing and the undeployed receipt verification service are documented in `backend/receipt-verifier/README.md`. Production receipt secrets and signing keys belong only on the server. No approved product, production verification endpoint or store keys are bundled.
+
+Real native captures are under `deliverables/native-validation/`; composed 2560×1600 previews are under `deliverables/store-assets/screenshots/`, with eight images per locale and a hash manifest. Localized listing drafts are under `deliverables/store-assets/metadata/`. Wording and physical-device review remain required. Regeneration scripts never synthesize app UI.

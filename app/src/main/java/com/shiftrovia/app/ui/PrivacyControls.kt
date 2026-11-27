@@ -16,9 +16,22 @@ import com.shiftrovia.app.AppState
 @Composable fun ReminderControls(state:AppState) {
     val context=LocalContext.current
     var enabled by remember{mutableStateOf(Reminders.enabled(context))};var denied by remember{mutableStateOf(false)}
-    fun apply(value:Boolean){enabled=value;Reminders.setEnabled(context,value);state.shifts.forEach{if(value){if(!Reminders.schedule(context,it))denied=true}else Reminders.cancel(context,it.id)}}
+    var lead by remember{mutableStateOf(Reminders.leadMinutes(context).toString())};var invalid by remember{mutableStateOf(false)}
+    var payday by remember{mutableStateOf(Reminders.option(context,"payday"))};var timesheet by remember{mutableStateOf(Reminders.option(context,"timesheet"))}
+    fun refresh(){state.shifts.forEach{if(!Reminders.schedule(context,it))denied=true};state.planning.pay.forEach{if(!Reminders.schedulePay(context,it))denied=true}}
+    fun apply(value:Boolean){enabled=value;Reminders.setEnabled(context,value);refresh()}
     val permission=rememberLauncherForActivityResult(ActivityResultContracts.RequestPermission()){granted->if(granted)apply(true)else denied=true}
-    Panel {Text(tr(R.string.reminders),style=MaterialTheme.typography.titleLarge);Toggle(R.string.reminder_enable,enabled){value->if(value&&Build.VERSION.SDK_INT>=33)permission.launch(Manifest.permission.POST_NOTIFICATIONS)else apply(value)};Text(tr(R.string.reminder_note));if(denied)Text(tr(R.string.notification_denied),color=MaterialTheme.colorScheme.error)}
+    Panel {
+        Text(tr(R.string.reminders),style=MaterialTheme.typography.titleLarge)
+        Toggle(R.string.reminder_enable,enabled){value->if(value&&Build.VERSION.SDK_INT>=33)permission.launch(Manifest.permission.POST_NOTIFICATIONS)else apply(value)}
+        Field(R.string.reminder_lead,lead,{lead=it})
+        Action(R.string.save){runCatching{Reminders.setLeadMinutes(context,lead.toInt());refresh();invalid=false}.onFailure{invalid=true}}
+        Toggle(R.string.payday_reminders,payday){payday=it;Reminders.setOption(context,"payday",it);refresh()}
+        Toggle(R.string.timesheet_reminders,timesheet){timesheet=it;Reminders.setOption(context,"timesheet",it);refresh()}
+        Text(tr(R.string.reminder_cadence_note));Text(tr(R.string.reminder_note))
+        if(invalid)Text(tr(R.string.invalid_input),color=MaterialTheme.colorScheme.error)
+        if(denied)Text(tr(R.string.notification_denied),color=MaterialTheme.colorScheme.error)
+    }
 }
 
 @Composable fun AppLockControls() {

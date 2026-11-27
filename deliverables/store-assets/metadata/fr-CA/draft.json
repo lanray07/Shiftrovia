@@ -1,0 +1,31 @@
+{
+  "locale": "fr-CA",
+  "reviewStatus": "NOT TESTED",
+  "publication": "Do not publish. Financial terminology, regional wording, trademark and physical Fire compatibility require approval.",
+  "displayTitle": "Shiftrovia · Calendrier · Bulletins de paie",
+  "shortDescription": "Notez vos heures de travail, heures supplémentaires et primes. Comparez votre rémunération brute estimée aux montants de votre relevé de paie.",
+  "longDescription": "Notez vos heures de travail, heures supplémentaires et primes. Comparez votre rémunération brute estimée aux montants de votre relevé de paie.\n\nPlanifiez chaque quart sereinement\nHeures, heures supplémentaires et primes\nComprenez les écarts de rémunération\nRetrouvez le détail de chaque calcul\nOrganisez vos rotations et vos congés\n\nUne différence est une raison de vérifier vos dossiers, pas une preuve de sous-paiement ou d'erreur.\n\nVoix utilise un fournisseur de parole installé, qui peut envoyer votre parole à son propre service. Seulement commencer si vous acceptez le traitement de ce fournisseur. Les enregistrements de changement et de payslip ne sont pas fournis. Contrôles de touch restent disponibles.\n\nLes revenus de la feuille de temps ne sont utilisés que pour les enregistrements complets et restent des estimations. l'exportation de calendrier comprend des changements enregistrés à venir. l'exportation peut contenir des informations de travail privées.",
+  "featureBullets": [
+    "Planifiez chaque quart sereinement",
+    "Heures, heures supplémentaires et primes",
+    "Comprenez les écarts de rémunération",
+    "Retrouvez le détail de chaque calcul",
+    "Organisez vos rotations et vos congés"
+  ],
+  "keywordCandidates": [
+    "Calendrier",
+    "Heures normales",
+    "Heures supplémentaires",
+    "Primes et indemnités",
+    "Bulletins de paie"
+  ],
+  "keywordValidation": "NOT TESTED: intent candidates; no search volume or ranking claims.",
+  "categoryCandidate": "Productivity — confirm in the submission console.",
+  "screenshots": "../../screenshots/fr-CA/ — eight actual native compositions; editorial approval pending.",
+  "limitsChecked": {
+    "shortDescriptionBytes": 147,
+    "longDescriptionCharacters": 971,
+    "featureBullets": 5
+  },
+  "requirementsSource": "https://developer.amazon.com/docs/app-submission/add-store-listing-information"
+}

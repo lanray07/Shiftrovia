@@ -1,0 +1,31 @@
+{
+  "locale": "it-IT",
+  "reviewStatus": "NOT TESTED",
+  "publication": "Do not publish. Financial terminology, regional wording, trademark and physical Fire compatibility require approval.",
+  "displayTitle": "Shiftrovia · Calendario · Buste paga",
+  "shortDescription": "Registra ore di lavoro, straordinari e indennità. Confronta la retribuzione lorda stimata con gli importi della tua busta paga.",
+  "longDescription": "Registra ore di lavoro, straordinari e indennità. Confronta la retribuzione lorda stimata con gli importi della tua busta paga.\n\nPianifica ogni turno con chiarezza\nOre, straordinari e indennità\nComprendi le differenze nella retribuzione\nSegui ogni calcolo della retribuzione\nOrganizza turni ricorrenti e ferie\n\nUna differenza è una ragione per rivedere i tuoi record, non una prova di sottopago o errore.\n\nVoice utilizza un fornitore di discorso installato, che può inviare il tuo discorso al proprio servizio. Inizia solo se accetti il trattamento di quel fornitore. Non vengono fornite registri di spostamento e pagamenti. I controlli di tocco rimangono disponibili.\n\nLe entrate di timeline utilizzano solo i record completati e rimangono le stime. esportazione calendario include i cambiamenti registrati in futuro. esportazione può contenere informazioni di lavoro private.",
+  "featureBullets": [
+    "Pianifica ogni turno con chiarezza",
+    "Ore, straordinari e indennità",
+    "Comprendi le differenze nella retribuzione",
+    "Segui ogni calcolo della retribuzione",
+    "Organizza turni ricorrenti e ferie"
+  ],
+  "keywordCandidates": [
+    "Calendario",
+    "Ore ordinarie",
+    "Ore di straordinario",
+    "Indennità",
+    "Buste paga"
+  ],
+  "keywordValidation": "NOT TESTED: intent candidates; no search volume or ranking claims.",
+  "categoryCandidate": "Productivity — confirm in the submission console.",
+  "screenshots": "../../screenshots/it-IT/ — eight actual native compositions; editorial approval pending.",
+  "limitsChecked": {
+    "shortDescriptionBytes": 128,
+    "longDescriptionCharacters": 877,
+    "featureBullets": 5
+  },
+  "requirementsSource": "https://developer.amazon.com/docs/app-submission/add-store-listing-information"
+}

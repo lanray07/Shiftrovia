@@ -31,6 +31,7 @@ class StoreCaptureTest {
             val slip=Payslip("capture-slip","capture",period.start,period.endInclusive,"GBP",null,decimal("128"),decimal("24"),decimal("1920"),decimal("510"),decimal("8"),ZERO,ZERO,decimal("2438"),decimal("438"),decimal("2000"),true,true)
             db.records().insertRevision(PayslipRevision("capture-revision",slip.id,1,"capture",Instant.now().toString(),Codec.payslip(slip),Codec.estimate(e),org.json.JSONArray(shifts.map(Codec::shift)).toString(),Codec.comparison(ComparisonEngine.compare(e,slip))))
             db.records().saveLeavePolicy(LeavePolicy("capture","2026-01-01","2026-12-31",12000))
+            db.records().savePattern(PatternEntity("preview-cycle","capture","4 / 4","2026-11-01",org.json.JSONArray().apply{repeat(4){put(org.json.JSONObject().put("start","08:00").put("minutes",480))};repeat(4){put(org.json.JSONObject().put("start",org.json.JSONObject.NULL).put("minutes",0))}}.toString(),"Europe/London",false))
             db.records().saveLeave(LeaveEntity("leave","capture","2026-11-25",480,true,""))
             db.records().savePayConfig(PayConfig("capture",PayFrequency.MONTHLY.name,"2026-01-01","2026-12-01","Europe/London",Allocation.SPLIT.name))
         }
@@ -48,7 +49,8 @@ class StoreCaptureTest {
                 compose.onNodeWithTag("comparison:table").performScrollTo();capture("06-breakdown")
                 compose.onNodeWithTag("comparison:ledger").performScrollTo();capture("07-ledger")
                 compose.onNodeWithTag("nav:4").performClick()
-                compose.onNodeWithText(localeContext.getString(R.string.planning_title)).performScrollTo().performClick();capture("08-planning")
+                compose.onNodeWithText(localeContext.getString(R.string.planning_title)).performScrollTo().performClick()
+                compose.onNodeWithText(localeContext.getString(R.string.leave_disclaimer)).performScrollTo();capture("08-planning")
             }
         }
         db.close()

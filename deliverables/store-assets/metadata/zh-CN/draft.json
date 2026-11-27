@@ -1,0 +1,31 @@
+{
+  "locale": "zh-CN",
+  "reviewStatus": "NOT TESTED",
+  "publication": "Do not publish. Financial terminology, regional wording, trademark and physical Fire compatibility require approval.",
+  "displayTitle": "Shiftrovia · 日历 · 工资单",
+  "shortDescription": "记录工时、加班和津贴，将记录计算的税前收入估算与工资单金额进行比较。",
+  "longDescription": "记录工时、加班和津贴，将记录计算的税前收入估算与工资单金额进行比较。\n\n清晰规划每一个班次\n查看工时、加班和津贴\n了解工资差额的来由\n追溯每一笔工资计算\n管理循环班次与休假\n\n一个差异是审查记录的理由,而不是低薪或错误的证据。\n\nVoice 使用安装的演讲提供商,可以将您的演讲发送到其自己的服务. 只有当您同意该提供商的处理时才开始。\n\n时间表收入只使用完成记录,并保持估计;日历出口包括记录即将到来的转变;出口可能包含私人工作信息。",
+  "featureBullets": [
+    "清晰规划每一个班次",
+    "查看工时、加班和津贴",
+    "了解工资差额的来由",
+    "追溯每一笔工资计算",
+    "管理循环班次与休假"
+  ],
+  "keywordCandidates": [
+    "日历",
+    "正常工作小时",
+    "加班小时",
+    "津贴",
+    "工资单"
+  ],
+  "keywordValidation": "NOT TESTED: intent candidates; no search volume or ranking claims.",
+  "categoryCandidate": "Productivity — confirm in the submission console.",
+  "screenshots": "../../screenshots/zh-CN/ — eight actual native compositions; editorial approval pending.",
+  "limitsChecked": {
+    "shortDescriptionBytes": 102,
+    "longDescriptionCharacters": 218,
+    "featureBullets": 5
+  },
+  "requirementsSource": "https://developer.amazon.com/docs/app-submission/add-store-listing-information"
+}

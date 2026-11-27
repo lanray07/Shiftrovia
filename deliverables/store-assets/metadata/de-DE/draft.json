@@ -1,0 +1,31 @@
+{
+  "locale": "de-DE",
+  "reviewStatus": "NOT TESTED",
+  "publication": "Do not publish. Financial terminology, regional wording, trademark and physical Fire compatibility require approval.",
+  "displayTitle": "Shiftrovia · Kalender · Gehaltsabrechnungen",
+  "shortDescription": "Erfasse Arbeitsstunden, Überstunden und Zulagen. Vergleiche deinen geschätzten Bruttoverdienst mit den Angaben auf deiner Gehaltsabrechnung.",
+  "longDescription": "Erfasse Arbeitsstunden, Überstunden und Zulagen. Vergleiche deinen geschätzten Bruttoverdienst mit den Angaben auf deiner Gehaltsabrechnung.\n\nPlane jede Schicht mit Überblick\nStunden, Überstunden und Zulagen\nVerstehe Unterschiede in deiner Abrechnung\nSieh nach, wie sich dein Lohn berechnet\nPlane Schichtfolgen und Urlaub\n\nEin Unterschied ist ein Grund, um Ihre Aufzeichnungen zu überprüfen, nicht ein Beweis für Unterzahlung oder Missbrauch.\n\nVoice verwendet einen installierten Sprachanbieter, der Ihren Sprach an seinen eigenen Service senden kann. Beginnen Sie ihn nur, wenn Sie mit der Handhabung des Anbieters einverstanden sind. Shift und payslip-Dokumente werden nicht bereitgestellt. Touch-Controls bleiben verfügbar.\n\nTimesheet-Einnahmen verwenden nur vollendete Aufzeichnungen und bleiben Schätzungen. Kalender-Export enthält aufgezeichneten zukünftigen Veränderungen. Export kann private Arbeitsinformationen enthalten.",
+  "featureBullets": [
+    "Plane jede Schicht mit Überblick",
+    "Stunden, Überstunden und Zulagen",
+    "Verstehe Unterschiede in deiner Abrechnung",
+    "Sieh nach, wie sich dein Lohn berechnet",
+    "Plane Schichtfolgen und Urlaub"
+  ],
+  "keywordCandidates": [
+    "Kalender",
+    "Reguläre Arbeitsstunden",
+    "Überstunden",
+    "Zulagen",
+    "Gehaltsabrechnungen"
+  ],
+  "keywordValidation": "NOT TESTED: intent candidates; no search volume or ranking claims.",
+  "categoryCandidate": "Productivity — confirm in the submission console.",
+  "screenshots": "../../screenshots/de-DE/ — eight actual native compositions; editorial approval pending.",
+  "limitsChecked": {
+    "shortDescriptionBytes": 142,
+    "longDescriptionCharacters": 931,
+    "featureBullets": 5
+  },
+  "requirementsSource": "https://developer.amazon.com/docs/app-submission/add-store-listing-information"
+}

@@ -82,6 +82,7 @@ import org.json.JSONObject
     var on by rememberSaveable { mutableStateOf("4") }; var off by rememberSaveable { mutableStateOf("4") }
     var start by rememberSaveable { mutableStateOf("08:00") }; var minutes by rememberSaveable { mutableStateOf("480") }
     var nights by rememberSaveable { mutableStateOf(false) }; var invalid by remember { mutableStateOf(false) }
+    var custom by remember{mutableStateOf<List<PatternDay>?>(null)};var cycleEditor by remember{mutableStateOf(false)}
     var preview by remember { mutableStateOf<Pair<PatternEntity,List<Shift>>?>(null) }; var saving by remember { mutableStateOf(false) }
     val id = remember { previous?.id ?: UUID.randomUUID().toString() }
     FormDialog(R.string.rotating_patterns, dismiss) {
@@ -93,13 +94,15 @@ import org.json.JSONObject
             Field(R.string.pattern_start_time, start, { start = it; preview = null }, "08:00"); Field(R.string.pattern_duration, minutes, { minutes = it; preview = null })
             Toggle(R.string.two_days_two_nights, nights, { nights = it; preview = null })
         }
+        Action(R.string.edit_cycle){cycleEditor=true}
+        custom?.let{Text(tr(R.string.cycle_day_count).format(locale(),it.size))}
         Text(tr(R.string.pattern_preservation))
         if(invalid) Text(tr(R.string.invalid_input), color=MaterialTheme.colorScheme.error)
         Action(R.string.preview_generate) {
             runCatching {
                 require(name.isNotBlank()); val first = LocalDate.parse(anchor); val end = LocalDate.parse(through)
                 require(end >= first && java.time.temporal.ChronoUnit.DAYS.between(maxOf(first, LocalDate.now()), end) <= 365)
-                val cycle = if(previous != null) JSONArray(previous.cycleJson) else JSONArray().apply {
+                val cycle = if(custom!=null) JSONArray(custom!!.map{day->JSONObject().put("start",day.start ?: JSONObject.NULL).put("minutes",day.durationMinutes)}) else if(previous != null) JSONArray(previous.cycleJson) else JSONArray().apply {
                     if(nights) {
                         repeat(2) { put(JSONObject().put("start", "08:00").put("minutes", 720)) }
                         repeat(2) { put(JSONObject().put("start", "20:00").put("minutes", 720)) }
@@ -124,6 +127,10 @@ import org.json.JSONObject
             shifts.take(5).forEach { Text("${it.start.toLocalDate()} · ${it.start.toLocalTime()} — ${it.end.toLocalTime()}") }
             Button(enabled=!saving, onClick={ saving=true; scope.launch { runCatching { model.generatePattern(value, LocalDate.parse(through)) }.onSuccess { dismiss() }.onFailure { invalid=true }; saving=false } }) { Text(tr(R.string.confirm_generate)) }
         }
+    }
+    if(cycleEditor){
+        val initial=custom ?: previous?.let{value->JSONArray(value.cycleJson).let{array->(0 until array.length()).map{array.getJSONObject(it).let{day->PatternDay(if(day.isNull("start"))null else LocalTime.parse(day.getString("start")),day.getLong("minutes"))}}}} ?: listOf(PatternDay(LocalTime.of(8,0),480),PatternDay(null))
+        CycleDialog(initial,{cycleEditor=false}){custom=it;preview=null;cycleEditor=false}
     }
 }
 

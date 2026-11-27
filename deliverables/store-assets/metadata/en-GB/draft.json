@@ -1,13 +1,31 @@
 {
+  "locale": "en-GB",
   "reviewStatus": "NOT TESTED",
-  "publication": "Do not publish: development-build copy pending runtime verification and listing review.",
-  "proposedTitle": "Shiftrovia – Shift Planner & Pay Tracker",
-  "summaryDraft": "Record shifts and compare completed hours, overtime and allowances with your payslip figures.",
-  "descriptionDraft": "Bring your personal work records and payslip figures together. Record completed shifts, paid and unpaid breaks, hourly rates, overtime and allowances. Enter your payslip figures and compare gross earnings with gross pay, with hours and pay components shown separately. Review missing information, follow the calculation ledger and preserve previous comparisons when you save corrected revisions. Core calculations use local records. Optional voice navigation depends on an installed compatible speech service. Earnings are estimates based on your own records; a difference does not establish underpayment. Shiftrovia does not calculate tax or provide employment or financial advice. This copy must be checked against the tested release before publication.",
-  "searchTermCandidates": ["shift planner", "work hours tracker", "overtime calculator", "payslip comparison", "shift allowance tracker", "gross earnings tracker"],
-  "keywordValidation": "NOT TESTED: natural-language candidates only; no search volumes or ranking claims.",
-  "categoryCandidate": "Productivity; verify the current console categories before selection.",
-  "screenshotHeadlineDrafts": ["Understand the difference in your pay", "Compare hours and pay side by side", "Follow every calculation", "Keep previous comparisons", "Record your completed shifts", "Track overtime and allowances", "Keep documents on your device", "Review your records before you enquire"],
-  "screenshots": "BLOCKED: no valid app captures exist; do not substitute generated artwork or mockups.",
-  "releaseNotesDraft": "Initial development build focused on personal shift records and deterministic payslip comparison. Not approved for public release."
+  "publication": "Do not publish. Financial terminology, regional wording, trademark and physical Fire compatibility require approval.",
+  "displayTitle": "Shiftrovia · Calendar · Payslips",
+  "shortDescription": "Record working hours, overtime and allowances. Compare your recorded gross earnings with the figures on your payslip.",
+  "longDescription": "Record working hours, overtime and allowances. Compare your recorded gross earnings with the figures on your payslip.\n\nPlan every shift with confidence\nSee hours, overtime and allowances\nMake sense of pay differences\nFollow the calculation behind your pay\nPlan repeating shifts and leave\n\nA difference is a reason to review your records, not proof of underpayment or wrongdoing.\n\nVoice uses an installed speech provider, which may send your speech to its own service. Only start it if you agree to that provider’s handling. Shift and payslip records are not supplied. Touch controls remain available.\n\nTimesheet earnings use completed records only and remain estimates. Calendar export includes recorded upcoming shifts. Exports may contain private work information.",
+  "featureBullets": [
+    "Plan every shift with confidence",
+    "See hours, overtime and allowances",
+    "Make sense of pay differences",
+    "Follow the calculation behind your pay",
+    "Plan repeating shifts and leave"
+  ],
+  "keywordCandidates": [
+    "Calendar",
+    "Regular hours",
+    "Overtime hours",
+    "Allowances",
+    "Payslips"
+  ],
+  "keywordValidation": "NOT TESTED: intent candidates; no search volume or ranking claims.",
+  "categoryCandidate": "Productivity — confirm in the submission console.",
+  "screenshots": "../../screenshots/en-GB/ — eight actual native compositions; editorial approval pending.",
+  "limitsChecked": {
+    "shortDescriptionBytes": 117,
+    "longDescriptionCharacters": 766,
+    "featureBullets": 5
+  },
+  "requirementsSource": "https://developer.amazon.com/docs/app-submission/add-store-listing-information"
 }

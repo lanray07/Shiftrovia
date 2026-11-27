@@ -1,0 +1,31 @@
+{
+  "locale": "ko-KR",
+  "reviewStatus": "NOT TESTED",
+  "publication": "Do not publish. Financial terminology, regional wording, trademark and physical Fire compatibility require approval.",
+  "displayTitle": "Shiftrovia · 일정 · 급여 명세서",
+  "shortDescription": "근무 시간, 초과 근무와 수당을 기록하세요. 기록에 따른 세전 급여 추정액을 급여 명세서의 금액과 비교하세요.",
+  "longDescription": "근무 시간, 초과 근무와 수당을 기록하세요. 기록에 따른 세전 급여 추정액을 급여 명세서의 금액과 비교하세요.\n\n매일의 근무를 명확하게 계획\n근무 시간·초과 근무·수당 확인\n급여 차이가 생긴 부분을 확인\n급여 계산 과정을 확인\n반복 근무와 휴가를 함께 관리\n\n차이점은 기록을 검토하는 이유이며, 부적절한 지불이나 잘못된 행위에 대한 증거가 아닙니다.\n\n음성은 설치된 연설 공급 업체를 사용하여 자신의 서비스에 연설을 보낼 수 있습니다.이 공급 업체의 처리에 동의하는 경우에만 시작합니다. Shift 및 payslip 레코드는 제공되지 않습니다. 터치 컨트롤은 여전히 사용할 수 있습니다.\n\n타임시트 수익은 완료 기록만 사용하고 추정치가 남아 있습니다.일력 수출에는 기록된 향후 움직임이 포함되어 있습니다.수출에는 개인 작업 정보가 포함될 수 있습니다.",
+  "featureBullets": [
+    "매일의 근무를 명확하게 계획",
+    "근무 시간·초과 근무·수당 확인",
+    "급여 차이가 생긴 부분을 확인",
+    "급여 계산 과정을 확인",
+    "반복 근무와 휴가를 함께 관리"
+  ],
+  "keywordCandidates": [
+    "일정",
+    "정규 근무 시간",
+    "초과 근무 시간",
+    "수당",
+    "급여 명세서"
+  ],
+  "keywordValidation": "NOT TESTED: intent candidates; no search volume or ranking claims.",
+  "categoryCandidate": "Productivity — confirm in the submission console.",
+  "screenshots": "../../screenshots/ko-KR/ — eight actual native compositions; editorial approval pending.",
+  "limitsChecked": {
+    "shortDescriptionBytes": 149,
+    "longDescriptionCharacters": 420,
+    "featureBullets": 5
+  },
+  "requirementsSource": "https://developer.amazon.com/docs/app-submission/add-store-listing-information"
+}
