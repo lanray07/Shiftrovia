@@ -2,6 +2,7 @@ package com.shiftrovia.app
 
 import androidx.compose.ui.test.*
 import androidx.compose.ui.test.junit4.createEmptyComposeRule
+import androidx.compose.ui.graphics.asAndroidBitmap
 import androidx.lifecycle.ViewModelProvider
 import androidx.test.core.app.ActivityScenario
 import androidx.test.ext.junit.runners.AndroidJUnit4
@@ -22,6 +23,7 @@ class PlanningControlsTest {
         val context=InstrumentationRegistry.getInstrumentation().targetContext;val db=ShiftroviaDatabase.open(context)
         runBlocking{db.records().eraseRecords();db.records().saveEmployer(EmployerEntity("controls","Fictional studio","GBP","15"))}
         ActivityScenario.launch(MainActivity::class.java).use{scenario->
+            try{
             scenario.onActivity{ViewModelProvider(it)[AppModel::class.java].locale("en-GB")}
             compose.waitUntil(20000){compose.onAllNodesWithText("Your work, at a glance").fetchSemanticsNodes().isNotEmpty()}
             compose.onNodeWithText("Add shift").performClick()
@@ -36,9 +38,10 @@ class PlanningControlsTest {
             compose.onNodeWithText("Plan, leave and reports").performScrollTo().performClick()
             compose.onNodeWithText("Create a pattern").performScrollTo().performClick()
             compose.onNodeWithTag("field:pattern_name").performScrollTo().performTextReplacement("Studio cycle")
-            compose.onNodeWithText("Edit cycle days").performScrollTo().performClick()
-            compose.onNodeWithText("Add rest day").performScrollTo().performClick()
-            compose.onAllNodesWithText("Save").onLast().performScrollTo().performClick()
+            compose.onNodeWithTag("pattern:edit-cycle").performScrollTo().performClick()
+            compose.waitUntil(15000){compose.onAllNodesWithTag("cycle:add-rest").fetchSemanticsNodes().isNotEmpty()}
+            compose.onNodeWithTag("cycle:add-rest").performScrollTo().performClick()
+            compose.onNodeWithTag("cycle:save").performScrollTo().performClick()
             compose.onNodeWithText("Preview schedule").performScrollTo().performClick()
             compose.onNodeWithText("Confirm and generate").performScrollTo().performClick()
             compose.waitUntil(10000){runBlocking{db.records().patterns().first().isNotEmpty()}}
@@ -53,6 +56,10 @@ class PlanningControlsTest {
             val text=clipboard.primaryClip!!.getItemAt(0).coerceToText(context).toString()
             assertTrue(text.contains("Alex · fictional"));assertTrue(text.contains("Fictional studio"))
             assertFalse(text.contains("£"));assertFalse(text.contains("175.05"))
+            }catch(error:Throwable){
+                runCatching{saveQaCapture(context,"failures","planning-controls",compose.onRoot().captureToImage().asAndroidBitmap())}
+                throw error
+            }
         }
         db.close()
     }

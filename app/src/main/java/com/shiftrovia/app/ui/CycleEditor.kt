@@ -5,6 +5,7 @@ import androidx.compose.material3.*
 import androidx.compose.runtime.*
 import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.platform.testTag
 import com.shiftrovia.app.R
 import com.shiftrovia.core.PatternDay
 import java.time.LocalTime
@@ -18,8 +19,8 @@ import java.time.LocalTime
             TextButton({days=days.filterIndexed{i,_->i!=index}}){Text(tr(R.string.delete))}
         }}
         Button(onClick={days=days+PatternDay(LocalTime.of(8,0),480)},enabled=days.size<366){Text(tr(R.string.add_work_day))}
-        Button(onClick={days=days+PatternDay(null)},enabled=days.size<366){Text(tr(R.string.add_rest_day))}
-        Button(onClick={save(days)},enabled=days.isNotEmpty()){Text(tr(R.string.save))}
+        Button(onClick={days=days+PatternDay(null)},enabled=days.size<366,modifier=Modifier.testTag("cycle:add-rest")){Text(tr(R.string.add_rest_day))}
+        Button(onClick={save(days)},enabled=days.isNotEmpty(),modifier=Modifier.testTag("cycle:save")){Text(tr(R.string.save))}
     }
     edit?.let{index->CycleDayDialog(days[index],{edit=null}){day->days=days.mapIndexed{i,old->if(i==index)day else old};edit=null}}
 }

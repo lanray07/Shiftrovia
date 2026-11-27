@@ -6,6 +6,9 @@ import androidx.compose.runtime.*
 import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.platform.LocalFocusManager
+import androidx.compose.ui.platform.LocalSoftwareKeyboardController
+import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
 import com.shiftrovia.app.*
@@ -76,6 +79,7 @@ import org.json.JSONObject
 
 @Composable fun PatternDialog(state: AppState, employer: String, previous: PatternEntity?, model: AppModel, dismiss: () -> Unit) {
     val scope = rememberCoroutineScope()
+    val focus=LocalFocusManager.current;val keyboard=LocalSoftwareKeyboardController.current
     var name by rememberSaveable { mutableStateOf(previous?.name ?: "") }
     var anchor by rememberSaveable { mutableStateOf(previous?.anchor ?: LocalDate.now().toString()) }
     var through by rememberSaveable { mutableStateOf(LocalDate.now().plusDays(90).toString()) }
@@ -94,7 +98,7 @@ import org.json.JSONObject
             Field(R.string.pattern_start_time, start, { start = it; preview = null }, "08:00"); Field(R.string.pattern_duration, minutes, { minutes = it; preview = null })
             Toggle(R.string.two_days_two_nights, nights, { nights = it; preview = null })
         }
-        Action(R.string.edit_cycle){cycleEditor=true}
+        Button(onClick={focus.clearFocus();keyboard?.hide();cycleEditor=true},modifier=Modifier.testTag("pattern:edit-cycle")){Text(tr(R.string.edit_cycle))}
         custom?.let{Text(tr(R.string.cycle_day_count).format(locale(),it.size))}
         Text(tr(R.string.pattern_preservation))
         if(invalid) Text(tr(R.string.invalid_input), color=MaterialTheme.colorScheme.error)
