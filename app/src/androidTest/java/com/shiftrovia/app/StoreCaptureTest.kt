@@ -3,6 +3,7 @@ package com.shiftrovia.app
 import androidx.compose.ui.test.*
 import androidx.compose.ui.test.junit4.createEmptyComposeRule
 import androidx.compose.ui.graphics.asAndroidBitmap
+import androidx.compose.ui.semantics.SemanticsActions
 import androidx.lifecycle.ViewModelProvider
 import androidx.test.core.app.ActivityScenario
 import androidx.test.ext.junit.runners.AndroidJUnit4
@@ -41,16 +42,23 @@ class StoreCaptureTest {
                 scenario.onActivity{ViewModelProvider(it)[AppModel::class.java].locale(locale)}
                 compose.waitUntil(15000){compose.onAllNodesWithTag("locale:$locale").fetchSemanticsNodes().isNotEmpty()}
                 fun capture(name:String){compose.waitForIdle();saveQaCapture(context,locale,name,compose.onRoot().captureToImage().asAndroidBitmap())}
+                fun align(node:SemanticsNodeInteraction){
+                    node.performScrollTo();compose.waitForIdle()
+                    val viewport=compose.onNodeWithTag("page:scroll")
+                    val delta=node.fetchSemanticsNode().boundsInRoot.top-viewport.fetchSemanticsNode().boundsInRoot.top-36f
+                    viewport.performSemanticsAction(SemanticsActions.ScrollBy){scroll->scroll(0f,delta)}
+                    compose.waitForIdle()
+                }
                 for((tab,name) in listOf(0 to "01-dashboard",1 to "02-calendar",2 to "03-earnings",3 to "04-payslips")){compose.onNodeWithTag("nav:$tab").performClick();capture(name)}
                 // Period dates and the saved revision identify the actual record independently of language.
                 val localeContext=context.createConfigurationContext(android.content.res.Configuration(context.resources.configuration).apply{setLocale(Locale.forLanguageTag(locale))})
                 val revision=localeContext.getString(R.string.revision_number).format(Locale.forLanguageTag(locale),1)
                 compose.onNodeWithText(revision).performScrollTo().performClick();capture("05-comparison")
-                compose.onNodeWithTag("comparison:table").performScrollTo();capture("06-breakdown")
-                compose.onNodeWithTag("comparison:ledger").performScrollTo();capture("07-ledger")
+                align(compose.onNodeWithTag("comparison:table"));capture("06-breakdown")
+                align(compose.onNodeWithTag("comparison:ledger"));capture("07-ledger")
                 compose.onNodeWithTag("nav:4").performClick()
                 compose.onNodeWithText(localeContext.getString(R.string.planning_title)).performScrollTo().performClick()
-                compose.onNodeWithText(localeContext.getString(R.string.leave_disclaimer)).performScrollTo();capture("08-planning")
+                align(compose.onNodeWithText(localeContext.getString(R.string.rotating_patterns)));capture("08-planning")
             }
         }
         db.close()
