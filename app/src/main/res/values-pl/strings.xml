@@ -350,6 +350,8 @@
     <string name="assistant_overnight">Czas końcowy jest następnego dnia. sprawdź tę interpretację nadnocną.</string>
     <string name="assistant_review_note">Nic nie zostało jeszcze zapisane. przegląd pracodawcy, strefy czasowej, przerwy, stawki i status zakończenia w formularzu przeniesienia. Inne szczegóły w Twojej prośbie nie zostały interpretowane.</string>
     <string name="review_draft">Przegląd szczegółów zmiany</string>
+    <string name="salary_require_next">Wymaganie nowego rekordu wynagrodzenia na późniejsze okresy; nie jest możliwe na okres wynagrodzenia jednorazowego lub końcowego</string>
+    <string name="salary_missing_period">Przygotuj następny okres wynagrodzenia. rekordy godzinowe nie mogą zastąpić braku bieżącego wynagrodzenia.</string>
     <string-array name="voice_commands">
         <item>dashboardy</item>
         <item>kalendarz</item>

@@ -349,7 +349,9 @@
     "assistant_clarify": "Éclatez la date et deux fois 24 heures. Plusieurs dates, temps égaux et des offset ambigues de sauvegarde de la lumière du jour nécessitent une entrée manuelle.",
     "assistant_overnight": "Le moment de fin est le lendemain.Voir cette interprétation de nuit.",
     "assistant_review_note": "Rien n'est encore sauvé. révision de l'employeur, zone de temps, pauses, taux et état de finition dans le formulaire de change. d'autres détails dans votre demande n'ont pas été interprétés.",
-    "review_draft": "Résumé des détails de changement"
+    "review_draft": "Résumé des détails de changement",
+    "salary_require_next": "Require un nouveau record de salaire pour les périodes ultérieures · désactiver pour une période de salaire un-off ou finale",
+    "salary_missing_period": "Préparez la prochaine période de salaire. Les records horaire ne peuvent pas remplacer une somme de salaire en cours manquante."
   },
   "es": {
     "app_name": "Shiftrovia",
@@ -701,7 +703,9 @@
     "assistant_clarify": "Clarificar la fecha y dos veces 24 horas.Múltiples fechas, iguales veces y los descuentos ambiguos de ahorro de luz del día necesitan entrada manual.",
     "assistant_overnight": "El final es el día siguiente. ver esta interpretación de la noche.",
     "assistant_review_note": "No se salva nada. Revisión del empleador, zona de tiempo, pausas, tasas y estado de cumplimiento en el formulario de cambio. Otros detalles en su solicitud no se han interpretado.",
-    "review_draft": "Revisión de los detalles de cambio"
+    "review_draft": "Revisión de los detalles de cambio",
+    "salary_require_next": "Require un nuevo récord salarial para períodos posteriores; desactiva para un período de un solo desactivo o de salario final",
+    "salary_missing_period": "Prepara el próximo período salarial. los registros horarios no pueden reemplazar una cantidad salarial en curso que se ha perdido."
   },
   "de": {
     "app_name": "Shiftrovia",
@@ -1053,7 +1057,9 @@
     "assistant_clarify": "Erklären Sie das Datum und zwei 24-Stunden-Tages. Mehrere Datums, gleiche Zeiten und zweifelhafte Tageslicht-Spar-Offset benötigen manuelle Eingabe.",
     "assistant_overnight": "Die Endzeit ist am nächsten Tag. Überprüfen Sie diese Übernachtungsinterpretation.",
     "assistant_review_note": "Noch nichts wird gespeichert. Überprüfung Arbeitgeber, Zeitzone, Pausen, Preise und Vollendungsstatus im Schaltformular. Andere Details in Ihrer Anfrage wurden nicht interpretiert.",
-    "review_draft": "Überprüfung Schift Details"
+    "review_draft": "Überprüfung Schift Details",
+    "salary_require_next": "Erfordert einen neuen Lohnrekord für spätere Perioden; unmöglich für einen ein- oder endgültigen Lohnperiode",
+    "salary_missing_period": "Die Uhren können keine vermissten laufenden Lohnbetrag ersetzen."
   },
   "it": {
     "app_name": "Shiftrovia",
@@ -1405,7 +1411,9 @@
     "assistant_clarify": "Chiarificare la data e due volte 24 ore. Multipli date, volte uguali e ambiguo offset di risparmio di luce-giorno hanno bisogno di ingresso manuale.",
     "assistant_overnight": "Il giorno dopo, il giorno dopo, il giorno dopo, il giorno dopo, il giorno dopo, il giorno dopo, il giorno dopo, il giorno dopo, il giorno dopo, il giorno dopo, il giorno dopo, il giorno dopo, il giorno dopo, il giorno dopo, il giorno dopo, il giorno dopo, il giorno dopo, il giorno dopo, il giorno dopo, il giorno dopo, il giorno dopo, il giorno dopo, il giorno dopo, il giorno dopo, il giorno dopo, il giorno dopo, il giorno dopo, il giorno dopo, il giorno dopo, il giorno dopo, il giorno dopo, il giorno dopo, il giorno dopo, il giorno dopo, il giorno dopo, il giorno dopo, il giorno dopo, il giorno dopo, il giorno dopo, il giorno dopo, il giorno dopo, il giorno dopo, il giorno dopo, il giorno dopo, il giorno dopo, il giorno dopo, il giorno dopo, il giorno dopo, il giorno dopo, il giorno dopo, il giorno dopo, il giorno dopo, il giorno dopo, il giorno dopo, il giorno dopo",
     "assistant_review_note": "Non è ancora riservato nulla. recensione del datore di lavoro, zona oraria, paure, tasse e stato di completamento nel modulo di cambio. Altri dettagli nella tua richiesta non sono stati interpretati.",
-    "review_draft": "Scopri i dettagli di cambio"
+    "review_draft": "Scopri i dettagli di cambio",
+    "salary_require_next": "Richiede un nuovo record salariale per periodi successivi; disabilitato per un periodo salariale univoco o finale",
+    "salary_missing_period": "Prepara il prossimo periodo salariale. i record orari non possono sostituire un importo salariale in corso mancante."
   },
   "pt-rBR": {
     "app_name": "Shiftrovia",
@@ -1757,7 +1765,9 @@
     "assistant_clarify": "Clarifique a data e duas vezes 24 horas. várias datas, horas iguais e ambíguas despesas de luz-salvo de dia precisam de entrada manual. nada foi salvo.",
     "assistant_overnight": "A hora final é no dia seguinte. verifique esta interpretação de noite.",
     "assistant_review_note": "Não há nada que seja salvo ainda. revisão do empregador, zona horária, pausas, taxas e status de conclusão no formulário de mudança. Outros detalhes na sua solicitação não foram interpretados.",
-    "review_draft": "Revisão de detalhes de mudança"
+    "review_draft": "Revisão de detalhes de mudança",
+    "salary_require_next": "Requer um novo recorde de salário para períodos posteriores; desabilitado para um período de salário único ou final",
+    "salary_missing_period": "Prepare o próximo período de salário. registros horários não podem substituir uma quantia de salário contínuo perdida."
   },
   "pt-rPT": {
     "app_name": "Shiftrovia",
@@ -2109,7 +2119,9 @@
     "assistant_clarify": "Clarifique a data e duas vezes 24 horas. várias datas, horas iguais e ambíguas despesas de luz-salvo de dia precisam de entrada manual. nada foi salvo.",
     "assistant_overnight": "A hora final é no dia seguinte. verifique esta interpretação de noite.",
     "assistant_review_note": "Não há nada que seja salvo ainda. revisão do empregador, zona horária, pausas, taxas e status de conclusão no formulário de mudança. Outros detalhes na sua solicitação não foram interpretados.",
-    "review_draft": "Revisão de detalhes de mudança"
+    "review_draft": "Revisão de detalhes de mudança",
+    "salary_require_next": "Requer um novo recorde de salário para períodos posteriores; desabilitado para um período de salário único ou final",
+    "salary_missing_period": "Prepare o próximo período de salário. registros horários não podem substituir uma quantia de salário contínuo perdida."
   },
   "nl": {
     "app_name": "Shiftrovia",
@@ -2461,7 +2473,9 @@
     "assistant_clarify": "Verduidelijken van de datum en twee 24-uurs keer.Veel dates, gelijke tijden en ambiguur daglicht-besparing offset nodig handmatige ingang.",
     "assistant_overnight": "De eindtijd is op de volgende dag. bekijk deze overnacht interpretatie.",
     "assistant_review_note": "Er is nog niets opgeslagen. beoordeling van de werkgever, tijdzone, pauzes, tarieven en voltooiing van de status in het schakelformulier. andere details in uw verzoek zijn niet geïnterpreteerd.",
-    "review_draft": "Overzicht SCHIFT details"
+    "review_draft": "Overzicht SCHIFT details",
+    "salary_require_next": "Verplichte nieuwe loonrecord voor latere periodes; uitgeschakeld voor een one-off of eind loonperiode",
+    "salary_missing_period": "De volgende loonperiode voorbereid. urenregisters kunnen geen vervanging van een ontbrekende loonbedrag."
   },
   "pl": {
     "app_name": "Shiftrovia",
@@ -2813,7 +2827,9 @@
     "assistant_clarify": "Wyjaśnij datę i dwa 24-godzinne godziny. Wiele dat, równe godziny i niejasne dniowe oszczędności wymagają wejścia ręcznego.",
     "assistant_overnight": "Czas końcowy jest następnego dnia. sprawdź tę interpretację nadnocną.",
     "assistant_review_note": "Nic nie zostało jeszcze zapisane. przegląd pracodawcy, strefy czasowej, przerwy, stawki i status zakończenia w formularzu przeniesienia. Inne szczegóły w Twojej prośbie nie zostały interpretowane.",
-    "review_draft": "Przegląd szczegółów zmiany"
+    "review_draft": "Przegląd szczegółów zmiany",
+    "salary_require_next": "Wymaganie nowego rekordu wynagrodzenia na późniejsze okresy; nie jest możliwe na okres wynagrodzenia jednorazowego lub końcowego",
+    "salary_missing_period": "Przygotuj następny okres wynagrodzenia. rekordy godzinowe nie mogą zastąpić braku bieżącego wynagrodzenia."
   },
   "sv": {
     "app_name": "Shiftrovia",
@@ -3165,7 +3181,9 @@
     "assistant_clarify": "Förklara datumet och två 24-timmars gånger. Flera datum, lika gånger och dubbla dagsljus-sparande offset behöver manuell inmatning. Inget sparas.",
     "assistant_overnight": "Sluttiden är på nästa dag. kolla in denna övernattning tolkning.",
     "assistant_review_note": "Inget sparas ännu. granskning arbetsgivare, tidszon, avbrott, priser och fullbordningsstatus i växelkortet. Andra detaljer i din begäran har inte tolkats.",
-    "review_draft": "Läs om ändring detaljer"
+    "review_draft": "Läs om ändring detaljer",
+    "salary_require_next": "Behöver en ny lönekod för senare perioder · inaktiverad för en enstaka eller slutliga lönekod",
+    "salary_missing_period": "Förbered nästa löneperiod. timmarsrapporter kan inte ersätta en saknad lönebelopp."
   },
   "ar": {
     "app_name": "Shiftrovia",
@@ -3517,7 +3535,9 @@
     "assistant_clarify": "توضيح التاريخ و 24 ساعة مرتين.تاريخ متعدد، وتوقيت متساو، وفرص ضياع ضوء النهار غير الواضحة تحتاج إلى إدخال يدوي.",
     "assistant_overnight": "وقت النهاية هو في اليوم التالي.تحقق من هذا التفسير ليلا.",
     "assistant_review_note": "لا شيء تم حفظه بعد.مراجعة صاحب العمل، المنطقة الزمنية، الفجوات، أسعار الفائدة وحالة الانتهاء في نموذج التغيير.لم يتم تفسير تفاصيل أخرى في طلبك.",
-    "review_draft": "مراجعة تفاصيل التغيير"
+    "review_draft": "مراجعة تفاصيل التغيير",
+    "salary_require_next": "مطلوب سجل جديد للأجور لفترات متأخرة · غير قابلة للتنفيذ لفترة واحدة أو النهائية للأجور",
+    "salary_missing_period": "لا يمكن تسجيلات الساعة استبدال مبلغ الراتب المستمر المفقود."
   },
   "hi": {
     "app_name": "Shiftrovia",
@@ -3869,7 +3889,9 @@
     "assistant_clarify": "तारीख और दो 24 घंटे की बार स्पष्ट करें. कई तारीखें, समान समय और अस्पष्ट दिन की रोशनी-बचत के लिए उपकरणों को मैन्युअल इनपुट की आवश्यकता होती है. कुछ भी बचाया नहीं गया.",
     "assistant_overnight": "अंतिम समय अगले दिन है. इस रात के अंत की व्याख्या देखें.",
     "assistant_review_note": "अभी तक कुछ भी नहीं बचाया गया है. समीक्षा नियोक्ता, समय क्षेत्र, ब्रेक, दरों और स्विच फॉर्म में समापन स्थिति. आपके अनुरोध में अन्य विवरणों को नहीं समझाया गया है.",
-    "review_draft": "बदलाव की जानकारी"
+    "review_draft": "बदलाव की जानकारी",
+    "salary_require_next": "बाद की अवधि के लिए एक नया वेतन रिकॉर्ड की आवश्यकता · एक-आउट या अंतिम वेतन अवधि के लिए अक्षम",
+    "salary_missing_period": "अगले वेतन अवधि के लिए तैयार करें. घंटे के रिकॉर्ड एक गायब चल रहे वेतन राशि को प्रतिस्थापित नहीं कर सकते हैं."
   },
   "ja": {
     "app_name": "Shiftrovia",
@@ -4221,7 +4243,9 @@
     "assistant_clarify": "日付と24時間の2回を明確にする。複数の日付、平等時間、日光を節約する曖昧なオフセットは手動入力が必要です。",
     "assistant_overnight": "最終日が次の日です!この夜の解釈をチェック。",
     "assistant_review_note": "まだ保存されていません. 転送フォームの雇用者、タイムゾーン、休憩、料金、完成状態をレビューします. あなたの要求の他の詳細は解釈されていません。",
-    "review_draft": "レビュー 変更情報"
+    "review_draft": "レビュー 変更情報",
+    "salary_require_next": "後期の給料記録を要求する · 単一または最終給料期間のための無効",
+    "salary_missing_period": "次の給料期間の準備:時間記録は、欠けている現在の給料の金額を置き換えることはできません。"
   },
   "ko": {
     "app_name": "Shiftrovia",
@@ -4573,7 +4597,9 @@
     "assistant_clarify": "날짜와 두 24 시간 시간을 명확히합니다.다수의 날짜, 동일한 시간 및 쌍둥이 일광 저장 옵션은 수동 입력이 필요합니다.",
     "assistant_overnight": "마지막 시간은 다음 날입니다.이 밤의 해석을 확인하십시오.",
     "assistant_review_note": "아직 아무것도 저장되지 않습니다. 검토 고용주, 시간대, 휴식, 요금 및 완료 상태는 전송 양식. 귀하의 요청에있는 다른 세부 사항은 해석되지 않았습니다.",
-    "review_draft": "스위트 스위트 세부 사항"
+    "review_draft": "스위트 스위트 세부 사항",
+    "salary_require_next": "나중에 새로운 임금 기록을 요구 · 단일 또는 최종 임금 기간을 위해 취소",
+    "salary_missing_period": "다음 임금 기간을 준비하십시오.시간 기록은 실종된 지속적인 임금 금액을 대체 할 수 없습니다."
   },
   "tr": {
     "app_name": "Shiftrovia",
@@ -4925,7 +4951,9 @@
     "assistant_clarify": "Tarih ve iki 24 saat süren açıklama. Çok sayıda tarih, eşit zaman ve gün ışığı tasarrufu için çelişkili offsetler manuel giriş gerektirir.",
     "assistant_overnight": "Son zamanın son günü ise.Bu gece yorumunu inceleyin.",
     "assistant_review_note": "İşveren, zaman aralığı, boşluklar, ücretler ve değişim formunda tamamlama durumu. Başka isteğinizdeki ayrıntılar yorumlanmamıştır.",
-    "review_draft": "Değişken Detayları"
+    "review_draft": "Değişken Detayları",
+    "salary_require_next": "Son dönemler için yeni bir ücret kaydı gerektirir; tek veya son ücret süresi için devre dışı bırakılır.",
+    "salary_missing_period": "Bir sonraki ücret dönemi için hazırlanın. saat kayıtları eksik devam eden ücret miktarını değiştiremez."
   },
   "in": {
     "app_name": "Shiftrovia",
@@ -5277,7 +5305,9 @@
     "assistant_clarify": "Menjelaskan tanggal dan dua kali 24 jam. banyak tanggal, waktu yang sama dan sepotong hari yang tidak jelas-menyelamatkan memerlukan input manual.",
     "assistant_overnight": "Waktu akhir adalah pada hari berikutnya. periksa interpretasi malam ini.",
     "assistant_review_note": "Tidak ada yang disimpan lagi. ulasan majikan, zona waktu, breaks, kadar dan status penyelesaian dalam formulir pertukaran. rincian lain dalam permintaan Anda tidak terinterpretasi.",
-    "review_draft": "Perubahan detail"
+    "review_draft": "Perubahan detail",
+    "salary_require_next": "Menuntut rekaman upah baru untuk periode kemudian · tidak dapat untuk periode upah satu-off atau akhir",
+    "salary_missing_period": "Rekor jam tidak dapat menggantikan jumlah gaji yang hilang."
   },
   "zh-rCN": {
     "app_name": "Shiftrovia",
@@ -5629,7 +5659,9 @@
     "assistant_clarify": "清晰日期和24小时时间两次。 多日期、同等时间和双重日光节约的预订需要手动输入。",
     "assistant_overnight": "最后时间是下一天,看看这夜晚的解释。",
     "assistant_review_note": "目前还没有保存任何信息. 查看雇主、时间区、休息、利率和完成状态在转换表格中. 请求中的其他细节未被解释。",
-    "review_draft": "查看 更换细节"
+    "review_draft": "查看 更换细节",
+    "salary_require_next": "要求新的工资记录后期;暂停单期或最终工资期",
+    "salary_missing_period": "准备下一个工资期:小时记录不能取代失去的持续工资。"
   },
   "zh-rTW": {
     "app_name": "Shiftrovia",
@@ -5981,6 +6013,8 @@
     "assistant_clarify": "清晰日期和24小时时间两次。 多日期、同等时间和双重日光节约的预订需要手动输入。",
     "assistant_overnight": "最后时间是下一天,看看这夜晚的解释。",
     "assistant_review_note": "目前还没有保存任何信息. 查看雇主、时间区、休息、利率和完成状态在转换表格中. 请求中的其他细节未被解释。",
-    "review_draft": "查看 更换细节"
+    "review_draft": "查看 更换细节",
+    "salary_require_next": "要求新的工资记录后期;暂停单期或最终工资期",
+    "salary_missing_period": "准备下一个工资期:小时记录不能取代失去的持续工资。"
   }
 }

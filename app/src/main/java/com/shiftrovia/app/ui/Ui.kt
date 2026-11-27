@@ -56,7 +56,7 @@ private val rowLabels = mapOf("regular_hours" to R.string.regular_hours, "overti
     "deductions" to R.string.deductions, "net" to R.string.net)
 private val issueLabels = mapOf(Issue.MISSING_RATE to R.string.missing_rate, Issue.UNCONFIRMED_SHIFT to R.string.unconfirmed_shift,
     Issue.NO_COMPLETED_WORK to R.string.no_completed_work, Issue.OVERLAPPING_WORK to R.string.overlapping_work,
-    Issue.CONTEXT_REQUIRED to R.string.context_required, Issue.CURRENCY_MISMATCH to R.string.currency_mismatch, Issue.UNCONFIRMED_SALARY to R.string.salary_unconfirmed, Issue.SALARY_PERIOD_MISMATCH to R.string.salary_period_mismatch, Issue.SALARY_CONFLICT to R.string.salary_conflict)
+    Issue.CONTEXT_REQUIRED to R.string.context_required, Issue.CURRENCY_MISMATCH to R.string.currency_mismatch, Issue.UNCONFIRMED_SALARY to R.string.salary_unconfirmed, Issue.SALARY_PERIOD_MISMATCH to R.string.salary_period_mismatch, Issue.SALARY_CONFLICT to R.string.salary_conflict, Issue.MISSING_SALARY_PERIOD to R.string.salary_missing_period)
 private val findingLabels = mapOf(Finding.EMPLOYER_MISMATCH to R.string.employer_mismatch, Finding.CURRENCY_MISMATCH to R.string.currency_mismatch,
     Finding.PERIOD_MISMATCH to R.string.period_mismatch, Finding.UNCONFIRMED_PAYSLIP to R.string.unconfirmed_payslip,
     Finding.MISSING_GROSS to R.string.missing_gross, Finding.INCOMPLETE_WORK to R.string.incomplete_work,

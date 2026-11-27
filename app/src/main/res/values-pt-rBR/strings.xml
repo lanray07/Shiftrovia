@@ -350,6 +350,8 @@
     <string name="assistant_overnight">A hora final é no dia seguinte. verifique esta interpretação de noite.</string>
     <string name="assistant_review_note">Não há nada que seja salvo ainda. revisão do empregador, zona horária, pausas, taxas e status de conclusão no formulário de mudança. Outros detalhes na sua solicitação não foram interpretados.</string>
     <string name="review_draft">Revisão de detalhes de mudança</string>
+    <string name="salary_require_next">Requer um novo recorde de salário para períodos posteriores; desabilitado para um período de salário único ou final</string>
+    <string name="salary_missing_period">Prepare o próximo período de salário. registros horários não podem substituir uma quantia de salário contínuo perdida.</string>
     <string-array name="voice_commands">
         <item>dashboard em</item>
         <item>calendário</item>

@@ -350,6 +350,8 @@
     <string name="assistant_overnight">最后时间是下一天,看看这夜晚的解释。</string>
     <string name="assistant_review_note">目前还没有保存任何信息. 查看雇主、时间区、休息、利率和完成状态在转换表格中. 请求中的其他细节未被解释。</string>
     <string name="review_draft">查看 更换细节</string>
+    <string name="salary_require_next">要求新的工资记录后期;暂停单期或最终工资期</string>
+    <string name="salary_missing_period">准备下一个工资期:小时记录不能取代失去的持续工资。</string>
     <string-array name="voice_commands">
         <item>戴斯板</item>
         <item>日历</item>

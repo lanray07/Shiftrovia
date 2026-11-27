@@ -350,6 +350,8 @@
     <string name="assistant_overnight">最終日が次の日です!この夜の解釈をチェック。</string>
     <string name="assistant_review_note">まだ保存されていません. 転送フォームの雇用者、タイムゾーン、休憩、料金、完成状態をレビューします. あなたの要求の他の詳細は解釈されていません。</string>
     <string name="review_draft">レビュー 変更情報</string>
+    <string name="salary_require_next">後期の給料記録を要求する · 単一または最終給料期間のための無効</string>
+    <string name="salary_missing_period">次の給料期間の準備:時間記録は、欠けている現在の給料の金額を置き換えることはできません。</string>
     <string-array name="voice_commands">
         <item>ダッシュボード</item>
         <item>日程</item>

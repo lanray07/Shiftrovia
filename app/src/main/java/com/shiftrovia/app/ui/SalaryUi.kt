@@ -33,6 +33,7 @@ import java.util.UUID
     var amount by rememberSaveable{mutableStateOf(old?.basePay?.toPlainString() ?: "")};var annual by rememberSaveable{mutableStateOf(old?.annualAmount?.toPlainString() ?: "")};var payments by rememberSaveable{mutableStateOf(old?.paymentsPerYear?.toString() ?: "12")}
     var notes by rememberSaveable{mutableStateOf(old?.notes ?: "")};var confirmed by rememberSaveable{mutableStateOf(old?.confirmed ?: false)};var extras by rememberSaveable{mutableStateOf(old?.includeExtras ?: false)}
     var bonus by rememberSaveable{mutableStateOf(old?.bonus?.toPlainString() ?: "0")};var adjustment by rememberSaveable{mutableStateOf(old?.adjustment?.toPlainString() ?: "0")}
+    var requireNext by rememberSaveable{mutableStateOf(old?.requiresNextPeriod ?: true)}
     var error by remember{mutableStateOf(false)};var busy by remember{mutableStateOf(false)};val scope=rememberCoroutineScope()
     FormDialog(R.string.salary_workflow,dismiss){
         DateField(R.string.period_start,first){first=it;confirmed=false};DateField(R.string.period_end,last){last=it;confirmed=false}
@@ -41,10 +42,11 @@ import java.util.UUID
         Field(R.string.salary_base,amount,{amount=it;confirmed=false});Field(R.string.salary_adjustment_note,notes,{notes=it})
         Field(R.string.bonuses,bonus,{bonus=it;confirmed=false});Field(R.string.adjustments,adjustment,{adjustment=it;confirmed=false})
         Text(tr(R.string.salary_calculator_note));Toggle(R.string.salary_extras,extras,{extras=it;confirmed=false});Text(tr(R.string.salary_extras_note))
+        Toggle(R.string.salary_require_next,requireNext,{requireNext=it;confirmed=false})
         Toggle(R.string.confirm_salary,confirmed,{confirmed=it});Text(tr(R.string.salary_history_note))
         if(error)Text(tr(R.string.salary_invalid),color=MaterialTheme.colorScheme.error)
         Button(enabled=!busy,onClick={
-            val value=runCatching{SalaryPayment(old?.id ?: UUID.randomUUID().toString(),employer,LocalDate.parse(first),LocalDate.parse(last),currency,decimal(amount),confirmed,extras,annual.takeIf{it.isNotBlank()}?.let(::decimal),if(annual.isBlank())null else payments.toInt(),notes,decimal(bonus),decimal(adjustment))}.getOrNull()
+            val value=runCatching{SalaryPayment(old?.id ?: UUID.randomUUID().toString(),employer,LocalDate.parse(first),LocalDate.parse(last),currency,decimal(amount),confirmed,extras,annual.takeIf{it.isNotBlank()}?.let(::decimal),if(annual.isBlank())null else payments.toInt(),notes,decimal(bonus),decimal(adjustment),requireNext)}.getOrNull()
             if(value==null)error=true else{busy=true;scope.launch{runCatching{model.saveSalary(value)}.onSuccess{dismiss()}.onFailure{error=true};busy=false}}
         }){Text(tr(R.string.save))}
     }

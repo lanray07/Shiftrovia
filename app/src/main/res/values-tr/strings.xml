@@ -350,6 +350,8 @@
     <string name="assistant_overnight">Son zamanın son günü ise.Bu gece yorumunu inceleyin.</string>
     <string name="assistant_review_note">İşveren, zaman aralığı, boşluklar, ücretler ve değişim formunda tamamlama durumu. Başka isteğinizdeki ayrıntılar yorumlanmamıştır.</string>
     <string name="review_draft">Değişken Detayları</string>
+    <string name="salary_require_next">Son dönemler için yeni bir ücret kaydı gerektirir; tek veya son ücret süresi için devre dışı bırakılır.</string>
+    <string name="salary_missing_period">Bir sonraki ücret dönemi için hazırlanın. saat kayıtları eksik devam eden ücret miktarını değiştiremez.</string>
     <string-array name="voice_commands">
         <item>dashboard için</item>
         <item>takvim</item>

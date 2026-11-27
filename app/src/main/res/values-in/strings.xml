@@ -350,6 +350,8 @@
     <string name="assistant_overnight">Waktu akhir adalah pada hari berikutnya. periksa interpretasi malam ini.</string>
     <string name="assistant_review_note">Tidak ada yang disimpan lagi. ulasan majikan, zona waktu, breaks, kadar dan status penyelesaian dalam formulir pertukaran. rincian lain dalam permintaan Anda tidak terinterpretasi.</string>
     <string name="review_draft">Perubahan detail</string>
+    <string name="salary_require_next">Menuntut rekaman upah baru untuk periode kemudian · tidak dapat untuk periode upah satu-off atau akhir</string>
+    <string name="salary_missing_period">Rekor jam tidak dapat menggantikan jumlah gaji yang hilang.</string>
     <string-array name="voice_commands">
         <item>dashboard yang</item>
         <item>kalendar</item>

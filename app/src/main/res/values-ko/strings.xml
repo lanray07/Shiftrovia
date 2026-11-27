@@ -350,6 +350,8 @@
     <string name="assistant_overnight">마지막 시간은 다음 날입니다.이 밤의 해석을 확인하십시오.</string>
     <string name="assistant_review_note">아직 아무것도 저장되지 않습니다. 검토 고용주, 시간대, 휴식, 요금 및 완료 상태는 전송 양식. 귀하의 요청에있는 다른 세부 사항은 해석되지 않았습니다.</string>
     <string name="review_draft">스위트 스위트 세부 사항</string>
+    <string name="salary_require_next">나중에 새로운 임금 기록을 요구 · 단일 또는 최종 임금 기간을 위해 취소</string>
+    <string name="salary_missing_period">다음 임금 기간을 준비하십시오.시간 기록은 실종된 지속적인 임금 금액을 대체 할 수 없습니다.</string>
     <string-array name="voice_commands">
         <item>다시보드</item>
         <item>일정</item>

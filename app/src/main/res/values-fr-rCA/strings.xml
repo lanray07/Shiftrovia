@@ -350,6 +350,8 @@
     <string name="assistant_overnight">Le moment de fin est le lendemain.Voir cette interprétation de nuit.</string>
     <string name="assistant_review_note">Rien n\'est encore sauvé. révision de l\'employeur, zone de temps, pauses, taux et état de finition dans le formulaire de change. d\'autres détails dans votre demande n\'ont pas été interprétés.</string>
     <string name="review_draft">Résumé des détails de changement</string>
+    <string name="salary_require_next">Require un nouveau record de salaire pour les périodes ultérieures · désactiver pour une période de salaire un-off ou finale</string>
+    <string name="salary_missing_period">Préparez la prochaine période de salaire. Les records horaire ne peuvent pas remplacer une somme de salaire en cours manquante.</string>
     <string-array name="voice_commands">
         <item>tableau de bord</item>
         <item>calendrier</item>

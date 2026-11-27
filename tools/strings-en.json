@@ -348,5 +348,7 @@
   "assistant_clarify": "Clarify the date and two 24-hour times. Multiple dates, equal times and ambiguous daylight-saving offsets need manual entry. Nothing was saved.",
   "assistant_overnight": "The end time is on the next day. Check this overnight interpretation.",
   "assistant_review_note": "Nothing is saved yet. Review employer, time zone, breaks, rates and completion status in the shift form. Other details in your request have not been interpreted.",
-  "review_draft": "Review shift details"
+  "review_draft": "Review shift details",
+  "salary_require_next": "Require a new salary record for later periods · disable for a one-off or final salary period",
+  "salary_missing_period": "Prepare the next salary period. Hourly records cannot replace a missing ongoing salary amount."
 }

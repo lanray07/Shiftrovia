@@ -350,6 +350,8 @@
     <string name="assistant_overnight">وقت النهاية هو في اليوم التالي.تحقق من هذا التفسير ليلا.</string>
     <string name="assistant_review_note">لا شيء تم حفظه بعد.مراجعة صاحب العمل، المنطقة الزمنية، الفجوات، أسعار الفائدة وحالة الانتهاء في نموذج التغيير.لم يتم تفسير تفاصيل أخرى في طلبك.</string>
     <string name="review_draft">مراجعة تفاصيل التغيير</string>
+    <string name="salary_require_next">مطلوب سجل جديد للأجور لفترات متأخرة · غير قابلة للتنفيذ لفترة واحدة أو النهائية للأجور</string>
+    <string name="salary_missing_period">لا يمكن تسجيلات الساعة استبدال مبلغ الراتب المستمر المفقود.</string>
     <string-array name="voice_commands">
         <item>لوحة التحكم</item>
         <item>التقويم</item>

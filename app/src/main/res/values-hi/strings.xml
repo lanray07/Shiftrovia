@@ -350,6 +350,8 @@
     <string name="assistant_overnight">अंतिम समय अगले दिन है. इस रात के अंत की व्याख्या देखें.</string>
     <string name="assistant_review_note">अभी तक कुछ भी नहीं बचाया गया है. समीक्षा नियोक्ता, समय क्षेत्र, ब्रेक, दरों और स्विच फॉर्म में समापन स्थिति. आपके अनुरोध में अन्य विवरणों को नहीं समझाया गया है.</string>
     <string name="review_draft">बदलाव की जानकारी</string>
+    <string name="salary_require_next">बाद की अवधि के लिए एक नया वेतन रिकॉर्ड की आवश्यकता · एक-आउट या अंतिम वेतन अवधि के लिए अक्षम</string>
+    <string name="salary_missing_period">अगले वेतन अवधि के लिए तैयार करें. घंटे के रिकॉर्ड एक गायब चल रहे वेतन राशि को प्रतिस्थापित नहीं कर सकते हैं.</string>
     <string-array name="voice_commands">
         <item>डैशबोर्ड</item>
         <item>कैलेंडर</item>

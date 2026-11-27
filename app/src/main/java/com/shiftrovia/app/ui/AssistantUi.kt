@@ -43,6 +43,7 @@ import java.util.UUID
         state.revisions.firstOrNull{it.employerId==employer&&Codec.readPayslip(it.slipJson).let{s->s.currency==currency&&s.periodStart==dates.start&&s.periodEnd==dates.endInclusive}}?.let{revision->
             val comparison=Codec.readComparison(revision.comparisonJson)
             Text(tr(R.string.assistant_comparison_note));PairLine(tr(R.string.difference),formatMoney(comparison.grossDifference,currency,language))
+            Text(tr(R.string.difference_direction))
             comparison.rows.filter{it.key in setOf("basic_pay","overtime_pay","allowances","bonuses","adjustments") && it.difference?.compareTo(ZERO)!=0 && it.difference!=null}.forEach{row->
                 val key=when(row.key){"basic_pay"->R.string.basic_pay;"overtime_pay"->R.string.overtime_pay;"allowances"->R.string.allowances;"bonuses"->R.string.bonuses;else->R.string.adjustments}
                 PairLine(tr(key),formatMoney(row.difference,currency,language))
@@ -53,7 +54,7 @@ import java.util.UUID
         }
         Text(tr(R.string.assistant_speech_note));OutlinedButton({if(spoken?.say(summary,language,offlineOnly=true)!=true)voiceError=true}){Text(tr(R.string.read_summary))}
         Field(R.string.assistant_request,request,{request=it.take(1024);parsed=null});Text(tr(R.string.assistant_draft_help))
-        Action(R.string.preview_shift_draft){runCatching{parsed=LocalAssistant.draft(request,LocalDate.now(),ZoneId.systemDefault(),language.language);invalid=false}.onFailure{invalid=true;parsed=null}}
+        Action(R.string.preview_shift_draft){focus.clearFocus();keyboard?.hide();runCatching{parsed=LocalAssistant.draft(request,LocalDate.now(),ZoneId.systemDefault(),language.language);invalid=false}.onFailure{invalid=true;parsed=null}}
         OutlinedButton({voiceNotice=true}){Text(tr(R.string.dictate_request))}
         if(invalid)Text(tr(R.string.assistant_clarify),color=MaterialTheme.colorScheme.error)
         if(voiceError)Text(tr(R.string.voice_fallback),color=MaterialTheme.colorScheme.error)

@@ -350,6 +350,8 @@
     <string name="assistant_overnight">Il giorno dopo, il giorno dopo, il giorno dopo, il giorno dopo, il giorno dopo, il giorno dopo, il giorno dopo, il giorno dopo, il giorno dopo, il giorno dopo, il giorno dopo, il giorno dopo, il giorno dopo, il giorno dopo, il giorno dopo, il giorno dopo, il giorno dopo, il giorno dopo, il giorno dopo, il giorno dopo, il giorno dopo, il giorno dopo, il giorno dopo, il giorno dopo, il giorno dopo, il giorno dopo, il giorno dopo, il giorno dopo, il giorno dopo, il giorno dopo, il giorno dopo, il giorno dopo, il giorno dopo, il giorno dopo, il giorno dopo, il giorno dopo, il giorno dopo, il giorno dopo, il giorno dopo, il giorno dopo, il giorno dopo, il giorno dopo, il giorno dopo, il giorno dopo, il giorno dopo, il giorno dopo, il giorno dopo, il giorno dopo, il giorno dopo, il giorno dopo, il giorno dopo, il giorno dopo, il giorno dopo, il giorno dopo, il giorno dopo</string>
     <string name="assistant_review_note">Non è ancora riservato nulla. recensione del datore di lavoro, zona oraria, paure, tasse e stato di completamento nel modulo di cambio. Altri dettagli nella tua richiesta non sono stati interpretati.</string>
     <string name="review_draft">Scopri i dettagli di cambio</string>
+    <string name="salary_require_next">Richiede un nuovo record salariale per periodi successivi; disabilitato per un periodo salariale univoco o finale</string>
+    <string name="salary_missing_period">Prepara il prossimo periodo salariale. i record orari non possono sostituire un importo salariale in corso mancante.</string>
     <string-array name="voice_commands">
         <item>il dashboard</item>
         <item>calendario</item>

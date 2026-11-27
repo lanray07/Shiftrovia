@@ -15,9 +15,13 @@ object LocalAssistant {
     fun draft(request:String,today:LocalDate,zone:ZoneId,language:String):ShiftDraft {
         require(request.length in 1..1024)
         val dates=Regex("(?<!\\d)\\d{4}-\\d{2}-\\d{2}(?!\\d)").findAll(request).toList()
-        val normalized=request.lowercase().replace('’','\'')
+        fun normalize(value:String):String {
+            val lower=java.text.Normalizer.normalize(value,java.text.Normalizer.Form.NFC).lowercase(java.util.Locale.forLanguageTag(language)).replace('’','\'')
+            return if(language=="ar")lower.replace(Regex("[\\u064B-\\u065F\\u0670]"),"")else lower
+        }
+        val normalized=normalize(request)
         val relativeDays=(relative[language] ?: emptyList()).mapIndexedNotNull{i,word->
-            val token=word.replace('’','\'')
+            val token=normalize(word)
             val matched=if(language in setOf("zh","ja","ko"))normalized.contains(token)else Regex("(?<![\\p{L}\\p{M}])"+Regex.escape(token)+"(?![\\p{L}\\p{M}])").containsMatchIn(normalized)
             if(matched)i-1 else null
         }

@@ -350,6 +350,8 @@
     <string name="assistant_overnight">Die Endzeit ist am nächsten Tag. Überprüfen Sie diese Übernachtungsinterpretation.</string>
     <string name="assistant_review_note">Noch nichts wird gespeichert. Überprüfung Arbeitgeber, Zeitzone, Pausen, Preise und Vollendungsstatus im Schaltformular. Andere Details in Ihrer Anfrage wurden nicht interpretiert.</string>
     <string name="review_draft">Überprüfung Schift Details</string>
+    <string name="salary_require_next">Erfordert einen neuen Lohnrekord für spätere Perioden; unmöglich für einen ein- oder endgültigen Lohnperiode</string>
+    <string name="salary_missing_period">Die Uhren können keine vermissten laufenden Lohnbetrag ersetzen.</string>
     <string-array name="voice_commands">
         <item>übersicht</item>
         <item>kalender</item>

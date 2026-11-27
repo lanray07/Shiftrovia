@@ -6,8 +6,8 @@ import org.json.JSONObject
 import java.time.*
 
 object Codec {
-    fun salary(s:SalaryPayment):String=obj("id" to s.id,"employer" to s.employerId,"start" to s.start,"end" to s.endInclusive,"currency" to s.currency,"base" to s.basePay,"confirmed" to s.confirmed,"extras" to s.includeExtras,"annual" to s.annualAmount,"payments" to s.paymentsPerYear,"notes" to s.notes,"bonus" to s.bonus,"adjustment" to s.adjustment).toString()
-    fun readSalary(raw:String):SalaryPayment{val j=JSONObject(raw);return SalaryPayment(j.getString("id"),j.getString("employer"),LocalDate.parse(j.getString("start")),LocalDate.parse(j.getString("end")),j.getString("currency"),j.amount("base")!!,j.getBoolean("confirmed"),j.getBoolean("extras"),j.amount("annual"),if(j.isNull("payments"))null else j.getInt("payments"),j.getString("notes"),j.amount("bonus") ?: ZERO,j.amount("adjustment") ?: ZERO)}
+    fun salary(s:SalaryPayment):String=obj("id" to s.id,"employer" to s.employerId,"start" to s.start,"end" to s.endInclusive,"currency" to s.currency,"base" to s.basePay,"confirmed" to s.confirmed,"extras" to s.includeExtras,"annual" to s.annualAmount,"payments" to s.paymentsPerYear,"notes" to s.notes,"bonus" to s.bonus,"adjustment" to s.adjustment,"requiresNext" to s.requiresNextPeriod).toString()
+    fun readSalary(raw:String):SalaryPayment{val j=JSONObject(raw);return SalaryPayment(j.getString("id"),j.getString("employer"),LocalDate.parse(j.getString("start")),LocalDate.parse(j.getString("end")),j.getString("currency"),j.amount("base")!!,j.getBoolean("confirmed"),j.getBoolean("extras"),j.amount("annual"),if(j.isNull("payments"))null else j.getInt("payments"),j.getString("notes"),j.amount("bonus") ?: ZERO,j.amount("adjustment") ?: ZERO,j.optBoolean("requiresNext",true))}
     private fun JSONObject.optional(key: String) = if (isNull(key) || !has(key)) null else getString(key)
     private fun JSONObject.amount(key: String) = optional(key)?.let(::decimal)
     // Decimal strings survive Android JSONTokener, which otherwise parses JSON fractions through Double.

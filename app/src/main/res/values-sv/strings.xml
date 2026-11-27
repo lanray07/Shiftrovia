@@ -350,6 +350,8 @@
     <string name="assistant_overnight">Sluttiden är på nästa dag. kolla in denna övernattning tolkning.</string>
     <string name="assistant_review_note">Inget sparas ännu. granskning arbetsgivare, tidszon, avbrott, priser och fullbordningsstatus i växelkortet. Andra detaljer i din begäran har inte tolkats.</string>
     <string name="review_draft">Läs om ändring detaljer</string>
+    <string name="salary_require_next">Behöver en ny lönekod för senare perioder · inaktiverad för en enstaka eller slutliga lönekod</string>
+    <string name="salary_missing_period">Förbered nästa löneperiod. timmarsrapporter kan inte ersätta en saknad lönebelopp.</string>
     <string-array name="voice_commands">
         <item>dashboard</item>
         <item>kalender</item>

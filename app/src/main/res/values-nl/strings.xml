@@ -350,6 +350,8 @@
     <string name="assistant_overnight">De eindtijd is op de volgende dag. bekijk deze overnacht interpretatie.</string>
     <string name="assistant_review_note">Er is nog niets opgeslagen. beoordeling van de werkgever, tijdzone, pauzes, tarieven en voltooiing van de status in het schakelformulier. andere details in uw verzoek zijn niet geïnterpreteerd.</string>
     <string name="review_draft">Overzicht SCHIFT details</string>
+    <string name="salary_require_next">Verplichte nieuwe loonrecord voor latere periodes; uitgeschakeld voor een one-off of eind loonperiode</string>
+    <string name="salary_missing_period">De volgende loonperiode voorbereid. urenregisters kunnen geen vervanging van een ontbrekende loonbedrag.</string>
     <string-array name="voice_commands">
         <item>dashboards</item>
         <item>kalender</item>

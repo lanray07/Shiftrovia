@@ -8,7 +8,7 @@ import java.time.temporal.ChronoUnit
 /** A period-specific user record, not an inferred contractual or statutory entitlement. */
 data class SalaryPayment(val id:String,val employerId:String,val start:LocalDate,val endInclusive:LocalDate,
     val currency:String,val basePay:BigDecimal,val confirmed:Boolean=false,val includeExtras:Boolean=false,
-    val annualAmount:BigDecimal?=null,val paymentsPerYear:Int?=null,val notes:String="",val bonus:BigDecimal=ZERO,val adjustment:BigDecimal=ZERO) {
+    val annualAmount:BigDecimal?=null,val paymentsPerYear:Int?=null,val notes:String="",val bonus:BigDecimal=ZERO,val adjustment:BigDecimal=ZERO,val requiresNextPeriod:Boolean=true) {
     init {
         MoneyPolicy(currency);validateAmount(basePay);require(basePay>=ZERO)
         require(endInclusive>=start && ChronoUnit.DAYS.between(start,endInclusive)<=366)
@@ -32,6 +32,7 @@ object PayEngine {
         return when {
             selected.size>1->base.copy(issues=base.issues+Issue.SALARY_CONFLICT)
             selected.isNotEmpty()&&exact==null->base.copy(issues=base.issues+Issue.SALARY_PERIOD_MISMATCH)
+            selected.isEmpty()&&salaries.filter{it.employerId==period.employerId&&it.currency==period.currency&&it.endInclusive<period.start}.maxByOrNull{it.endInclusive}?.requiresNextPeriod==true->base.copy(issues=base.issues+Issue.MISSING_SALARY_PERIOD)
             else->base
         }
     }
