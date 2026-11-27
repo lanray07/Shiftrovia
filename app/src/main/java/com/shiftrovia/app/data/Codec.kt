@@ -42,12 +42,12 @@ object Codec {
     fun estimate(e: Estimate) = obj("employer" to e.period.employerId, "start" to e.period.start, "end" to e.period.endInclusive, "zone" to e.period.zone, "currency" to e.period.currency, "allocation" to e.period.allocation,"rounding" to e.period.rounding,
         "regular" to e.regularMinutes, "ot" to e.overtimeMinutes, "unpaid" to e.unpaidMinutes, "paidBreak" to e.paidBreakMinutes,"salary" to e.salary?.let(::salary),
         "issues" to JSONArray(e.issues.map { it.name }), "ids" to JSONArray(e.sourceShiftIds), "assumptions" to JSONArray(e.assumptions),
-        "lines" to JSONArray(e.lines.map { obj("shift" to it.shiftId, "category" to it.category, "rule" to it.ruleId, "minutes" to it.minutes, "amount" to it.exactAmount, "rate" to it.rate, "note" to it.note) })).toString()
+        "lines" to JSONArray(e.lines.map { obj("shift" to it.shiftId, "category" to it.category, "rule" to it.ruleId, "minutes" to it.minutes, "amount" to it.exactAmount, "rate" to it.rate, "note" to it.note,"known" to it.amountKnown) })).toString()
     fun readEstimate(raw: String): Estimate {
         val j = JSONObject(raw)
         fun strings(key: String) = j.getJSONArray(key).let { a -> (0 until a.length()).map { a.getString(it) } }
         return Estimate(PayPeriod(j.getString("employer"), LocalDate.parse(j.getString("start")), LocalDate.parse(j.getString("end")), ZoneId.of(j.getString("zone")), j.getString("currency"), Allocation.valueOf(j.getString("allocation")),j.optional("rounding")?.let(java.math.RoundingMode::valueOf) ?: java.math.RoundingMode.HALF_UP),
-            j.getJSONArray("lines").objects().map { LedgerLine(it.getString("shift"), Category.valueOf(it.getString("category")), it.optional("rule"), it.getLong("minutes"), it.amount("amount")!!, it.amount("rate"), it.getString("note")) },
+            j.getJSONArray("lines").objects().map { LedgerLine(it.getString("shift"), Category.valueOf(it.getString("category")), it.optional("rule"), it.getLong("minutes"), it.amount("amount")!!, it.amount("rate"), it.getString("note"),it.optBoolean("known",true)) },
             strings("issues").map(Issue::valueOf).toSet(), j.getLong("regular"), j.getLong("ot"), j.getLong("unpaid"), j.getLong("paidBreak"), strings("ids"), strings("assumptions"),j.optional("salary")?.let(::readSalary))
     }
     fun comparison(c: Comparison) = obj("status" to c.status, "version" to c.engineVersion, "difference" to c.grossDifference,

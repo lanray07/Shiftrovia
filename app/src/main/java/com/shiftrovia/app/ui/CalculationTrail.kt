@@ -24,7 +24,7 @@ import java.time.format.FormatStyle
             val label=when(line.category){Category.REGULAR->R.string.basic_pay;Category.OVERTIME->R.string.overtime_pay;Category.ALLOWANCE->R.string.allowances;Category.BONUS->R.string.bonuses;Category.ADJUSTMENT->R.string.adjustments}
             HorizontalDivider()
             source?.let{Text(it.start.format(DateTimeFormatter.ofLocalizedDateTime(FormatStyle.MEDIUM).withLocale(locale()))+" — "+it.end.toLocalTime().format(DateTimeFormatter.ofLocalizedTime(FormatStyle.SHORT).withLocale(locale())),fontWeight=FontWeight.SemiBold)}
-            PairLine(tr(label),formatMoney(expected.policy.round(line.exactAmount),expected.period.currency,locale()))
+            PairLine(tr(label),formatMoney(if(expected.lineAmountKnown(line))expected.policy.round(line.exactAmount)else null,expected.period.currency,locale()))
             if(line.minutes>0)PairLine(tr(R.string.minutes),formatNumber(BigDecimal(line.minutes),locale()))
             line.rate?.let{PairLine(tr(R.string.applied_hourly_rate),formatRate(it,expected.period.currency,locale()))}
             source?.let{PairLine(tr(R.string.clock_basis),tr(if(it.method==ClockMethod.ELAPSED)R.string.actual_elapsed else R.string.contractual_clock))}

@@ -30,7 +30,7 @@ import java.util.UUID
         val dates=ReportingPeriod(state,employer);val profile=state.employers.first{it.id==employer};val currency=CurrencyChoice(state,employer,profile.currency)
         val period=PayPeriod(employer,dates.start,dates.endInclusive,ZoneId.systemDefault(),currency)
         val facts=remember(state,period){runCatching{LocalAssistant.summarize(period,state.shifts.filter{it.currency==currency},state.salaries,Instant.now())}.getOrNull()}
-        val summary=if(facts==null)tr(R.string.assistant_period_limit) else tr(R.string.assistant_summary).format(language,facts.completed,facts.scheduled)+" · "+tr(R.string.estimated_gross)+": "+formatMoney(facts.estimate.gross,currency,language)
+        val summary=if(facts==null)tr(R.string.assistant_period_limit) else tr(R.string.assistant_summary).format(language,facts.completed,facts.scheduled)+" · "+tr(R.string.estimated_gross)+": "+formatMoney(facts.estimate.displayGross,currency,language)
         Text(summary)
         facts?.let{f->
             PairLine(tr(R.string.regular_hours),formatNumber(java.math.BigDecimal(f.estimate.regularMinutes).divide(java.math.BigDecimal(60),4,java.math.RoundingMode.HALF_UP),language))

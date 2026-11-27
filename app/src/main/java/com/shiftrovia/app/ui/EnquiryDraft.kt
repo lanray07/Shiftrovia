@@ -15,7 +15,7 @@ import com.shiftrovia.core.*
 /** Editable on-device text. Copy is a separate explicit action; nothing is sent. */
 @Composable fun EnquiryAction(slip:Payslip,estimate:Estimate){
     val context=LocalContext.current;val locale=locale();var open by remember(slip){mutableStateOf(false)}
-    var text by remember(slip,estimate){mutableStateOf(context.getString(R.string.enquiry_template).format(locale,slip.periodStart.toString(),slip.periodEnd.toString(),formatMoney(estimate.gross,slip.currency,locale),formatMoney(slip.gross,slip.currency,locale)))}
+    var text by remember(slip,estimate){mutableStateOf(context.getString(R.string.enquiry_template).format(locale,slip.periodStart.toString(),slip.periodEnd.toString(),formatMoney(estimate.displayGross,slip.currency,locale),formatMoney(slip.gross,slip.currency,locale)))}
     Action(R.string.copy_enquiry){open=true}
     if(open)FormDialog(R.string.payroll_enquiry,{open=false}){
         Field(R.string.payroll_enquiry,text,{text=it.take(4000)});Text(tr(R.string.review_guidance))

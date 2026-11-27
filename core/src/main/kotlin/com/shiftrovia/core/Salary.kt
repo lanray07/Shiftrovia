@@ -29,10 +29,11 @@ object PayEngine {
         val selected=salaries.filter{it.employerId==period.employerId && it.currency==period.currency && it.start<=period.endInclusive && it.endInclusive>=period.start}
         val exact=selected.singleOrNull()?.takeIf{it.start==period.start && it.endInclusive==period.endInclusive}
         val base=EarningsEngine.calculate(period,shifts,weeklyContextConfirmed,exact)
+        fun unavailable(issue:Issue)=base.copy(issues=base.issues+issue,lines=base.lines.filter{it.category==Category.REGULAR||it.category==Category.OVERTIME}.map{it.copy(exactAmount=ZERO,rate=null,note="salary scope incomplete; hours only; money unknown",amountKnown=false)})
         return when {
-            selected.size>1->base.copy(issues=base.issues+Issue.SALARY_CONFLICT)
-            selected.isNotEmpty()&&exact==null->base.copy(issues=base.issues+Issue.SALARY_PERIOD_MISMATCH)
-            selected.isEmpty()&&salaries.filter{it.employerId==period.employerId&&it.currency==period.currency&&it.endInclusive<period.start}.maxByOrNull{it.endInclusive}?.requiresNextPeriod==true->base.copy(issues=base.issues+Issue.MISSING_SALARY_PERIOD)
+            selected.size>1->unavailable(Issue.SALARY_CONFLICT)
+            selected.isNotEmpty()&&exact==null->unavailable(Issue.SALARY_PERIOD_MISMATCH)
+            selected.isEmpty()&&salaries.filter{it.employerId==period.employerId&&it.currency==period.currency&&it.endInclusive<period.start}.maxByOrNull{it.endInclusive}?.requiresNextPeriod==true->unavailable(Issue.MISSING_SALARY_PERIOD)
             else->base
         }
     }

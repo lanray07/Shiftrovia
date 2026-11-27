@@ -24,6 +24,20 @@ class SalaryAssistantTest {
         val weekly=shift.copy(rules=listOf(OvertimeRule("weekly",Threshold.WEEKLY,2400,decimal("1.5"))))
         assertTrue(Issue.CONTEXT_REQUIRED in PayEngine.calculate(period,listOf(weekly),listOf(salary)).issues)
     }
+    @Test fun missingSalaryMoneyStaysUnknownInTheComparisonRows(){
+        val next=period.copy(start=LocalDate.of(2026,12,1),endInclusive=LocalDate.of(2026,12,31))
+        val e=PayEngine.calculate(next,listOf(shift.copy(start=shift.start.plusMonths(1),end=shift.end.plusMonths(1))),listOf(salary))
+        assertNull(e.displayGross);assertNull(e.displayTotal(Category.REGULAR));assertEquals(420L,e.regularMinutes)
+        val c=ComparisonEngine.compare(e,Payslip("p","e",next.start,next.endInclusive,"GBP",null,gross=decimal("3000")))
+        assertEquals(ComparisonStatus.INCOMPLETE,c.status);assertNull(c.grossDifference)
+        assertTrue(c.rows.filter{it.monetary}.all{it.expected==null})
+    }
+    @Test fun missingHourlyRatesRemainUnknownWhileKnownAllowancesStayVisible(){
+        val e=EarningsEngine.calculate(period,listOf(shift.copy(hourlyRate=null)))
+        assertNull(e.displayGross);assertNull(e.displayTotal(Category.REGULAR));assertNull(e.displayTotal(Category.OVERTIME));assertEquals(decimal("20.00"),e.displayTotal(Category.ALLOWANCE))
+        assertEquals(420L,e.lines.filter{it.category==Category.REGULAR}.sumOf{it.minutes})
+        assertTrue(e.lines.filter{it.ruleId=="missing-rate"}.all{!e.lineAmountKnown(it)})
+    }
     @Test(expected=IllegalArgumentException::class) fun adjustedSalaryNeedsExplanation(){salary.copy(annualAmount=decimal("36000"),paymentsPerYear=12,basePay=decimal("2000"))}
     @Test fun annualSnapshotIsIndependentOfFutureChanges(){val saved=salary.copy(annualAmount=decimal("36000"),paymentsPerYear=12);val changed=saved.copy(annualAmount=decimal("48000"),basePay=decimal("4000"));assertEquals(decimal("3000"),saved.basePay);assertNotEquals(saved,changed)}
     @Test fun exactDraftAndOvernightAreReviewable(){val d=LocalAssistant.draft("2026-11-05 22:00 to 06:00",period.start,period.zone,"en");assertTrue(d.overnight);assertEquals(LocalDate.of(2026,11,6),d.end.toLocalDate())}

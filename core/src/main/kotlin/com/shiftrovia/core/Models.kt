@@ -79,15 +79,19 @@ data class PayPeriod(val employerId: String, val start: LocalDate, val endInclus
     fun contains(date: LocalDate) = date >= start && date <= endInclusive
 }
 data class LedgerLine(val shiftId: String, val category: Category, val ruleId: String?,
-    val minutes: Long, val exactAmount: BigDecimal, val rate: BigDecimal?, val note: String)
+    val minutes: Long, val exactAmount: BigDecimal, val rate: BigDecimal?, val note: String,val amountKnown:Boolean=true)
 enum class Issue { MISSING_RATE, UNCONFIRMED_SHIFT, OVERLAPPING_WORK, NO_COMPLETED_WORK, CONTEXT_REQUIRED, CURRENCY_MISMATCH, UNCONFIRMED_SALARY, SALARY_PERIOD_MISMATCH, SALARY_CONFLICT, MISSING_SALARY_PERIOD }
 data class Estimate(val period: PayPeriod, val lines: List<LedgerLine>, val issues: Set<Issue>,
     val regularMinutes: Long, val overtimeMinutes: Long, val unpaidMinutes: Long, val paidBreakMinutes: Long,
     val sourceShiftIds: List<String>, val assumptions: List<String>,val salary:SalaryPayment?=null) {
     val policy = MoneyPolicy(period.currency,period.rounding)
-    val complete get() = issues.isEmpty()
+    val complete get() = issues.isEmpty() && lines.all{it.amountKnown}
+    val salaryAmountsUnknown get()=issues.any{it in setOf(Issue.MISSING_SALARY_PERIOD,Issue.SALARY_CONFLICT,Issue.SALARY_PERIOD_MISMATCH)}
+    fun lineAmountKnown(line:LedgerLine)=!salaryAmountsUnknown && line.amountKnown
+    fun displayTotal(category:Category):BigDecimal?=if(salaryAmountsUnknown || lines.any{it.category==category&&!lineAmountKnown(it)})null else total(category)
+    val displayGross:BigDecimal? get()=if(salaryAmountsUnknown || Issue.MISSING_RATE in issues || lines.any{!it.amountKnown})null else gross
     // Round categories once; displayed category totals always add up to displayed gross.
-    fun total(category: Category) = policy.round(lines.filter { it.category == category }.fold(ZERO) { a, b -> a + b.exactAmount })
+    fun total(category: Category) = policy.round(lines.filter { it.category == category && it.amountKnown }.fold(ZERO) { a, b -> a + b.exactAmount })
     val gross get() = Category.entries.fold(policy.round(ZERO)) { sum, category -> sum + total(category) }
 }
 data class EffectiveRate(val from: LocalDate, val rate: BigDecimal) { init { require(rate >= ZERO) } }

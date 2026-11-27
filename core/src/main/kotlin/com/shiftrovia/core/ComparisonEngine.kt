@@ -44,13 +44,13 @@ object ComparisonEngine {
         val rows = listOf(
             ComparisonRow("regular_hours", hours(expected.regularMinutes), slip.regularHours, false),
             ComparisonRow("overtime_hours", hours(expected.overtimeMinutes), slip.overtimeHours, false),
-            ComparisonRow("basic_pay", expected.total(Category.REGULAR), slip.basicPay),
-            ComparisonRow("overtime_pay", expected.total(Category.OVERTIME), slip.overtimePay),
-            ComparisonRow("allowances", expected.total(Category.ALLOWANCE), slip.allowances),
+            ComparisonRow("basic_pay", expected.displayTotal(Category.REGULAR), slip.basicPay),
+            ComparisonRow("overtime_pay", expected.displayTotal(Category.OVERTIME), slip.overtimePay),
+            ComparisonRow("allowances", expected.displayTotal(Category.ALLOWANCE), slip.allowances),
             // No expected bonus/adjustment is inferred from their presence on a payslip.
-            ComparisonRow("bonuses", expected.total(Category.BONUS), slip.bonuses),
-            ComparisonRow("adjustments", expected.total(Category.ADJUSTMENT), slip.adjustments),
-            ComparisonRow("gross", expected.gross, slip.gross),
+            ComparisonRow("bonuses", expected.displayTotal(Category.BONUS), slip.bonuses),
+            ComparisonRow("adjustments", expected.displayTotal(Category.ADJUSTMENT), slip.adjustments),
+            ComparisonRow("gross", expected.displayGross, slip.gross),
             ComparisonRow("deductions", null, slip.deductions), ComparisonRow("net", null, slip.net))
         val components = rows.filter { it.key in setOf("basic_pay", "overtime_pay", "allowances", "bonuses", "adjustments") }
         val hasBreakdown = components.all { it.actual != null }

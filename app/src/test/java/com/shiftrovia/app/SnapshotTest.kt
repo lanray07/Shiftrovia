@@ -8,6 +8,12 @@ import org.junit.Test
 import java.time.*
 
 class SnapshotTest {
+    @Test fun unknownLedgerAmountsDoNotBecomeZeroAfterSerialization(){
+        val estimate=EarningsEngine.calculate(period,listOf(shift.copy(hourlyRate=null)))
+        val restored=Codec.readEstimate(Codec.estimate(estimate))
+        assertEquals(estimate,restored);assertNull(restored.displayGross);assertNull(restored.displayTotal(Category.REGULAR));assertFalse(restored.complete)
+        assertTrue(restored.lines.any{!it.amountKnown})
+    }
     @Test fun salarySnapshotKeepsAnnualInputsAndConfirmedPeriod(){
         val salary=SalaryPayment("salary","a",period.start,period.endInclusive,"GBP",decimal("3000.00"),true,true,decimal("36000.00"),12,"User checked contract",decimal("25.00"),decimal("-5.00"))
         assertEquals(salary,Codec.readSalary(Codec.salary(salary)))
