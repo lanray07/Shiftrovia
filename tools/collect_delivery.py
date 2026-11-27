@@ -46,7 +46,7 @@ for suite in suites:
     report += [f'| {case["name"]} | {case["status"]} |' for case in suite["cases"]]
     report += [""]
 (validation / "CALCULATION_TESTS.md").write_text("\n".join(report), encoding="utf-8")
-commit=subprocess.check_output(['git','-c',f'safe.directory={root.as_posix()}','rev-parse','HEAD'],cwd=root,text=True).strip()
+commit=subprocess.check_output(['git','-c',f'safe.directory={root.as_posix()}','log','-1','--format=%H','--','app','core','backend','.github','gradle','gradlew','gradlew.bat','*.gradle.kts','gradle.properties'],cwd=root,text=True).strip()
 provenance={'appVersion':version,'sourceCommit':commit,'collectedAtUtc':datetime.datetime.now(datetime.timezone.utc).isoformat(),'jvmTests':sum(s['tests'] for s in suites),'jvmFailures':sum(s['failures']+s['errors'] for s in suites),'releaseSigning':'unsigned; no publisher signing or submission','nativeEvidence':'See native-validation and store screenshot manifest for separately executed run/source provenance.'}
 native=out/'native-validation'/commit[:7]/'EVIDENCE.json'
 if native.exists():

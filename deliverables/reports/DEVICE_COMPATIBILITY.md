@@ -1,25 +1,25 @@
-# Device and voice capability report
-
-Date: 27 November 2026. No physical Fire model is certified.
-
-| Configuration | Status | Evidence |
-|---|---|---|
-| Native API 30 Android emulator | PASS | GitHub Actions run 46058017224, commit 2a319ca; all 15 instrumented tests passed. KVM, x86_64 google_apis image, tablet window 1920�1200, density 240. Native Compose captures exclude system chrome. |
-| Payslip entry and correction | PASS | Actual manual form entry, £70 review, corrected match, immutable prior revision. |
-| Room, documents, restore | PASS | Native persistence, decimal serialization, migrations 1→2 and 2→3, AES-GCM tamper rejection, wrong-password preservation and attachment rekeying. |
-| Local Windows emulator | FAIL | CPU firmware virtualization disabled; software QEMU versions 37.2.13, 35.5.10 and 34.x exit with access violation 0xC0000005 before boot. tools/emulator_probe.py reproduces failure. No BIOS changes made. |
-| Testing alternative | PASS | Hosted Linux KVM runner boots and executes the actual app. It resolves the native-testing blocker, not the local firmware condition. |
-| Physical Fire tablets | NOT TESTED | Hardware unavailable; no model, Fire OS, ABI, RAM or screen configuration certified. |
-| Other Android APIs/devices | NOT TESTED | minSdk 26 / target 35 are build settings, not a compatibility promise. |
-| Orientation, large fonts, screen readers | NOT TESTED | Captures establish one landscape emulator configuration only. |
-| Amazon purchase sandbox | BLOCKED | Approved SKU, store authentication public key, signed-verifier deployment/key and App Tester/device setup required. |
-
-## Voice
-
-All device/locale recognition and TTS combinations remain NOT TESTED. The app checks installed recognition service/activity availability and TTS language availability. Opt-in voice navigation accepts localized exact phrases; cancelled, unmatched and unavailable recognition offers touch fallback. It does not parse shift dates, mutate financial records or send enquiries. Spoken feedback is optional. Recognition may use the installed provider's own network service; app records are never supplied to it.
-
-English, French, Spanish, German and Arabic have explicit command dictionaries. Other preview locales use localized navigation labels. Structural dictionary validation does not establish language/accent/provider support. Validate real recognizer launch, denial, cancellation, service absence, provider data use and TTS behavior for each proposed launch locale.
-
-## Physical release test matrix
-
-Record model, Fire OS/API, ABI, RAM, screen density, orientation, locale/font scaling, accessibility service, recognizer and TTS provider. Exercise onboarding, jobs/rates, timers across restart, scheduled/cancelled work, overtime/DST/breaks, fixed payments, payslip correction/history, PDF import/preview/export, encrypted backup/restore/deletion, app lock/backgrounding, notification denial/reboot, offline core use and purchase/restore/cancellation. Hosted emulator evidence cannot certify physical Fire support.
+# Device and voice capability report
+
+Date: 27 November 2026. No physical Fire model is certified.
+
+| Configuration | Status | Evidence |
+|---|---|---|
+| Native API 30 Android emulator | PASS | GitHub Actions run 46058017224, commit 2a319ca; all 15 instrumented tests passed. KVM, x86_64 google_apis image, tablet window 1920×1200, density 240. Native Compose captures exclude system chrome. |
+| Payslip entry and correction | PASS | Actual manual form entry, £70 review, corrected match, immutable prior revision. |
+| Room, documents, restore | PASS | Native persistence, decimal serialization, migrations 1→2 and 2→3, AES-GCM tamper rejection, wrong-password preservation and attachment rekeying. |
+| Local Windows emulator | FAIL | CPU firmware virtualization disabled; software QEMU versions 37.2.13, 35.5.10 and 34.x exit with access violation 0xC0000005 before boot. tools/emulator_probe.py reproduces failure. No BIOS changes made. |
+| Testing alternative | PASS | Hosted Linux KVM runner boots and executes the actual app. It resolves the native-testing blocker, not the local firmware condition. |
+| Physical Fire tablets | NOT TESTED | Hardware unavailable; no model, Fire OS, ABI, RAM or screen configuration certified. |
+| Other Android APIs/devices | NOT TESTED | minSdk 26 / target 35 are build settings, not a compatibility promise. |
+| Orientation, large fonts, screen readers | NOT TESTED | Captures establish one landscape emulator configuration only. |
+| Amazon purchase sandbox | BLOCKED | Approved SKU, store authentication public key, signed-verifier deployment/key and App Tester/device setup required. |
+
+## Voice
+
+All device/locale recognition and TTS combinations remain NOT TESTED. The app checks installed recognition service/activity availability and TTS language availability. Opt-in voice navigation accepts localized exact phrases; cancelled, unmatched and unavailable recognition offers touch fallback. It does not parse shift dates, mutate financial records or send enquiries. Spoken feedback is optional. Recognition may use the installed provider's own network service; app records are never supplied to it.
+
+English, French, Spanish, German and Arabic have explicit command dictionaries. Other preview locales use localized navigation labels. Structural dictionary validation does not establish language/accent/provider support. Validate real recognizer launch, denial, cancellation, service absence, provider data use and TTS behavior for each proposed launch locale.
+
+## Physical release test matrix
+
+Record model, Fire OS/API, ABI, RAM, screen density, orientation, locale/font scaling, accessibility service, recognizer and TTS provider. Exercise onboarding, jobs/rates, timers across restart, scheduled/cancelled work, overtime/DST/breaks, fixed payments, payslip correction/history, PDF import/preview/export, encrypted backup/restore/deletion, app lock/backgrounding, notification denial/reboot, offline core use and purchase/restore/cancellation. Hosted emulator evidence cannot certify physical Fire support.
