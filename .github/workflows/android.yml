@@ -12,6 +12,8 @@ jobs:
           distribution: temurin
           java-version: '17'
       - uses: android-actions/setup-android@v3
+        with:
+          packages: platform-tools
       - uses: gradle/actions/setup-gradle@v4
       - run: chmod +x gradlew
       - run: ./gradlew :core:test :app:assembleDebug :app:assembleRelease :app:lintDebug --console=plain
@@ -46,9 +48,7 @@ jobs:
           arch: x86_64
           profile: pixel_2
           disable-animations: true
-          script: |
-            ./gradlew :app:connectedDebugAndroidTest --console=plain
-            adb pull /sdcard/Android/data/com.shiftrovia.app/files/qa native-captures
+          script: bash tools/ci-native.sh
       - uses: actions/upload-artifact@v4
         if: always()
         with:
@@ -57,3 +57,4 @@ jobs:
             app/build/reports/androidTests/
             app/build/outputs/androidTest-results/
             native-captures/
+            native-logcat.txt

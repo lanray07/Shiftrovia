@@ -41,6 +41,12 @@ def main():
         if key not in cache:
             shared = next((q for q, code in LANGUAGES.items() if code == lang and q in cache), None)
             if shared: cache[key] = dict(cache[shared])
+        peers = [q for q, code in LANGUAGES.items() if code == lang and q in cache]
+        if peers:
+            shared = max(peers, key=lambda q: len(cache[q]))
+            current = cache.setdefault(key, {})
+            for name, value in cache[shared].items():
+                current.setdefault(name, value)
         if key not in cache or set(cache[key]) != set(SOURCE):
             values = {}; pending = []
             for name, text in SOURCE.items():

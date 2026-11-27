@@ -7,7 +7,7 @@ import kotlinx.coroutines.flow.Flow
 @Entity(tableName = "employers")
 data class EmployerEntity(@PrimaryKey val id: String, val name: String, val currency: String, val rate: String?, val archived: Boolean = false)
 @Entity(tableName = "shifts", foreignKeys = [ForeignKey(entity = EmployerEntity::class, parentColumns = ["id"], childColumns = ["employerId"], onDelete = ForeignKey.RESTRICT)], indices = [Index("employerId")])
-data class ShiftEntity(@PrimaryKey val id: String, val employerId: String, val payload: String)
+data class ShiftEntity(@PrimaryKey val id: String, val employerId: String, val payload: String, @ColumnInfo(defaultValue="NULL") val patternId: String? = null)
 @Entity(tableName = "payslip_revisions", foreignKeys = [ForeignKey(entity = EmployerEntity::class, parentColumns = ["id"], childColumns = ["employerId"], onDelete = ForeignKey.RESTRICT)], indices = [Index("employerId"), Index(value = ["payslipId", "revision"], unique = true)])
 data class PayslipRevision(@PrimaryKey val id: String, val payslipId: String, val revision: Int, val employerId: String,
     val createdAt: String, val slipJson: String, val estimateJson: String, val sourceJson: String, val comparisonJson: String,
@@ -19,6 +19,25 @@ data class TimerEntity(@PrimaryKey val id: Int = 1, val employerId: String, val 
 
 @Dao
 interface RecordsDao {
+    @Query("SELECT * FROM patterns ORDER BY name") fun patterns(): Flow<List<PatternEntity>>
+    @Query("SELECT * FROM leave_records ORDER BY date DESC") fun leave(): Flow<List<LeaveEntity>>
+    @Query("SELECT * FROM leave_policies") fun policies(): Flow<List<LeavePolicy>>
+    @Query("SELECT * FROM pay_configs") fun payConfigs(): Flow<List<PayConfig>>
+    @Query("SELECT * FROM shifts WHERE id = :id") suspend fun findShift(id: String): ShiftEntity?
+    @Query("SELECT shiftId FROM skipped_occurrences") suspend fun skippedIds(): List<String>
+    @Query("SELECT id FROM shifts") suspend fun shiftIds(): List<String>
+    @Upsert suspend fun savePattern(value: PatternEntity)
+    @Upsert suspend fun saveLeave(value: LeaveEntity)
+    @Upsert suspend fun saveLeavePolicy(value: LeavePolicy)
+    @Upsert suspend fun savePayConfig(value: PayConfig)
+    @Upsert suspend fun skip(value: SkippedOccurrence)
+    @Insert(onConflict = OnConflictStrategy.IGNORE) suspend fun generate(values: List<ShiftEntity>): List<Long>
+    @Query("DELETE FROM leave_records WHERE id = :id") suspend fun deleteLeave(id: String)
+    @Query("DELETE FROM patterns") suspend fun deletePatterns()
+    @Query("DELETE FROM skipped_occurrences") suspend fun deleteSkips()
+    @Query("DELETE FROM leave_records") suspend fun deleteLeaveRecords()
+    @Query("DELETE FROM leave_policies") suspend fun deleteLeavePolicies()
+    @Query("DELETE FROM pay_configs") suspend fun deletePayConfigs()
     @Query("SELECT * FROM employers ORDER BY archived, name") fun employers(): Flow<List<EmployerEntity>>
     @Query("SELECT * FROM shifts ORDER BY id") fun shifts(): Flow<List<ShiftEntity>>
     @Query("SELECT * FROM payslip_revisions ORDER BY createdAt DESC, revision DESC") fun revisions(): Flow<List<PayslipRevision>>
@@ -36,12 +55,12 @@ interface RecordsDao {
     @Query("DELETE FROM attachments") suspend fun deleteAttachments()
     @Query("DELETE FROM shifts") suspend fun deleteShifts()
     @Query("DELETE FROM employers") suspend fun deleteEmployers()
-    @Transaction suspend fun eraseRecords() { clearTimer(); deleteRevisions(); deleteAttachments(); deleteShifts(); deleteEmployers() }
+    @Transaction suspend fun eraseRecords() { clearTimer(); deleteRevisions(); deleteAttachments(); deleteShifts(); deleteSkips(); deletePatterns(); deleteLeaveRecords(); deleteLeavePolicies(); deletePayConfigs(); deleteEmployers() }
 }
-@Database(entities = [EmployerEntity::class, ShiftEntity::class, PayslipRevision::class, AttachmentEntity::class, TimerEntity::class], version = 1, exportSchema = true)
+@Database(entities = [EmployerEntity::class, ShiftEntity::class, PayslipRevision::class, AttachmentEntity::class, TimerEntity::class, PatternEntity::class, SkippedOccurrence::class, LeaveEntity::class, LeavePolicy::class, PayConfig::class], version = 2, exportSchema = true)
 abstract class ShiftroviaDatabase : RoomDatabase() {
     abstract fun records(): RecordsDao
     companion object {
-        fun open(context: Context) = Room.databaseBuilder(context, ShiftroviaDatabase::class.java, "shiftrovia.db").build()
+        fun open(context: Context) = Room.databaseBuilder(context, ShiftroviaDatabase::class.java, "shiftrovia.db").addMigrations(MIGRATION_1_2).build()
     }
 }

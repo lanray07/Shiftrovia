@@ -42,7 +42,7 @@ class PersistenceTest {
         db.records().eraseRecords()
         assertTrue(db.records().shifts().first().isEmpty())
         assertNull(db.records().timer().first())
-        db.close(); context.deleteDatabase(name)
+        db.close(); context.deleteDatabase(name); Unit
     }
     @Test fun comparisonRevisionIsNotOverwrittenByWorkCorrection() = runBlocking {
         val db = Room.inMemoryDatabaseBuilder(context, ShiftroviaDatabase::class.java).build()

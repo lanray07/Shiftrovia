@@ -19,22 +19,42 @@ import java.time.ZonedDateTime
 import java.util.UUID
 
 private val Application.preferences by preferencesDataStore("settings")
-data class AppState(val employers: List<EmployerEntity> = emptyList(), val shifts: List<Shift> = emptyList(), val revisions: List<PayslipRevision> = emptyList(), val timer: TimerEntity? = null, val loaded: Boolean = false)
+data class AppState(val employers: List<EmployerEntity> = emptyList(), val shifts: List<Shift> = emptyList(), val revisions: List<PayslipRevision> = emptyList(), val timer: TimerEntity? = null, val loaded: Boolean = false, val planning: PlanningState = PlanningState())
 class AppModel(app: Application) : AndroidViewModel(app) {
     val database = ShiftroviaDatabase.open(app)
     private val dao = database.records()
     private val vault = DocumentVault(app)
     val error = MutableStateFlow(false)
-    val state = combine(dao.employers(), dao.shifts(), dao.revisions(), dao.timer()) { employers, shifts, revisions, timer ->
+    private val planning = combine(dao.patterns(), dao.leave(), dao.policies(), dao.payConfigs()) { patterns, leave, policies, pay -> PlanningState(patterns, leave, policies, pay) }
+    val state = combine(combine(dao.employers(), dao.shifts(), dao.revisions(), dao.timer()) { employers, shifts, revisions, timer ->
         AppState(employers, shifts.map { Codec.readShift(it.payload) }, revisions, timer, true)
-    }.catch { error.value = true }.stateIn(viewModelScope, SharingStarted.WhileSubscribed(5000), AppState())
+    }, planning) { base, planning -> base.copy(planning = planning) }.catch { error.value = true }.stateIn(viewModelScope, SharingStarted.WhileSubscribed(5000), AppState())
     val settings = app.preferences.data.catch { emit(emptyPreferences()) }.map { it[stringPreferencesKey("locale")] ?: "" }.stateIn(viewModelScope, SharingStarted.Eagerly, "")
     fun run(action: suspend () -> Unit) { viewModelScope.launch { try { action() } catch (_: Exception) { error.value = true } } }
     fun locale(tag: String) = run { getApplication<Application>().preferences.edit { it[stringPreferencesKey("locale")] = tag } }
     fun employer(value: EmployerEntity) = run { dao.saveEmployer(value) }
-    fun shift(value: Shift) = run { dao.saveShift(ShiftEntity(value.id, value.employerId, Codec.shift(value))) }
+    fun shift(value: Shift) = run { val previous = dao.findShift(value.id); dao.saveShift(ShiftEntity(value.id, value.employerId, Codec.shift(value), previous?.patternId)); Reminders.schedule(getApplication(),value) }
     fun finishTimer(value: Shift) = run { database.withTransaction { dao.saveShift(ShiftEntity(value.id, value.employerId, Codec.shift(value))); dao.clearTimer() } }
-    fun deleteShift(id: String) = run { dao.deleteShift(id) }
+    fun deleteShift(id: String) = run { database.withTransaction { dao.findShift(id)?.patternId?.let { dao.skip(SkippedOccurrence(id, it)) }; dao.deleteShift(id) }; Reminders.cancel(getApplication(),id) }
+    fun leave(value: LeaveEntity) = run { require(value.minutes > 0); java.time.LocalDate.parse(value.date); dao.saveLeave(value) }
+    fun leavePolicy(value: LeavePolicy) = run { require(value.entitlementMinutes >= 0 && java.time.LocalDate.parse(value.endInclusive) >= java.time.LocalDate.parse(value.start)); dao.saveLeavePolicy(value) }
+    fun deleteLeave(id: String) = run { dao.deleteLeave(id) }
+    fun payConfig(value: PayConfig) = run { java.time.LocalDate.parse(value.anchor); value.payday?.let(java.time.LocalDate::parse); java.time.ZoneId.of(value.zone); PayFrequency.valueOf(value.frequency); dao.savePayConfig(value) }
+    fun pausePattern(value: PatternEntity) = run { dao.savePattern(value.copy(paused = !value.paused)) }
+    suspend fun generatePattern(value: PatternEntity, through: java.time.LocalDate): Int = withContext(Dispatchers.IO) {
+        database.withTransaction {
+            require(!value.paused)
+            val employer = state.value.employers.first { it.id == value.employerId }
+            val cycle = JSONArray(value.cycleJson).let { array -> (0 until array.length()).map { i -> val j = array.getJSONObject(i); PatternDay(if (j.isNull("start")) null else java.time.LocalTime.parse(j.getString("start")), j.getLong("minutes")) } }
+            val pattern = RotatingPattern(value.id, value.employerId, java.time.LocalDate.parse(value.anchor), cycle, java.time.ZoneId.of(value.zone))
+            val from = maxOf(pattern.anchor, through.minusDays(365))
+            val generated = pattern.generate(from, through, employer.currency, employer.rate?.let(::decimal), (dao.shiftIds() + dao.skippedIds()).toSet())
+            dao.savePattern(value)
+            val inserted=dao.generate(generated.map { ShiftEntity(it.id, it.employerId, Codec.shift(it), value.id) })
+            generated.zip(inserted).filter{it.second != -1L}.forEach{Reminders.schedule(getApplication(),it.first)}
+            inserted.count { it != -1L }
+        }
+    }
     suspend fun saveComparison(slip: Payslip, estimate: Estimate, sources: List<Shift>, attachment: Uri?, existingAttachment: String?): PayslipRevision = withContext(Dispatchers.IO) {
         val file = attachment?.let { vault.import(it) }
         try {
@@ -48,6 +68,14 @@ class AppModel(app: Application) : AndroidViewModel(app) {
         } catch (e: Exception) { file?.let { vault.remove(it.id) }; throw e }
     }
     suspend fun attachment(id: String) = withContext(Dispatchers.IO) { dao.attachment(id)!! to vault.bytes(id) }
+    suspend fun backup(password:CharArray):ByteArray=withContext(Dispatchers.IO){BackupStore(database,vault).export(password)}
+    suspend fun restoreBackup(uri:Uri,password:CharArray)=withContext(Dispatchers.IO){
+        val bytes=getApplication<Application>().contentResolver.openInputStream(uri)!!.use{input->val out=java.io.ByteArrayOutputStream();val buffer=ByteArray(8192);while(true){val count=input.read(buffer);if(count<0)break;require(out.size()+count<=EncryptedBackup.MAX_BYTES);out.write(buffer,0,count)};out.toByteArray()}
+        val previous=state.value.shifts.map{it.id}
+        BackupStore(database,vault).restore(bytes,password)
+        previous.forEach{Reminders.cancel(getApplication(),it)}
+        Reminders.reschedule(getApplication())
+    }
     fun startTimer(employer: String) = run { if (state.value.timer == null) dao.saveTimer(TimerEntity(employerId = employer, start = Instant.now().toString(), breakStart = null, breaksJson = "[]")) }
     fun toggleBreak() = run {
         state.value.timer?.let { timer ->
@@ -61,6 +89,6 @@ class AppModel(app: Application) : AndroidViewModel(app) {
         }
     }
     fun clearTimer() = run { dao.clearTimer() }
-    fun erase() = run { database.withTransaction { dao.eraseRecords() }; withContext(Dispatchers.IO) { vault.erase() } }
+    fun erase() = run { state.value.shifts.forEach{Reminders.cancel(getApplication(),it.id)}; database.withTransaction { dao.eraseRecords() }; withContext(Dispatchers.IO) { vault.erase() } }
     override fun onCleared() { database.close() }
 }

@@ -43,11 +43,11 @@ class ComparisonUiTest {
             compose.waitUntil(10000) { compose.onAllNodesWithText("Saved revision 1").fetchSemanticsNodes().isNotEmpty() }
             compose.onNodeWithText("Saved revision 1").performClick()
             compose.onNodeWithText("Difference to review").assertExists()
-            compose.onNodeWithText("£70.00").assertExists()
+            compose.onAllNodesWithText("£70.00").assertCountEquals(2)
             val directory = java.io.File(context.getExternalFilesDir(null), "qa").apply { mkdirs() }
             java.io.File(directory, "comparison-en.png").outputStream().use { compose.onRoot().captureToImage().asAndroidBitmap().compress(android.graphics.Bitmap.CompressFormat.PNG, 100, it) }
             val originalSnapshot = "£2,508.00"
-            compose.onNodeWithText(originalSnapshot).assertExists()
+            compose.onAllNodesWithText(originalSnapshot).assertCountEquals(2)
         }
     }
 }

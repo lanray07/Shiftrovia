@@ -24,6 +24,7 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.asImageBitmap
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.platform.LocalLayoutDirection
+import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.layout.ContentScale
@@ -44,7 +45,7 @@ import java.time.format.FormatStyle
 import java.util.Locale
 import java.util.UUID
 
-private val LocalHostActivity = staticCompositionLocalOf<Activity?> { null }
+internal val LocalHostActivity = staticCompositionLocalOf<Activity?> { null }
 
 @Composable fun tr(id: Int) = stringResource(id)
 private val rowLabels = mapOf("regular_hours" to R.string.regular_hours, "overtime_hours" to R.string.overtime_hours,
@@ -66,8 +67,8 @@ private val statusLabels = mapOf(ComparisonStatus.MATCH to R.string.match, Compa
 @Composable fun PageTitle(title: String, subtitle: String? = null) { Column(verticalArrangement = Arrangement.spacedBy(8.dp)) { Text(title, style = MaterialTheme.typography.headlineLarge, fontWeight = FontWeight.Bold); subtitle?.let { Text(it, style = MaterialTheme.typography.bodyLarge, color = MaterialTheme.colorScheme.onSurfaceVariant) } } }
 @Composable fun Panel(content: @Composable ColumnScope.() -> Unit) { Card(shape = RoundedCornerShape(22.dp), colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.surface), modifier = Modifier.fillMaxWidth()) { Column(Modifier.padding(22.dp), verticalArrangement = Arrangement.spacedBy(14.dp), content = content) } }
 @Composable fun Action(id: Int, action: () -> Unit) { Button(onClick = action, modifier = Modifier.heightIn(min = 48.dp)) { Text(tr(id)) } }
-@Composable fun Field(id: Int, value: String, change: (String) -> Unit, hint: String? = null) { OutlinedTextField(value, change, label = { Text(tr(id)) }, placeholder = hint?.let { { Text(it) } }, singleLine = true, modifier = Modifier.fillMaxWidth()) }
-@Composable fun Toggle(id: Int, value: Boolean, change: (Boolean) -> Unit) { Row(Modifier.fillMaxWidth().clickable { change(!value) }.heightIn(min = 48.dp), verticalAlignment = Alignment.CenterVertically) { Checkbox(value, change); Text(tr(id), Modifier.weight(1f)) } }
+@Composable fun Field(id: Int, value: String, change: (String) -> Unit, hint: String? = null) { val key=LocalContext.current.resources.getResourceEntryName(id); OutlinedTextField(value, change, label = { Text(tr(id)) }, placeholder = hint?.let { { Text(it) } }, singleLine = true, modifier = Modifier.fillMaxWidth().testTag("field:$key")) }
+@Composable fun Toggle(id: Int, value: Boolean, change: (Boolean) -> Unit) { val key=LocalContext.current.resources.getResourceEntryName(id); Row(Modifier.fillMaxWidth().testTag("toggle:$key").clickable { change(!value) }.heightIn(min = 48.dp), verticalAlignment = Alignment.CenterVertically) { Checkbox(value, change); Text(tr(id), Modifier.weight(1f)) } }
 @Composable fun PairLine(label: String, value: String) { Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.SpaceBetween) { Text(label, Modifier.weight(1f)); Text(value, fontWeight = FontWeight.SemiBold) } }
 @Composable fun EmployerChoice(state: AppState, selected: String, change: (String) -> Unit) { var expanded by remember { mutableStateOf(false) }; Box { OutlinedButton({ expanded = true }) { Text(state.employers.find { it.id == selected }?.name ?: tr(R.string.employer)) }; DropdownMenu(expanded, { expanded = false }) { state.employers.forEach { e -> DropdownMenuItem({ Text(e.name) }, { change(e.id); expanded = false }) } } } }
 
@@ -93,18 +94,22 @@ private val statusLabels = mapOf(ComparisonStatus.MATCH to R.string.match, Compa
             var addSlip by rememberSaveable { mutableStateOf(false) }
             var detail by remember { mutableStateOf<PayslipRevision?>(null) }
             var confirmDelete by remember { mutableStateOf<Shift?>(null) }
+            var planning by rememberSaveable { mutableStateOf(false) }
+            val pageScroll=rememberScrollState()
+            LaunchedEffect(tab,detail?.id,planning,tag){pageScroll.scrollTo(0)}
             val error by model.error.collectAsState()
             BoxWithConstraints(Modifier.fillMaxSize().background(MaterialTheme.colorScheme.background)) {
                 val tablet = maxWidth >= 760.dp
-                Scaffold(bottomBar = { if (!tablet) NavigationBar { tabs.forEachIndexed { i, label -> NavigationBarItem(tab == i, { tab = i; detail = null }, { Icon(icons[i], null) }, label = { Text(tr(label), maxLines = 1) }) } } }) { padding ->
+                Scaffold(modifier=Modifier.testTag("locale:$tag"), bottomBar = { if (!tablet) NavigationBar { tabs.forEachIndexed { i, label -> NavigationBarItem(tab == i, { tab = i; detail = null; planning = false }, { Icon(icons[i], null) }, modifier=Modifier.testTag("nav:$i"), label = { Text(tr(label), maxLines = 1) }) } } }) { padding ->
                     Row(Modifier.fillMaxSize().padding(padding)) {
-                        if (tablet) NavigationRail { Spacer(Modifier.height(24.dp)); Icon(AppIcons.CalendarMonth, tr(R.string.app_name), tint = MaterialTheme.colorScheme.primary, modifier = Modifier.size(36.dp)); Spacer(Modifier.height(32.dp)); tabs.forEachIndexed { i, label -> NavigationRailItem(tab == i, { tab = i; detail = null }, { Icon(icons[i], null) }, label = { Text(tr(label)) }) } }
-                        Column(Modifier.weight(1f).verticalScroll(rememberScrollState()).padding(if (tablet) 36.dp else 20.dp).widthIn(max = 1200.dp), verticalArrangement = Arrangement.spacedBy(22.dp)) {
+                        if (tablet) NavigationRail { Spacer(Modifier.height(24.dp)); Icon(AppIcons.CalendarMonth, tr(R.string.app_name), tint = MaterialTheme.colorScheme.primary, modifier = Modifier.size(36.dp)); Spacer(Modifier.height(32.dp)); tabs.forEachIndexed { i, label -> NavigationRailItem(tab == i, { tab = i; detail = null; planning = false }, { Icon(icons[i], null) }, modifier=Modifier.testTag("nav:$i"), label = { Text(tr(label)) }) } }
+                        Column(Modifier.weight(1f).verticalScroll(pageScroll).padding(if (tablet) 36.dp else 20.dp).widthIn(max = 1200.dp), verticalArrangement = Arrangement.spacedBy(22.dp)) {
                             Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.SpaceBetween, verticalAlignment = Alignment.CenterVertically) { Text("SHIFTROVIA", fontWeight = FontWeight.Black, letterSpacing = 3.sp, color = MaterialTheme.colorScheme.primary); VoiceButton { tab = it; detail = null } }
                             if (locale().language != "en") Text(tr(R.string.translation_preview), color = MaterialTheme.colorScheme.error)
                             when {
                                 !state.loaded -> CircularProgressIndicator()
                                 state.employers.isEmpty() -> { PageTitle(tr(R.string.welcome), tr(R.string.tagline)); Image(painterResource(R.drawable.onboarding_workers), null, Modifier.fillMaxWidth().heightIn(max = 320.dp), contentScale = ContentScale.Crop); Panel { Text(tr(R.string.local_first)); Action(R.string.add_employer) { addEmployer = true }; LanguagePicker(tag, model::locale) } }
+                                planning -> PlanningPage(state, model) { planning = false }
                                 detail != null -> ComparisonDetail(detail!!, state, model, { detail = null }, { slipEditor = detail; addSlip = true })
                                 else -> {
                                     if (tab != 4) EmployerChoice(state, employer) { selectedEmployer = it }
@@ -117,7 +122,7 @@ private val statusLabels = mapOf(ComparisonStatus.MATCH to R.string.match, Compa
                                             val slip = Codec.readPayslip(r.slipJson); val comparison = Codec.readComparison(r.comparisonJson)
                                             Card(onClick = { detail = r }, modifier = Modifier.fillMaxWidth(), shape = RoundedCornerShape(18.dp)) { Column(Modifier.padding(20.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) { Text("${slip.periodStart} — ${slip.periodEnd}", fontWeight = FontWeight.Bold); Text(tr(statusLabels.getValue(comparison.status))); Text(tr(R.string.revision_number).format(locale(), r.revision)); Text(formatMoney(comparison.grossDifference, slip.currency, locale())) } }
                                         } }
-                                        4 -> SettingsPage(state, model, tag, { employerEditor = it; addEmployer = true }, { addEmployer = true })
+                                        4 -> { Action(R.string.planning_title) { planning = true }; SettingsPage(state, model, tag, { employerEditor = it; addEmployer = true }, { addEmployer = true }) }
                                     }
                                 }
                             }
@@ -204,8 +209,15 @@ private val statusLabels = mapOf(ComparisonStatus.MATCH to R.string.match, Compa
     var breakStart by rememberSaveable { mutableStateOf(existing?.breaks?.firstOrNull()?.start?.atZone(existing.start.zone)?.format(DateTimeFormatter.ISO_OFFSET_DATE_TIME) ?: "") }
     var breakMinutes by rememberSaveable { mutableStateOf(existing?.breaks?.firstOrNull()?.let { Duration.between(it.start, it.end).toMinutes().toString() } ?: "0") }
     var paid by rememberSaveable { mutableStateOf(existing?.breaks?.firstOrNull()?.paid ?: false) }
+    var extraBreaks by remember { mutableStateOf(existing?.breaks?.drop(1) ?: emptyList<Break>()) }
     var fixed by rememberSaveable { mutableStateOf(existing?.allowances?.firstOrNull { it.kind == AllowanceKind.FIXED_SHIFT }?.value?.toPlainString() ?: "") }
     var percent by rememberSaveable { mutableStateOf(existing?.allowances?.firstOrNull { it.kind == AllowanceKind.PERCENT_BASE }?.value?.toPlainString() ?: "") }
+    var perHour by rememberSaveable { mutableStateOf(existing?.allowances?.firstOrNull { it.kind == AllowanceKind.PER_HOUR }?.value?.toPlainString() ?: "") }
+    val enhancement=existing?.allowances?.firstOrNull { it.kind != AllowanceKind.FIXED_SHIFT }
+    var windowStart by rememberSaveable { mutableStateOf(enhancement?.startTime?.toString() ?: "") }
+    var windowEnd by rememberSaveable { mutableStateOf(enhancement?.endTime?.toString() ?: "") }
+    var includeOt by rememberSaveable { mutableStateOf(enhancement?.includeOvertime ?: true) }
+    var days by remember { mutableStateOf(enhancement?.days ?: DayOfWeek.entries.toSet()) }
     var thresholdMinutes by rememberSaveable { mutableStateOf(existing?.rules?.firstOrNull()?.afterMinutes?.toString() ?: "") }
     var threshold by rememberSaveable { mutableStateOf(existing?.rules?.firstOrNull()?.threshold?.name ?: Threshold.DAILY.name) }
     var completed by rememberSaveable { mutableStateOf(existing?.status == ShiftStatus.COMPLETED) }
@@ -213,10 +225,14 @@ private val statusLabels = mapOf(ComparisonStatus.MATCH to R.string.match, Compa
     var invalid by remember { mutableStateOf(false) }
     FormDialog(R.string.shift_details, dismiss) {
         EmployerChoice(state, employer) { employer = it; rate = state.employers.first { e -> e.id == it }.rate ?: "" }
-        Text(tr(R.string.time_input_note)); Field(R.string.start_time, start, { start = it }); Field(R.string.end_time, end, { end = it }); Field(R.string.time_zone, zone, { zone = it }, "Europe/London")
+        DateTimeField(R.string.start_time, start, zone) { start = it }; DateTimeField(R.string.end_time, end, zone) { end = it }; Field(R.string.time_zone, zone, { zone = it }, "Europe/London")
         Field(R.string.hourly_rate, rate, { rate = it }); Toggle(R.string.completed, completed, { completed = it }); Toggle(R.string.contractual_clock, contractual, { contractual = it })
-        Field(R.string.break_start, breakStart, { breakStart = it }); Field(R.string.break_minutes, breakMinutes, { breakMinutes = it }); Toggle(R.string.paid_break, paid, { paid = it })
-        Field(R.string.overtime_minutes, overtime, { overtime = it }); Field(R.string.overtime_multiplier, multiplier, { multiplier = it }); Field(R.string.fixed_allowance, fixed, { fixed = it }); Field(R.string.percentage_allowance, percent, { percent = it }); Text(tr(R.string.allowance_note))
+        DateTimeField(R.string.break_start, breakStart, zone) { breakStart = it }; Field(R.string.break_minutes, breakMinutes, { breakMinutes = it }); Toggle(R.string.paid_break, paid, { paid = it })
+        extraBreaks.forEach { b -> Row { Text(b.start.atZone(ZoneId.of(zone)).format(DateTimeFormatter.ofLocalizedDateTime(FormatStyle.SHORT).withLocale(locale())), Modifier.weight(1f)); TextButton({ extraBreaks = extraBreaks - b }) { Text(tr(R.string.delete)) } } }
+        Action(R.string.add_break) { runCatching { val beginning=OffsetDateTime.parse(breakStart).toInstant(); val length=breakMinutes.toLong(); require(length>0); extraBreaks=extraBreaks+Break(beginning,beginning.plusSeconds(length*60),paid); breakStart=""; breakMinutes="0" }.onFailure { invalid=true } }
+        Field(R.string.overtime_minutes, overtime, { overtime = it }); Field(R.string.overtime_multiplier, multiplier, { multiplier = it }); Field(R.string.fixed_allowance, fixed, { fixed = it }); Field(R.string.percentage_allowance, percent, { percent = it }); Field(R.string.hourly_allowance, perHour, {perHour=it}); Field(R.string.night_window_start,windowStart,{windowStart=it}); Field(R.string.night_window_end,windowEnd,{windowEnd=it}); Toggle(R.string.allowance_include_ot,includeOt,{includeOt=it})
+        Row(Modifier.horizontalScroll(rememberScrollState()),horizontalArrangement=Arrangement.spacedBy(6.dp)) { DayOfWeek.entries.forEach { day -> FilterChip(day in days,{days=if(day in days)days-day else days+day},label={Text(day.getDisplayName(java.time.format.TextStyle.SHORT,locale()))}) } }
+        Text(tr(R.string.rate_precision))
         Text(tr(R.string.threshold_note)); Field(R.string.threshold_minutes, thresholdMinutes, { thresholdMinutes = it })
         Threshold.entries.forEach { choice -> Row(Modifier.fillMaxWidth().clickable { threshold = choice.name }, verticalAlignment = Alignment.CenterVertically) { RadioButton(threshold == choice.name, { threshold = choice.name }); Text(tr(when(choice) { Threshold.DAILY -> R.string.daily; Threshold.WEEKLY -> R.string.weekly; Threshold.PAY_PERIOD -> R.string.pay_period })) } }
         if (invalid) Text(tr(R.string.invalid_input), color = MaterialTheme.colorScheme.error)
@@ -226,8 +242,16 @@ private val statusLabels = mapOf(ComparisonStatus.MATCH to R.string.match, Compa
                 fun parse(value: String): ZonedDateTime { val t = OffsetDateTime.parse(value); return ZonedDateTime.ofStrict(t.toLocalDateTime(), t.offset, zoneId) }
                 val s = parse(start); val f = parse(end)
                 val b = breakMinutes.toLong(); require(b >= 0)
-                val breaks = (if (b == 0L) emptyList() else listOf(Break(parse(breakStart).toInstant(), parse(breakStart).toInstant().plusSeconds(b * 60), paid))) + (existing?.breaks?.drop(1) ?: emptyList())
-                val allowances = buildList { if (fixed.isNotBlank()) add(Allowance("fixed", AllowanceKind.FIXED_SHIFT, decimal(fixed))); if (percent.isNotBlank()) add(Allowance("percentage", AllowanceKind.PERCENT_BASE, decimal(percent))) }
+                val breaks = (if (b == 0L) emptyList() else listOf(Break(parse(breakStart).toInstant(), parse(breakStart).toInstant().plusSeconds(b * 60), paid))) + extraBreaks
+                require((windowStart.isBlank()) == (windowEnd.isBlank()))
+                val ws=windowStart.takeIf{it.isNotBlank()}?.let(LocalTime::parse); val we=windowEnd.takeIf{it.isNotBlank()}?.let(LocalTime::parse)
+                val editedIds=AllowanceKind.entries.mapNotNull { kind -> existing?.allowances?.firstOrNull { it.kind == kind }?.id }.toSet()
+                val allowances = buildList {
+                    if(fixed.isNotBlank())add(Allowance(existing?.allowances?.firstOrNull{it.kind==AllowanceKind.FIXED_SHIFT}?.id ?: "fixed",AllowanceKind.FIXED_SHIFT,decimal(fixed)))
+                    if(percent.isNotBlank())add(Allowance(existing?.allowances?.firstOrNull{it.kind==AllowanceKind.PERCENT_BASE}?.id ?: "percentage",AllowanceKind.PERCENT_BASE,decimal(percent),ws,we,days,includeOt))
+                    if(perHour.isNotBlank())add(Allowance(existing?.allowances?.firstOrNull{it.kind==AllowanceKind.PER_HOUR}?.id ?: "hourly",AllowanceKind.PER_HOUR,decimal(perHour),ws,we,days,includeOt))
+                    addAll(existing?.allowances?.filterNot { it.id in editedIds } ?: emptyList())
+                }
                 val rules = (thresholdMinutes.takeIf { it.isNotBlank() }?.let { listOf(OvertimeRule("configured", Threshold.valueOf(threshold), it.toLong(), decimal(multiplier))) } ?: emptyList()) + (existing?.rules?.drop(1) ?: emptyList())
                 val value = Shift(existing?.id ?: UUID.randomUUID().toString(), employer, s, f, e.currency, rate.takeIf { it.isNotBlank() }?.let(::decimal), if (completed) ShiftStatus.COMPLETED else ShiftStatus.SCHEDULED,
                     breaks, overtime.toLong(), decimal(multiplier), rules, allowances, if (contractual) ClockMethod.CONTRACTUAL_CLOCK else ClockMethod.ELAPSED)
@@ -302,11 +326,11 @@ private val statusLabels = mapOf(ComparisonStatus.MATCH to R.string.match, Compa
         Text(formatMoney(result.grossDifference, slip.currency, locale), style = MaterialTheme.typography.displaySmall, fontWeight = FontWeight.Bold)
         Text(tr(R.string.difference_direction)); Text(tr(R.string.review_guidance)); Text(tr(R.string.revision_number).format(locale, revision.revision)); Text(tr(R.string.snapshot_notice))
     }
-    Panel { Text(tr(R.string.side_by_side), style = MaterialTheme.typography.titleLarge); Row(Modifier.fillMaxWidth()) { listOf(R.string.item, R.string.expected, R.string.payslip, R.string.difference).forEach { Text(tr(it), Modifier.weight(1f), fontWeight = FontWeight.Bold, style = MaterialTheme.typography.labelSmall) } }; result.rows.forEach { row ->
+    Panel { Text(tr(R.string.side_by_side), modifier=Modifier.testTag("comparison:table"), style = MaterialTheme.typography.titleLarge); Row(Modifier.fillMaxWidth()) { listOf(R.string.item, R.string.expected, R.string.payslip, R.string.difference).forEach { Text(tr(it), Modifier.weight(1f), fontWeight = FontWeight.Bold, style = MaterialTheme.typography.labelSmall) } }; result.rows.forEach { row ->
         Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.spacedBy(6.dp)) { Text(tr(rowLabels.getValue(row.key)), Modifier.weight(1f)); listOf(row.expected, row.actual, row.difference).forEach { value -> Text(if (row.monetary) formatMoney(value, slip.currency, locale) else formatNumber(value, locale), Modifier.weight(1f), style = MaterialTheme.typography.bodySmall) } }; HorizontalDivider()
     }; result.unexplainedDifference?.let { PairLine(tr(R.string.unexplained), formatMoney(it, slip.currency, locale)) } }
     Panel { Text(tr(R.string.review_checklist), style = MaterialTheme.typography.titleLarge); result.findings.forEach { Text("• ${tr(findingLabels.getValue(it))}") }; expected.issues.forEach { Text("• ${tr(issueLabels.getValue(it))}") }; Text(tr(R.string.possible_causes)); Text(tr(R.string.no_tax_estimate)) }
-    Panel { Text(tr(R.string.calculation_trail), style = MaterialTheme.typography.titleLarge); Text(tr(R.string.rounding_note)); expected.lines.forEach { line -> Text("${line.shiftId.take(8)} · ${line.ruleId ?: tr(R.string.basic_pay)} · ${formatNumber(BigDecimal(line.minutes), locale)} ${tr(R.string.minutes)} · ${formatMoney(expected.policy.round(line.exactAmount), slip.currency, locale)}"); line.rate?.let { PairLine(tr(R.string.applied_hourly_rate), formatRate(it, slip.currency, locale)) } }; Text("v${result.engineVersion}"); Text(tr(R.string.allocation_used) + " " + tr(when(expected.period.allocation) { Allocation.SPLIT -> R.string.split_at_boundary; Allocation.START_DATE -> R.string.allocate_start; Allocation.END_DATE -> R.string.allocate_end })) }
+    Panel { Text(tr(R.string.calculation_trail), modifier=Modifier.testTag("comparison:ledger"), style = MaterialTheme.typography.titleLarge); Text(tr(R.string.rounding_note)); expected.lines.forEach { line -> Text("${line.shiftId.take(8)} · ${line.ruleId ?: tr(R.string.basic_pay)} · ${formatNumber(BigDecimal(line.minutes), locale)} ${tr(R.string.minutes)} · ${formatMoney(expected.policy.round(line.exactAmount), slip.currency, locale)}"); line.rate?.let { PairLine(tr(R.string.applied_hourly_rate), formatRate(it, slip.currency, locale)) } }; Text("v${result.engineVersion}"); Text(tr(R.string.allocation_used) + " " + tr(when(expected.period.allocation) { Allocation.SPLIT -> R.string.split_at_boundary; Allocation.START_DATE -> R.string.allocate_start; Allocation.END_DATE -> R.string.allocate_end })) }
     Row(horizontalArrangement = Arrangement.spacedBy(12.dp)) { Action(R.string.new_revision, edit); OutlinedButton({ exportKind = "pdf"; exportConfirm = true }) { Text(tr(R.string.export_pdf)) } }
     OutlinedButton({ exportKind = "csv"; exportConfirm = true }) { Text(tr(R.string.export_csv)) }
     Action(R.string.copy_enquiry) { val draft = context.getString(R.string.enquiry_template).format(locale, slip.periodStart.toString(), slip.periodEnd.toString(), formatMoney(expected.gross, slip.currency, locale), formatMoney(slip.gross, slip.currency, locale)); (context.getSystemService(Context.CLIPBOARD_SERVICE) as ClipboardManager).setPrimaryClip(ClipData.newPlainText(context.getString(R.string.payroll_enquiry), draft)) }
@@ -336,6 +360,9 @@ private val statusLabels = mapOf(ComparisonStatus.MATCH to R.string.match, Compa
 @Composable fun SettingsPage(state: AppState, model: AppModel, tag: String, edit: (EmployerEntity) -> Unit, add: () -> Unit) {
     var erase by remember { mutableStateOf(false) }
     PageTitle(tr(R.string.more)); Panel { Text(tr(R.string.language), style = MaterialTheme.typography.titleLarge); LanguagePicker(tag, model::locale) }
+    ReminderControls(state)
+    AppLockControls()
+    BackupControls(model)
     Panel { Text(tr(R.string.employers), style = MaterialTheme.typography.titleLarge); Action(R.string.add_employer, add); state.employers.forEach { e -> TextButton({ edit(e) }) { Text(e.name + if (e.archived) " · ${tr(R.string.archived)}" else "") } } }
     Panel { Text(tr(R.string.privacy), style = MaterialTheme.typography.titleLarge); Text(tr(R.string.local_first)); Text(tr(R.string.privacy_detail)); Text(tr(R.string.voice_privacy)); TextButton({ erase = true }) { Text(tr(R.string.delete_all), color = MaterialTheme.colorScheme.error) } }
     Panel { Text(tr(R.string.premium), style = MaterialTheme.typography.titleLarge); Text(tr(R.string.billing_unavailable)); Text(tr(R.string.version)) }
