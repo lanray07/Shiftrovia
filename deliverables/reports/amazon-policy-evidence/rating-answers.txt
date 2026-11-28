@@ -1,0 +1,124 @@
+heading Content Rating questionnaire, Value: 3, ID: content-rating-questionnaire-modal-heading
+				478 text Content Rating questionnaire
+			479 button Closes the dialog box
+				480 image
+			481 container
+				482 text Your app's content rating decides the audience it reaches. To know more about Amazon's content policy, check out 
+				483 link Description: Amazon Appstore Content Policy, Value: developer.amazon.com/docs/policy-center/understanding-content-policy.html
+			484 heading Subject Matter, Value: 4
+				485 text Subject Matter
+			486 container
+				487 text 1 .  Violence
+			488 text Realistic Violence
+			489 Description: 1. Violence, ID: content-maturity-rating-category-Violence
+				490 container
+					491 radio button (settable, integer, opacity: 0) Description: None, Value: 1
+				492 container
+					493 radio button (settable, integer, opacity: 0) Description: Moderate, Value: 0
+				494 container
+					495 radio button (settable, integer, opacity: 0) Description: Strong, Value: 0
+			496 container
+				497 text 2 .  Cartoon Violence
+			498 text Cartoon or Fantasy violence
+			499 content-maturity-rating-category-Cartoon Violence
+				500 container
+					501 radio button (settable, integer, opacity: 0) Description: None, Value: 1
+				502 container
+					503 radio button (settable, integer, opacity: 0) Description: Moderate, Value: 0
+			504 container
+				505 text 3 .  Drugs
+			506 text Alcohol, Tobacco, or Drug Use or References
+			507 Description: 3. Drugs, ID: content-maturity-rating-category-Drugs
+				508 container
+					509 radio button (settable, integer, opacity: 0) Description: None, Value: 1
+				510 container
+					511 radio button (settable, integer, opacity: 0) Description: Moderate, Value: 0
+				512 container
+					513 radio button (settable, integer, opacity: 0) Description: Strong, Value: 0
+			514 container
+				515 text 4 .  Nudity
+			516 text Nudity
+			517 Description: 4. Nudity, ID: content-maturity-rating-category-Nudity
+				518 container
+					519 radio button (settable, integer, opacity: 0) Description: None, Value: 1
+				520 container
+					521 radio button (settable, integer, opacity: 0) Description: Moderate, Value: 0
+				522 container
+					523 radio button (settable, integer, opacity: 0) Description: Strong, Value: 0
+			524 container
+				525 text 5 .  Sex
+			526 text Sexual and suggestive content
+			527 Description: 5. Sex, ID: content-maturity-rating-category-Sex
+				528 container
+					529 radio button (settable, integer, opacity: 0) Description: None, Value: 1
+				530 container
+					531 radio button (settable, integer, opacity: 0) Description: Moderate, Value: 0
+				532 container
+					533 radio button (settable, integer, opacity: 0) Description: Strong, Value: 0
+			534 container
+				535 text 6 .  Intolerance
+			536 text Any disparagement of race, creed, culture, or religion.
+			537 Description: 6. Intolerance, ID: content-maturity-rating-category-Intolerance
+				538 container
+					539 radio button (settable, integer, opacity: 0) Description: None, Value: 1
+				540 container
+					541 radio button (settable, integer, opacity: 0) Description: Moderate, Value: 0
+				542 container
+					543 radio button (settable, integer, opacity: 0) Description: Strong, Value: 0
+			544 container
+				545 text 7 .  Profanity
+			546 text Profanity or crude humor
+			547 Description: 7. Profanity, ID: content-maturity-rating-category-Profanity
+				548 container
+					549 radio button (settable, integer, opacity: 0) Description: None, Value: 1
+				550 container
+					551 radio button (settable, integer, opacity: 0) Description: Moderate, Value: 0
+			552 container
+				553 text 8 .  Academic
+			554 text This application is for educational purposes
+			555 Description: 8. Academic, ID: content-attenuating-element-academic
+				556 container
+					557 radio button (settable, integer, opacity: 0) Description: No, Value: 1
+					558 text No
+				559 container
+					560 radio button (settable, integer, opacity: 0) Description: Yes, Value: 0
+					561 text Yes
+			562 heading Additional information, Value: 4
+				563 text Additional information
+			564 container
+				565 text 1 .  Account creation or other personal information collected?
+			566 content-regulatory-info-rating-category-Account creation or other personal information collected?
+				567 container
+					568 radio button (settable, integer, opacity: 0) Description: No, Value: 0
+				569 container
+					570 radio button (settable, integer, opacity: 0) Description: Yes, Value: 1
+			571 container
+				572 text 2 .  Advertisements
+			573 Description: 2. Advertisements, ID: content-regulatory-info-rating-category-Advertisements
+				574 container
+					575 radio button (settable, integer, opacity: 0) Description: No, Value: 1
+				576 container
+					577 radio button (settable, integer, opacity: 0) Description: Yes, Value: 0
+			578 container
+				579 text 3 .  Gambling
+			580 Description: 3. Gambling, ID: content-regulatory-info-rating-category-Gambling
+				581 container
+					582 radio button (settable, integer, opacity: 0) Description: No, Value: 1
+				583 container
+					584 radio button (settable, integer, opacity: 0) Description: Yes, Value: 0
+			585 container
+				586 text 4 .  Location detection or Location Based Services
+			587 content-regulatory-info-rating-category-Location detection or Location Based Services
+				588 container
+					589 radio button (settable, integer, opacity: 0) Description: No, Value: 1
+				590 container
+					591 radio button (settable, integer, opacity: 0) Description: Yes, Value: 0
+			592 container
+				593 text 5 .  User Generated Content or User to User Communication
+			594 content-regulatory-info-rating-category-User Generated Content or User to User Communication
+				595 container
+					596 radio button (settable, integer, opacity: 0) Description: No, Value: 1
+				597 container
+					598 radio button (settable, integer, opacity: 0) Description: Yes, Value: 0
+
+The focused UI element is 1 AXWebArea developer.amazon.com/apps-and-games/console/app/amzn1.devportal.mobileapp.ad21ad4c983e4dccbbe540eff91ce065/release/amzn1.devportal.apprelease.f5a1f0ff226f4d7e95b34c8ed767a782/app-setup

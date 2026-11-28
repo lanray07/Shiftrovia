@@ -38,3 +38,8 @@ Workload alerts inspect local recorded shifts across employers. Optional notific
 
 
 Allowance labels remain local record/snapshot data. Assistant parsing and employer-name resolution run on-device; queries and previews do not send, delete or save anything. Unknown command clauses and ambiguous employer matches fail validation. Public implementation notices are now in PRIVACY.md and SUPPORT.md; Amazon privacy/age declarations still require owner review. No store submission, store binary upload or legal acceptance is part of this development delivery.
+
+
+## Amazon policy draft review — 0.4.4
+
+Audience, content-rating and privacy draft answers are now saved and verified; see AMAZON_POLICY_REVIEW.md and AMAZON_POLICY_0.4.4.json. Public PRIVACY.md includes the actual local-record deletion steps and limitations. This does not replace final publisher, installed-provider/SDK or legal review. No privacy questionnaire or app release was submitted.

@@ -59,7 +59,7 @@ See SALARY_ASSISTANT.md for detailed behavior and limits. Existing employer/jobs
 15. **Store assets — PASS for generation:** eight native compositions per preview locale, 24 localized metadata drafts, original icon and hash manifest. Listing approval is NOT TESTED; no submission occurred.
 16. **Amazon purchasing — BLOCKED for commercial execution:** SDK/receipt boundary and deterministic tests exist; approved product, store keys, HTTPS verifier, Amazon sandbox/device verification and final tier rules remain required. No fabricated price or purchase entitlement.
 17. **Assistant — PASS for tested deterministic scope:** summaries and saved-component explanations use the financial engine; editable enquiry, rich command review/save and scoped queries passed natively. Arbitrary natural language and provider speech behavior are NOT TESTED/unsupported as described above.
-18. **Privacy/security — PASS for tested controls only:** encrypted documents/backups, tamper/type/password checks, snapshots, receipt validation and explicit clipboard journeys. Full legal, OEM, notification/app-lock/deletion, third-party SDK and physical-device security review remain NOT TESTED. See PRIVACY_SECURITY.md and the unpublished privacy notice.
+18. **Privacy/security — PASS for tested controls only:** encrypted documents/backups, tamper/type/password checks, snapshots, receipt validation and explicit clipboard journeys. Full legal, OEM, notification/app-lock/deletion, third-party SDK and physical-device security review remain NOT TESTED. See PRIVACY_SECURITY.md and the development privacy notice.
 19. **Remaining dependencies — BLOCKED:** physical Fire hardware, reviewed launch translations, actual speech providers, publisher/support/privacy details, approved billing configuration and signing key/process.
 20. **Submission readiness — BLOCKED:** this is a development delivery; do not submit or publish.
 
@@ -71,7 +71,7 @@ Further natural-language grammar beyond explicit clauses, further onboarding ill
 
 Run the commands above and python tools/validate_localization.py. Native fixtures deliberately erase an isolated QA app database; use only an isolated emulator/device. Capture composition uses tools/render_store_screenshots.py with real native PNGs; verify with tools/verify_store_assets.py. Delivery collection checks source freshness and APK metadata version before copying. DELIVERABLES_MANIFEST.csv records actual bytes/SHA-256; staged Git bytes are checked separately so checkout does not alter artifact hashes. Any following delivery-only commit changes reports/assets/tooling, not the tested application source.
 
-Amazon draft: all 15 offered description locales filled; 11 offered media locales Complete with 88 saved images. See AMAZON_DRAFT.md for actual upload results and console limitations. Rating/privacy declarations and commercial release gates remain incomplete.
+Amazon draft: all 15 offered description locales filled; 11 offered media locales Complete with 88 saved images. See AMAZON_DRAFT.md for actual upload results and console limitations. Audience is saved as 18+ only, all 13 rating answers show Complete, and privacy is Saved for review with all 39 types verified. Publisher/provider review and commercial release gates remain open; see AMAZON_POLICY_REVIEW.md.
 
 Localization correction scope: 4,280 protected AI editorial corrections across 10 language variants, six Mexican Spanish overrides and 13 localization regression tests. The Amazon gate checks 20 default/regional resource sets; professional language approval remains NOT TESTED.
 
@@ -83,4 +83,17 @@ Accessibility 0.4.3: 12 comparison captures cover phone/tablet-sized windows, po
 
 See SCREEN_READER_KEYBOARD.md for the exact tested scope, skipped emulator-only cases, the earlier Fire system-UI display-override incident, original-setting restoration, native VoiceView monitor evidence and remaining TalkBack/listening review. Debug/unsigned-release/instrumentation packages and all 192 regenerated compositions are current-source artifacts. Traditional Chinese script regression is fixed and covered by an additional localization test.
 
-All 88 refreshed screenshots are saved across Amazon's 11 media locales, eight per gallery in canonical order. A fresh draft reload confirmed persistence; downloaded gallery files match all 88 local originals by SHA-256. All 11 media locales and 15 description locales show Complete. This confirms draft field completion, not release approval. No binary upload, submission or publication occurred. Rating/privacy declarations and commercial release gates remain incomplete.
+All 88 refreshed screenshots are saved across Amazon's 11 media locales, eight per gallery in canonical order. A fresh draft reload confirmed persistence; downloaded gallery files match all 88 local originals by SHA-256. All 11 media locales and 15 description locales show Complete. This confirms draft field completion, not release approval. No binary upload, submission or publication occurred. Audience is saved as 18+ only, all 13 rating answers show Complete, and privacy is Saved for review with all 39 types verified. Publisher/provider review and commercial release gates remain open; see AMAZON_POLICY_REVIEW.md.
+
+
+## Amazon policy draft checklist — 28 November 2026
+
+- [x] Adult 18+ intended audience saved and verified after reload.
+- [x] All 13 content-rating responses saved and reread; Complete.
+- [x] All 39 privacy types / 78 collection-transfer responses and purposes saved and reread; Saved for review.
+- [x] No-account and local-data-deletion responses saved, with GitHub deletion instructions.
+- [ ] Publisher approval and final installed-provider/SDK disclosure review.
+- [ ] Reassess declarations before configuring commercial billing or changing data flows.
+- [ ] Existing signing, billing sandbox, professional language and remaining device/accessibility release gates.
+
+See AMAZON_POLICY_REVIEW.md for exact behaviour, interpretation and evidence. No app-source change or new app test pass is claimed. No questionnaire submission, store binary upload, release submission or publication occurred.

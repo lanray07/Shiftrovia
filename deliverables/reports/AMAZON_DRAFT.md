@@ -2,6 +2,10 @@
 
 All 88 refreshed screenshots are saved across Amazon's 11 media locales, eight per gallery in canonical order. A fresh draft reload confirmed persistence; downloaded gallery files match all 88 local originals by SHA-256. All 11 media locales and 15 description locales show Complete. This confirms draft field completion, not release approval. No binary upload, submission or publication occurred. See AMAZON_UPLOADS_0.4.4.json for asset IDs and hashes.
 
+## Current 0.4.4 policy draft
+
+Adults 18+ only is saved. All 13 content-rating answers show Complete. Privacy is Saved for review, with all 39 types and 78 collection/transfer answers verified after a reload. No account creation; local data deletion is Yes with direct GitHub instructions. See [saved answers and rationale](AMAZON_POLICY_REVIEW.md) and AMAZON_POLICY_0.4.4.json. Publisher/provider review and commercial release gates remain open. No questionnaire submission, release submission or publication occurred.
+
 The report below describes the previously completed 0.4.3 draft update and is retained as historical evidence.
 
 # Amazon draft and regional localization

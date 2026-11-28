@@ -1,0 +1,305 @@
+{
+  "checkedAtUtc": "2026-11-28T17:09:45.810561+00:00",
+  "appVersion": "0.4.4",
+  "sourceCommit": "f55b5c55aee4906caa68fafedfce25b2eba3c5cb",
+  "scope": "Draft answers for current unconfigured development build; not approval or legal certification",
+  "audience": {
+    "restricted": true,
+    "ages": [
+      "18+"
+    ],
+    "under18": false
+  },
+  "rating": {
+    "status": "Complete",
+    "answers": {
+      "Violence": "None",
+      "Cartoon Violence": "None",
+      "Drugs": "None",
+      "Nudity": "None",
+      "Sex": "None",
+      "Intolerance": "None",
+      "Profanity": "None",
+      "Academic": "No",
+      "Account creation or other personal information collected?": "Yes",
+      "Advertisements": "No",
+      "Gambling": "No",
+      "Location detection or Location Based Services": "No",
+      "User Generated Content or User to User Communication": "No"
+    },
+    "assignedMaturityRating": "Not displayed by the current App Setup screen; not inferred from target audience"
+  },
+  "privacy": {
+    "status": "Saved for review",
+    "collectsOrTransfersUserData": true,
+    "dataTypes": [
+      {
+        "type": "Name",
+        "collected": "No",
+        "purposes": [],
+        "shared": "No"
+      },
+      {
+        "type": "Email Address",
+        "collected": "No",
+        "purposes": [],
+        "shared": "No"
+      },
+      {
+        "type": "User IDs",
+        "collected": "No",
+        "purposes": [],
+        "shared": "No"
+      },
+      {
+        "type": "Address",
+        "collected": "No",
+        "purposes": [],
+        "shared": "No"
+      },
+      {
+        "type": "Phone number",
+        "collected": "No",
+        "purposes": [],
+        "shared": "No"
+      },
+      {
+        "type": "Race and ethnicity",
+        "collected": "No",
+        "purposes": [],
+        "shared": "No"
+      },
+      {
+        "type": "Sexual orientation",
+        "collected": "No",
+        "purposes": [],
+        "shared": "No"
+      },
+      {
+        "type": "Political or religious beliefs",
+        "collected": "No",
+        "purposes": [],
+        "shared": "No"
+      },
+      {
+        "type": "Other user info",
+        "collected": "No",
+        "purposes": [],
+        "shared": "No"
+      },
+      {
+        "type": "User payment info",
+        "collected": "No",
+        "purposes": [],
+        "shared": "No"
+      },
+      {
+        "type": "Purchase history",
+        "collected": "No",
+        "purposes": [],
+        "shared": "No"
+      },
+      {
+        "type": "Credit score",
+        "collected": "No",
+        "purposes": [],
+        "shared": "No"
+      },
+      {
+        "type": "Other financial info",
+        "collected": "Yes",
+        "purposes": [
+          "App functionality"
+        ],
+        "shared": "No"
+      },
+      {
+        "type": "Device or other ID",
+        "collected": "No",
+        "purposes": [],
+        "shared": "No"
+      },
+      {
+        "type": "Advertising ID",
+        "collected": "No",
+        "purposes": [],
+        "shared": "No"
+      },
+      {
+        "type": "Health & Biometrics Info",
+        "collected": "No",
+        "purposes": [],
+        "shared": "No"
+      },
+      {
+        "type": "Fitness info",
+        "collected": "No",
+        "purposes": [],
+        "shared": "No"
+      },
+      {
+        "type": "Approximate location",
+        "collected": "No",
+        "purposes": [],
+        "shared": "No"
+      },
+      {
+        "type": "Precise location",
+        "collected": "No",
+        "purposes": [],
+        "shared": "No"
+      },
+      {
+        "type": "Web browsing history",
+        "collected": "No",
+        "purposes": [],
+        "shared": "No"
+      },
+      {
+        "type": "Photos",
+        "collected": "Yes",
+        "purposes": [
+          "App functionality"
+        ],
+        "shared": "No"
+      },
+      {
+        "type": "Videos",
+        "collected": "No",
+        "purposes": [],
+        "shared": "No"
+      },
+      {
+        "type": "Voice or sound recordings",
+        "collected": "Yes",
+        "purposes": [
+          "App functionality"
+        ],
+        "shared": "No"
+      },
+      {
+        "type": "Music files",
+        "collected": "No",
+        "purposes": [],
+        "shared": "No"
+      },
+      {
+        "type": "Other audio files",
+        "collected": "No",
+        "purposes": [],
+        "shared": "No"
+      },
+      {
+        "type": "Crash logs",
+        "collected": "No",
+        "purposes": [],
+        "shared": "No"
+      },
+      {
+        "type": "Diagnostics",
+        "collected": "No",
+        "purposes": [],
+        "shared": "No"
+      },
+      {
+        "type": "Other app performance data",
+        "collected": "No",
+        "purposes": [],
+        "shared": "No"
+      },
+      {
+        "type": "App interactions",
+        "collected": "No",
+        "purposes": [],
+        "shared": "No"
+      },
+      {
+        "type": "In-app search history",
+        "collected": "No",
+        "purposes": [],
+        "shared": "No"
+      },
+      {
+        "type": "Installed apps",
+        "collected": "No",
+        "purposes": [],
+        "shared": "No"
+      },
+      {
+        "type": "Other user-generated content",
+        "collected": "Yes",
+        "purposes": [
+          "App functionality"
+        ],
+        "shared": "No"
+      },
+      {
+        "type": "Other actions",
+        "collected": "No",
+        "purposes": [],
+        "shared": "No"
+      },
+      {
+        "type": "Emails",
+        "collected": "No",
+        "purposes": [],
+        "shared": "No"
+      },
+      {
+        "type": "SMS or MMS",
+        "collected": "No",
+        "purposes": [],
+        "shared": "No"
+      },
+      {
+        "type": "Other in-app messages",
+        "collected": "No",
+        "purposes": [],
+        "shared": "No"
+      },
+      {
+        "type": "Files and doc",
+        "collected": "Yes",
+        "purposes": [
+          "App functionality"
+        ],
+        "shared": "No"
+      },
+      {
+        "type": "Calendar events",
+        "collected": "Yes",
+        "purposes": [
+          "App functionality"
+        ],
+        "shared": "No"
+      },
+      {
+        "type": "Contacts / Phone Logs",
+        "collected": "No",
+        "purposes": [],
+        "shared": "No"
+      }
+    ],
+    "accountCreation": false,
+    "dataDeletion": true,
+    "privacyUrl": "https://github.com/lanray07/Shiftrovia/blob/main/PRIVACY.md",
+    "deletionUrl": "https://github.com/lanray07/Shiftrovia/blob/main/PRIVACY.md#delete-your-data"
+  },
+  "verification": {
+    "reloadedDraft": true,
+    "ratingAnswersVerified": 13,
+    "privacyDataTypesVerified": 39,
+    "collectionTransferAnswersVerified": 78,
+    "purposesVerified": true
+  },
+  "remaining": [
+    "Publisher approval of privacy notice and declarations",
+    "Installed speech-provider and third-party SDK data practices on final supported devices",
+    "Reassess identifiers, purchases, receipts, hosting and retention before configuring billing",
+    "Publisher signing, billing sandbox, reviewed languages and remaining release QA"
+  ],
+  "binaryUploaded": false,
+  "privacyQuestionnaireSubmitted": false,
+  "releaseSubmitted": false,
+  "published": false
+}

@@ -618,5 +618,6 @@
   "submitted": false,
   "published": false,
   "binaryUploaded": false,
-  "remaining": "Audience, rating questionnaire, privacy declarations, publisher signing and commercial review remain incomplete."
+  "remaining": "Image verification complete. Policy draft update is documented separately in AMAZON_POLICY_0.4.4.json; publisher/provider approval and commercial release gates remain open.",
+  "policyStatusReport": "AMAZON_POLICY_0.4.4.json"
 }

@@ -20,6 +20,20 @@ Recognition is delegated to an installed speech provider only when you choose di
 
 Optional Amazon purchase/restore support, when commercially configured, uses Amazon and a receipt-verification service. Receipt/user identifiers needed for verification may be processed by those services; shift and payslip records are not sent to the verifier. The current development build has no approved product or production verifier configured. Amazon and installed providers have their own terms and data practices.
 
+## Delete your data
+
+You do not need a Shiftrovia account to delete your local records. On each device containing your records:
+
+1. Open Shiftrovia and choose **More**.
+2. Scroll to **Privacy** and choose **Delete all local records**.
+3. Read the warning, then choose **Delete** to confirm. Choose **Cancel** to keep the records.
+
+This removes the app's employers, jobs, shifts, salary and planning records, payslip comparisons and revisions, timer records, imported encrypted attachments and local purchase proofs. It removes the attachment encryption key and cancels recorded shift/pay reminders and workload notifications. Display preferences, setup completion and app-lock settings remain device settings; use Android's app-storage controls if you also want to clear those settings.
+
+Delete exported reports, calendar files, clipboard copies and password-encrypted backups separately in the apps or storage locations where you saved them. Repeat deletion on other devices with restored copies. Deleting Shiftrovia records does not cancel an Amazon purchase or erase information held independently by Amazon or a speech provider; use that provider's privacy controls or support process.
+
+The publisher cannot remotely erase the private database on your device. For help following these steps, use the private developer support contact shown in the Amazon listing. Do not post personal records or deletion requests containing private information in public GitHub issues.
+
 ## Support
 
 Use the developer support contact shown in the Amazon listing, or see [support guidance](SUPPORT.md). GitHub issues are public: do not attach wages, payslips, employer details, passwords, receipts, backups or other private records. This notice describes implementation behavior and does not certify legal compliance or physical-device compatibility.
