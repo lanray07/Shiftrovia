@@ -32,6 +32,13 @@ NAV={
  'zh':['总览','日历','收入','工资单','更多']}
 COMMANDS = {"en": ["dashboard", "calendar", "earnings", "payslips", "more"], "fr": ["tableau de bord", "calendrier", "revenus", "fiches de paie", "plus"], "es": ["inicio", "calendario", "ingresos", "nóminas", "más"], "de": ["übersicht", "kalender", "verdienst", "gehaltsabrechnungen", "mehr"], "ar": ["لوحة التحكم", "التقويم", "الأرباح", "كشوف الرواتب", "المزيد"]}
 def write_resource(qualifier, values, commands):
+    # The cache contains the model's Simplified Chinese. Keep conversion at the
+    # output boundary so incremental/editorial writes cannot regress the script.
+    if qualifier == 'zh-rTW':
+        from opencc import OpenCC
+        converter=OpenCC('s2t')
+        values={key:converter.convert(value) for key,value in values.items()}
+        commands=[converter.convert(value) for value in commands]
     folder = ROOT / "app/src/main/res" / ("values" + ("-" + qualifier if qualifier else ""))
     folder.mkdir(parents=True, exist_ok=True)
     lines = ['<?xml version="1.0" encoding="utf-8"?>', '<resources>']
@@ -98,10 +105,6 @@ def main():
             cache_file.write_text(json.dumps(cache, ensure_ascii=False, indent=2), encoding="utf-8")
         values = cache[key]
         values.update(dict(zip(GLOSSARY_KEYS, GLOSSARY[lang])))
-        if qualifier == "zh-rTW":
-            from opencc import OpenCC
-            converter = OpenCC("s2t")
-            values = {k: converter.convert(v) for k, v in values.items()}
         # Regional adaptation and traditional Chinese need dedicated editorial review.
         commands = COMMANDS.get(lang, [values[k].lower() for k in COMMANDS["en"]])
         write_resource(qualifier, values, commands)

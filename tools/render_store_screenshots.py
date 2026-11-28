@@ -15,7 +15,9 @@ def caption(locale):
     return CAPTIONS[locale.split('-')[0]]
 def data_url(path):return 'data:image/png;base64,'+base64.b64encode(path.read_bytes()).decode('ascii')
 def main():
-    parser=argparse.ArgumentParser();parser.add_argument('--captures',required=True);parser.add_argument('--commit',required=True);parser.add_argument('--run',required=True);args=parser.parse_args()
+    parser=argparse.ArgumentParser();parser.add_argument('--captures',required=True);parser.add_argument('--commit',required=True)
+    origin=parser.add_mutually_exclusive_group(required=True);origin.add_argument('--run');origin.add_argument('--execution-id',help='Local physical-device run; does not claim a GitHub workflow run')
+    args=parser.parse_args()
     source=Path(args.captures);output=ROOT/'deliverables/store-assets/screenshots';output.mkdir(parents=True,exist_ok=True)
     icon=ROOT/'deliverables/brand-assets/icons/shiftrovia-premium-512.png'
     rows=[]
@@ -46,7 +48,7 @@ def main():
                 destination=output/locale/(name+'.png');destination.parent.mkdir(parents=True,exist_ok=True)
                 page.screenshot(path=str(destination))
                 with Image.open(destination) as result:result.convert('RGB').save(destination,optimize=True)
-                rows.append({'locale':locale,'screen':name,'width':2560,'height':1600,'headline':copy['headlines'][index],'native_sha256':hashlib.sha256(raw.read_bytes()).hexdigest(),'poster_sha256':hashlib.sha256(destination.read_bytes()).hexdigest(),'source_commit':args.commit,'workflow_run':args.run,'review':'NOT TESTED: editorial/physical Fire approval pending'})
+                rows.append({'locale':locale,'screen':name,'width':2560,'height':1600,'headline':copy['headlines'][index],'native_sha256':hashlib.sha256(raw.read_bytes()).hexdigest(),'poster_sha256':hashlib.sha256(destination.read_bytes()).hexdigest(),'source_commit':args.commit,'workflow_run':args.run or '', 'execution_id':args.execution_id or args.run,'execution_kind':'physical-device' if args.execution_id else 'GitHub Actions','review':'NOT TESTED: editorial/physical Fire approval pending'})
             print(locale+': 8 composed actual native screenshots',flush=True)
         browser.close()
     if not rows:raise RuntimeError('No actual native capture sets found')

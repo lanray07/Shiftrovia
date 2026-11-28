@@ -1,9 +1,22 @@
 import unittest
+import tempfile
+from pathlib import Path
+from unittest.mock import patch
+import localize
 from verify_amazon_localization import audit, decode
 from editorial import validate_source
 from localize import navigation_commands
 
 class AmazonLocalizationRegressionTest(unittest.TestCase):
+    def test_incremental_traditional_chinese_output_keeps_the_traditional_script(self):
+        values={key:'总览' for key in localize.NAV_KEYS}
+        values.update({key:key for key in localize.COMMANDS['en']})
+        values.update(calendar='日历',payslips='工资单')
+        with tempfile.TemporaryDirectory() as folder,patch.object(localize,'ROOT',Path(folder)):
+            localize.write_resource('zh-rTW',values,localize.COMMANDS['en'])
+            output=(Path(folder)/'app/src/main/res/values-zh-rTW/strings.xml').read_text(encoding='utf8')
+            self.assertIn('日曆',output);self.assertIn('工資單',output)
+            self.assertNotIn('日历',output);self.assertNotIn('工资单',output)
     def test_underpayment_does_not_become_overpayment(self):
         source={'review_guidance':'Not proof of underpayment.'}
         expected={'review_guidance':'給与の不足払いの証拠ではありません。'}

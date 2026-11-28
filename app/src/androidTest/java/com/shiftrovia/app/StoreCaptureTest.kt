@@ -3,6 +3,7 @@ package com.shiftrovia.app
 import androidx.compose.ui.test.*
 import androidx.compose.ui.test.junit4.createEmptyComposeRule
 import androidx.compose.ui.graphics.asAndroidBitmap
+import androidx.compose.ui.geometry.Offset
 import androidx.compose.ui.semantics.SemanticsActions
 import androidx.lifecycle.ViewModelProvider
 import androidx.test.core.app.ActivityScenario
@@ -52,6 +53,9 @@ class StoreCaptureTest {
                     viewport.performSemanticsAction(SemanticsActions.ScrollBy){scroll->scroll(0f,delta)}
                     compose.waitForIdle()
                 }
+                // Normal store captures represent touch use; do not retain the preceding
+                // hardware-keyboard test's focus highlight on an unrelated navigation item.
+                compose.onNodeWithTag("locale:$locale").performTouchInput { click(Offset(400f,60f)) }
                 for((tab,name) in listOf(0 to "01-dashboard",1 to "02-calendar",2 to "03-earnings",3 to "04-payslips")){compose.onNodeWithTag("nav:$tab").performClick();capture(name)}
                 // Period dates and the saved revision identify the actual record independently of language.
                 val localeContext=context.createConfigurationContext(android.content.res.Configuration(context.resources.configuration).apply{setLocale(Locale.forLanguageTag(locale))})
