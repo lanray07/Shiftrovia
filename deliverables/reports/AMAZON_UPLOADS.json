@@ -1,88 +1,622 @@
 {
-  "checkedAtUtc": "2026-11-28T12:37:14.418Z",
-  "appVersion": "0.4.3",
-  "sourceCommit": "7d7e1da26410b89b4f8975b4c0d5dddd9950e2b4",
-  "workflowRun": 46141158015,
+  "checkedAtUtc": "2026-11-28T16:56:07.119243+00:00",
+  "appVersion": "0.4.4",
+  "sourceCommit": "f55b5c55aee4906caa68fafedfce25b2eba3c5cb",
+  "status": "COMPLETE_DRAFT_MEDIA",
+  "plannedReplacementImages": 88,
+  "savedCurrentImages": 88,
+  "mediaLocales": 11,
   "descriptionLocalesComplete": 15,
-  "mediaLocales": [
+  "verification": "Reloaded draft; all 11 galleries contain eight images in canonical order. All 88 downloaded gallery files match local source SHA-256. All media and description locale badges show Complete.",
+  "galleries": [
     {
       "locale": "en-US",
-      "images": 8,
-      "status": "Complete",
-      "action": "replaced all eight images"
+      "images": [
+        {
+          "id": "screenshot_amzn1.dex.asset.6e9edddf618f46e882e1bc1fdf834bc20",
+          "file": "01-dashboard.png",
+          "sha256": "986f96a793b568996f20d0de5b5d5a26d95d950e135994767367d92490c480e7",
+          "downloadedBytesMatch": true
+        },
+        {
+          "id": "screenshot_amzn1.dex.asset.9f972d8187ce45a78b2db139bc05cece1",
+          "file": "02-calendar.png",
+          "sha256": "deb11cef46a3bc198f6246384bfb1d619e151797f71db444ef3cb35e45503eba",
+          "downloadedBytesMatch": true
+        },
+        {
+          "id": "screenshot_amzn1.dex.asset.9a50d6f019d7426cb0e38683000a24012",
+          "file": "03-earnings.png",
+          "sha256": "a71f12d598e932a25fed7315e04433869415eb301dc4eb0247e7a6ab8daa30cb",
+          "downloadedBytesMatch": true
+        },
+        {
+          "id": "screenshot_amzn1.dex.asset.3bbb3f3f9cee45cdad06518a6a6780fa3",
+          "file": "04-payslips.png",
+          "sha256": "a7c3f9c17e0b7dd1e61aa511d63c7a3cd3ce0a37b28920f161b172208b30dcdf",
+          "downloadedBytesMatch": true
+        },
+        {
+          "id": "screenshot_amzn1.dex.asset.77149085c8ce4fa3b2f88528e6ef89084",
+          "file": "05-comparison.png",
+          "sha256": "85c9b5fd67bed75ae5d8bdc672c988b87037997442903a6eddca2e460b1dd58f",
+          "downloadedBytesMatch": true
+        },
+        {
+          "id": "screenshot_amzn1.dex.asset.c7eb725602b2464cac6575538e321f795",
+          "file": "06-breakdown.png",
+          "sha256": "f06e811760edb6544480c1251c1a397a37f9f402d006e6fa6c2d88a5d240a219",
+          "downloadedBytesMatch": true
+        },
+        {
+          "id": "screenshot_amzn1.dex.asset.bf1e706154284d1daa7e3bb44ab6da036",
+          "file": "07-ledger.png",
+          "sha256": "74f40efc4f1acdeaf2b98df089984898f579be9785b8affa9904af793cf8e8b5",
+          "downloadedBytesMatch": true
+        },
+        {
+          "id": "screenshot_amzn1.dex.asset.1088482ebea24bb2a833f7a694688ef97",
+          "file": "08-planning.png",
+          "sha256": "00f42675f44419fa8d9b1130ffd1d91ab66c25f2e239f5c2986b5da727ba0e55",
+          "downloadedBytesMatch": true
+        }
+      ],
+      "complete": true,
+      "count": 8
     },
     {
       "locale": "de-DE",
-      "images": 8,
-      "status": "Complete",
-      "action": "replaced all eight images"
+      "images": [
+        {
+          "id": "screenshot_amzn1.dex.asset.02cf0e5354f745b899b2eb195be65f0c0",
+          "file": "01-dashboard.png",
+          "sha256": "f11551a34495b8b0edd53938c8cedd254f51052b486defd8813666125de371cf",
+          "downloadedBytesMatch": true
+        },
+        {
+          "id": "screenshot_amzn1.dex.asset.abbbd7fe86994f45a430d26015c339e01",
+          "file": "02-calendar.png",
+          "sha256": "d5f2f15f96b6fca70d2d8cd8ae40db7c5a3cf515cb2aefdaedd5b7786bac4d32",
+          "downloadedBytesMatch": true
+        },
+        {
+          "id": "screenshot_amzn1.dex.asset.a218cf6e8a724d50b452987e1172703a2",
+          "file": "03-earnings.png",
+          "sha256": "2dd40fca897fa52f080d02a03669cc3e387326b39fe64d7b411b0f6d92c04c9a",
+          "downloadedBytesMatch": true
+        },
+        {
+          "id": "screenshot_amzn1.dex.asset.d30c2cfdf50b4711867a0c6c706bcb8e3",
+          "file": "04-payslips.png",
+          "sha256": "669798d15f6e7625a8516fbac86b509ebbaa1a9980069ca9e58520fc156a2b3e",
+          "downloadedBytesMatch": true
+        },
+        {
+          "id": "screenshot_amzn1.dex.asset.c79d88e4596446fbab5491aeb0a0fa0b4",
+          "file": "05-comparison.png",
+          "sha256": "a9139fac8c4c86e025bb090bfdbf0e63f9a5344f4fd38b9b35f817e9fedac467",
+          "downloadedBytesMatch": true
+        },
+        {
+          "id": "screenshot_amzn1.dex.asset.2c254d1bc6c64b518f18aaa3a6ec87515",
+          "file": "06-breakdown.png",
+          "sha256": "caad9bbf2f92011f3adb89442edc2143b2d97aaaada27e24077c7ccb7cc0c63d",
+          "downloadedBytesMatch": true
+        },
+        {
+          "id": "screenshot_amzn1.dex.asset.6cc9bbd356cb49038134809288a7077c6",
+          "file": "07-ledger.png",
+          "sha256": "1450c0c085a23aec37f0b77afbc34449a4e1bb3ca65b7c8041229a719ec5ab05",
+          "downloadedBytesMatch": true
+        },
+        {
+          "id": "screenshot_amzn1.dex.asset.f0ddbb7fcac4447eb7548856cb20e5d17",
+          "file": "08-planning.png",
+          "sha256": "2214a8b9040e917e02b61dcb2dc1929bd6f3afed9d02324b11848c3f5af57be2",
+          "downloadedBytesMatch": true
+        }
+      ],
+      "complete": true,
+      "count": 8
     },
     {
       "locale": "en-AU",
-      "images": 8,
-      "status": "Complete",
-      "action": "replaced all eight images"
+      "images": [
+        {
+          "id": "screenshot_amzn1.dex.asset.bc9286c658be41b58ef67d6303e0b73e0",
+          "file": "01-dashboard.png",
+          "sha256": "7dd11c56bd4814d43b88d8fe55d90c43fb66b9af087d4a33849b3e5d3b6a0479",
+          "downloadedBytesMatch": true
+        },
+        {
+          "id": "screenshot_amzn1.dex.asset.54bdfc0cfb2d4103914c19054322f7b51",
+          "file": "02-calendar.png",
+          "sha256": "deb11cef46a3bc198f6246384bfb1d619e151797f71db444ef3cb35e45503eba",
+          "downloadedBytesMatch": true
+        },
+        {
+          "id": "screenshot_amzn1.dex.asset.adb1a39a055b47dd8499d191d71fed882",
+          "file": "03-earnings.png",
+          "sha256": "e7579ec04e1e6191ad43f4ee1336f982f3666fbf176e32d928a7ed30eec38fea",
+          "downloadedBytesMatch": true
+        },
+        {
+          "id": "screenshot_amzn1.dex.asset.c1d002c05c9247dd988405504312d18b3",
+          "file": "04-payslips.png",
+          "sha256": "e4c438dbd2d654c6cca615230d0ec51309139d2499056bbd039a1bcf46cb9c77",
+          "downloadedBytesMatch": true
+        },
+        {
+          "id": "screenshot_amzn1.dex.asset.9e249cf03abe40b6a3b5d475d8f8b9c64",
+          "file": "05-comparison.png",
+          "sha256": "4223b9f5a03f7136268d475bc4cce40105437db281c3733fd991e53169df5f27",
+          "downloadedBytesMatch": true
+        },
+        {
+          "id": "screenshot_amzn1.dex.asset.c145e50e75a3458ebd548365bb8d0c575",
+          "file": "06-breakdown.png",
+          "sha256": "5ee652e71d0c808795a19737723d596c7c1a301a9e8ce61b4b97430a8b9bba9a",
+          "downloadedBytesMatch": true
+        },
+        {
+          "id": "screenshot_amzn1.dex.asset.62d8ae86bf644623b695b6535e551da06",
+          "file": "07-ledger.png",
+          "sha256": "eb30921bddb3a6f27ef52f2d2cc49f890f2b8a924eb229bd3a77693cafe7068f",
+          "downloadedBytesMatch": true
+        },
+        {
+          "id": "screenshot_amzn1.dex.asset.8f96b1dc5d174cb2920fed4e7ccd22f37",
+          "file": "08-planning.png",
+          "sha256": "00f42675f44419fa8d9b1130ffd1d91ab66c25f2e239f5c2986b5da727ba0e55",
+          "downloadedBytesMatch": true
+        }
+      ],
+      "complete": true,
+      "count": 8
     },
     {
       "locale": "en-GB",
-      "images": 8,
-      "status": "Complete",
-      "action": "replaced all eight images"
+      "images": [
+        {
+          "id": "screenshot_amzn1.dex.asset.d00417b4f3814085893602a9b86c894a0",
+          "file": "01-dashboard.png",
+          "sha256": "c12c4e864e9ecaf1e77184f462b0d866acbc16e73b87575447361ab0d657f49a",
+          "downloadedBytesMatch": true
+        },
+        {
+          "id": "screenshot_amzn1.dex.asset.3a07e8887748455288a98c0aa4c399ce1",
+          "file": "02-calendar.png",
+          "sha256": "deb11cef46a3bc198f6246384bfb1d619e151797f71db444ef3cb35e45503eba",
+          "downloadedBytesMatch": true
+        },
+        {
+          "id": "screenshot_amzn1.dex.asset.b983bbab023b4b6eb967c8abab292e7b2",
+          "file": "03-earnings.png",
+          "sha256": "84e55fa2a3e39f548106ee3befc3b830940d5634217f731245e89a655b1e63cc",
+          "downloadedBytesMatch": true
+        },
+        {
+          "id": "screenshot_amzn1.dex.asset.c714bf83f2e044e5b7092be859a849f33",
+          "file": "04-payslips.png",
+          "sha256": "a7c3f9c17e0b7dd1e61aa511d63c7a3cd3ce0a37b28920f161b172208b30dcdf",
+          "downloadedBytesMatch": true
+        },
+        {
+          "id": "screenshot_amzn1.dex.asset.8571a9d412b442589377d7120b5944104",
+          "file": "05-comparison.png",
+          "sha256": "85c9b5fd67bed75ae5d8bdc672c988b87037997442903a6eddca2e460b1dd58f",
+          "downloadedBytesMatch": true
+        },
+        {
+          "id": "screenshot_amzn1.dex.asset.1d12342dc3f745709bcf792a1c00f5955",
+          "file": "06-breakdown.png",
+          "sha256": "f06e811760edb6544480c1251c1a397a37f9f402d006e6fa6c2d88a5d240a219",
+          "downloadedBytesMatch": true
+        },
+        {
+          "id": "screenshot_amzn1.dex.asset.0519277d236c4d4495bc217bb9dd9f116",
+          "file": "07-ledger.png",
+          "sha256": "194193893568442ea35997de2d2a24d4d29ccda2323c777a9de45e632cf9353a",
+          "downloadedBytesMatch": true
+        },
+        {
+          "id": "screenshot_amzn1.dex.asset.865f1a69d6eb4880a24b3652eb157acb7",
+          "file": "08-planning.png",
+          "sha256": "00f42675f44419fa8d9b1130ffd1d91ab66c25f2e239f5c2986b5da727ba0e55",
+          "downloadedBytesMatch": true
+        }
+      ],
+      "complete": true,
+      "count": 8
     },
     {
       "locale": "en-IN",
-      "images": 8,
-      "status": "Complete",
-      "action": "replaced all eight images"
+      "images": [
+        {
+          "id": "screenshot_amzn1.dex.asset.8157b54727d7411cbbae1339ffaffd320",
+          "file": "01-dashboard.png",
+          "sha256": "3404e47910dc687b2897e12f27119612e0a8b20c02a73e5bddc7fc9a06cfb58c",
+          "downloadedBytesMatch": true
+        },
+        {
+          "id": "screenshot_amzn1.dex.asset.2739d7fb5d6247949ed37d1ce96fedf51",
+          "file": "02-calendar.png",
+          "sha256": "deb11cef46a3bc198f6246384bfb1d619e151797f71db444ef3cb35e45503eba",
+          "downloadedBytesMatch": true
+        },
+        {
+          "id": "screenshot_amzn1.dex.asset.3cc281a3708548b8bfda9b1c47b0185b2",
+          "file": "03-earnings.png",
+          "sha256": "329f08b95874acb3d3ba1894fe11fe7406d942e89e6d886b2adc478b84a1395c",
+          "downloadedBytesMatch": true
+        },
+        {
+          "id": "screenshot_amzn1.dex.asset.db7d63af31bb45498c0c65cd45f19ff33",
+          "file": "04-payslips.png",
+          "sha256": "e2b8bcdd8a0b3366e5764be9a3148f3e0f1a1b7dccfcfb716647ef306fa80630",
+          "downloadedBytesMatch": true
+        },
+        {
+          "id": "screenshot_amzn1.dex.asset.b6beb753e6084a6db13febfa467cce0f4",
+          "file": "05-comparison.png",
+          "sha256": "95b164edddd6d6cf6c971873582699ca319a6c113374c60d7cae3c4b30d85f6d",
+          "downloadedBytesMatch": true
+        },
+        {
+          "id": "screenshot_amzn1.dex.asset.1d0d2c09d6d14ceaa36fcc6cab2238895",
+          "file": "06-breakdown.png",
+          "sha256": "ba266cac107626935ccb7da6b6495618d71cf424161e518cfc42db75d1b8d259",
+          "downloadedBytesMatch": true
+        },
+        {
+          "id": "screenshot_amzn1.dex.asset.f645659a6e4c4277ae2a13513695a5c56",
+          "file": "07-ledger.png",
+          "sha256": "7e1136394be467c2bd3b43234c2c2d901ca6a3f35757daebddfef705c0e35b36",
+          "downloadedBytesMatch": true
+        },
+        {
+          "id": "screenshot_amzn1.dex.asset.9d7a2a838d91495a8cf45fc96f787c897",
+          "file": "08-planning.png",
+          "sha256": "00f42675f44419fa8d9b1130ffd1d91ab66c25f2e239f5c2986b5da727ba0e55",
+          "downloadedBytesMatch": true
+        }
+      ],
+      "complete": true,
+      "count": 8
     },
     {
       "locale": "es-ES",
-      "images": 8,
-      "status": "Complete",
-      "action": "replaced all eight images"
+      "images": [
+        {
+          "id": "screenshot_amzn1.dex.asset.3c81c784407146cdaef8e56e62bf72c50",
+          "file": "01-dashboard.png",
+          "sha256": "30fb4d75b4ebe0138a051a3a90ae24a3cef3f2e566beffdadfb30829cd67951c",
+          "downloadedBytesMatch": true
+        },
+        {
+          "id": "screenshot_amzn1.dex.asset.ff320357b5234bcdba4eda883b9bd4a91",
+          "file": "02-calendar.png",
+          "sha256": "e1baa0034d9793f5f7380c59f6955d1243c37b9218986f7751a8b7bf05dd4a05",
+          "downloadedBytesMatch": true
+        },
+        {
+          "id": "screenshot_amzn1.dex.asset.5612cf4dc9294f7ebf717498143119d42",
+          "file": "03-earnings.png",
+          "sha256": "3ad2dfad1c726a9e3355437032be09e6c8fc6fa5ef79e2c1ff3308533197e30e",
+          "downloadedBytesMatch": true
+        },
+        {
+          "id": "screenshot_amzn1.dex.asset.2827de8b34a24ecaa39061fad1fa0fea3",
+          "file": "04-payslips.png",
+          "sha256": "46c2a83f3389fb0247c6537bfc2adb2a17cead5cb2129f3b8d71cafb8f5b2d42",
+          "downloadedBytesMatch": true
+        },
+        {
+          "id": "screenshot_amzn1.dex.asset.c0417e1eb1d54821822d99611fb90c014",
+          "file": "05-comparison.png",
+          "sha256": "27353ca1c29d5f73bf046f7af97ef221f1a0fd405e4b8c4e87398fd0e7dba963",
+          "downloadedBytesMatch": true
+        },
+        {
+          "id": "screenshot_amzn1.dex.asset.c32fa12be03a49b8ab2d79e140532e825",
+          "file": "06-breakdown.png",
+          "sha256": "ac7d6e620a7cced0dd3e17e4f1fa9d3cee5074cc2e49e3c40bc7ad51cc1a27c3",
+          "downloadedBytesMatch": true
+        },
+        {
+          "id": "screenshot_amzn1.dex.asset.6b6cec1b7eac413fb83e52b1cd0e3b336",
+          "file": "07-ledger.png",
+          "sha256": "167e3164887320f7a649b44a55d42403669ec40aaa3b9447c9e6ed967a3bdc28",
+          "downloadedBytesMatch": true
+        },
+        {
+          "id": "screenshot_amzn1.dex.asset.2273c978099545209bdb8639f94a37ab7",
+          "file": "08-planning.png",
+          "sha256": "9dfe7dde0ec7014d5879de31f7d398a5d4594bc09bffd56efff0365c6b3b2b84",
+          "downloadedBytesMatch": true
+        }
+      ],
+      "complete": true,
+      "count": 8
     },
     {
       "locale": "es-MX",
-      "images": 8,
-      "status": "Complete",
-      "action": "replaced all eight images"
+      "images": [
+        {
+          "id": "screenshot_amzn1.dex.asset.6ef0d580f4364925962af797ac5dca2f0",
+          "file": "01-dashboard.png",
+          "sha256": "6afcaf7dced4444d191f1d888f7f869d2e7d0ed9ba5a51809eaf568a53fd68fc",
+          "downloadedBytesMatch": true
+        },
+        {
+          "id": "screenshot_amzn1.dex.asset.ae67fe12fba8452e9e3507c3186f9d3e1",
+          "file": "02-calendar.png",
+          "sha256": "e1baa0034d9793f5f7380c59f6955d1243c37b9218986f7751a8b7bf05dd4a05",
+          "downloadedBytesMatch": true
+        },
+        {
+          "id": "screenshot_amzn1.dex.asset.711f09c3954f4ad6876f94e45ddf7e112",
+          "file": "03-earnings.png",
+          "sha256": "b35df3d532071c7028488269eef3fec0e82a43cb38131e7322652feec2cc9059",
+          "downloadedBytesMatch": true
+        },
+        {
+          "id": "screenshot_amzn1.dex.asset.dc630ce0f5204cf2bc544330d5ba1a243",
+          "file": "04-payslips.png",
+          "sha256": "8c2840072494aa722dcbbc9b0b0319d5ea3a3881a2d7b9687285b6f3ec57d3ff",
+          "downloadedBytesMatch": true
+        },
+        {
+          "id": "screenshot_amzn1.dex.asset.20113ae59082456bac45dd42b1b718eb4",
+          "file": "05-comparison.png",
+          "sha256": "566c418cb466c20a07242548a2cec87b671abfc527dd1bc9fb919052e8ffa76c",
+          "downloadedBytesMatch": true
+        },
+        {
+          "id": "screenshot_amzn1.dex.asset.b437d269b12e46d8a55ca4c249bbcf225",
+          "file": "06-breakdown.png",
+          "sha256": "17bb33d665212aa44cb2da71ffdbec9981221233bdb85aba16170ee8178e5fe7",
+          "downloadedBytesMatch": true
+        },
+        {
+          "id": "screenshot_amzn1.dex.asset.c7b456f323eb46edb7cdddfb37f21bf46",
+          "file": "07-ledger.png",
+          "sha256": "8a33ec4003bbe99857e1ebedc0481ec0116109744d06843e538daf60f653f47c",
+          "downloadedBytesMatch": true
+        },
+        {
+          "id": "screenshot_amzn1.dex.asset.30ae5cb180a94849a4f50ced905a09307",
+          "file": "08-planning.png",
+          "sha256": "9dfe7dde0ec7014d5879de31f7d398a5d4594bc09bffd56efff0365c6b3b2b84",
+          "downloadedBytesMatch": true
+        }
+      ],
+      "complete": true,
+      "count": 8
     },
     {
       "locale": "fr-FR",
-      "images": 8,
-      "status": "Complete",
-      "action": "replaced all eight images"
+      "images": [
+        {
+          "id": "screenshot_amzn1.dex.asset.745483ac8c5545a783a6b9153f57e5020",
+          "file": "01-dashboard.png",
+          "sha256": "a8dfeb169fd668396a1052c16da0e4e30d11342c275fa94310dbec128db8d2f3",
+          "downloadedBytesMatch": true
+        },
+        {
+          "id": "screenshot_amzn1.dex.asset.00ebb420fa09440ba0376e2a7367bf041",
+          "file": "02-calendar.png",
+          "sha256": "959cbdfe1f5c9307cddeff571de415a9285397cde85c07062ea22c5b220f5bf7",
+          "downloadedBytesMatch": true
+        },
+        {
+          "id": "screenshot_amzn1.dex.asset.9f99d5a42ccf4b7baee2cd70aaa267a82",
+          "file": "03-earnings.png",
+          "sha256": "80878b75387323d009e217c368f9fda5d242d080640890a0da864ee704605a99",
+          "downloadedBytesMatch": true
+        },
+        {
+          "id": "screenshot_amzn1.dex.asset.d17c8a2253b24fdd8f81d83dd17704113",
+          "file": "04-payslips.png",
+          "sha256": "ba4f0a54cb68a19b5b778ea1a7743dbb73e716cceb53d99c58cafb6cf466017f",
+          "downloadedBytesMatch": true
+        },
+        {
+          "id": "screenshot_amzn1.dex.asset.04f9783935304fbaa4222ac1c1efe4a34",
+          "file": "05-comparison.png",
+          "sha256": "1cc1773182ecb7d7904443ba9e7ede94b2f8276cd4709018060d0569f2ac357d",
+          "downloadedBytesMatch": true
+        },
+        {
+          "id": "screenshot_amzn1.dex.asset.45b27f8fbfbb4fd38e16d6effe5dcbeb5",
+          "file": "06-breakdown.png",
+          "sha256": "27d07c318ec4ecff2c6bac66251beaad502786cbfc869cc0306c3fcf08db89a1",
+          "downloadedBytesMatch": true
+        },
+        {
+          "id": "screenshot_amzn1.dex.asset.9154699c99a5444a8c32a322e448a01c6",
+          "file": "07-ledger.png",
+          "sha256": "2704a0ca1b6e224e87d3285daf945b74249ace4ea18a38f9b91fbda18e54d0f1",
+          "downloadedBytesMatch": true
+        },
+        {
+          "id": "screenshot_amzn1.dex.asset.f3808bc1c98f425f981cb645e89ecda57",
+          "file": "08-planning.png",
+          "sha256": "2ff265692d784dee62890c6b51f48c7be33fca0b4a661be7ea60ce1cbc73fe20",
+          "downloadedBytesMatch": true
+        }
+      ],
+      "complete": true,
+      "count": 8
     },
     {
       "locale": "it-IT",
-      "images": 8,
-      "status": "Complete",
-      "action": "replaced all eight images"
+      "images": [
+        {
+          "id": "screenshot_amzn1.dex.asset.5bc4f571c45e4698a22386e9a54d0c270",
+          "file": "01-dashboard.png",
+          "sha256": "48c03fd048bab35917cdc0979b462439ea440c1a64e71008b7c691d8459ea075",
+          "downloadedBytesMatch": true
+        },
+        {
+          "id": "screenshot_amzn1.dex.asset.95ea313b9b9d479083bc8f17e800cb4d1",
+          "file": "02-calendar.png",
+          "sha256": "c950663b08f0c968540caf41eb1096f60377f87baa3b59e599dd226ea02711f9",
+          "downloadedBytesMatch": true
+        },
+        {
+          "id": "screenshot_amzn1.dex.asset.ef08b2d15f544e7baba266936cb6887c2",
+          "file": "03-earnings.png",
+          "sha256": "e83637b644e0f019bc3a8dacf88d4dfef7ffcabd991522a3b46dd0fdb3a843cd",
+          "downloadedBytesMatch": true
+        },
+        {
+          "id": "screenshot_amzn1.dex.asset.6722a11dcc1246a180bd135f158cf3bc3",
+          "file": "04-payslips.png",
+          "sha256": "38d24a3af8dadc9af91d0a14d824e6b29e9097431b196861d8b1649fcf901e95",
+          "downloadedBytesMatch": true
+        },
+        {
+          "id": "screenshot_amzn1.dex.asset.1dfa96bf911d404b9c5274a3187d2f954",
+          "file": "05-comparison.png",
+          "sha256": "d06692cca7f9c8e294e48f505739c7b1ae44f7cb32eb56d871f9749d184b5e8b",
+          "downloadedBytesMatch": true
+        },
+        {
+          "id": "screenshot_amzn1.dex.asset.511f7342b4004e0f9a8869aeab4f430c5",
+          "file": "06-breakdown.png",
+          "sha256": "e74f819696bc7d801fdb9f9dfa72e1f1c5cf7d19f4a560c437da6ee8d1dc794a",
+          "downloadedBytesMatch": true
+        },
+        {
+          "id": "screenshot_amzn1.dex.asset.cabebcdf33dc4b26938710a86c0449456",
+          "file": "07-ledger.png",
+          "sha256": "1e17df171c023b8d30a48e6ebd386ddcd179672fe95458e7b1bc126791f90451",
+          "downloadedBytesMatch": true
+        },
+        {
+          "id": "screenshot_amzn1.dex.asset.8b5466d2a97d4848b7b1e69b00f681277",
+          "file": "08-planning.png",
+          "sha256": "7cfb836b47f731b9444931f9bd76547ae531c257fb6380c9f01b0325fe009809",
+          "downloadedBytesMatch": true
+        }
+      ],
+      "complete": true,
+      "count": 8
     },
     {
       "locale": "ja-JP",
-      "images": 8,
-      "status": "Complete",
-      "action": "replaced all eight images"
+      "images": [
+        {
+          "id": "screenshot_amzn1.dex.asset.f6ed8a6d9c2d430a977ac2e72585f4f30",
+          "file": "01-dashboard.png",
+          "sha256": "d434370ca7fe6bc7b60d007aa2402362a810fdd8e58b96a2e902f8352bc4c7c3",
+          "downloadedBytesMatch": true
+        },
+        {
+          "id": "screenshot_amzn1.dex.asset.b27ab7173c184ac8a5a12577c6df20cf1",
+          "file": "02-calendar.png",
+          "sha256": "e7e4e41fe3cc632f02bcfe6758f9df9b2b9ce4d96be5f2b8bc8ec0f711c06760",
+          "downloadedBytesMatch": true
+        },
+        {
+          "id": "screenshot_amzn1.dex.asset.7413adac04a6423fbfd3d549f987f2d72",
+          "file": "03-earnings.png",
+          "sha256": "32abdc20703878e289749d3f8c4a111018e33ee0fafeb90453e6db44148c7e85",
+          "downloadedBytesMatch": true
+        },
+        {
+          "id": "screenshot_amzn1.dex.asset.e0696e9335a443399746fc9c019796fb3",
+          "file": "04-payslips.png",
+          "sha256": "625c9d64b4d610e81780b125bc912172589990cf822cfee4ed3e2697e40643ac",
+          "downloadedBytesMatch": true
+        },
+        {
+          "id": "screenshot_amzn1.dex.asset.9f1a290fdbcd445d9e9de100225957e64",
+          "file": "05-comparison.png",
+          "sha256": "1fede4b7fae96d95a4ed3f9ec87c764bf360d67a96ca9e1343e147ab562a17bc",
+          "downloadedBytesMatch": true
+        },
+        {
+          "id": "screenshot_amzn1.dex.asset.f2f6441131e44082b55d35a839ad1ba55",
+          "file": "06-breakdown.png",
+          "sha256": "604569438f1ea99143a5cb070b698c92427ad3dd459f33b74b4c21772a5b1f9e",
+          "downloadedBytesMatch": true
+        },
+        {
+          "id": "screenshot_amzn1.dex.asset.49d071a2804a4293a23a380a7db5923b6",
+          "file": "07-ledger.png",
+          "sha256": "fba760c698772180b68663b22c0c3ea23e865d6b4cdb207a1b311d32b243b2a9",
+          "downloadedBytesMatch": true
+        },
+        {
+          "id": "screenshot_amzn1.dex.asset.ae1bb8bad3dc4cc5971197382bc7bf9b7",
+          "file": "08-planning.png",
+          "sha256": "4556f96b7bdcf69beb226adc79907a8234f8f47755d1f37785c0097b2a874ec0",
+          "downloadedBytesMatch": true
+        }
+      ],
+      "complete": true,
+      "count": 8
     },
     {
       "locale": "pt-BR",
-      "images": 8,
-      "status": "Complete",
-      "action": "replaced all eight images"
+      "images": [
+        {
+          "id": "screenshot_amzn1.dex.asset.d9d28588100b43f4908149d32e1f619b0",
+          "file": "01-dashboard.png",
+          "sha256": "71e6fdd62cc1b831b731d660d77a8f4ce0fb8d6a39e31ba36b8c89e916e3246a",
+          "downloadedBytesMatch": true
+        },
+        {
+          "id": "screenshot_amzn1.dex.asset.4524d7bad3b5439cb37e638907cd79891",
+          "file": "02-calendar.png",
+          "sha256": "55dbbd1b6faac97d14cf2f2cdd5e4620cdf896331f6eee66bf8b8381b0dce32d",
+          "downloadedBytesMatch": true
+        },
+        {
+          "id": "screenshot_amzn1.dex.asset.f2fc49460b8e41388357c65593bdb1822",
+          "file": "03-earnings.png",
+          "sha256": "97674d260dbcc046363f2a892122ac29f9090b5ce9708ec965adca8690ebd823",
+          "downloadedBytesMatch": true
+        },
+        {
+          "id": "screenshot_amzn1.dex.asset.4627400b202645c993ccd30ff54082113",
+          "file": "04-payslips.png",
+          "sha256": "cf93da21a7fb956fa28c921548bf7dec5467cb8b2eb51d9ba5cac79849858531",
+          "downloadedBytesMatch": true
+        },
+        {
+          "id": "screenshot_amzn1.dex.asset.12ef181a719f4623bbbf0a17a3159eb14",
+          "file": "05-comparison.png",
+          "sha256": "ec858f363aa9faea78b496b35e7e1778a7e5e967031cf39398f6141c62d7833f",
+          "downloadedBytesMatch": true
+        },
+        {
+          "id": "screenshot_amzn1.dex.asset.7a5791be2857432388bd5d8eb7abfcb15",
+          "file": "06-breakdown.png",
+          "sha256": "5e8434212788fcff5ab8851ee6d77663de2d6b85d880f53bca8ffae8ef7f8c80",
+          "downloadedBytesMatch": true
+        },
+        {
+          "id": "screenshot_amzn1.dex.asset.1b75c1cd55074cecae2dc7b445b0b0436",
+          "file": "07-ledger.png",
+          "sha256": "7b90125217a684a6623a67d1fc3137ef1bf1b1f7aff62ef096c229f6cd7a4edd",
+          "downloadedBytesMatch": true
+        },
+        {
+          "id": "screenshot_amzn1.dex.asset.ed6d710d0d1a470b9f18a6b48b15e1bf7",
+          "file": "08-planning.png",
+          "sha256": "1171ddbd01ea36e4f076cc0271c09105ded817acdef3f134cd3fc8b5070d1c0d",
+          "downloadedBytesMatch": true
+        }
+      ],
+      "complete": true,
+      "count": 8
     }
   ],
-  "totalUploadedImages": 88,
-  "replacedImagesThisPass": 88,
-  "retainedIdenticalImages": 0,
-  "mediaLocalesNotOffered": [
-    "nl-NL",
-    "pl-PL",
-    "pt-PT",
-    "sv-SE"
-  ],
-  "draftRecovery": "Australian English resumed from three persisted images after Server Busy; final eight-image count verified.",
-  "binaryUploaded": false,
   "submitted": false,
-  "published": false
+  "published": false,
+  "binaryUploaded": false,
+  "remaining": "Audience, rating questionnaire, privacy declarations, publisher signing and commercial review remain incomplete."
 }

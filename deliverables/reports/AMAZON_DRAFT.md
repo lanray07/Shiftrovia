@@ -1,6 +1,6 @@
 # Current 0.4.4 draft image operation
 
-The tested 0.4.4 build and all 192 regenerated compositions are ready. All 88 images used in Amazon's 11 media locales changed. One new pt-BR dashboard image has been uploaded; that locale temporarily has nine images (the old eight plus the new first image). Removing/replacing the previous set is pending reopening the built-in browser panel, currently reporting zero width. See AMAZON_UPLOADS_0.4.4.json for the partial operation. No app-store binary upload, submission or publication occurred.
+All 88 refreshed screenshots are saved across Amazon's 11 media locales, eight per gallery in canonical order. A fresh draft reload confirmed persistence; downloaded gallery files match all 88 local originals by SHA-256. All 11 media locales and 15 description locales show Complete. This confirms draft field completion, not release approval. No binary upload, submission or publication occurred. See AMAZON_UPLOADS_0.4.4.json for asset IDs and hashes.
 
 The report below describes the previously completed 0.4.3 draft update and is retained as historical evidence.
 

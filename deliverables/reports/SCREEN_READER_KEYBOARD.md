@@ -38,4 +38,4 @@ Platform accessibility nodes, test-bridge touch exploration and the live-service
 
 ## Draft image update
 
-PENDING browser-panel recovery. One new pt-BR dashboard composition was successfully uploaded; the locale temporarily has nine images (its previous eight plus the new first image). Removal/reordering of the previous set is blocked by a zero-width built-in browser view. All 88 replacement media images for the 11 Amazon media locales are ready locally. No submission or publication occurred.
+All 88 refreshed screenshots are saved across Amazon's 11 media locales, eight per gallery in canonical order. A fresh draft reload confirmed persistence; downloaded gallery files match all 88 local originals by SHA-256. All 11 media locales and 15 description locales show Complete. This confirms draft field completion, not release approval. No binary upload, submission or publication occurred.
