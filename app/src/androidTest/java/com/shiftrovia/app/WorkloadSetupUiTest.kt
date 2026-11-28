@@ -27,14 +27,14 @@ class WorkloadSetupUiTest {
             ActivityScenario.launch(MainActivity::class.java).use { scenario ->
                 scenario.onActivity{ViewModelProvider(it)[AppModel::class.java].locale("en-GB")}
                 compose.waitUntil(20000){compose.onAllNodesWithTag("setup:step").fetchSemanticsNodes().isNotEmpty()}
-                compose.onNodeWithTag("setup:skip").performScrollTo().performClick()
+                compose.onNodeWithTag("setup:skip").performScrollTo().assertIsEnabled().performSemanticsAction(SemanticsActions.OnClick){action->assertTrue(action())}
                 compose.waitUntil(5000){prefs.getBoolean("setup_complete",false)}
                 compose.onNodeWithTag("setup:step").assertDoesNotExist()
                 assertTrue(runBlocking{db.records().employers().first().isEmpty()});assertTrue(runBlocking{db.records().shifts().first().isEmpty()})
                 scenario.recreate();compose.waitUntil(15000){compose.onAllNodesWithText(c.getString(R.string.add_employer)).fetchSemanticsNodes().isNotEmpty()}
                 compose.onNodeWithTag("setup:step").assertDoesNotExist()
-                compose.onNodeWithText(c.getString(R.string.setup_title)).performScrollTo().performClick();compose.onNodeWithTag("setup:step").assertExists()
-                compose.onNodeWithTag("setup:skip").performScrollTo().performClick()
+                compose.onNodeWithText(c.getString(R.string.setup_title)).performScrollTo().assertIsEnabled().performSemanticsAction(SemanticsActions.OnClick){action->assertTrue(action())};compose.onNodeWithTag("setup:step").assertExists()
+                compose.onNodeWithTag("setup:skip").performScrollTo().assertIsEnabled().performSemanticsAction(SemanticsActions.OnClick){action->assertTrue(action())}
                 assertTrue(runBlocking{db.records().employers().first().isEmpty()})
             }
         }finally{WorkloadReminders.clear(c);prefs.edit().clear().commit();db.close()}
@@ -47,9 +47,9 @@ class WorkloadSetupUiTest {
                 scenario.onActivity{ViewModelProvider(it)[AppModel::class.java].locale("en-GB")}
                 compose.waitUntil(20000){compose.onAllNodesWithTag("setup:step").fetchSemanticsNodes().isNotEmpty()}
                 fun field(key:String,value:String){compose.onNodeWithTag("field:$key").performScrollTo().performTextReplacement(value)}
-                fun click(id:Int){compose.onNodeWithText(context.getString(id)).performScrollTo().performClick()}
-                fun next(){compose.onNodeWithTag("setup:next").performScrollTo().performClick()}
-                field("setup_region","FR");field("currency","EUR");compose.onNodeWithTag("toggle:setup_iso").performScrollTo().performClick();click(R.string.setup_clock_24);click(R.string.save_preferences)
+                fun click(id:Int){compose.onNodeWithText(context.getString(id)).performScrollTo().assertIsEnabled().performSemanticsAction(SemanticsActions.OnClick){action->assertTrue(action())}}
+                fun next(){compose.onNodeWithTag("setup:next").performScrollTo().assertIsEnabled().performSemanticsAction(SemanticsActions.OnClick){action->assertTrue(action())}}
+                field("setup_region","FR");field("currency","EUR");compose.onNodeWithTag("toggle:setup_iso").performScrollTo().assertIsEnabled().performSemanticsAction(SemanticsActions.OnClick){action->assertTrue(action())};click(R.string.setup_clock_24);click(R.string.save_preferences)
                 compose.waitUntil(5000){prefs.getString("display_currency",null)=="EUR"}
                 saveQaCapture(context,"en-GB","12-setup-preferences",compose.onRoot().captureToImage().asAndroidBitmap())
                 next();click(R.string.add_employer);compose.onNodeWithTag("field:currency").assertTextContains("EUR")
@@ -60,13 +60,13 @@ class WorkloadSetupUiTest {
                 assertEquals("Europe/Paris",runBlocking{db.records().payConfigs().first().single().zone})
                 next();click(R.string.add_shift);click(R.string.save)
                 compose.waitUntil(10000){runBlocking{db.records().shifts().first().size==1}}
-                next();compose.onNodeWithTag("toggle:workload_enable").performScrollTo().performClick();field("workload_days_threshold","2");field("workload_rest_threshold","600");click(R.string.save_workload)
+                next();compose.onNodeWithTag("toggle:workload_enable").performScrollTo().assertIsEnabled().performSemanticsAction(SemanticsActions.OnClick){action->assertTrue(action())};field("workload_days_threshold","2");field("workload_rest_threshold","600");click(R.string.save_workload)
                 compose.waitUntil(5000){WorkloadOptions.policy(context).enabled};assertEquals(600,WorkloadOptions.policy(context).minimumRestMinutes)
                 field("workload_rest_threshold","-1");click(R.string.save_workload);assertEquals(600,WorkloadOptions.policy(context).minimumRestMinutes)
-                compose.onNodeWithTag("setup:finish").performScrollTo().performClick();compose.waitUntil(5000){prefs.getBoolean("setup_complete",false)}
-                compose.onNodeWithTag("nav:3").performClick();click(R.string.add_payslip)
+                compose.onNodeWithTag("setup:finish").performScrollTo().assertIsEnabled().performSemanticsAction(SemanticsActions.OnClick){action->assertTrue(action())};compose.waitUntil(5000){prefs.getBoolean("setup_complete",false)}
+                compose.onNodeWithTag("nav:3").assertIsEnabled().performSemanticsAction(SemanticsActions.OnClick){action->assertTrue(action())};click(R.string.add_payslip)
                 compose.onNodeWithTag("field:time_zone").performScrollTo().assertTextContains("Europe/Paris")
-                compose.onNodeWithContentDescription(context.getString(R.string.close)).performScrollTo().performClick();compose.onNodeWithTag("nav:0").performClick()
+                compose.onNodeWithContentDescription(context.getString(R.string.close)).performScrollTo().assertIsEnabled().performSemanticsAction(SemanticsActions.OnClick){action->assertTrue(action())};compose.onNodeWithTag("nav:0").assertIsEnabled().performSemanticsAction(SemanticsActions.OnClick){action->assertTrue(action())}
                 val e=runBlocking{db.records().employers().first().single()}
                 scenario.onActivity{ViewModelProvider(it)[AppModel::class.java].employer(EmployerEntity("second-setup","Other fictional employer","EUR","18.75"))}
                 compose.waitUntil(10000){runBlocking{db.records().employers().first().size==2}}
@@ -84,19 +84,19 @@ class WorkloadSetupUiTest {
                 viewport.performSemanticsAction(SemanticsActions.ScrollBy){scroll->scroll(0f,delta)}
                 compose.waitForIdle()
                 saveQaCapture(context,"en-GB","14-workload-alerts",compose.onRoot().captureToImage().asAndroidBitmap())
-                compose.onNodeWithTag("nav:4").performClick();click(R.string.help_title);field("help_search","snapshot")
+                compose.onNodeWithTag("nav:4").assertIsEnabled().performSemanticsAction(SemanticsActions.OnClick){action->assertTrue(action())};click(R.string.help_title);field("help_search","snapshot")
                 compose.onNodeWithTag("help:topic:2").assertExists();compose.onNodeWithTag("help:topic:0").assertDoesNotExist()
                 saveQaCapture(context,"en-GB","13-help-search",compose.onRoot().captureToImage().asAndroidBitmap())
                 field("help_search","");scenario.onActivity{ViewModelProvider(it)[AppModel::class.java].locale("ar")}
                 compose.waitUntil(10000){compose.onAllNodesWithTag("locale:ar").fetchSemanticsNodes().isNotEmpty()}
-                compose.onNodeWithTag("help:topic:2").performScrollTo().performClick()
+                compose.onNodeWithTag("help:topic:2").performScrollTo().assertIsEnabled().performSemanticsAction(SemanticsActions.OnClick){action->assertTrue(action())}
                 compose.onNodeWithTag("help:body:2").performScrollTo().assertIsDisplayed()
                 saveQaCapture(context,"ar","16-help-rtl",compose.onRoot().captureToImage().asAndroidBitmap())
                 scenario.onActivity{ViewModelProvider(it)[AppModel::class.java].locale("en-GB")}
                 compose.waitUntil(10000){compose.onAllNodesWithTag("locale:en-GB").fetchSemanticsNodes().isNotEmpty()}
-                click(R.string.back);click(R.string.setup_title);compose.onNodeWithTag("setup:skip").performScrollTo().performClick()
+                click(R.string.back);click(R.string.setup_title);compose.onNodeWithTag("setup:skip").performScrollTo().assertIsEnabled().performSemanticsAction(SemanticsActions.OnClick){action->assertTrue(action())}
                 assertEquals(3,runBlocking{db.records().shifts().first().size})
-                compose.onNodeWithTag("nav:0").performClick();scenario.recreate();compose.waitUntil(20000){compose.onAllNodesWithText("Your work, at a glance").fetchSemanticsNodes().isNotEmpty()};compose.onNodeWithTag("setup:step").assertDoesNotExist()
+                compose.onNodeWithTag("nav:0").assertIsEnabled().performSemanticsAction(SemanticsActions.OnClick){action->assertTrue(action())};scenario.recreate();compose.waitUntil(20000){compose.onAllNodesWithText("Your work, at a glance").fetchSemanticsNodes().isNotEmpty()};compose.onNodeWithTag("setup:step").assertDoesNotExist()
                 assertEquals("EUR",runBlocking{db.records().employers().first().first{it.id!="second-setup"}.currency})
                 assertEquals("24",prefs.getString("display_clock",null));assertTrue(prefs.getBoolean("display_iso",false))
             }
