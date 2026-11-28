@@ -1,6 +1,7 @@
 package com.shiftrovia.app
 
 import android.app.UiAutomation
+import android.accessibilityservice.AccessibilityServiceInfo
 import android.content.res.Configuration
 import android.view.KeyEvent
 import android.view.accessibility.AccessibilityNodeInfo
@@ -36,7 +37,10 @@ class ScreenReaderKeyboardTest {
     private val context get()=instrumentation.targetContext
     // Keep an already enabled real screen reader running on the physical Fire test.
     private val automation get()=instrumentation.getUiAutomation(UiAutomation.FLAG_DONT_SUPPRESS_ACCESSIBILITY_SERVICES)
-    @Before fun attachAccessibilityBridge() { automation }
+    @Before fun attachAccessibilityBridge() {
+        val bridge=automation
+        bridge.serviceInfo=bridge.serviceInfo.apply { flags=flags or AccessibilityServiceInfo.FLAG_REQUEST_TOUCH_EXPLORATION_MODE }
+    }
     private fun key(code:Int) { instrumentation.sendKeyDownUpSync(code);compose.waitForIdle() }
     private fun focused(tag:String)=compose.onAllNodes(hasTestTag(tag) and isFocused(),useUnmergedTree=true).fetchSemanticsNodes().isNotEmpty()
     private fun tabTo(tag:String,limit:Int=60) {
@@ -101,7 +105,7 @@ class ScreenReaderKeyboardTest {
         assertEquals("One accessible target for the checkbox and its label",1,checkbox.size)
         val target=checkbox.single()
         assertFalse(target.isChecked)
-        assertTrue(target.performAction(AccessibilityNodeInfo.ACTION_ACCESSIBILITY_FOCUS))
+        assertTrue("Platform must accept accessibility focus: $target",target.performAction(AccessibilityNodeInfo.ACTION_ACCESSIBILITY_FOCUS))
         compose.waitUntil(10000){nodes().any{it.isCheckable&&it.isAccessibilityFocused}}
         assertTrue(target.performAction(AccessibilityNodeInfo.ACTION_CLICK));compose.waitForIdle()
         compose.onNodeWithTag("toggle:completed").assertIsOn()
@@ -167,5 +171,24 @@ class ScreenReaderKeyboardTest {
         key(KeyEvent.KEYCODE_ENTER)
         compose.onNodeWithTag("calendar:day:2").assertIsSelected()
         capture("33-calendar-keyboard-selection")
+    }
+
+    @Test fun navigationMenuCanBeSelectedAndDismissedWithKeyboard() {
+        var selected by mutableIntStateOf(0)
+        compose.setContent { ShiftroviaTheme {
+            NavigationMenu(listOf(R.string.nav_dashboard,R.string.nav_calendar,R.string.nav_earnings),selected,{selected=it})
+        } }
+        tabTo("navigation:menu");key(KeyEvent.KEYCODE_ENTER)
+        tabTo("nav:0",10)
+        key(KeyEvent.KEYCODE_DPAD_DOWN)
+        compose.onNodeWithTag("nav:1").assertIsFocused()
+        key(KeyEvent.KEYCODE_ENTER)
+        compose.runOnIdle { assertEquals(1,selected) }
+        compose.onNodeWithTag("navigation:menu").assertIsFocused()
+        key(KeyEvent.KEYCODE_ENTER);tabTo("nav:0",10)
+        key(KeyEvent.KEYCODE_ESCAPE)
+        compose.onAllNodesWithTag("nav:0").assertCountEquals(0)
+        compose.onNodeWithTag("navigation:menu").assertIsFocused()
+        compose.runOnIdle { assertEquals(1,selected) }
     }
 }

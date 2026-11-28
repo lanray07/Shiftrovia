@@ -28,11 +28,11 @@ import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.platform.LocalDensity
 import androidx.compose.ui.platform.LocalFocusManager
 import androidx.compose.ui.focus.FocusDirection
-import androidx.compose.ui.input.key.*
 import androidx.compose.foundation.text.KeyboardActions
 import androidx.compose.foundation.text.KeyboardOptions
 import androidx.compose.ui.text.input.ImeAction
 import androidx.compose.ui.semantics.*
+import androidx.compose.ui.state.ToggleableState
 import androidx.compose.foundation.selection.toggleable
 import androidx.compose.foundation.selection.selectable
 import androidx.compose.ui.window.DialogProperties
@@ -91,7 +91,7 @@ private val statusLabels = mapOf(ComparisonStatus.MATCH to R.string.match, Compa
 @Composable fun Field(id: Int, value: String, change: (String) -> Unit, hint: String? = null) { val key=LocalContext.current.resources.getResourceEntryName(id); val focus=LocalFocusManager.current; OutlinedTextField(value, change, label = { Text(tr(id)) }, placeholder = hint?.let { { Text(it) } }, singleLine = true, keyboardOptions=KeyboardOptions(imeAction=ImeAction.Next),keyboardActions=KeyboardActions(onNext={focus.moveFocus(FocusDirection.Next)}),modifier = Modifier.fillMaxWidth().testTag("field:$key")) }
 @Composable fun Toggle(id: Int, value: Boolean, change: (Boolean) -> Unit) {
     val key=LocalContext.current.resources.getResourceEntryName(id);val label=tr(id)
-    Row(Modifier.fillMaxWidth().testTag("toggle:$key").keyboardFocusOutline().spaceActivate{change(!value)}.toggleable(value=value,role=Role.Checkbox,onValueChange=change).semantics{contentDescription=label}.heightIn(min = 48.dp), verticalAlignment = Alignment.CenterVertically) {
+    Row(Modifier.fillMaxWidth().testTag("toggle:$key").keyboardFocusOutline().spaceActivate{change(!value)}.toggleable(value=value,role=Role.Checkbox,onValueChange=change).clearAndSetSemantics{contentDescription=label;role=Role.Checkbox;toggleableState=if(value)ToggleableState.On else ToggleableState.Off}.heightIn(min = 48.dp), verticalAlignment = Alignment.CenterVertically) {
         Checkbox(value,null,Modifier.clearAndSetSemantics{});Text(label,Modifier.weight(1f).clearAndSetSemantics{})
     }
 }
@@ -113,7 +113,7 @@ private val statusLabels = mapOf(ComparisonStatus.MATCH to R.string.match, Compa
         }
     }
 }
-@Composable fun EmployerChoice(state: AppState, selected: String, change: (String) -> Unit) { var expanded by remember { mutableStateOf(false) }; Box { OutlinedButton({ expanded = true }) { Text(state.employers.find { it.id == selected }?.name ?: tr(R.string.employer)) }; DropdownMenu(expanded, { expanded = false }) { state.employers.forEach { e -> DropdownMenuItem({ Text(e.name) }, { change(e.id); expanded = false }) } } } }
+@Composable fun EmployerChoice(state: AppState, selected: String, change: (String) -> Unit) { var expanded by remember { mutableStateOf(false) }; Box { OutlinedButton({ expanded = true }) { Text(state.employers.find { it.id == selected }?.name ?: tr(R.string.employer)) }; DropdownMenu(expanded, { expanded = false },modifier=Modifier.dismissOnEscape{expanded=false}) { state.employers.forEach { e -> DropdownMenuItem({ Text(e.name) }, { change(e.id); expanded = false }) } } } }
 
 @Composable fun Shiftrovia(model: AppModel) {
     val state by model.state.collectAsState()
@@ -283,9 +283,7 @@ private val statusLabels = mapOf(ComparisonStatus.MATCH to R.string.match, Compa
         AppLanguageContent {
             BoxWithConstraints(Modifier.fillMaxSize().safeDrawingPadding().imePadding().padding(16.dp),contentAlignment=Alignment.Center) {
                 Surface(Modifier.widthIn(max=650.dp).fillMaxWidth().heightIn(max=maxHeight),shape=RoundedCornerShape(24.dp)) {
-                    Column(Modifier.semantics { paneTitle=pane; isTraversalGroup=true }.onPreviewKeyEvent {
-                        if(it.key==Key.Escape) { if(it.type==KeyEventType.KeyUp)dismiss();true } else false
-                    }) {
+                    Column(Modifier.semantics { paneTitle=pane; isTraversalGroup=true }.dismissOnEscape(dismiss)) {
                         Row(Modifier.fillMaxWidth().padding(horizontal=20.dp,vertical=8.dp),verticalAlignment=Alignment.CenterVertically) {
                             Text(tr(title),Modifier.weight(1f).semantics { heading() },style=MaterialTheme.typography.titleLarge)
                             IconButton(dismiss){Icon(AppIcons.Close,tr(R.string.close))}
@@ -403,7 +401,7 @@ private val statusLabels = mapOf(ComparisonStatus.MATCH to R.string.match, Compa
         Field(R.string.currency,currency,{currency=it.uppercase(Locale.ROOT)}); Text(tr(R.string.manual_entry_note)); Field(R.string.period_start, start, { start = it }, "2026-11-01"); Field(R.string.period_end, end, { end = it }, "2026-11-30"); Field(R.string.payment_date, payment, { payment = it }); Field(R.string.time_zone, zone, { zone = it })
         Text(tr(R.string.boundary_allocation)); Allocation.entries.forEach { option ->
             val label=tr(when(option){Allocation.SPLIT->R.string.split_at_boundary;Allocation.START_DATE->R.string.allocate_start;Allocation.END_DATE->R.string.allocate_end})
-            Row(Modifier.fillMaxWidth().heightIn(min=48.dp).keyboardFocusOutline().spaceActivate{allocation=option.name}.selectable(selected=allocation==option.name,role=Role.RadioButton,onClick={allocation=option.name}).semantics{contentDescription=label},verticalAlignment=Alignment.CenterVertically) {
+            Row(Modifier.fillMaxWidth().heightIn(min=48.dp).keyboardFocusOutline().spaceActivate{allocation=option.name}.selectable(selected=allocation==option.name,role=Role.RadioButton,onClick={allocation=option.name}).clearAndSetSemantics{contentDescription=label;role=Role.RadioButton;selected=allocation==option.name},verticalAlignment=Alignment.CenterVertically) {
                 RadioButton(allocation==option.name,null,Modifier.clearAndSetSemantics{});Text(label,Modifier.clearAndSetSemantics{})
             }
         }
@@ -477,7 +475,7 @@ private val statusLabels = mapOf(ComparisonStatus.MATCH to R.string.match, Compa
 @Composable fun LanguagePicker(tag: String, change: (String) -> Unit) {
     var expanded by remember { mutableStateOf(false) }
     val languages = linkedMapOf("" to tr(R.string.device_language), "en-GB" to "English (UK)", "en-US" to "English (US)", "en-AU" to "English (Australia)", "fr" to "Français", "fr-CA" to "Français (Canada)", "es" to "Español", "es-419" to "Español (Latinoamérica)", "de" to "Deutsch", "it" to "Italiano", "pt-BR" to "Português (Brasil)", "pt-PT" to "Português (Portugal)", "nl" to "Nederlands", "pl" to "Polski", "sv" to "Svenska", "ar" to "العربية", "hi" to "हिन्दी", "ja" to "日本語", "ko" to "한국어", "zh-CN" to "简体中文", "zh-TW" to "繁體中文", "tr" to "Türkçe", "id" to "Bahasa Indonesia")
-    Box { OutlinedButton({ expanded = true }) { Icon(AppIcons.Language, null); Text(languages[tag] ?: tr(R.string.device_language)) }; DropdownMenu(expanded, { expanded = false }) { languages.forEach { (key, value) -> DropdownMenuItem({ Text(value) }, { change(key); expanded = false }) } } }
+    Box { OutlinedButton({ expanded = true }) { Icon(AppIcons.Language, null); Text(languages[tag] ?: tr(R.string.device_language)) }; DropdownMenu(expanded, { expanded = false },modifier=Modifier.dismissOnEscape{expanded=false}) { languages.forEach { (key, value) -> DropdownMenuItem({ Text(value) }, { change(key); expanded = false }) } } }
 }
 @Composable fun SettingsPage(state: AppState, model: AppModel, tag: String, edit: (EmployerEntity) -> Unit, add: () -> Unit,setup:()->Unit,help:()->Unit) {
     var erase by remember { mutableStateOf(false) }

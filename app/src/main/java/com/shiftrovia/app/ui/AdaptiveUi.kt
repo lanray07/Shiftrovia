@@ -32,6 +32,10 @@ fun Modifier.spaceActivate(action:()->Unit):Modifier = onPreviewKeyEvent {
     if(it.key==Key.Spacebar) { if(it.type==KeyEventType.KeyUp)action();true } else false
 }
 
+fun Modifier.dismissOnEscape(dismiss:()->Unit):Modifier = onPreviewKeyEvent {
+    if(it.key==Key.Escape) { if(it.type==KeyEventType.KeyUp)dismiss();true } else false
+}
+
 /** Reflow controls and money rather than reducing the user's requested text size. */
 @OptIn(ExperimentalLayoutApi::class)
 @Composable fun ActionGroup(content:@Composable ()->Unit) {
@@ -46,7 +50,7 @@ fun Modifier.spaceActivate(action:()->Unit):Modifier = onPreviewKeyEvent {
                 Text(tr(tabs[selected]),Modifier.weight(1f))
                 Icon(AppIcons.ChevronRight,null,Modifier.rotate(90f))
             }
-            DropdownMenu(open,{open=false}) {
+            DropdownMenu(open,{open=false},modifier=Modifier.dismissOnEscape{open=false}) {
                 tabs.forEachIndexed { i,label -> DropdownMenuItem(
                     text={Text(tr(label))},onClick={select(i);open=false},
                     modifier=Modifier.testTag("nav:$i").semantics { this.selected=i==selected }
