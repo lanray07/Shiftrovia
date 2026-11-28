@@ -89,7 +89,12 @@ private val statusLabels = mapOf(ComparisonStatus.MATCH to R.string.match, Compa
 @Composable fun Panel(content: @Composable ColumnScope.() -> Unit) { Card(shape = RoundedCornerShape(22.dp), colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.surface), modifier = Modifier.fillMaxWidth()) { Column(Modifier.padding(22.dp), verticalArrangement = Arrangement.spacedBy(14.dp), content = content) } }
 @Composable fun Action(id: Int, action: () -> Unit) { Button(onClick = action, modifier = Modifier.heightIn(min = 48.dp)) { Text(tr(id)) } }
 @Composable fun Field(id: Int, value: String, change: (String) -> Unit, hint: String? = null) { val key=LocalContext.current.resources.getResourceEntryName(id); val focus=LocalFocusManager.current; OutlinedTextField(value, change, label = { Text(tr(id)) }, placeholder = hint?.let { { Text(it) } }, singleLine = true, keyboardOptions=KeyboardOptions(imeAction=ImeAction.Next),keyboardActions=KeyboardActions(onNext={focus.moveFocus(FocusDirection.Next)}),modifier = Modifier.fillMaxWidth().testTag("field:$key")) }
-@Composable fun Toggle(id: Int, value: Boolean, change: (Boolean) -> Unit) { val key=LocalContext.current.resources.getResourceEntryName(id); Row(Modifier.fillMaxWidth().testTag("toggle:$key").keyboardFocusOutline().spaceActivate{change(!value)}.toggleable(value=value,role=Role.Checkbox,onValueChange=change).heightIn(min = 48.dp), verticalAlignment = Alignment.CenterVertically) { Checkbox(value, null); Text(tr(id), Modifier.weight(1f)) } }
+@Composable fun Toggle(id: Int, value: Boolean, change: (Boolean) -> Unit) {
+    val key=LocalContext.current.resources.getResourceEntryName(id);val label=tr(id)
+    Row(Modifier.fillMaxWidth().testTag("toggle:$key").keyboardFocusOutline().spaceActivate{change(!value)}.toggleable(value=value,role=Role.Checkbox,onValueChange=change).semantics{contentDescription=label}.heightIn(min = 48.dp), verticalAlignment = Alignment.CenterVertically) {
+        Checkbox(value,null,Modifier.clearAndSetSemantics{});Text(label,Modifier.weight(1f).clearAndSetSemantics{})
+    }
+}
 @Composable fun PairLine(label: String, value: String,valueTag:String?=null) {
     val scale=LocalDensity.current.fontScale
     val spoken=if(value=="—")tr(R.string.unknown_value)else value
@@ -242,7 +247,7 @@ private val statusLabels = mapOf(ComparisonStatus.MATCH to R.string.match, Compa
                             val date=if(valid)month.atDay(number)else null
                             val recorded=valid && shifts.any { it.start.dayOfMonth==number }
                             val description=date?.format(dateFormatter(FormatStyle.FULL)).orEmpty()+(if(recorded)" · "+tr(R.string.shift_recorded)else "")
-                            Column(Modifier.weight(1f).heightIn(min=56.dp).then(if(valid)Modifier.keyboardFocusOutline().selectable(selected=view=="day"&&selectedDay==date.toString(),role=Role.Button,onClick={selectedDay=date.toString();view="day"}).semantics{contentDescription=description}.testTag("calendar:day:$number")else Modifier),horizontalAlignment=Alignment.CenterHorizontally) {
+                            Column(Modifier.weight(1f).heightIn(min=56.dp).then(if(valid)Modifier.keyboardFocusOutline().spaceActivate{selectedDay=date.toString();view="day"}.selectable(selected=view=="day"&&selectedDay==date.toString(),role=Role.Button,onClick={selectedDay=date.toString();view="day"}).semantics{contentDescription=description}.testTag("calendar:day:$number")else Modifier),horizontalAlignment=Alignment.CenterHorizontally) {
                                 if(valid){Text(formatNumber(BigDecimal(number),locale()),Modifier.clearAndSetSemantics{});if(recorded)Icon(AppIcons.Circle,null,Modifier.size(9.dp),tint=MaterialTheme.colorScheme.primary)}
                             }
                         }
@@ -396,7 +401,12 @@ private val statusLabels = mapOf(ComparisonStatus.MATCH to R.string.match, Compa
         EmployerChoice(state, employer) { employer = it }
         RoundingSelector(rounding){rounding=it}
         Field(R.string.currency,currency,{currency=it.uppercase(Locale.ROOT)}); Text(tr(R.string.manual_entry_note)); Field(R.string.period_start, start, { start = it }, "2026-11-01"); Field(R.string.period_end, end, { end = it }, "2026-11-30"); Field(R.string.payment_date, payment, { payment = it }); Field(R.string.time_zone, zone, { zone = it })
-        Text(tr(R.string.boundary_allocation)); Allocation.entries.forEach { option -> Row(Modifier.fillMaxWidth().heightIn(min=48.dp).selectable(selected=allocation==option.name,role=Role.RadioButton,onClick={allocation=option.name}), verticalAlignment = Alignment.CenterVertically) { RadioButton(allocation == option.name, null); Text(tr(when (option) { Allocation.SPLIT -> R.string.split_at_boundary; Allocation.START_DATE -> R.string.allocate_start; Allocation.END_DATE -> R.string.allocate_end })) } }
+        Text(tr(R.string.boundary_allocation)); Allocation.entries.forEach { option ->
+            val label=tr(when(option){Allocation.SPLIT->R.string.split_at_boundary;Allocation.START_DATE->R.string.allocate_start;Allocation.END_DATE->R.string.allocate_end})
+            Row(Modifier.fillMaxWidth().heightIn(min=48.dp).keyboardFocusOutline().spaceActivate{allocation=option.name}.selectable(selected=allocation==option.name,role=Role.RadioButton,onClick={allocation=option.name}).semantics{contentDescription=label},verticalAlignment=Alignment.CenterVertically) {
+                RadioButton(allocation==option.name,null,Modifier.clearAndSetSemantics{});Text(label,Modifier.clearAndSetSemantics{})
+            }
+        }
         Toggle(R.string.weekly_context_confirmed, context, { context = it })
         estimate?.let { if(it.salary!=null)Text(tr(R.string.salary_scope_note));Panel { PairLine(tr(R.string.estimated_gross), formatMoney(it.displayGross, currency, locale()),"payslip:preview-gross"); it.issues.forEach { issue -> Text(tr(issueLabels.getValue(issue))) } } }
         Text(tr(R.string.blank_is_unknown), color = MaterialTheme.colorScheme.primary, fontWeight = FontWeight.Bold)
