@@ -63,11 +63,16 @@ class WorkloadSetupUiTest {
                 compose.waitUntil(5000){WorkloadOptions.policy(context).enabled};assertEquals(600,WorkloadOptions.policy(context).minimumRestMinutes)
                 field("workload_rest_threshold","-1");click(R.string.save_workload);assertEquals(600,WorkloadOptions.policy(context).minimumRestMinutes)
                 compose.onNodeWithTag("setup:finish").performScrollTo().performClick();compose.waitUntil(5000){prefs.getBoolean("setup_complete",false)}
-                runBlocking {
-                    val e=db.records().employers().first().single();db.records().saveEmployer(EmployerEntity("second-setup","Other fictional employer","EUR","18.75"))
-                    val a=LocalDate.now().plusDays(1).atTime(9,0).atZone(ZoneId.systemDefault())
-                    listOf(Shift("setup-overlap-a",e.id,a,a.plusHours(8),"EUR",decimal("18.75"),ShiftStatus.SCHEDULED),Shift("setup-overlap-b","second-setup",a.plusHours(1),a.plusHours(7),"EUR",decimal("18.75"),ShiftStatus.SCHEDULED)).forEach{db.records().saveShift(ShiftEntity(it.id,it.employerId,Codec.shift(it)))}
+                val e=runBlocking{db.records().employers().first().single()}
+                scenario.onActivity{ViewModelProvider(it)[AppModel::class.java].employer(EmployerEntity("second-setup","Other fictional employer","EUR","18.75"))}
+                compose.waitUntil(10000){runBlocking{db.records().employers().first().size==2}}
+                val a=LocalDate.now().plusDays(1).atTime(9,0).atZone(ZoneId.systemDefault())
+                scenario.onActivity { activity ->
+                    val model=ViewModelProvider(activity)[AppModel::class.java]
+                    // Use the application's write path so its observed Room instance is invalidated.
+                    listOf(Shift("setup-overlap-a",e.id,a,a.plusHours(8),"EUR",decimal("18.75"),ShiftStatus.SCHEDULED),Shift("setup-overlap-b","second-setup",a.plusHours(1),a.plusHours(7),"EUR",decimal("18.75"),ShiftStatus.SCHEDULED)).forEach(model::shift)
                 }
+                compose.waitUntil(10000){runBlocking{db.records().shifts().first().size==3}}
                 compose.waitUntil(10000){compose.onAllNodesWithText("Recorded alerts: 1").fetchSemanticsNodes().isNotEmpty()}
                 compose.onNodeWithText("Recorded alerts: 1").performScrollTo()
                 saveQaCapture(context,"en-GB","14-workload-alerts",compose.onRoot().captureToImage().asAndroidBitmap())
