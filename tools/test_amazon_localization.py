@@ -57,4 +57,12 @@ class AmazonLocalizationRegressionTest(unittest.TestCase):
         self.assertEqual(5,len(commands))
         self.assertEqual('calendar',commands[1])
 
+    def test_build_version_can_change_without_changing_status_meaning(self):
+        validate_source({'version':'Development 0.4.3 pending'},{'version':'Development 0.4.2 pending'})
+        with self.assertRaises(ValueError):validate_source({'version':'Approved 0.4.3'},{'version':'Development 0.4.2 pending'})
+        with self.assertRaises(ValueError):validate_source({'old':'Text','new':'Unreviewed'},{'old':'Text'})
+
+    def test_iso_input_format_is_not_mistranslated(self):
+        self.assertIn('technical format:x:YYYY-MM-DD',audit('ja',{'x':'YYY-MM-DD'},{'x':'Use YYYY-MM-DD'},{}))
+
 if __name__=='__main__':unittest.main()

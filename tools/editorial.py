@@ -11,7 +11,7 @@ import re
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-TABLES = ('amazon-labels.tsv', 'amazon-guidance.tsv', 'amazon-workflows.tsv')
+TABLES = ('amazon-labels.tsv', 'amazon-guidance.tsv', 'amazon-workflows.tsv', 'amazon-remaining.tsv')
 SOURCE_BASELINE = 'amazon-editorial-source.json'
 FRAGMENTS = 'amazon-help-fragments.tsv'
 REGIONAL={'es-rMX':{'payslips':'Recibos de nómina','payslip':'Recibo de nómina','allowances':'Percepciones adicionales',
@@ -20,7 +20,10 @@ REGIONAL={'es-rMX':{'payslips':'Recibos de nómina','payslip':'Recibo de nómina
 PLACEHOLDER = re.compile(r'%\d+\$[ds]')
 
 def validate_source(source, expected):
-    changed=[key for key,value in expected.items() if source.get(key)!=value]
+    def normalize(key,value):
+        return re.sub(r'\d+\.\d+\.\d+','{build_version}',value) if key=='version' and isinstance(value,str) else value
+    changed=[key for key,value in expected.items() if normalize(key,source.get(key))!=normalize(key,value)]
+    changed+=sorted(set(source)-set(expected))
     if changed:
         raise ValueError('English source changed; review its protected translations: '+', '.join(changed))
 
@@ -35,6 +38,10 @@ def load_overrides(source):
                 assert key in source, f'Unknown key: {key}'
                 for locale, value in row.items():
                     assert value and value.strip() == value, f'Empty or padded: {locale}/{key}'
+                    if key=='version':
+                        version=re.search(r'\d+\.\d+\.\d+',source[key])
+                        assert version, 'Missing build version'
+                        value=value.replace('{build_version}',version[0])
                     assert key not in result.setdefault(locale, {}), f'Duplicate: {locale}/{key}'
                     assert sorted(PLACEHOLDER.findall(source[key])) == sorted(PLACEHOLDER.findall(value)), f'Placeholder: {locale}/{key}'
                     result[locale][key] = value
@@ -50,6 +57,7 @@ def load_overrides(source):
         values['help_privacy_body']=combine('privacy_detail','backup_notice','restore_note','voice_privacy')+'\n\n'+fragment['settings']
         values['help_assistant_body']=combine('assistant_commands_note','assistant_options_note','assistant_review_note','voice_privacy','assistant_speech_note')
         values['help_pay_body']=fragment['pay']+'\n\n'+combine('salary_scope_note','salary_extras_note','salary_missing_period')
+        values['allowance_note']=combine('allowance_editor_note','allowance_window_note')
     baseline=json.loads((ROOT/'tools'/SOURCE_BASELINE).read_text(encoding='utf8'))
     assert set(baseline)==set(next(iter(result.values()))), 'Update the reviewed source baseline for changed correction coverage'
     validate_source(source,baseline)

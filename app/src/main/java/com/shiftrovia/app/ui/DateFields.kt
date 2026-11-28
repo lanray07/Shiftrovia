@@ -17,7 +17,7 @@ import androidx.compose.ui.platform.LocalContext
     OutlinedButton({open=true}, modifier=Modifier.fillMaxWidth()) { Text(tr(label) + " · " + parsed.format(dateFormatter(FormatStyle.MEDIUM))) }
     if(open) {
         val picker = rememberDatePickerState(initialSelectedDateMillis=parsed.atStartOfDay(ZoneOffset.UTC).toInstant().toEpochMilli(), yearRange=1900..2200)
-        DatePickerDialog(onDismissRequest={open=false},confirmButton={TextButton({picker.selectedDateMillis?.let{change(Instant.ofEpochMilli(it).atZone(ZoneOffset.UTC).toLocalDate().toString())};open=false}){Text(tr(R.string.save))}},dismissButton={TextButton({open=false}){Text(tr(R.string.cancel))}}) { DatePicker(picker) }
+        DatePickerDialog(onDismissRequest={open=false},confirmButton={TextButton({picker.selectedDateMillis?.let{change(Instant.ofEpochMilli(it).atZone(ZoneOffset.UTC).toLocalDate().toString())};open=false}){Text(tr(R.string.save))}},dismissButton={TextButton({open=false}){Text(tr(R.string.cancel))}}) { AppLanguageContent { DatePicker(picker) } }
     }
 }
 
@@ -39,7 +39,7 @@ import androidx.compose.ui.platform.LocalContext
                 theme.applyOverrideConfiguration(android.content.res.Configuration(context.resources.configuration))
                 android.app.TimePickerDialog(theme,{_,hour,minute->candidate=date.atTime(hour,minute)},initial.hour,initial.minute,use24).show()
             }
-        }){Text(tr(android.R.string.ok))}},dismissButton={TextButton({open=false}){Text(tr(R.string.cancel))}}){DatePicker(picker)}
+        }){Text(tr(android.R.string.ok))}},dismissButton={TextButton({open=false}){Text(tr(R.string.cancel))}}){AppLanguageContent { DatePicker(picker) }}
     }
     candidate?.let { local ->
         val offsets=runCatching{ZoneId.of(zone).rules.getValidOffsets(local)}.getOrDefault(emptyList())

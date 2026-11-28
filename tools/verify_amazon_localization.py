@@ -19,6 +19,8 @@ def audit(locale, values, source, expected):
         if sorted(PLACEHOLDER.findall(value))!=sorted(PLACEHOLDER.findall(source.get(key,''))): errors.append('placeholder:'+key)
         if ENGLISH_LEAK.search(value): errors.append('English payroll leakage:'+key)
         if key in expected and value!=expected[key]: errors.append('editorial regression:'+key)
+        for token in ('YYYY-MM-DD','HH:MM'):
+            if token in source.get(key,'') and token not in value: errors.append('technical format:'+key+':'+token)
         if re.search(r'(.{24,80}?)\1\1',re.sub(r'\s+',' ',value)): errors.append('repeated translation:'+key)
     if 'round_half_up' in values and 'round_half_even' in values and values['round_half_up'].strip().casefold()==values['round_half_even'].strip().casefold():
         errors.append('indistinguishable rounding choices')

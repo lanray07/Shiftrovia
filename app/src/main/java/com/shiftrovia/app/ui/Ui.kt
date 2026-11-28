@@ -25,9 +25,9 @@ import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.asImageBitmap
 import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.platform.LocalConfiguration
 import androidx.compose.ui.platform.LocalLayoutDirection
 import androidx.compose.ui.platform.testTag
-import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.layout.ContentScale
 import androidx.compose.ui.text.font.FontWeight
@@ -48,8 +48,16 @@ import java.util.Locale
 import java.util.UUID
 
 internal val LocalHostActivity = staticCompositionLocalOf<Activity?> { null }
+internal val LocalLanguageContext = staticCompositionLocalOf<Context?> { null }
 
-@Composable fun tr(id: Int) = stringResource(id)
+// Android-backed popups create their own view context. Keep the chosen app
+// language independent of that window's device-language context.
+@Composable internal fun languageContext():Context = LocalLanguageContext.current ?: LocalContext.current
+@Composable fun tr(id: Int) = languageContext().getString(id)
+@Composable internal fun AppLanguageContent(content:@Composable ()->Unit){
+    val context=languageContext()
+    CompositionLocalProvider(LocalContext provides context,LocalConfiguration provides context.resources.configuration,LocalLayoutDirection provides if(context.resources.configuration.layoutDirection==1)LayoutDirection.Rtl else LayoutDirection.Ltr,content=content)
+}
 private val rowLabels = mapOf("regular_hours" to R.string.regular_hours, "overtime_hours" to R.string.overtime_hours,
     "basic_pay" to R.string.basic_pay, "overtime_pay" to R.string.overtime_pay, "allowances" to R.string.allowances,
     "bonuses" to R.string.bonuses, "adjustments" to R.string.adjustments, "gross" to R.string.gross,
@@ -65,7 +73,7 @@ private val findingLabels = mapOf(Finding.EMPLOYER_MISMATCH to R.string.employer
     Finding.HOURS_DIFFERENCE to R.string.hours_difference, Finding.COMPONENT_DIFFERENCE to R.string.component_difference)
 private val statusLabels = mapOf(ComparisonStatus.MATCH to R.string.match, ComparisonStatus.REVIEW to R.string.review,
     ComparisonStatus.INCOMPLETE to R.string.incomplete, ComparisonStatus.BLOCKED to R.string.blocked)
-@Composable fun locale(): Locale = LocalDisplayPreferences.current.regionalLocale(LocalContext.current.resources.configuration.locales[0])
+@Composable fun locale(): Locale = LocalDisplayPreferences.current.regionalLocale(languageContext().resources.configuration.locales[0])
 @Composable fun PageTitle(title: String, subtitle: String? = null) { Column(verticalArrangement = Arrangement.spacedBy(8.dp)) { Text(title, style = MaterialTheme.typography.headlineLarge, fontWeight = FontWeight.Bold); subtitle?.let { Text(it, style = MaterialTheme.typography.bodyLarge, color = MaterialTheme.colorScheme.onSurfaceVariant) } } }
 @Composable fun Panel(content: @Composable ColumnScope.() -> Unit) { Card(shape = RoundedCornerShape(22.dp), colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.surface), modifier = Modifier.fillMaxWidth()) { Column(Modifier.padding(22.dp), verticalArrangement = Arrangement.spacedBy(14.dp), content = content) } }
 @Composable fun Action(id: Int, action: () -> Unit) { Button(onClick = action, modifier = Modifier.heightIn(min = 48.dp)) { Text(tr(id)) } }
@@ -82,7 +90,7 @@ private val statusLabels = mapOf(ComparisonStatus.MATCH to R.string.match, Compa
     LaunchedEffect(Unit){WorkloadReminders.schedule(original)}
     val context = remember(original, tag) { if (tag.isEmpty()) original else original.createConfigurationContext(Configuration(original.resources.configuration).apply { setLocale(Locale.forLanguageTag(tag)); setLayoutDirection(Locale.forLanguageTag(tag)) }) }
     val activity = remember(original) { generateSequence(original) { (it as? android.content.ContextWrapper)?.baseContext }.filterIsInstance<Activity>().firstOrNull() }
-    CompositionLocalProvider(LocalDisplayPreferences provides readDisplay(devicePreferences), LocalHostActivity provides activity, LocalActivityResultRegistryOwner provides checkNotNull(activity as? ActivityResultRegistryOwner), LocalContext provides context, LocalLayoutDirection provides if (context.resources.configuration.layoutDirection == 1) LayoutDirection.Rtl else LayoutDirection.Ltr) {
+    CompositionLocalProvider(LocalLanguageContext provides context,LocalConfiguration provides context.resources.configuration,LocalDisplayPreferences provides readDisplay(devicePreferences), LocalHostActivity provides activity, LocalActivityResultRegistryOwner provides checkNotNull(activity as? ActivityResultRegistryOwner), LocalContext provides context, LocalLayoutDirection provides if (context.resources.configuration.layoutDirection == 1) LayoutDirection.Rtl else LayoutDirection.Ltr) {
         ShiftroviaTheme {
             val tabs = listOf(R.string.nav_dashboard, R.string.nav_calendar, R.string.nav_earnings, R.string.nav_payslips, R.string.nav_more)
             val icons = listOf(AppIcons.SpaceDashboard, AppIcons.CalendarMonth, AppIcons.Insights, AppIcons.ReceiptLong, AppIcons.Tune)
@@ -213,7 +221,7 @@ private val statusLabels = mapOf(ComparisonStatus.MATCH to R.string.match, Compa
     Panel { Text(tr(R.string.calculation_trail), style = MaterialTheme.typography.titleLarge); Text(tr(R.string.rounding_note)); e.lines.forEach { line -> PairLine("${line.shiftId.take(8)} · ${tr(when(line.category) { Category.REGULAR -> R.string.basic_pay; Category.OVERTIME -> R.string.overtime_pay; else -> R.string.allowances })}", formatMoney(if(e.lineAmountKnown(line))e.policy.round(line.exactAmount)else null, currency, locale())) } }
 }
 
-@Composable fun FormDialog(title: Int, dismiss: () -> Unit, content: @Composable ColumnScope.() -> Unit) { Dialog(onDismissRequest = dismiss) { Surface(shape = RoundedCornerShape(24.dp)) { Column(Modifier.widthIn(max = 650.dp).heightIn(max = 820.dp).verticalScroll(rememberScrollState()).padding(24.dp).imePadding(), verticalArrangement = Arrangement.spacedBy(14.dp)) { Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.SpaceBetween, verticalAlignment = Alignment.CenterVertically) { Text(tr(title), style = MaterialTheme.typography.titleLarge, modifier = Modifier.weight(1f)); IconButton(dismiss) { Icon(AppIcons.Close, tr(R.string.close)) } }; content() } } } }
+@Composable fun FormDialog(title: Int, dismiss: () -> Unit, content: @Composable ColumnScope.() -> Unit) { Dialog(onDismissRequest = dismiss) { AppLanguageContent { Surface(shape = RoundedCornerShape(24.dp)) { Column(Modifier.widthIn(max = 650.dp).heightIn(max = 820.dp).verticalScroll(rememberScrollState()).padding(24.dp).imePadding(), verticalArrangement = Arrangement.spacedBy(14.dp)) { Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.SpaceBetween, verticalAlignment = Alignment.CenterVertically) { Text(tr(title), style = MaterialTheme.typography.titleLarge, modifier = Modifier.weight(1f)); IconButton(dismiss) { Icon(AppIcons.Close, tr(R.string.close)) } }; content() } } } } }
 @Composable fun EmployerDialog(existing: EmployerEntity?, dismiss: () -> Unit, save: (EmployerEntity) -> Unit) {
     val defaultCurrency=LocalDisplayPreferences.current.currency
     var name by rememberSaveable { mutableStateOf(existing?.name ?: "") }; var rate by rememberSaveable { mutableStateOf(existing?.rate ?: "") }; var currency by rememberSaveable { mutableStateOf(existing?.currency ?: defaultCurrency) }; var archived by rememberSaveable { mutableStateOf(existing?.archived ?: false) }; var invalid by remember { mutableStateOf(false) }

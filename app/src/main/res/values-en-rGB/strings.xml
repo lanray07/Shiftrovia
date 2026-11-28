@@ -110,7 +110,7 @@
     <string name="pay_period">Each comparison pay period</string>
     <string name="fixed_allowance">Fixed allowance per shift</string>
     <string name="percentage_allowance">Enhancement percentage of base pay</string>
-    <string name="allowance_note">These optional allowances stack and apply to paid work, including overtime. The percentage uses base pay, excluding the overtime uplift.</string>
+    <string name="allowance_note">Optional allowance entries can stack. Each entry controls its days, time window and overtime eligibility. Percentage entries use eligible base pay without the overtime uplift and do not compound on other allowances.</string>
     <string name="new_revision">Save a corrected revision</string>
     <string name="manual_entry_note">Enter the actual figures shown on your payslip. Use decimal points in numeric entries. OCR is unavailable in this build.</string>
     <string name="period_start">Pay period start · YYYY-MM-DD</string>
@@ -171,7 +171,7 @@
     <string name="version">Development build 0.4.2 · release validation pending</string>
     <string name="voice">Voice navigation</string>
     <string name="voice_privacy">Voice uses an installed speech provider, which may send your speech to its own service. Only start it if you agree to that provider’s handling. Shift and payslip records are not supplied. Touch controls remain available.</string>
-    <string name="voice_commands">Say one of the navigation labels: Dashboard, Calendar, Earnings, Payslips or More. No financial record is changed by a voice command.</string>
+    <string name="voice_commands">Say Home, Calendar, Earnings, Payslips or More. These commands only open screens and do not change financial records.</string>
     <string name="spoken_feedback">Enable spoken navigation feedback</string>
     <string name="voice_done">Navigation opened</string>
     <string name="start_listening">Start listening</string>
@@ -343,7 +343,7 @@
     <string name="read_summary">Read summary with an offline voice</string>
     <string name="assistant_speech_note">Spoken summaries require an installed offline-capable voice. The voice provider has its own settings and privacy terms. No remote AI service receives your records.</string>
     <string name="assistant_request">Shift draft request</string>
-    <string name="assistant_draft_help">Use one ISO date (YYYY-MM-DD) or an unambiguous local yesterday/today/tomorrow word, plus two 24-hour times: 2026-11-27 09:00–17:00. This local extractor does not understand arbitrary instructions, breaks, pay or employer choices.</string>
+    <string name="assistant_draft_help">Use one ISO date (YYYY-MM-DD) or a supported relative-date word and two 24-hour times. Add details as explicit options. Free-form instructions are not interpreted; review every field before Save.</string>
     <string name="preview_shift_draft">Preview shift draft</string>
     <string name="dictate_request">Dictate a draft request</string>
     <string name="assistant_clarify">Clarify the date and two 24-hour times. Multiple dates, equal times and ambiguous daylight-saving offsets need manual entry. Nothing was saved.</string>
