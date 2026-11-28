@@ -28,7 +28,7 @@ import java.util.UUID
     Panel{
         Text(tr(R.string.local_assistant),style=MaterialTheme.typography.titleLarge);Text(tr(R.string.local_assistant_note))
         val dates=ReportingPeriod(state,employer);val profile=state.employers.first{it.id==employer};val currency=CurrencyChoice(state,employer,profile.currency)
-        val period=PayPeriod(employer,dates.start,dates.endInclusive,ZoneId.systemDefault(),currency)
+        val period=PayPeriod(employer,dates.start,dates.endInclusive,state.payZone(employer),currency)
         val facts=remember(state,period){runCatching{LocalAssistant.summarize(period,state.shifts.filter{it.currency==currency},state.salaries,Instant.now())}.getOrNull()}
         val summary=if(facts==null)tr(R.string.assistant_period_limit) else tr(R.string.assistant_summary).format(language,facts.completed,facts.scheduled)+" · "+tr(R.string.estimated_gross)+": "+formatMoney(facts.estimate.displayGross,currency,language)
         Text(summary)

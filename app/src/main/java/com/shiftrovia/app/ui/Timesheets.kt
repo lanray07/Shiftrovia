@@ -23,7 +23,8 @@ import java.math.BigDecimal
     var worker by rememberSaveable{mutableStateOf("")};var notes by rememberSaveable{mutableStateOf("")};var financial by rememberSaveable{mutableStateOf(false)}
     var confirm by remember{mutableStateOf<String?>(null)};var failure by remember{mutableStateOf(false)};var completed by remember{mutableStateOf(false)}
     val employerRecord=state.employers.find{it.id==employer}
-    val estimate=remember(start,end,state.shifts,state.salaries,employer){runCatching { PayEngine.calculate(PayPeriod(employer,LocalDate.parse(start),LocalDate.parse(end),ZoneId.systemDefault(),employerRecord?.currency ?: "GBP"),state.shifts,state.salaries) }.getOrNull()}
+    val zone=state.payZone(employer)
+    val estimate=remember(start,end,state.shifts,state.salaries,employer,zone,employerRecord?.currency){runCatching { PayEngine.calculate(PayPeriod(employer,LocalDate.parse(start),LocalDate.parse(end),zone,employerRecord?.currency ?: "GBP"),state.shifts,state.salaries) }.getOrNull()}
     val selected=state.shifts.filter{it.employerId==employer && it.id in (estimate?.sourceShiftIds ?: emptyList())}
     fun textReport():String=buildString{
         val e=estimate!!

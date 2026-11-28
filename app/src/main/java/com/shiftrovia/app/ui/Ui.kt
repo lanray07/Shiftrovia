@@ -153,10 +153,10 @@ private val statusLabels = mapOf(ComparisonStatus.MATCH to R.string.match, Compa
 @Composable fun Dashboard(state: AppState, employer: String, addShift: () -> Unit, addSlip: () -> Unit, payslips: () -> Unit, model: AppModel, finish: (Shift) -> Unit) {
     PageTitle(tr(R.string.command_centre), tr(R.string.tagline))
     val selected = state.employers.first { it.id == employer }
-    val today = LocalDate.now(); val zone = ZoneId.systemDefault()
+    val today = LocalDate.now(); val zone = ZoneId.systemDefault();val payZone=state.payZone(employer)
     val dates=ReportingPeriod(state,employer);val currency=CurrencyChoice(state,employer,selected.currency)
     var rounding by rememberSaveable{mutableStateOf(java.math.RoundingMode.HALF_UP)};RoundingSelector(rounding){rounding=it}
-    val estimate = remember(state.shifts, state.salaries, employer, dates,currency,rounding) { PayEngine.calculate(PayPeriod(employer, dates.start, dates.endInclusive, zone, currency,rounding=rounding), state.shifts.filter{it.currency==currency},state.salaries) }
+    val estimate = remember(state.shifts, state.salaries, employer, dates,currency,rounding,payZone) { PayEngine.calculate(PayPeriod(employer, dates.start, dates.endInclusive, payZone, currency,rounding=rounding), state.shifts.filter{it.currency==currency},state.salaries) }
     Card(colors = CardDefaults.cardColors(containerColor = Navy), shape = RoundedCornerShape(26.dp), modifier = Modifier.fillMaxWidth()) { Column(Modifier.padding(28.dp), verticalArrangement = Arrangement.spacedBy(16.dp)) { Text(tr(R.string.estimated_gross), color = androidx.compose.ui.graphics.Color(0xFF83D7C3)); Text(formatMoney(estimate.displayGross, currency, locale()), color = androidx.compose.ui.graphics.Color.White, fontSize = 42.sp, fontWeight = FontWeight.Bold); Text(tr(if (estimate.complete) R.string.estimated_gross else R.string.incomplete_estimate), color = androidx.compose.ui.graphics.Color.White); Text(tr(R.string.gross_not_net), color = androidx.compose.ui.graphics.Color.White) } }
     Row(horizontalArrangement = Arrangement.spacedBy(12.dp)) { Action(R.string.add_shift, addShift); OutlinedButton(addSlip) { Text(tr(R.string.add_payslip)) } }
     Panel { Text(tr(R.string.your_work), style = MaterialTheme.typography.titleLarge); PairLine(tr(R.string.regular_hours), formatNumber(BigDecimal(estimate.regularMinutes).divide(BigDecimal(60), 2, java.math.RoundingMode.HALF_UP), locale())); PairLine(tr(R.string.overtime_hours), formatNumber(BigDecimal(estimate.overtimeMinutes).divide(BigDecimal(60), 2, java.math.RoundingMode.HALF_UP), locale())); PairLine(tr(R.string.allowances), formatMoney(estimate.displayTotal(Category.ALLOWANCE), currency, locale())); estimate.issues.forEach { Text(tr(issueLabels.getValue(it)), color = MaterialTheme.colorScheme.error) } }
@@ -208,7 +208,7 @@ private val statusLabels = mapOf(ComparisonStatus.MATCH to R.string.match, Compa
     PageTitle(tr(R.string.earnings), tr(R.string.gross_not_net)); if (employer == null) return
     val dates=ReportingPeriod(state,employer.id);val currency=CurrencyChoice(state,employer.id,employer.currency)
     var rounding by rememberSaveable{mutableStateOf(java.math.RoundingMode.HALF_UP)};RoundingSelector(rounding){rounding=it}
-    val e=PayEngine.calculate(PayPeriod(employer.id,dates.start,dates.endInclusive,ZoneId.systemDefault(),currency,rounding=rounding),state.shifts.filter{it.currency==currency},state.salaries)
+    val e=PayEngine.calculate(PayPeriod(employer.id,dates.start,dates.endInclusive,state.payZone(employer.id),currency,rounding=rounding),state.shifts.filter{it.currency==currency},state.salaries)
     Panel { Category.entries.forEach { category -> PairLine(tr(when (category) { Category.REGULAR -> R.string.basic_pay; Category.OVERTIME -> R.string.overtime_pay; Category.ALLOWANCE -> R.string.allowances; Category.BONUS -> R.string.bonuses; Category.ADJUSTMENT -> R.string.adjustments }), formatMoney(e.displayTotal(category), currency, locale())) }; HorizontalDivider(); PairLine(tr(R.string.estimated_gross), formatMoney(e.displayGross, currency, locale())); e.issues.forEach { Text(tr(issueLabels.getValue(it))) } }
     Panel { Text(tr(R.string.calculation_trail), style = MaterialTheme.typography.titleLarge); Text(tr(R.string.rounding_note)); e.lines.forEach { line -> PairLine("${line.shiftId.take(8)} · ${tr(when(line.category) { Category.REGULAR -> R.string.basic_pay; Category.OVERTIME -> R.string.overtime_pay; else -> R.string.allowances })}", formatMoney(if(e.lineAmountKnown(line))e.policy.round(line.exactAmount)else null, currency, locale())) } }
 }
@@ -311,11 +311,11 @@ private val statusLabels = mapOf(ComparisonStatus.MATCH to R.string.match, Compa
     val scope = rememberCoroutineScope()
     var employer by rememberSaveable { mutableStateOf(original?.employerId ?: employerId) }
     val e = state.employers.first { it.id == employer }
-    val today = LocalDate.now()
+    val today = LocalDate.now(state.payZone(employer))
     var start by rememberSaveable { mutableStateOf(original?.periodStart?.toString() ?: today.withDayOfMonth(1).toString()) }
     var end by rememberSaveable { mutableStateOf(original?.periodEnd?.toString() ?: today.withDayOfMonth(today.lengthOfMonth()).toString()) }
     var payment by rememberSaveable { mutableStateOf(original?.paymentDate?.toString() ?: "") }
-    var zone by rememberSaveable { mutableStateOf(previous?.let { Codec.readEstimate(it.estimateJson).period.zone.id } ?: ZoneId.systemDefault().id) }
+    var zone by rememberSaveable { mutableStateOf(previous?.let { Codec.readEstimate(it.estimateJson).period.zone.id } ?: state.payZone(employer).id) }
     var allocation by rememberSaveable { mutableStateOf(previous?.let { Codec.readEstimate(it.estimateJson).period.allocation.name } ?: Allocation.SPLIT.name) }
     var confirmed by rememberSaveable { mutableStateOf(original?.confirmed ?: false) }
     var breakdown by rememberSaveable { mutableStateOf(original?.breakdownComplete ?: false) }
