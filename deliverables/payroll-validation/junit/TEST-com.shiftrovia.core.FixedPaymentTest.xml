@@ -1,14 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testsuite name="com.shiftrovia.core.FixedPaymentTest" tests="8" skipped="0" failures="0" errors="0" timestamp="2026-11-27T21:25:20.681Z" hostname="DESKTOP-MAKK9CA" time="0.154">
+<testsuite name="com.shiftrovia.core.FixedPaymentTest" tests="8" skipped="0" failures="0" errors="0" timestamp="2026-11-28T06:32:25.740Z" hostname="DESKTOP-MAKK9CA" time="0.158">
   <properties/>
   <testcase name="automaticOvertimeRequiresExplicitSeparateArrangement" classname="com.shiftrovia.core.FixedPaymentTest" time="0.011"/>
-  <testcase name="unpaidBreakChangesAllocationButNotAgreedPayment" classname="com.shiftrovia.core.FixedPaymentTest" time="0.079"/>
+  <testcase name="unpaidBreakChangesAllocationButNotAgreedPayment" classname="com.shiftrovia.core.FixedPaymentTest" time="0.088"/>
   <testcase name="mixedHourlyAndFixedIsRejected" classname="com.shiftrovia.core.FixedPaymentTest" time="0.001"/>
-  <testcase name="noPaidMinutesIsRejected" classname="com.shiftrovia.core.FixedPaymentTest" time="0.002"/>
-  <testcase name="fixedPaymentIsBasicPayWithoutInventingOvertime" classname="com.shiftrovia.core.FixedPaymentTest" time="0.009"/>
+  <testcase name="noPaidMinutesIsRejected" classname="com.shiftrovia.core.FixedPaymentTest" time="0.003"/>
+  <testcase name="fixedPaymentIsBasicPayWithoutInventingOvertime" classname="com.shiftrovia.core.FixedPaymentTest" time="0.012"/>
   <testcase name="percentageAllowanceUsesFixedBase" classname="com.shiftrovia.core.FixedPaymentTest" time="0.014"/>
-  <testcase name="splitPeriodsKeepExactUnroundedShares" classname="com.shiftrovia.core.FixedPaymentTest" time="0.01"/>
-  <testcase name="explicitCurrencyRoundingIsAppliedOncePerCategory" classname="com.shiftrovia.core.FixedPaymentTest" time="0.026"/>
+  <testcase name="splitPeriodsKeepExactUnroundedShares" classname="com.shiftrovia.core.FixedPaymentTest" time="0.006"/>
+  <testcase name="explicitCurrencyRoundingIsAppliedOncePerCategory" classname="com.shiftrovia.core.FixedPaymentTest" time="0.021"/>
   <system-out><![CDATA[]]></system-out>
   <system-err><![CDATA[]]></system-err>
 </testsuite>

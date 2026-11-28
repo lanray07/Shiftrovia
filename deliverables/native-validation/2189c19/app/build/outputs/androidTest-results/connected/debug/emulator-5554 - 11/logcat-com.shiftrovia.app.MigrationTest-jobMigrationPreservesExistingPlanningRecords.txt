@@ -1,0 +1,7 @@
+11-28 07:37:18.651  5941  5962 I TestRunner: started: jobMigrationPreservesExistingPlanningRecords(com.shiftrovia.app.MigrationTest)
+11-28 07:37:18.662   349   349 E Layer   : [Surface(name=Task=10)/@0xaf52669 - animation-leash#0] No local sync point found
+11-28 07:37:18.662   349   349 E Layer   : [Surface(name=Task=1)/@0xc876d29 - animation-leash#0] No local sync point found
+11-28 07:37:18.714  2052  2510 W ThreadPoolDumper: Queue length for executor EventBus is now 11. Perhaps some tasks are too long, or the pool is too small.
+11-28 07:37:18.729   349   349 E Layer   : [Surface(name=Task=10)/@0xaf52669 - animation-leash#0] No local sync point found
+11-28 07:37:18.729   349   349 E Layer   : [Surface(name=Task=1)/@0xc876d29 - animation-leash#0] No local sync point found
+11-28 07:37:18.776  5941  5962 I TestRunner: finished: jobMigrationPreservesExistingPlanningRecords(com.shiftrovia.app.MigrationTest)

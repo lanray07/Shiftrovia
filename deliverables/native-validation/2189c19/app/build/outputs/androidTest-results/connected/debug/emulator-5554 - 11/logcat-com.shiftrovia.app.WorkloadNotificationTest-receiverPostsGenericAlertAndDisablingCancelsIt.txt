@@ -1,0 +1,14 @@
+11-28 07:39:12.816  5941  5962 I TestRunner: started: receiverPostsGenericAlertAndDisablingCancelsIt(com.shiftrovia.app.WorkloadNotificationTest)
+11-28 07:39:12.846   349   349 E Layer   : [Surface(name=Task=1)/@0xc876d29 - animation-leash#0] No local sync point found
+11-28 07:39:12.846   349   349 E Layer   : [Surface(name=Task=17)/@0xab16024 - animation-leash#0] No local sync point found
+11-28 07:39:12.912   349   349 E Layer   : [Surface(name=Task=1)/@0xc876d29 - animation-leash#0] No local sync point found
+11-28 07:39:12.913   349   349 E Layer   : [Surface(name=Task=17)/@0xab16024 - animation-leash#0] No local sync point found
+11-28 07:39:12.944  2052  2052 I BgTaskExecutorImpl: Starting EXCLUSIVE background task TNG_MINUS_ONE_SYNC.
+11-28 07:39:12.947   349   349 E Layer   : [Surface(name=Task=1)/@0xc876d29 - animation-leash#0] No local sync point found
+11-28 07:39:12.947   349   349 E Layer   : [Surface(name=Task=17)/@0xab16024 - animation-leash#0] No local sync point found
+11-28 07:39:12.948  2052  2449 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.googlequicksearchbox/files/sharedminusonemodule/shared/SharedMinusOneData.pb.tmp
+11-28 07:39:13.042  2052  2510 I TngMinusOneSync: Syncing TNG:-1
+11-28 07:39:13.057   738   760 I ndroid.systemu: NativeAlloc concurrent copying GC freed 9682(481KB) AllocSpace objects, 2(40KB) LOS objects, 49% free, 7829KB/15MB, paused 19us total 437.411ms
+11-28 07:39:13.321   738   738 D InterruptionStateProvider: No bubble up: not allowed to bubble: 0|com.shiftrovia.app|9071|null|10167
+11-28 07:39:13.322   738   738 D InterruptionStateProvider: No heads up: unimportant notification: 0|com.shiftrovia.app|9071|null|10167
+11-28 07:39:13.343  5941  5962 I TestRunner: finished: receiverPostsGenericAlertAndDisablingCancelsIt(com.shiftrovia.app.WorkloadNotificationTest)

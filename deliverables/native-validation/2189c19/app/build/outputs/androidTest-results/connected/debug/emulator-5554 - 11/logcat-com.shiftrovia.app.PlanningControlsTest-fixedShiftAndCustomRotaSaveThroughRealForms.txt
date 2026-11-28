@@ -1,0 +1,194 @@
+11-28 07:37:30.930  5941  5962 I TestRunner: started: fixedShiftAndCustomRotaSaveThroughRealForms(com.shiftrovia.app.PlanningControlsTest)
+11-28 07:37:30.932  5941  5962 D IdlingRegistry: Registering idling resources: [androidx.compose.ui.test.EspressoLink@971645b]
+11-28 07:37:30.940  5941  5962 W Settings: Setting always_finish_activities has moved from android.provider.Settings.System to android.provider.Settings.Global, returning read-only value.
+11-28 07:37:30.942   500   536 D EventSequenceValidator: Transition from ACTIVITY_CANCELLED to INTENT_STARTED
+11-28 07:37:30.947   421   421 I perfetto: ing_service_impl.cc:758 Configured tracing session 6, #sources:1, duration:5000 ms, #buffers:1, total buffer size:4096 KB, total sessions:1, uid:1071 session name: ""
+11-28 07:37:30.948   420   420 I perfetto: probes_producer.cc:230  Ftrace setup (target_buf=6)
+11-28 07:37:30.964   500   536 D EventSequenceValidator: Transition from INTENT_STARTED to ACTIVITY_LAUNCHED
+11-28 07:37:30.969  5941  5941 D LifecycleMonitor: Lifecycle status change: com.shiftrovia.app.MainActivity@e101a4b in: PRE_ON_CREATE
+11-28 07:37:30.969  5941  5941 V ActivityScenario: Activity lifecycle changed event received but ignored because the reported transition was not ON_CREATE while the last known transition was PRE_ON_CREATE
+11-28 07:37:30.980  5941  5941 D LifecycleMonitor: Lifecycle status change: com.shiftrovia.app.MainActivity@e101a4b in: CREATED
+11-28 07:37:30.980  5941  5941 V ActivityScenario: Update currentActivityStage to CREATED, currentActivity=com.shiftrovia.app.MainActivity@e101a4b
+11-28 07:37:30.981  5941  5941 D LifecycleMonitor: Lifecycle status change: com.shiftrovia.app.MainActivity@e101a4b in: STARTED
+11-28 07:37:30.981   420   420 I perfetto: ftrace_procfs.cc:176    enabled ftrace
+11-28 07:37:30.982  5941  5941 V ActivityScenario: Update currentActivityStage to STARTED, currentActivity=com.shiftrovia.app.MainActivity@e101a4b
+11-28 07:37:30.982  5941  5941 D LifecycleMonitor: Lifecycle status change: com.shiftrovia.app.MainActivity@e101a4b in: RESUMED
+11-28 07:37:30.982  5941  5941 V ActivityScenario: Update currentActivityStage to RESUMED, currentActivity=com.shiftrovia.app.MainActivity@e101a4b
+11-28 07:37:31.048  5988  5988 I TTS.GoogleTTSService: Creating Google TTS service, version 22.10.313224691
+11-28 07:37:31.048  5941  5941 I TextToSpeech: Sucessfully bound to com.google.android.tts
+11-28 07:37:31.056  5941  5955 W System  : A resource failed to call release.
+11-28 07:37:31.056  5941  5955 W System  : A resource failed to call dispose.
+11-28 07:37:31.077  5988  5988 I TTS.VoiceGenerator: Get absoluteFilePath /data/user_de/0/com.google.android.tts/files/superpacks/en-us/en-us-x-sfg-r19
+11-28 07:37:31.077  5988  5988 I TTS.VoiceGenerator: Get absoluteFilePath /data/user_de/0/com.google.android.tts/files/superpacks/en-us/en-us-x-hol-r19
+11-28 07:37:31.078  5988  5988 I TTS.VoiceGenerator: Get absoluteFilePath null
+11-28 07:37:31.078  5988  5988 I TTS.VoiceGenerator: Get absoluteFilePath /data/user_de/0/com.google.android.tts/files/superpacks/en-us/en-us-x-jmp-r19
+11-28 07:37:31.078  5988  5988 I TTS.VoiceGenerator: Get absoluteFilePath null
+11-28 07:37:31.078  5988  5988 I TTS.VoiceGenerator: Get absoluteFilePath /data/user_de/0/com.google.android.tts/files/superpacks/en-us/en-us-x-iod-r19
+11-28 07:37:31.078  5988  5988 I TTS.VoiceGenerator: Get absoluteFilePath /data/user_de/0/com.google.android.tts/files/superpacks/en-us/en-us-x-iof-r19
+11-28 07:37:31.078  5988  5988 I TTS.VoiceGenerator: Get absoluteFilePath /data/user_de/0/com.google.android.tts/files/superpacks/en-us/en-us-x-ioh-r19
+11-28 07:37:31.078  5988  5988 I TTS.VoiceGenerator: Get absoluteFilePath /data/user_de/0/com.google.android.tts/files/superpacks/en-us/en-us-x-ioj-r19
+11-28 07:37:31.078  5988  5988 I TTS.VoiceGenerator: Get absoluteFilePath /data/user_de/0/com.google.android.tts/files/superpacks/en-us/en-us-x-tme-r19
+11-28 07:37:31.078  5988  5988 I TTS.VoiceGenerator: Get absoluteFilePath /data/user_de/0/com.google.android.tts/files/superpacks/en-us/en-us-x-tpd-r19
+11-28 07:37:31.078  5988  5988 I TTS.VoiceGenerator: Get absoluteFilePath /data/user_de/0/com.google.android.tts/files/superpacks/en-us/en-us-x-afh-r19
+11-28 07:37:31.078  5988  5988 I TTS.VoiceGenerator: Get absoluteFilePath /data/user_de/0/com.google.android.tts/files/superpacks/en-us/en-us-x-fis-r19
+11-28 07:37:31.078  5988  5988 I TTS.VoiceGenerator: Get absoluteFilePath null
+11-28 07:37:31.080  5988  5988 I chatty  : uid=10129(com.google.android.tts) identical 18 lines
+11-28 07:37:31.080  5988  5988 I TTS.VoiceGenerator: Get absoluteFilePath null
+11-28 07:37:31.080  5988  5988 W TTS.Dispatcher: No network voice found, will fall back to local immediately
+11-28 07:37:31.151  5941  5941 I TextToSpeech: Connected to ComponentInfo{com.google.android.tts/com.google.android.tts.service.GoogleTTSService}
+11-28 07:37:31.152   500   536 D EventSequenceValidator: Transition from ACTIVITY_LAUNCHED to ACTIVITY_FINISHED
+11-28 07:37:31.153  5988  6101 W TTS.Dispatcher: The requested voice is not available for this app identifier
+11-28 07:37:31.154   500   541 D ArtManagerInternalImpl: /data/misc/iorapd/com.shiftrovia.app/3/com.shiftrovia.app.MainActivity/compiled_traces/compiled_trace.pb doesn't exist
+11-28 07:37:31.154  5988  6101 I TTS.GoogleTTSServiceImp: currentLocale = en-US
+11-28 07:37:31.156  5988  6101 W TTS.Dispatcher: The requested voice is not available for this app identifier
+11-28 07:37:31.157  5988  6101 I TTS.GoogleTTSServiceImp: For default lang en-us is name en-US-language (en-us-x-sfg-server)
+11-28 07:37:31.160  5941  6022 I TextToSpeech: Set up connection to ComponentInfo{com.google.android.tts/com.google.android.tts.service.GoogleTTSService}
+11-28 07:37:31.193   500   541 I ActivityTaskManager: Displayed com.shiftrovia.app/.MainActivity: +209ms
+11-28 07:37:31.212  2052  2987 I PBSessionCacheImpl: Deleted sessionId[9026587292118668] from persistence.
+11-28 07:37:31.221  2052  2510 W SearchServiceCore: Abort, client detached.
+11-28 07:37:31.598  1547  1547 W SessionManager: SessionManager.beginSession():53 Try to begin an already begun session [INPUT_SESSION], end it first
+11-28 07:37:31.663  1547  1547 I KeyboardViewUtil: KeyboardViewUtil.getKeyboardHeightRatio():128 systemKeyboardHeightRatio:1.000000; userKeyboardHeightRatio:1.000000.
+11-28 07:37:31.663  1547  1547 I AndroidIME: AbstractIme.onActivate():84 LatinIme.onActivate() : EditorInfo = Package = com.shiftrovia.app : Type = Text : Learning = Enable : Suggestion = Show : AutoCorrection = Enable : Microphone = Show : NoPersonalizedLearning = Disable : AutoStartVoiceInput = Disable, IncognitoMode = false
+11-28 07:37:31.663  1547  1547 I Delight5Facilitator: Delight5Facilitator.initializeForIme():561 initializeForIme() : Locale = [en_US], layout = qwerty
+11-28 07:37:31.663  1547  1547 I VoiceInputManagerWrapper: VoiceInputManagerWrapper.cancelShutdown():55 cancelShutdown()
+11-28 07:37:31.663  1547  1547 I VoiceInputManagerWrapper: VoiceInputManagerWrapper.syncLanguagePacks():67 syncLanguagePacks()
+11-28 07:37:31.665  1547  6185 I SpeechFactory: SpeechRecognitionFactory.maybeScheduleAutoPackDownloadForFallback():160 maybeScheduleAutoPackDownloadForFallback()
+11-28 07:37:31.665  1547  6185 I FallbackOnDeviceRecognitionProvider: FallbackOnDeviceRecognitionProvider.maybeScheduleAutoPackDownload():197 maybeScheduleAutoPackDownload() for language tag en-US
+11-28 07:37:31.665  1547  1547 I KeyboardWrapper: KeyboardWrapper.consumeEvent():264 Skip consuming an event as current keyboard is deactivated (state=0, keyboard existence=true)
+11-28 07:37:31.673  1547  1547 W KeyboardModeManager: KeyboardModeManager.setInputView():302 setInputView() : inputView = com.google.android.apps.inputmethod.libs.framework.core.InputView{992b3f9 V.E...... ......ID 0,0-1920,1092}
+11-28 07:37:31.673  1547  1547 I ConversationToQueryExtension: ConversationToQueryExtension.isEnabledForHostApp():252 Conv2Query not enabled due to current app [com.shiftrovia.app] not in whitelist
+11-28 07:37:31.673  1547  1547 I ConversationToQueryExtension: ConversationToQueryExtension.onActivate():162 onActivate() : Disabled by unsupported host app
+11-28 07:37:31.673  1547  1547 I VoiceImeExtension: VoiceImeExtension.shouldStartVoiceInputAutomatically():336 No private IME option set to start voice input.
+11-28 07:37:31.875  1547  1547 W InputConnectionWrapper: InputConnectionWrapper.recordDuration():1447 IPC IC_GET_TEXT_AFTER_CURSOR took 102 ms
+11-28 07:37:32.092  1547  1617 I PeriodicStatsRunner: PeriodicStatsRunner.call():180 call()
+11-28 07:37:32.092  1547  1617 I PeriodicStatsRunner: PeriodicStatsRunner.call():184 No submit PeriodicStats since input started.
+11-28 07:37:32.366  1547  1547 W TooltipLifecycleManager: TooltipLifecycleManager.dismissTooltip():130 dismissTooltip(): tooltip with id inline_suggestion_tooltip not found in tooltipManager.
+11-28 07:37:32.367  1547  1547 W TooltipLifecycleManager: TooltipLifecycleManager.dismissTooltip():130 dismissTooltip(): tooltip with id inline_suggestion_tooltip not found in tooltipManager.
+11-28 07:37:32.367  1547  1547 I KeyboardWrapper: KeyboardWrapper.consumeEvent():264 Skip consuming an event as current keyboard is deactivated (state=0, keyboard existence=true)
+11-28 07:37:32.368  1547  1547 I VoiceInputManagerWrapper: VoiceInputManagerWrapper.shutdown():77 shutdown()
+11-28 07:37:32.368  1547  1547 I AndroidIME: AbstractIme.onDeactivate():161 LatinIme.onDeactivate()
+11-28 07:37:32.581  5941  5941 I TextToSpeech: Sucessfully bound to com.google.android.tts
+11-28 07:37:32.710  5941  5955 W System  : A resource failed to call release.
+11-28 07:37:32.731  5941  5941 I TextToSpeech: Connected to ComponentInfo{com.google.android.tts/com.google.android.tts.service.GoogleTTSService}
+11-28 07:37:32.736  5988  6004 W TTS.Dispatcher: The requested voice is not available for this app identifier
+11-28 07:37:32.737  5988  6004 I TTS.GoogleTTSServiceImp: currentLocale = en-US
+11-28 07:37:32.738  5988  6004 W TTS.Dispatcher: The requested voice is not available for this app identifier
+11-28 07:37:32.738  5988  6004 I TTS.GoogleTTSServiceImp: For default lang en-us is name en-US-language (en-us-x-sfg-server)
+11-28 07:37:32.739  5941  6022 I TextToSpeech: Set up connection to ComponentInfo{com.google.android.tts/com.google.android.tts.service.GoogleTTSService}
+11-28 07:37:32.999  1547  1547 W SessionManager: SessionManager.beginSession():53 Try to begin an already begun session [INPUT_SESSION], end it first
+11-28 07:37:33.062  1547  1547 I KeyboardViewUtil: KeyboardViewUtil.getKeyboardHeightRatio():128 systemKeyboardHeightRatio:1.000000; userKeyboardHeightRatio:1.000000.
+11-28 07:37:33.062  1547  1547 I AndroidIME: AbstractIme.onActivate():84 LatinIme.onActivate() : EditorInfo = Package = com.shiftrovia.app : Type = Text : Learning = Enable : Suggestion = Show : AutoCorrection = Enable : Microphone = Show : NoPersonalizedLearning = Disable : AutoStartVoiceInput = Disable, IncognitoMode = false
+11-28 07:37:33.063  1547  1547 I Delight5Facilitator: Delight5Facilitator.initializeForIme():561 initializeForIme() : Locale = [en_US], layout = qwerty
+11-28 07:37:33.063  1547  1547 I VoiceInputManagerWrapper: VoiceInputManagerWrapper.cancelShutdown():55 cancelShutdown()
+11-28 07:37:33.063  1547  1547 I VoiceInputManagerWrapper: VoiceInputManagerWrapper.syncLanguagePacks():67 syncLanguagePacks()
+11-28 07:37:33.064  1547  1547 I KeyboardWrapper: KeyboardWrapper.consumeEvent():264 Skip consuming an event as current keyboard is deactivated (state=0, keyboard existence=true)
+11-28 07:37:33.065  1547  6185 I SpeechFactory: SpeechRecognitionFactory.maybeScheduleAutoPackDownloadForFallback():160 maybeScheduleAutoPackDownloadForFallback()
+11-28 07:37:33.065  1547  6185 I FallbackOnDeviceRecognitionProvider: FallbackOnDeviceRecognitionProvider.maybeScheduleAutoPackDownload():197 maybeScheduleAutoPackDownload() for language tag en-US
+11-28 07:37:33.071  1547  1547 W KeyboardModeManager: KeyboardModeManager.setInputView():302 setInputView() : inputView = com.google.android.apps.inputmethod.libs.framework.core.InputView{992b3f9 V.E...... ......ID 0,0-1920,1092}
+11-28 07:37:33.071  1547  1547 I ConversationToQueryExtension: ConversationToQueryExtension.isEnabledForHostApp():252 Conv2Query not enabled due to current app [com.shiftrovia.app] not in whitelist
+11-28 07:37:33.071  1547  1547 I ConversationToQueryExtension: ConversationToQueryExtension.onActivate():162 onActivate() : Disabled by unsupported host app
+11-28 07:37:33.072  1547  1547 I VoiceImeExtension: VoiceImeExtension.shouldStartVoiceInputAutomatically():336 No private IME option set to start voice input.
+11-28 07:37:33.155  1547  1617 I PeriodicStatsRunner: PeriodicStatsRunner.call():180 call()
+11-28 07:37:33.155  1547  1617 I PeriodicStatsRunner: PeriodicStatsRunner.call():184 No submit PeriodicStats since input started.
+11-28 07:37:33.275  1547  1617 I PeriodicStatsRunner: PeriodicStatsRunner.call():180 call()
+11-28 07:37:33.275  1547  1617 I PeriodicStatsRunner: PeriodicStatsRunner.call():184 No submit PeriodicStats since input started.
+11-28 07:37:33.433  1547  1547 W TooltipLifecycleManager: TooltipLifecycleManager.dismissTooltip():130 dismissTooltip(): tooltip with id inline_suggestion_tooltip not found in tooltipManager.
+11-28 07:37:33.433  1547  1547 W TooltipLifecycleManager: TooltipLifecycleManager.dismissTooltip():130 dismissTooltip(): tooltip with id inline_suggestion_tooltip not found in tooltipManager.
+11-28 07:37:33.434  1547  1547 I KeyboardWrapper: KeyboardWrapper.consumeEvent():264 Skip consuming an event as current keyboard is deactivated (state=0, keyboard existence=true)
+11-28 07:37:33.435  1547  1547 I VoiceInputManagerWrapper: VoiceInputManagerWrapper.shutdown():77 shutdown()
+11-28 07:37:33.435  1547  1547 I AndroidIME: AbstractIme.onDeactivate():161 LatinIme.onDeactivate()
+11-28 07:37:33.441  1547  2423 W native  : neural_spatial_model.cc:390 Output symbol table doesn't contain symbol: @
+11-28 07:37:33.441  1547  2423 W native  : neural_spatial_model.cc:390 Output symbol table doesn't contain symbol: !
+11-28 07:37:33.441  1547  2423 W native  : neural_spatial_model.cc:390 Output symbol table doesn't contain symbol: #
+11-28 07:37:33.441  1547  2423 W native  : neural_spatial_model.cc:390 Output symbol table doesn't contain symbol: %
+11-28 07:37:33.441  1547  2423 W native  : neural_spatial_model.cc:390 Output symbol table doesn't contain symbol: &
+11-28 07:37:33.441  1547  2423 W native  : neural_spatial_model.cc:390 Output symbol table doesn't contain symbol: *
+11-28 07:37:33.441  1547  2423 W native  : neural_spatial_model.cc:390 Output symbol table doesn't contain symbol: +
+11-28 07:37:33.441  1547  2423 W native  : neural_spatial_model.cc:390 Output symbol table doesn't contain symbol: /
+11-28 07:37:33.441  1547  2423 W native  : neural_spatial_model.cc:390 Output symbol table doesn't contain symbol: =
+11-28 07:37:33.441  1547  2423 W native  : neural_spatial_model.cc:390 Output symbol table doesn't contain symbol: ?
+11-28 07:37:33.441  1547  2423 W native  : neural_spatial_model.cc:390 Output symbol table doesn't contain symbol: ^
+11-28 07:37:33.441  1547  2423 W native  : neural_spatial_model.cc:390 Output symbol table doesn't contain symbol: _
+11-28 07:37:33.441  1547  2423 W native  : neural_spatial_model.cc:390 Output symbol table doesn't contain symbol: `
+11-28 07:37:33.441  1547  2423 W native  : neural_spatial_model.cc:390 Output symbol table doesn't contain symbol: {
+11-28 07:37:33.441  1547  2423 W native  : neural_spatial_model.cc:390 Output symbol table doesn't contain symbol: |
+11-28 07:37:33.441  1547  2423 W native  : neural_spatial_model.cc:390 Output symbol table doesn't contain symbol: }
+11-28 07:37:33.441  1547  2423 W native  : neural_spatial_model.cc:390 Output symbol table doesn't contain symbol: ~
+11-28 07:37:33.511  5941  5941 W IInputConnectionWrapper: beginBatchEdit on inactive InputConnection
+11-28 07:37:33.511  5941  5941 W IInputConnectionWrapper: endBatchEdit on inactive InputConnection
+11-28 07:37:33.511  5941  5941 W IInputConnectionWrapper: setComposingRegion on inactive InputConnection
+11-28 07:37:33.587  1547  2423 I native  : input-context-store.cc:173 Ignoring stale client request for FetchSuggestions
+11-28 07:37:33.590  1547  1547 W InputContextProxy: InputContextProxy.applyClientDiffInternal():832 Ignore [FetchSuggestions] diff due to stale request: 74<75, inputStateId=33, lastInputStateId=33
+11-28 07:37:34.055  5941  5955 W System  : A resource failed to call release.
+11-28 07:37:34.201  1547  1547 W SessionManager: SessionManager.beginSession():53 Try to begin an already begun session [INPUT_SESSION], end it first
+11-28 07:37:34.274  1547  1547 I KeyboardViewUtil: KeyboardViewUtil.getKeyboardHeightRatio():128 systemKeyboardHeightRatio:1.000000; userKeyboardHeightRatio:1.000000.
+11-28 07:37:34.274  1547  1547 I AndroidIME: AbstractIme.onActivate():84 LatinIme.onActivate() : EditorInfo = Package = com.shiftrovia.app : Type = Text : Learning = Enable : Suggestion = Show : AutoCorrection = Enable : Microphone = Show : NoPersonalizedLearning = Disable : AutoStartVoiceInput = Disable, IncognitoMode = false
+11-28 07:37:34.274  1547  1547 I Delight5Facilitator: Delight5Facilitator.initializeForIme():561 initializeForIme() : Locale = [en_US], layout = qwerty
+11-28 07:37:34.274  1547  1547 I VoiceInputManagerWrapper: VoiceInputManagerWrapper.cancelShutdown():55 cancelShutdown()
+11-28 07:37:34.274  1547  1547 I VoiceInputManagerWrapper: VoiceInputManagerWrapper.syncLanguagePacks():67 syncLanguagePacks()
+11-28 07:37:34.280  1547  1547 I KeyboardWrapper: KeyboardWrapper.consumeEvent():264 Skip consuming an event as current keyboard is deactivated (state=0, keyboard existence=true)
+11-28 07:37:34.281  1547  6185 I SpeechFactory: SpeechRecognitionFactory.maybeScheduleAutoPackDownloadForFallback():160 maybeScheduleAutoPackDownloadForFallback()
+11-28 07:37:34.281  1547  6185 I FallbackOnDeviceRecognitionProvider: FallbackOnDeviceRecognitionProvider.maybeScheduleAutoPackDownload():197 maybeScheduleAutoPackDownload() for language tag en-US
+11-28 07:37:34.291  1547  1547 W KeyboardModeManager: KeyboardModeManager.setInputView():302 setInputView() : inputView = com.google.android.apps.inputmethod.libs.framework.core.InputView{992b3f9 V.E...... ......ID 0,0-1920,1092}
+11-28 07:37:34.292  1547  1547 I ConversationToQueryExtension: ConversationToQueryExtension.isEnabledForHostApp():252 Conv2Query not enabled due to current app [com.shiftrovia.app] not in whitelist
+11-28 07:37:34.292  1547  1547 I ConversationToQueryExtension: ConversationToQueryExtension.onActivate():162 onActivate() : Disabled by unsupported host app
+11-28 07:37:34.292  1547  1547 I VoiceImeExtension: VoiceImeExtension.shouldStartVoiceInputAutomatically():336 No private IME option set to start voice input.
+11-28 07:37:34.504  1547  1547 W TooltipLifecycleManager: TooltipLifecycleManager.dismissTooltip():130 dismissTooltip(): tooltip with id inline_suggestion_tooltip not found in tooltipManager.
+11-28 07:37:34.504  1547  1547 W TooltipLifecycleManager: TooltipLifecycleManager.dismissTooltip():130 dismissTooltip(): tooltip with id inline_suggestion_tooltip not found in tooltipManager.
+11-28 07:37:34.507  1547  1547 I KeyboardWrapper: KeyboardWrapper.consumeEvent():264 Skip consuming an event as current keyboard is deactivated (state=0, keyboard existence=true)
+11-28 07:37:34.507  1547  1547 I VoiceInputManagerWrapper: VoiceInputManagerWrapper.shutdown():77 shutdown()
+11-28 07:37:34.507  1547  1547 I AndroidIME: AbstractIme.onDeactivate():161 LatinIme.onDeactivate()
+11-28 07:37:34.508  1547  2423 W Delight5Decoder: Delight5DecoderWrapper.shouldAbandonMessage():1701 Detected old [FetchSuggestions] request in background: 79<80, shouldAbandonMessage=true
+11-28 07:37:34.521  5941  5941 W IInputConnectionWrapper: beginBatchEdit on inactive InputConnection
+11-28 07:37:34.521  5941  5941 W IInputConnectionWrapper: endBatchEdit on inactive InputConnection
+11-28 07:37:34.521  5941  5941 W IInputConnectionWrapper: setComposingRegion on inactive InputConnection
+11-28 07:37:34.750   500   536 D EventSequenceValidator: Transition from ACTIVITY_FINISHED to INTENT_STARTED
+11-28 07:37:34.753   421   421 I perfetto: ing_service_impl.cc:758 Configured tracing session 7, #sources:1, duration:5000 ms, #buffers:1, total buffer size:4096 KB, total sessions:2, uid:1071 session name: ""
+11-28 07:37:34.753   420   420 I perfetto: probes_producer.cc:230  Ftrace setup (target_buf=7)
+11-28 07:37:34.754   500   536 D EventSequenceValidator: Transition from INTENT_STARTED to ACTIVITY_LAUNCHED
+11-28 07:37:34.754  5941  5941 D LifecycleMonitor: Lifecycle status change: com.shiftrovia.app.MainActivity@e101a4b in: PAUSED
+11-28 07:37:34.754  5941  5941 V ActivityScenario: Update currentActivityStage to PAUSED, currentActivity=com.shiftrovia.app.MainActivity@e101a4b
+11-28 07:37:34.810   500   536 D EventSequenceValidator: Transition from ACTIVITY_LAUNCHED to ACTIVITY_CANCELLED
+11-28 07:37:34.825  1547  1617 I PeriodicStatsRunner: PeriodicStatsRunner.call():180 call()
+11-28 07:37:34.825  1547  1617 I PeriodicStatsRunner: PeriodicStatsRunner.call():184 No submit PeriodicStats since input started.
+11-28 07:37:34.927   500  6057 D HostConnection: HostConnection::get() New Host Connection established 0x7c0b3bb002d0, tid 6057
+11-28 07:37:34.929   349   349 E Layer   : [Surface(name=Task=1)/@0xc876d29 - animation-leash#0] No local sync point found
+11-28 07:37:34.929   349   349 I chatty  : uid=1000(system) /system/bin/surfaceflinger identical 1 line
+11-28 07:37:34.929   349   349 E Layer   : [Surface(name=Task=1)/@0xc876d29 - animation-leash#0] No local sync point found
+11-28 07:37:34.929   349   349 E Layer   : [Surface(name=Task=13)/@0x1a74282 - animation-leash#0] No local sync point found
+11-28 07:37:34.929   349   349 I chatty  : uid=1000(system) /system/bin/surfaceflinger identical 1 line
+11-28 07:37:34.929   349   349 E Layer   : [Surface(name=Task=13)/@0x1a74282 - animation-leash#0] No local sync point found
+11-28 07:37:34.934   500  6057 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID_EMU_vulkan ANDROID_EMU_deferred_vulkan_commands ANDROID_EMU_vulkan_null_optional_strings ANDROID_EMU_vulkan_create_resources_with_requirements ANDROID_EMU_YUV_Cache ANDROID_EMU_vulkan_ignored_handles ANDROID_EMU_has_shared_slots_host_memory_allocator ANDROID_EMU_vulkan_free_memory_sync ANDROID_EMU_vulkan_shader_float16_int8 ANDROID_EMU_vulkan_async_queue_submit ANDROID_EMU_sync_buffer_data ANDROID_EMU_vulkan_async_qsri ANDROID_EMU_read_color_buffer_dma ANDROID_EMU_hwc_color_transform ANDROID_EMU_hwc_display_power_mode GL_OES_EGL_image_external_essl3 GL_OES_vertex_array_object GL_KHR_texture_compression_astc_ldr ANDROID_EMU_host_side_tracing ANDROID_EMU_gles_max_version_3_0
+11-28 07:37:34.948   349   349 E Layer   : [Surface(name=Task=1)/@0xc876d29 - animation-leash#0] No local sync point found
+11-28 07:37:34.948   349   349 E Layer   : [Surface(name=Task=13)/@0x1a74282 - animation-leash#0] No local sync point found
+11-28 07:37:34.978  5941  5941 D LifecycleMonitor: Lifecycle status change: com.shiftrovia.app.MainActivity@e101a4b in: STOPPED
+11-28 07:37:34.982   349   349 E Layer   : [Surface(name=Task=1)/@0xc876d29 - animation-leash#0] No local sync point found
+11-28 07:37:34.982   349   349 E Layer   : [Surface(name=Task=13)/@0x1a74282 - animation-leash#0] No local sync point found
+11-28 07:37:35.013  5941  5941 V ActivityScenario: Update currentActivityStage to STOPPED, currentActivity=com.shiftrovia.app.MainActivity@e101a4b
+11-28 07:37:35.014   349   349 E Layer   : [Surface(name=Task=1)/@0xc876d29 - animation-leash#0] No local sync point found
+11-28 07:37:35.014   349   349 E Layer   : [Surface(name=Task=13)/@0x1a74282 - animation-leash#0] No local sync point found
+11-28 07:37:35.021   500  6057 D EGL_emulation: eglCreateContext: 0x7c0b2bb9bff0: maj 3 min 0 rcv 3
+11-28 07:37:35.032  2052  2510 W ThreadPoolDumper: Queue length for executor EventBus is now 13. Perhaps some tasks are too long, or the pool is too small.
+11-28 07:37:35.043  2052  2052 I BgTaskExecutorImpl: Starting EXCLUSIVE background task TNG_MINUS_ONE_SYNC.
+11-28 07:37:35.046   349   349 E Layer   : [Surface(name=Task=1)/@0xc876d29 - animation-leash#0] No local sync point found
+11-28 07:37:35.046   349   349 E Layer   : [Surface(name=Task=13)/@0x1a74282 - animation-leash#0] No local sync point found
+11-28 07:37:35.080   500  6057 D EGL_emulation: eglMakeCurrent: 0x7c0b2bb9bff0: ver 3 0 (tinfo 0x7c0acbc02090) (first time)
+11-28 07:37:35.095  2052  2510 I TngMinusOneSync: Syncing TNG:-1
+11-28 07:37:35.097   349   349 E Layer   : [Surface(name=Task=1)/@0xc876d29 - animation-leash#0] No local sync point found
+11-28 07:37:35.097   349   349 E Layer   : [Surface(name=Task=13)/@0x1a74282 - animation-leash#0] No local sync point found
+11-28 07:37:35.099  1547  1617 I PeriodicStatsRunner: PeriodicStatsRunner.call():180 call()
+11-28 07:37:35.099  1547  1617 I PeriodicStatsRunner: PeriodicStatsRunner.call():184 No submit PeriodicStats since input started.
+11-28 07:37:35.106  2052  2446 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.googlequicksearchbox/files/sharedminusonemodule/shared/SharedMinusOneData.pb.tmp
+11-28 07:37:35.113   349   349 E Layer   : [Surface(name=Task=1)/@0xc876d29 - animation-leash#0] No local sync point found
+11-28 07:37:35.113   349   349 E Layer   : [Surface(name=Task=13)/@0x1a74282 - animation-leash#0] No local sync point found
+11-28 07:37:35.144   939   955 I s.nexuslaunche: NativeAlloc concurrent copying GC freed 11583(680KB) AllocSpace objects, 4(160KB) LOS objects, 49% free, 3850KB/7701KB, paused 16us total 225.342ms
+11-28 07:37:35.145   939   957 W System  : A resource failed to call release.
+11-28 07:37:35.146   939   957 I chatty  : uid=10153(com.google.android.apps.nexuslauncher) FinalizerDaemon identical 5 lines
+11-28 07:37:35.146   939   957 W System  : A resource failed to call release.
+11-28 07:37:35.167   349   349 E Layer   : [Surface(name=Task=1)/@0xc876d29 - animation-leash#0] No local sync point found
+11-28 07:37:35.167   349   349 E Layer   : [Surface(name=Task=13)/@0x1a74282 - animation-leash#0] No local sync point found
+11-28 07:37:35.210  5941  5941 D LifecycleMonitor: Lifecycle status change: com.shiftrovia.app.MainActivity@e101a4b in: DESTROYED
+11-28 07:37:35.210  5941  5941 V ActivityScenario: Update currentActivityStage to DESTROYED, currentActivity=null
+11-28 07:37:35.224   738   760 I ndroid.systemu: NativeAlloc concurrent copying GC freed 7979(392KB) AllocSpace objects, 0(0B) LOS objects, 49% free, 7772KB/15MB, paused 11us total 318.973ms
+11-28 07:37:35.234  5941  5962 D IdlingRegistry: Unregistering idling resources: [androidx.compose.ui.test.EspressoLink@971645b]
+11-28 07:37:35.244  5941  5962 I TestRunner: finished: fixedShiftAndCustomRotaSaveThroughRealForms(com.shiftrovia.app.PlanningControlsTest)

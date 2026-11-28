@@ -15,3 +15,8 @@ The user can delete local records, attachments and cached entitlement proofs fro
 Before release, complete and review: controller identification; contact and rights-request process; applicable legal bases; retention and deletion details; platform-specific disclosures; provider-specific voice handling; children/audience policy; and any later optional service/analytics changes. Verify actual device behaviour and the final APK's data collection before using this draft.
 
 Salary-extension disclosure: annual salary inputs, period amounts, bonus/adjustment explanations and continuation choices are stored locally and included in user-requested encrypted backups and salary snapshots. The assistant computes on device. Draft requests are not sent to a remote AI service. Optional recognition uses the user's installed provider after notice. Explicit Read summary passes summary text to an installed TTS provider with an offline-capable voice selected; that provider's settings and privacy terms still apply. Edited enquiries are copied only on request and are never sent automatically.
+
+
+### Personal workload preferences and setup
+
+Optional workload checks combine your recorded shifts locally. The daily reminder, when enabled, uses generic notification text and does not include employer or pay information. Android permissions and power settings affect delivery. Language/display choices, setup completion, workload thresholds and reminder choices are device preferences and are not included in the encrypted records backup. Help search runs locally and sends no enquiry. No new account, analytics service or remote AI is used by these features.

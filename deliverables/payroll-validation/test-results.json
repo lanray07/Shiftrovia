@@ -5,7 +5,7 @@
     "failures": 0,
     "errors": 0,
     "skipped": 0,
-    "timestamp": "2026-11-27T21:25:17.843Z",
+    "timestamp": "2026-11-28T06:32:19.528Z",
     "cases": [
       {
         "name": "multibyteLinesStayWithinLimit",
@@ -23,7 +23,7 @@
     "failures": 0,
     "errors": 0,
     "skipped": 0,
-    "timestamp": "2026-11-27T21:25:17.937Z",
+    "timestamp": "2026-11-28T06:32:19.847Z",
     "cases": [
       {
         "name": "tamperingIsAuthenticated",
@@ -57,7 +57,7 @@
     "failures": 0,
     "errors": 0,
     "skipped": 0,
-    "timestamp": "2026-11-27T21:25:20.681Z",
+    "timestamp": "2026-11-28T06:32:25.740Z",
     "cases": [
       {
         "name": "automaticOvertimeRequiresExplicitSeparateArrangement",
@@ -99,7 +99,7 @@
     "failures": 0,
     "errors": 0,
     "skipped": 0,
-    "timestamp": "2026-11-27T21:25:20.840Z",
+    "timestamp": "2026-11-28T06:32:25.902Z",
     "cases": [
       {
         "name": "fortnightIncludesDayBeforeAnchor",
@@ -125,7 +125,7 @@
     "failures": 0,
     "errors": 0,
     "skipped": 0,
-    "timestamp": "2026-11-27T21:25:20.866Z",
+    "timestamp": "2026-11-28T06:32:25.921Z",
     "cases": [
       {
         "name": "unpaidOverridesOverlappingPaidBreak",
@@ -371,7 +371,7 @@
     "failures": 0,
     "errors": 0,
     "skipped": 0,
-    "timestamp": "2026-11-27T21:25:21.367Z",
+    "timestamp": "2026-11-28T06:32:26.594Z",
     "cases": [
       {
         "name": "requestedLeaveDoesNotReduceApprovedBalance",
@@ -409,7 +409,7 @@
     "failures": 0,
     "errors": 0,
     "skipped": 0,
-    "timestamp": "2026-11-27T21:25:21.389Z",
+    "timestamp": "2026-11-28T06:32:26.615Z",
     "cases": [
       {
         "name": "todayBeforeNineIsIncludedButDeliveredReminderAdvances",
@@ -431,7 +431,7 @@
     "failures": 0,
     "errors": 0,
     "skipped": 0,
-    "timestamp": "2026-11-27T21:25:21.398Z",
+    "timestamp": "2026-11-28T06:32:26.627Z",
     "cases": [
       {
         "name": "missingHourlyRatesRemainUnknownWhileKnownAllowancesStayVisible",
@@ -532,12 +532,78 @@
     ]
   },
   {
+    "name": "com.shiftrovia.core.WorkloadAlertsTest",
+    "tests": 14,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "timestamp": "2026-11-28T06:32:26.745Z",
+    "cases": [
+      {
+        "name": "disabledHasNoAlerts",
+        "status": "PASS"
+      },
+      {
+        "name": "displayZoneControlsDays",
+        "status": "PASS"
+      },
+      {
+        "name": "midnightEndDoesNotOccupyNextDay",
+        "status": "PASS"
+      },
+      {
+        "name": "overlapsAcrossEmployersCountOnce",
+        "status": "PASS"
+      },
+      {
+        "name": "invalidThresholdsRejected",
+        "status": "PASS"
+      },
+      {
+        "name": "restUsesPreviousPeriodAndExactThresholdIsAccepted",
+        "status": "PASS"
+      },
+      {
+        "name": "overnightOccupiesBothDates",
+        "status": "PASS"
+      },
+      {
+        "name": "futureWorkOutsideRangeCannotAlert",
+        "status": "PASS"
+      },
+      {
+        "name": "consecutiveDaysCrossViewingBoundaryAndEmployers",
+        "status": "PASS"
+      },
+      {
+        "name": "adjacentWorkHasZeroRestButNoOverlap",
+        "status": "PASS"
+      },
+      {
+        "name": "dstRestUsesElapsedTime",
+        "status": "PASS"
+      },
+      {
+        "name": "cancelledIsExcluded",
+        "status": "PASS"
+      },
+      {
+        "name": "nestedWorkCannotInventRest",
+        "status": "PASS"
+      },
+      {
+        "name": "zeroDisablesThresholds",
+        "status": "PASS"
+      }
+    ]
+  },
+  {
     "name": "com.shiftrovia.core.WorkloadTest",
     "tests": 3,
     "failures": 0,
     "errors": 0,
     "skipped": 0,
-    "timestamp": "2026-11-27T21:25:21.508Z",
+    "timestamp": "2026-11-28T06:32:26.771Z",
     "cases": [
       {
         "name": "nestedOverlapDoesNotInventRest",
@@ -554,12 +620,38 @@
     ]
   },
   {
+    "name": "com.shiftrovia.app.DisplayPreferencesTest",
+    "tests": 4,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "timestamp": "2026-11-28T07:04:58.921Z",
+    "cases": [
+      {
+        "name": "regionChangesFormattingWithoutChangingLanguage",
+        "status": "PASS"
+      },
+      {
+        "name": "deviceClockAndTwelveHourChoices",
+        "status": "PASS"
+      },
+      {
+        "name": "isoDateAndTwentyFourHourAreExplicit",
+        "status": "PASS"
+      },
+      {
+        "name": "invalidRegionCurrencyAndClockFail",
+        "status": "PASS"
+      }
+    ]
+  },
+  {
     "name": "com.shiftrovia.app.FormatsTest",
     "tests": 6,
     "failures": 0,
     "errors": 0,
     "skipped": 0,
-    "timestamp": "2026-11-27T21:31:25.688Z",
+    "timestamp": "2026-11-28T07:04:59.122Z",
     "cases": [
       {
         "name": "yenUsesNoFractionalDigits",
@@ -588,12 +680,30 @@
     ]
   },
   {
+    "name": "com.shiftrovia.app.PayContextTest",
+    "tests": 2,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "timestamp": "2026-11-28T07:04:59.298Z",
+    "cases": [
+      {
+        "name": "midnightBoundaryUsesConfiguredPayZone",
+        "status": "PASS"
+      },
+      {
+        "name": "configuredZoneIsEmployerScopedAndFallbackIsExplicit",
+        "status": "PASS"
+      }
+    ]
+  },
+  {
     "name": "com.shiftrovia.app.ReceiptTokenTest",
     "tests": 7,
     "failures": 0,
     "errors": 0,
     "skipped": 0,
-    "timestamp": "2026-11-27T21:31:25.773Z",
+    "timestamp": "2026-11-28T07:04:59.609Z",
     "cases": [
       {
         "name": "wrongUserIsRejected",
@@ -631,7 +741,7 @@
     "failures": 0,
     "errors": 0,
     "skipped": 0,
-    "timestamp": "2026-11-27T21:31:26.905Z",
+    "timestamp": "2026-11-28T07:05:01.282Z",
     "cases": [
       {
         "name": "csvEscapesQuotationMarksAndFormulaStarts",

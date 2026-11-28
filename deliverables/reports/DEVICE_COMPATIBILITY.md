@@ -1,12 +1,12 @@
 # Device and voice capability report
 
-Date: 27 November 2026. No physical Fire model is certified.
+Date: 28 November 2026. No physical Fire model is certified.
 
 | Configuration | Status | Evidence |
 
 |---|---|---|
 
-| Native API 30 Android emulator | PASS | GitHub Actions run 46070687613, commit ce6678c; all 18 instrumented tests passed. KVM, x86_64 google_apis image, tablet window 1920×1200, density 240. Native Compose captures exclude system chrome. |
+| Native API 30 Android emulator | PASS | GitHub Actions run 46121751920, commit 2189c19; all 21 instrumented tests passed. KVM, x86_64 google_apis image, tablet window 1920×1200, density 240. Native Compose captures exclude system chrome. |
 
 | Payslip entry and correction | PASS | Actual manual form entry, £70 review, corrected match, immutable prior revision. |
 
@@ -35,3 +35,6 @@ English, French, Spanish, German and Arabic have explicit command dictionaries. 
 Record model, Fire OS/API, ABI, RAM, screen density, orientation, locale/font scaling, accessibility service, recognizer and TTS provider. Exercise onboarding, jobs/rates, timers across restart, scheduled/cancelled work, overtime/DST/breaks, fixed payments, payslip correction/history, PDF import/preview/export, encrypted backup/restore/deletion, app lock/backgrounding, notification denial/reboot, offline core use and purchase/restore/cancellation. Hosted emulator evidence cannot certify physical Fire support.
 
 Salary/assistant extension: the exact-period salary comparison, edited enquiry copy, reviewed overnight draft, schema 3→4 migration and legacy backup upgrade passed on the emulator. Dictation and offline-capable TTS selection compile but remain NOT TESTED on physical providers/devices.
+
+
+Workload/setup extension: configured policy and display choices, real employer/pay-period/time-zone/shift creation, empty-install skip, repeated setup, local help search, Arabic RTL help, cross-employer in-app alerts, explicit notification receiver delivery and cancellation are exercised by the hosted native suite. These checks do not establish API 33+ permission-denial, force-stop/Doze, reboot delivery or physical Fire behavior. Workload scheduling is restored on launch/boot/clock/time-zone changes in source; OEM delivery remains unverified.

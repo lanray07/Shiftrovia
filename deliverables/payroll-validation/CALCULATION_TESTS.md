@@ -171,6 +171,27 @@ Tests: 24; failures: 0; errors: 0; skipped: 0.
 | localizedRelativeDate | PASS |
 | unconfirmedSalaryCannotMatch | PASS |
 
+## com.shiftrovia.core.WorkloadAlertsTest
+
+Tests: 14; failures: 0; errors: 0; skipped: 0.
+
+| Test | Status |
+|---|---|
+| disabledHasNoAlerts | PASS |
+| displayZoneControlsDays | PASS |
+| midnightEndDoesNotOccupyNextDay | PASS |
+| overlapsAcrossEmployersCountOnce | PASS |
+| invalidThresholdsRejected | PASS |
+| restUsesPreviousPeriodAndExactThresholdIsAccepted | PASS |
+| overnightOccupiesBothDates | PASS |
+| futureWorkOutsideRangeCannotAlert | PASS |
+| consecutiveDaysCrossViewingBoundaryAndEmployers | PASS |
+| adjacentWorkHasZeroRestButNoOverlap | PASS |
+| dstRestUsesElapsedTime | PASS |
+| cancelledIsExcluded | PASS |
+| nestedWorkCannotInventRest | PASS |
+| zeroDisablesThresholds | PASS |
+
 ## com.shiftrovia.core.WorkloadTest
 
 Tests: 3; failures: 0; errors: 0; skipped: 0.
@@ -180,6 +201,17 @@ Tests: 3; failures: 0; errors: 0; skipped: 0.
 | nestedOverlapDoesNotInventRest | PASS |
 | overnightWorkCountsBothDatesAndCancelledWorkIsExcluded | PASS |
 | adjacentShiftsAreNotOverlapping | PASS |
+
+## com.shiftrovia.app.DisplayPreferencesTest
+
+Tests: 4; failures: 0; errors: 0; skipped: 0.
+
+| Test | Status |
+|---|---|
+| regionChangesFormattingWithoutChangingLanguage | PASS |
+| deviceClockAndTwelveHourChoices | PASS |
+| isoDateAndTwentyFourHourAreExplicit | PASS |
+| invalidRegionCurrencyAndClockFail | PASS |
 
 ## com.shiftrovia.app.FormatsTest
 
@@ -193,6 +225,15 @@ Tests: 6; failures: 0; errors: 0; skipped: 0.
 | grossDifferenceKeepsItsSign | PASS |
 | unknownIsNeverRenderedAsZero | PASS |
 | germanFormattingUsesCommaForCurrencyFraction | PASS |
+
+## com.shiftrovia.app.PayContextTest
+
+Tests: 2; failures: 0; errors: 0; skipped: 0.
+
+| Test | Status |
+|---|---|
+| midnightBoundaryUsesConfiguredPayZone | PASS |
+| configuredZoneIsEmployerScopedAndFallbackIsExplicit | PASS |
 
 ## com.shiftrovia.app.ReceiptTokenTest
 

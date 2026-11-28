@@ -1,0 +1,5 @@
+11-28 07:37:11.128  5941  5962 I TestRunner: started: versionThreeBackupUpgradesWithoutInventingSalary(com.shiftrovia.app.BackupTest)
+11-28 07:37:12.543  5941  5971 D ProfileInstaller: Installing profile for com.shiftrovia.app
+11-28 07:37:14.416  1479  5354 I Vision  : Requesting optional module download of ocr.
+11-28 07:37:14.416  1479  5354 I Vision  : Checking for download completion for 164817 -- ocr
+11-28 07:37:14.912  5941  5962 I TestRunner: finished: versionThreeBackupUpgradesWithoutInventingSalary(com.shiftrovia.app.BackupTest)

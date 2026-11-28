@@ -1,0 +1,94 @@
+11-28 07:39:13.345  5941  5962 I TestRunner: started: freshInstallCanSkipWithoutCreatingRecordsAndRepeatSetup(com.shiftrovia.app.WorkloadSetupUiTest)
+11-28 07:39:13.348  5941  5962 D IdlingRegistry: Registering idling resources: [androidx.compose.ui.test.EspressoLink@a2c930d]
+11-28 07:39:13.354  5941  5962 W Settings: Setting always_finish_activities has moved from android.provider.Settings.System to android.provider.Settings.Global, returning read-only value.
+11-28 07:39:13.356   500   536 D EventSequenceValidator: Transition from ACTIVITY_CANCELLED to INTENT_STARTED
+11-28 07:39:13.357   421   421 I perfetto: ing_service_impl.cc:758 Configured tracing session 12, #sources:1, duration:5000 ms, #buffers:1, total buffer size:4096 KB, total sessions:2, uid:1071 session name: ""
+11-28 07:39:13.357   420   420 I perfetto: probes_producer.cc:230  Ftrace setup (target_buf=12)
+11-28 07:39:13.359   500   536 D EventSequenceValidator: Transition from INTENT_STARTED to ACTIVITY_LAUNCHED
+11-28 07:39:13.372  5941  5941 D LifecycleMonitor: Lifecycle status change: com.shiftrovia.app.MainActivity@1f5597d in: PRE_ON_CREATE
+11-28 07:39:13.372  5941  5941 V ActivityScenario: Activity lifecycle changed event received but ignored because the reported transition was not ON_CREATE while the last known transition was PRE_ON_CREATE
+11-28 07:39:13.378  5941  5941 D LifecycleMonitor: Lifecycle status change: com.shiftrovia.app.MainActivity@1f5597d in: CREATED
+11-28 07:39:13.379  5941  5941 V ActivityScenario: Update currentActivityStage to CREATED, currentActivity=com.shiftrovia.app.MainActivity@1f5597d
+11-28 07:39:13.388  5941  5941 D LifecycleMonitor: Lifecycle status change: com.shiftrovia.app.MainActivity@1f5597d in: STARTED
+11-28 07:39:13.388  5941  5941 V ActivityScenario: Update currentActivityStage to STARTED, currentActivity=com.shiftrovia.app.MainActivity@1f5597d
+11-28 07:39:13.388  5941  5941 D LifecycleMonitor: Lifecycle status change: com.shiftrovia.app.MainActivity@1f5597d in: RESUMED
+11-28 07:39:13.388  5941  5941 V ActivityScenario: Update currentActivityStage to RESUMED, currentActivity=com.shiftrovia.app.MainActivity@1f5597d
+11-28 07:39:13.456  5988  5988 I TTS.GoogleTTSService: Creating Google TTS service, version 22.10.313224691
+11-28 07:39:13.457  5941  5941 I TextToSpeech: Sucessfully bound to com.google.android.tts
+11-28 07:39:13.473  5988  5988 W TTS.Dispatcher: No network voice found, will fall back to local immediately
+11-28 07:39:13.509  5941  5941 I TextToSpeech: Connected to ComponentInfo{com.google.android.tts/com.google.android.tts.service.GoogleTTSService}
+11-28 07:39:13.510   500   541 D ArtManagerInternalImpl: /data/misc/iorapd/com.shiftrovia.app/3/com.shiftrovia.app.MainActivity/compiled_traces/compiled_trace.pb doesn't exist
+11-28 07:39:13.510   500   541 I ActivityTaskManager: Displayed com.shiftrovia.app/.MainActivity: +153ms
+11-28 07:39:13.510   500   536 D EventSequenceValidator: Transition from ACTIVITY_LAUNCHED to ACTIVITY_FINISHED
+11-28 07:39:13.530  2052  2987 I PBSessionCacheImpl: Deleted sessionId[9026587292118677] from persistence.
+11-28 07:39:13.541  5988  6232 W TTS.Dispatcher: The requested voice is not available for this app identifier
+11-28 07:39:13.542  5988  6232 I TTS.GoogleTTSServiceImp: currentLocale = en-US
+11-28 07:39:13.544  5988  6232 W TTS.Dispatcher: The requested voice is not available for this app identifier
+11-28 07:39:13.544  2052  2510 W SearchServiceCore: Abort, client detached.
+11-28 07:39:13.544  5988  6232 I TTS.GoogleTTSServiceImp: For default lang en-us is name en-US-language (en-us-x-sfg-server)
+11-28 07:39:13.546  5941  6022 I TextToSpeech: Set up connection to ComponentInfo{com.google.android.tts/com.google.android.tts.service.GoogleTTSService}
+11-28 07:39:13.860  5941  5941 D LifecycleMonitor: Lifecycle status change: com.shiftrovia.app.MainActivity@1f5597d in: PAUSED
+11-28 07:39:13.860  5941  5941 V ActivityScenario: Update currentActivityStage to PAUSED, currentActivity=com.shiftrovia.app.MainActivity@1f5597d
+11-28 07:39:13.863  5941  5941 D LifecycleMonitor: Lifecycle status change: com.shiftrovia.app.MainActivity@1f5597d in: STOPPED
+11-28 07:39:13.863  5941  5941 V ActivityScenario: Update currentActivityStage to STOPPED, currentActivity=com.shiftrovia.app.MainActivity@1f5597d
+11-28 07:39:13.870  5941  5941 D LifecycleMonitor: Lifecycle status change: com.shiftrovia.app.MainActivity@1f5597d in: DESTROYED
+11-28 07:39:13.870  5941  5941 V ActivityScenario: Update currentActivityStage to DESTROYED, currentActivity=null
+11-28 07:39:13.876  5941  5941 D LifecycleMonitor: Lifecycle status change: com.shiftrovia.app.MainActivity@ebd13d3 in: PRE_ON_CREATE
+11-28 07:39:13.876  5941  5941 V ActivityScenario: Activity lifecycle changed event received but ignored because the reported transition was not ON_CREATE while the last known transition was DESTROYED
+11-28 07:39:13.882  5941  5941 D LifecycleMonitor: Lifecycle status change: com.shiftrovia.app.MainActivity@ebd13d3 in: CREATED
+11-28 07:39:13.883  5941  5941 V ActivityScenario: Update currentActivityStage to CREATED, currentActivity=com.shiftrovia.app.MainActivity@ebd13d3
+11-28 07:39:13.884  5941  5941 D LifecycleMonitor: Lifecycle status change: com.shiftrovia.app.MainActivity@ebd13d3 in: STARTED
+11-28 07:39:13.884  5941  5941 V ActivityScenario: Update currentActivityStage to STARTED, currentActivity=com.shiftrovia.app.MainActivity@ebd13d3
+11-28 07:39:13.884  5941  5941 D LifecycleMonitor: Lifecycle status change: com.shiftrovia.app.MainActivity@ebd13d3 in: RESUMED
+11-28 07:39:13.885  5941  5941 V ActivityScenario: Update currentActivityStage to RESUMED, currentActivity=com.shiftrovia.app.MainActivity@ebd13d3
+11-28 07:39:13.902  5941  5941 I TextToSpeech: Sucessfully bound to com.google.android.tts
+11-28 07:39:13.903  5988  5988 I TTS.GoogleTTSService: Creating Google TTS service, version 22.10.313224691
+11-28 07:39:13.904  5988  5988 W TTS.Dispatcher: No network voice found, will fall back to local immediately
+11-28 07:39:13.945  5941  5941 I TextToSpeech: Connected to ComponentInfo{com.google.android.tts/com.google.android.tts.service.GoogleTTSService}
+11-28 07:39:13.954  5988  6101 W TTS.Dispatcher: The requested voice is not available for this app identifier
+11-28 07:39:13.957  5988  6101 I TTS.GoogleTTSServiceImp: currentLocale = en-US
+11-28 07:39:13.957  5988  6101 W TTS.Dispatcher: The requested voice is not available for this app identifier
+11-28 07:39:13.957  5988  6101 I TTS.GoogleTTSServiceImp: For default lang en-us is name en-US-language (en-us-x-sfg-server)
+11-28 07:39:13.959  5941  6389 I TextToSpeech: Set up connection to ComponentInfo{com.google.android.tts/com.google.android.tts.service.GoogleTTSService}
+11-28 07:39:14.057   500   536 D EventSequenceValidator: Transition from ACTIVITY_FINISHED to INTENT_STARTED
+11-28 07:39:14.058   421   421 I perfetto: ing_service_impl.cc:758 Configured tracing session 13, #sources:1, duration:5000 ms, #buffers:1, total buffer size:4096 KB, total sessions:3, uid:1071 session name: ""
+11-28 07:39:14.058   420   420 I perfetto: probes_producer.cc:230  Ftrace setup (target_buf=13)
+11-28 07:39:14.061  5941  5941 D LifecycleMonitor: Lifecycle status change: com.shiftrovia.app.MainActivity@ebd13d3 in: PAUSED
+11-28 07:39:14.061  5941  5941 V ActivityScenario: Update currentActivityStage to PAUSED, currentActivity=com.shiftrovia.app.MainActivity@ebd13d3
+11-28 07:39:14.071   500   536 D EventSequenceValidator: Transition from INTENT_STARTED to ACTIVITY_LAUNCHED
+11-28 07:39:14.119   500   536 D EventSequenceValidator: Transition from ACTIVITY_LAUNCHED to ACTIVITY_CANCELLED
+11-28 07:39:14.250   500  6057 D HostConnection: HostConnection::get() New Host Connection established 0x7c0b3bb06d50, tid 6057
+11-28 07:39:14.253   500  6057 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID_EMU_vulkan ANDROID_EMU_deferred_vulkan_commands ANDROID_EMU_vulkan_null_optional_strings ANDROID_EMU_vulkan_create_resources_with_requirements ANDROID_EMU_YUV_Cache ANDROID_EMU_vulkan_ignored_handles ANDROID_EMU_has_shared_slots_host_memory_allocator ANDROID_EMU_vulkan_free_memory_sync ANDROID_EMU_vulkan_shader_float16_int8 ANDROID_EMU_vulkan_async_queue_submit ANDROID_EMU_sync_buffer_data ANDROID_EMU_vulkan_async_qsri ANDROID_EMU_read_color_buffer_dma ANDROID_EMU_hwc_color_transform ANDROID_EMU_hwc_display_power_mode GL_OES_EGL_image_external_essl3 GL_OES_vertex_array_object GL_KHR_texture_compression_astc_ldr ANDROID_EMU_host_side_tracing ANDROID_EMU_gles_max_version_3_0
+11-28 07:39:14.256   500  6057 D EGL_emulation: eglCreateContext: 0x7c0b2bb7f560: maj 3 min 0 rcv 3
+11-28 07:39:14.261   500  6057 D EGL_emulation: eglMakeCurrent: 0x7c0b2bb7f560: ver 3 0 (tinfo 0x7c0acbc02090) (first time)
+11-28 07:39:14.267  2052  2052 I BgTaskExecutorImpl: Starting EXCLUSIVE background task TNG_MINUS_ONE_SYNC.
+11-28 07:39:14.280   349   349 E Layer   : [Surface(name=Task=1)/@0xc876d29 - animation-leash#0] No local sync point found
+11-28 07:39:14.280   349   349 I chatty  : uid=1000(system) /system/bin/surfaceflinger identical 1 line
+11-28 07:39:14.280   349   349 E Layer   : [Surface(name=Task=1)/@0xc876d29 - animation-leash#0] No local sync point found
+11-28 07:39:14.280   349   349 E Layer   : [Surface(name=Task=19)/@0xae91d22 - animation-leash#0] No local sync point found
+11-28 07:39:14.280   349   349 I chatty  : uid=1000(system) /system/bin/surfaceflinger identical 1 line
+11-28 07:39:14.280   349   349 E Layer   : [Surface(name=Task=19)/@0xae91d22 - animation-leash#0] No local sync point found
+11-28 07:39:14.313   349   349 E Layer   : [Surface(name=Task=1)/@0xc876d29 - animation-leash#0] No local sync point found
+11-28 07:39:14.313   349   349 E Layer   : [Surface(name=Task=19)/@0xae91d22 - animation-leash#0] No local sync point found
+11-28 07:39:14.314  2052  2453 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.googlequicksearchbox/files/sharedminusonemodule/shared/SharedMinusOneData.pb.tmp
+11-28 07:39:14.315  2052  2510 I TngMinusOneSync: Syncing TNG:-1
+11-28 07:39:14.325  5941  5941 D LifecycleMonitor: Lifecycle status change: com.shiftrovia.app.MainActivity@ebd13d3 in: STOPPED
+11-28 07:39:14.325  5941  5941 V ActivityScenario: Update currentActivityStage to STOPPED, currentActivity=com.shiftrovia.app.MainActivity@ebd13d3
+11-28 07:39:14.346   349   349 E Layer   : [Surface(name=Task=1)/@0xc876d29 - animation-leash#0] No local sync point found
+11-28 07:39:14.346   349   349 E Layer   : [Surface(name=Task=19)/@0xae91d22 - animation-leash#0] No local sync point found
+11-28 07:39:14.363   349   349 E Layer   : [Surface(name=Task=1)/@0xc876d29 - animation-leash#0] No local sync point found
+11-28 07:39:14.363   349   349 E Layer   : [Surface(name=Task=19)/@0xae91d22 - animation-leash#0] No local sync point found
+11-28 07:39:14.411   939   955 I s.nexuslaunche: NativeAlloc concurrent copying GC freed 11734(566KB) AllocSpace objects, 0(0B) LOS objects, 49% free, 3846KB/7693KB, paused 15us total 168.339ms
+11-28 07:39:14.412   939   957 W System  : A resource failed to call release.
+11-28 07:39:14.412   939   957 I chatty  : uid=10153(com.google.android.apps.nexuslauncher) FinalizerDaemon identical 7 lines
+11-28 07:39:14.412   939   957 W System  : A resource failed to call release.
+11-28 07:39:14.414  5941  5941 D LifecycleMonitor: Lifecycle status change: com.shiftrovia.app.MainActivity@ebd13d3 in: DESTROYED
+11-28 07:39:14.418  5941  5941 V ActivityScenario: Update currentActivityStage to DESTROYED, currentActivity=null
+11-28 07:39:14.444   349   349 E Layer   : [Surface(name=Task=1)/@0xc876d29 - animation-leash#0] No local sync point found
+11-28 07:39:14.444   349   349 E Layer   : [Surface(name=Task=19)/@0xae91d22 - animation-leash#0] No local sync point found
+11-28 07:39:14.462  5941  5962 D IdlingRegistry: Unregistering idling resources: [androidx.compose.ui.test.EspressoLink@a2c930d]
+11-28 07:39:14.463   349   349 E Layer   : [Surface(name=Task=1)/@0xc876d29 - animation-leash#0] No local sync point found
+11-28 07:39:14.463   349   349 E Layer   : [Surface(name=Task=19)/@0xae91d22 - animation-leash#0] No local sync point found
+11-28 07:39:14.588   349   349 E Layer   : [Surface(name=Task=1)/@0xc876d29 - animation-leash#0] No local sync point found
+11-28 07:39:14.588   349   349 E Layer   : [Surface(name=Task=19)/@0xae91d22 - animation-leash#0] No local sync point found
+11-28 07:39:14.613  5941  5962 I TestRunner: finished: freshInstallCanSkipWithoutCreatingRecordsAndRepeatSetup(com.shiftrovia.app.WorkloadSetupUiTest)

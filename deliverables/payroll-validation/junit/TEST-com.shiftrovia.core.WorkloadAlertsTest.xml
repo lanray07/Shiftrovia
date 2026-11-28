@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.shiftrovia.core.WorkloadAlertsTest" tests="14" skipped="0" failures="0" errors="0" timestamp="2026-11-28T06:32:26.745Z" hostname="DESKTOP-MAKK9CA" time="0.023">
+  <properties/>
+  <testcase name="disabledHasNoAlerts" classname="com.shiftrovia.core.WorkloadAlertsTest" time="0.002"/>
+  <testcase name="displayZoneControlsDays" classname="com.shiftrovia.core.WorkloadAlertsTest" time="0.012"/>
+  <testcase name="midnightEndDoesNotOccupyNextDay" classname="com.shiftrovia.core.WorkloadAlertsTest" time="0.001"/>
+  <testcase name="overlapsAcrossEmployersCountOnce" classname="com.shiftrovia.core.WorkloadAlertsTest" time="0.0"/>
+  <testcase name="invalidThresholdsRejected" classname="com.shiftrovia.core.WorkloadAlertsTest" time="0.002"/>
+  <testcase name="restUsesPreviousPeriodAndExactThresholdIsAccepted" classname="com.shiftrovia.core.WorkloadAlertsTest" time="0.001"/>
+  <testcase name="overnightOccupiesBothDates" classname="com.shiftrovia.core.WorkloadAlertsTest" time="0.0"/>
+  <testcase name="futureWorkOutsideRangeCannotAlert" classname="com.shiftrovia.core.WorkloadAlertsTest" time="0.0"/>
+  <testcase name="consecutiveDaysCrossViewingBoundaryAndEmployers" classname="com.shiftrovia.core.WorkloadAlertsTest" time="0.001"/>
+  <testcase name="adjacentWorkHasZeroRestButNoOverlap" classname="com.shiftrovia.core.WorkloadAlertsTest" time="0.0"/>
+  <testcase name="dstRestUsesElapsedTime" classname="com.shiftrovia.core.WorkloadAlertsTest" time="0.001"/>
+  <testcase name="cancelledIsExcluded" classname="com.shiftrovia.core.WorkloadAlertsTest" time="0.001"/>
+  <testcase name="nestedWorkCannotInventRest" classname="com.shiftrovia.core.WorkloadAlertsTest" time="0.0"/>
+  <testcase name="zeroDisablesThresholds" classname="com.shiftrovia.core.WorkloadAlertsTest" time="0.001"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

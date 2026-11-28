@@ -1,0 +1,284 @@
+Starting a Gradle Daemon, 6 busy Daemons could not be reused, use --status for details
+> Task :core:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :core:processResources NO-SOURCE
+> Task :core:processTestResources NO-SOURCE
+> Task :core:compileKotlin
+> Task :core:compileJava NO-SOURCE
+> Task :core:classes UP-TO-DATE
+> Task :core:jar
+> Task :core:compileTestKotlin
+> Task :core:compileTestJava NO-SOURCE
+> Task :core:testClasses UP-TO-DATE
+
+> Task :core:test
+
+CalendarExportTest > multibyteLinesStayWithinLimit PASSED
+
+CalendarExportTest > utcTimesAndEscapedSummary PASSED
+
+EncryptedBackupTest > tamperingIsAuthenticated PASSED
+
+EncryptedBackupTest > shortPasswordRejected PASSED
+
+EncryptedBackupTest > repeatedBackupsUseDifferentSaltAndIv PASSED
+
+EncryptedBackupTest > invalidEnvelopeRejected PASSED
+
+EncryptedBackupTest > wrongPasswordDoesNotReturnPlaintext PASSED
+
+EncryptedBackupTest > portableRoundTrip PASSED
+
+FixedPaymentTest > automaticOvertimeRequiresExplicitSeparateArrangement PASSED
+
+FixedPaymentTest > unpaidBreakChangesAllocationButNotAgreedPayment PASSED
+
+FixedPaymentTest > mixedHourlyAndFixedIsRejected PASSED
+
+FixedPaymentTest > noPaidMinutesIsRejected PASSED
+
+FixedPaymentTest > fixedPaymentIsBasicPayWithoutInventingOvertime PASSED
+
+FixedPaymentTest > percentageAllowanceUsesFixedBase PASSED
+
+FixedPaymentTest > splitPeriodsKeepExactUnroundedShares PASSED
+
+FixedPaymentTest > explicitCurrencyRoundingIsAppliedOncePerCategory PASSED
+
+PayCalendarTest > fortnightIncludesDayBeforeAnchor PASSED
+
+PayCalendarTest > monthEndAnchorDoesNotDrift PASSED
+
+PayCalendarTest > leapMonthBoundary PASSED
+
+PayCalendarTest > monthlyMidmonth PASSED
+
+PayrollTest > unpaidOverridesOverlappingPaidBreak PASSED
+
+PayrollTest > partialMinutesNotRoundedPrematurely PASSED
+
+PayrollTest > negativeRateRejected PASSED
+
+PayrollTest > effectiveRatePreservesPast PASSED
+
+PayrollTest > requiredSeventyPoundDifference PASSED
+
+PayrollTest > bonusIsNotAssumedExpected PASSED
+
+PayrollTest > unpaidBreak PASSED
+
+PayrollTest > knownAllowanceSurvivesMissingRate PASSED
+
+PayrollTest > weeklyThresholdIncludesWorkBeforePeriodStart PASSED
+
+PayrollTest > springForwardContractual PASSED
+
+PayrollTest > endAtMidnightBelongsToPriorDay PASSED
+
+PayrollTest > offsettingComponentsStillRequireReview PASSED
+
+PayrollTest > weeklyOvertimeUsesPriorDays PASSED
+
+PayrollTest > springForwardElapsed PASSED
+
+PayrollTest > allowanceCanExcludeOvertime PASSED
+
+PayrollTest > autumnElapsed PASSED
+
+PayrollTest > additionalOvertimeNotDoubleCounted PASSED
+
+PayrollTest > missingRateIsIncomplete PASSED
+
+PayrollTest > weeklyContextMustBeConfirmed PASSED
+
+PayrollTest > wrongCurrencyBlocked PASSED
+
+PayrollTest > scheduledIsNotWorked PASSED
+
+PayrollTest > aboveEstimateIsNegativeDifference PASSED
+
+PayrollTest > unconfirmedSlipIsNotTrusted PASSED
+
+PayrollTest > invalidBreakRejected PASSED
+
+PayrollTest > wrongPeriodBlocked PASSED
+
+PayrollTest > negativeAdjustmentsAllowed PASSED
+
+PayrollTest > jpyPrecision PASSED
+
+PayrollTest > sameCurrencyEmployersRemainSeparated PASSED
+
+PayrollTest > regularPay PASSED
+
+PayrollTest > kwdPrecision PASSED
+
+PayrollTest > deductionsAreRecordedOnly PASSED
+
+PayrollTest > percentageAllowance PASSED
+
+PayrollTest > sameGrossWithMissingRateIsIncomplete PASSED
+
+PayrollTest > wrongEmployerBlocked PASSED
+
+PayrollTest > extremeExponentRejected PASSED
+
+PayrollTest > currencyCannotBeMixed PASSED
+
+PayrollTest > hoursMismatchIndependentOfPay PASSED
+
+PayrollTest > overlappingWorkNeedsReview PASSED
+
+PayrollTest > netReconciliationFlag PASSED
+
+PayrollTest > boundaryStartAllocation PASSED
+
+PayrollTest > fixedAllowance PASSED
+
+PayrollTest > cancelledDoesNotCount PASSED
+
+PayrollTest > allowanceWindowAcrossMidnight PASSED
+
+PayrollTest > boundaryEndAllocation PASSED
+
+PayrollTest > payPeriodSplitAndFixedAllowanceDoesNotDuplicate PASSED
+
+PayrollTest > excessiveDecimalPrecisionRejected PASSED
+
+PayrollTest > missingBreakdownIsNotFullMatch PASSED
+
+PayrollTest > paidBreakRemainsPaid PASSED
+
+PayrollTest > componentsNeedReconciliation PASSED
+
+PayrollTest > comparisonIsDeterministic PASSED
+
+PayrollTest > netNeverReplacesGross PASSED
+
+PayrollTest > autumnContractual PASSED
+
+PayrollTest > negativeHoursRejected PASSED
+
+PayrollTest > overlappingUnpaidBreaksAreUnioned PASSED
+
+PayrollTest > overtimeCannotExceedPaidWork PASSED
+
+PayrollTest > currencyPrecisionValidated PASSED
+
+PayrollTest > duplicateShiftRejected PASSED
+
+PayrollTest > overlappingOvertimeRulesChoosePriority PASSED
+
+PayrollTest > exactMatch PASSED
+
+PlanningTest > requestedLeaveDoesNotReduceApprovedBalance PASSED
+
+PlanningTest > ambiguousRotaTimeRequiresCorrection PASSED
+
+PlanningTest > fourDayRotationProducesFourShiftsInEightDays PASSED
+
+PlanningTest > regenerationPreservesEditedOccurrences PASSED
+
+PlanningTest > leapYearBoundary PASSED
+
+PlanningTest > hourlyLeaveAndEmployerIsolation PASSED
+
+PlanningTest > datesBeforeAnchorUseCycleCorrectly PASSED
+
+ReminderCadenceTest > todayBeforeNineIsIncludedButDeliveredReminderAdvances PASSED
+
+ReminderCadenceTest > localNineSurvivesDstAndUsesRequestedFrequency PASSED
+
+ReminderCadenceTest > monthEndDoesNotSkipFebruaryOrDrift PASSED
+
+SalaryAssistantTest > missingHourlyRatesRemainUnknownWhileKnownAllowancesStayVisible PASSED
+
+SalaryAssistantTest > exactDraftAndOvernightAreReviewable PASSED
+
+SalaryAssistantTest > salaryWorksWithoutInventedWorkOrHourlyRate PASSED
+
+SalaryAssistantTest > conflictingDatesRejected PASSED
+
+SalaryAssistantTest > adjustmentsRequireExplanation PASSED
+
+SalaryAssistantTest > recordedBonusAndExplainedAdjustmentHaveSeparateLedgerCategories PASSED
+
+SalaryAssistantTest > explicitExtrasUseRecordedRates PASSED
+
+SalaryAssistantTest > salaryRetainsRecordedWorkValidationGuards PASSED
+
+SalaryAssistantTest > salaryCannotCrossEmployerOrCurrencyScope PASSED
+
+SalaryAssistantTest > dstAmbiguityRequiresClarification PASSED
+
+SalaryAssistantTest > summariesRespectScope PASSED
+
+SalaryAssistantTest > annualCalculatorUsesExplicitPaymentCount PASSED
+
+SalaryAssistantTest > salaryDoesNotDoubleCountHourlyBaseOrExtras PASSED
+
+SalaryAssistantTest > overlappingAndPartialPeriodsBlock PASSED
+
+SalaryAssistantTest > missingSalaryMoneyStaysUnknownInTheComparisonRows PASSED
+
+SalaryAssistantTest > localeCaseFoldingAndArabicDiacriticsAreHandled PASSED
+
+SalaryAssistantTest > ambiguousDateRejected PASSED
+
+SalaryAssistantTest > adjustedSalaryNeedsExplanation PASSED
+
+SalaryAssistantTest > annualSnapshotIsIndependentOfFutureChanges PASSED
+
+SalaryAssistantTest > missingNextSalaryPeriodCannotSilentlyRevertToHourly PASSED
+
+SalaryAssistantTest > missingExtraRateBlocksComparison PASSED
+
+SalaryAssistantTest > unsupportedCompoundsDoNotMatchEmbeddedRelativeWords PASSED
+
+SalaryAssistantTest > localizedRelativeDate PASSED
+
+SalaryAssistantTest > unconfirmedSalaryCannotMatch PASSED
+
+WorkloadAlertsTest > disabledHasNoAlerts PASSED
+
+WorkloadAlertsTest > displayZoneControlsDays PASSED
+
+WorkloadAlertsTest > midnightEndDoesNotOccupyNextDay PASSED
+
+WorkloadAlertsTest > overlapsAcrossEmployersCountOnce PASSED
+
+WorkloadAlertsTest > invalidThresholdsRejected PASSED
+
+WorkloadAlertsTest > restUsesPreviousPeriodAndExactThresholdIsAccepted PASSED
+
+WorkloadAlertsTest > overnightOccupiesBothDates PASSED
+
+WorkloadAlertsTest > futureWorkOutsideRangeCannotAlert PASSED
+
+WorkloadAlertsTest > consecutiveDaysCrossViewingBoundaryAndEmployers PASSED
+
+WorkloadAlertsTest > adjacentWorkHasZeroRestButNoOverlap PASSED
+
+WorkloadAlertsTest > dstRestUsesElapsedTime PASSED
+
+WorkloadAlertsTest > cancelledIsExcluded PASSED
+
+WorkloadAlertsTest > nestedWorkCannotInventRest PASSED
+
+WorkloadAlertsTest > zeroDisablesThresholds PASSED
+
+WorkloadTest > nestedOverlapDoesNotInventRest PASSED
+
+WorkloadTest > overnightWorkCountsBothDatesAndCancelledWorkIsExcluded PASSED
+
+WorkloadTest > adjacentShiftsAreNotOverlapping PASSED
+
+[Incubating] Problems report is available at: file:///D:/App%20Projects/Shiftrovia/build/reports/problems/problems-report.html
+
+Deprecated Gradle features were used in this build, making it incompatible with Gradle 9.0.
+
+You can use '--warning-mode all' to show the individual deprecation warnings and determine if they come from your own scripts or plugins.
+
+For more on this, please refer to https://docs.gradle.org/8.13/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
+
+BUILD SUCCESSFUL in 1m 49s
+4 actionable tasks: 4 executed

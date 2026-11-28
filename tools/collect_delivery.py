@@ -26,7 +26,7 @@ def copy(source, destination):
 copy("app/build/outputs/apk/debug/app-debug.apk", f"android/debug/Shiftrovia-{version}-debug.apk")
 copy("app/build/outputs/apk/release/app-release-unsigned.apk", f"android/release/Shiftrovia-{version}-release-unsigned.apk")
 copy("app/build/outputs/apk/androidTest/debug/app-debug-androidTest.apk", f"android/tests/Shiftrovia-{version}-androidTest.apk")
-for name in ["verification-build.log", "final-build.log", "final-package.log", "salary-final-build.log", "salary-build.log", "localization-salary.log", "core-tests-verified.log", "backend-tests.log", "localization-final.log", "emulator-final-attempt.log", "emulator.log"]:
+for name in ["workload-native-package.log", "workload-backend-tests.log", "workload-final-build.log", "workload-core.log", "workload-compile.log", "workload-localization.log", "verification-build.log", "final-build.log", "final-package.log", "salary-final-build.log", "salary-build.log", "localization-salary.log", "core-tests-verified.log", "backend-tests.log", "localization-final.log", "emulator-final-attempt.log", "emulator.log"]:
     copy(name, "android/build-logs/" + name)
 copy("app/build/reports/lint-results-debug.html", "reports/lint-results-debug.html")
 copy("app/build/reports/lint-results-debug.xml", "reports/lint-results-debug.xml")

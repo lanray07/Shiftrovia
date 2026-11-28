@@ -1,0 +1,39 @@
+11-28 07:37:18.093  5941  5962 I TestRunner: started: salaryMigrationKeepsJobsAndAllowsSalaryRecords(com.shiftrovia.app.MigrationTest)
+11-28 07:37:18.110  4734  5626 W GH.DelegateICarSupplier: ICar release task failed.
+11-28 07:37:18.110  4734  5626 W GH.DelegateICarSupplier: java.lang.IllegalArgumentException: Service not registered: bdx@99c538b
+11-28 07:37:18.110  4734  5626 W GH.DelegateICarSupplier: 	at android.app.LoadedApk.forgetServiceDispatcher(LoadedApk.java:1757)
+11-28 07:37:18.110  4734  5626 W GH.DelegateICarSupplier: 	at android.app.ContextImpl.unbindService(ContextImpl.java:1874)
+11-28 07:37:18.110  4734  5626 W GH.DelegateICarSupplier: 	at android.content.ContextWrapper.unbindService(ContextWrapper.java:792)
+11-28 07:37:18.110  4734  5626 W GH.DelegateICarSupplier: 	at bdv.a(Unknown Source:1)
+11-28 07:37:18.110  4734  5626 W GH.DelegateICarSupplier: 	at kwk.a(SourceFile:3)
+11-28 07:37:18.110  4734  5626 W GH.DelegateICarSupplier: 	at kwl.run(SourceFile:23)
+11-28 07:37:18.110  4734  5626 W GH.DelegateICarSupplier: 	at kwz.execute(SourceFile:3)
+11-28 07:37:18.110  4734  5626 W GH.DelegateICarSupplier: 	at kwh.b(SourceFile:77)
+11-28 07:37:18.110  4734  5626 W GH.DelegateICarSupplier: 	at kwh.a(SourceFile:29)
+11-28 07:37:18.110  4734  5626 W GH.DelegateICarSupplier: 	at kxd.a(SourceFile:3)
+11-28 07:37:18.110  4734  5626 W GH.DelegateICarSupplier: 	at kwl.a(SourceFile:7)
+11-28 07:37:18.110  4734  5626 W GH.DelegateICarSupplier: 	at bdt.a(Unknown Source:3)
+11-28 07:37:18.110  4734  5626 W GH.DelegateICarSupplier: 	at beg.a(SourceFile:29)
+11-28 07:37:18.110  4734  5626 W GH.DelegateICarSupplier: 	at bea.a(Unknown Source:4)
+11-28 07:37:18.110  4734  5626 W GH.DelegateICarSupplier: 	at khf.a(SourceFile:3)
+11-28 07:37:18.110  4734  5626 W GH.DelegateICarSupplier: 	at bed.a(SourceFile:8)
+11-28 07:37:18.110  4734  5626 W GH.DelegateICarSupplier: 	at kxh.run(SourceFile:8)
+11-28 07:37:18.110  4734  5626 W GH.DelegateICarSupplier: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1167)
+11-28 07:37:18.110  4734  5626 W GH.DelegateICarSupplier: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:641)
+11-28 07:37:18.110  4734  5626 W GH.DelegateICarSupplier: 	at java.lang.Thread.run(Thread.java:923)
+11-28 07:37:18.110  4734  5626 I GH.DelegateICarSupplier: Logging successful delegate lifespan (46642 ms). Acquisition (117 ms). [Generation: 1]
+11-28 07:37:18.209   349   558 W ServiceManager: Permission failure: android.permission.ACCESS_SURFACE_FLINGER from uid=10168 pid=6038
+11-28 07:37:18.209   349   558 D PermissionCache: checking android.permission.ACCESS_SURFACE_FLINGER for uid=10168 => denied (112 us)
+11-28 07:37:18.346   349   349 E Layer   : [Surface(name=Task=10)/@0xaf52669 - animation-leash#0] No local sync point found
+11-28 07:37:18.346   349   349 I chatty  : uid=1000(system) /system/bin/surfaceflinger identical 1 line
+11-28 07:37:18.346   349   349 E Layer   : [Surface(name=Task=10)/@0xaf52669 - animation-leash#0] No local sync point found
+11-28 07:37:18.346   349   349 E Layer   : [Surface(name=Task=1)/@0xc876d29 - animation-leash#0] No local sync point found
+11-28 07:37:18.346   349   349 I chatty  : uid=1000(system) /system/bin/surfaceflinger identical 1 line
+11-28 07:37:18.346   349   349 E Layer   : [Surface(name=Task=1)/@0xc876d29 - animation-leash#0] No local sync point found
+11-28 07:37:18.494   500  6057 D HostConnection: HostConnection::get() New Host Connection established 0x7c0b3baffd90, tid 6057
+11-28 07:37:18.496   349   349 E Layer   : [Surface(name=Task=10)/@0xaf52669 - animation-leash#0] No local sync point found
+11-28 07:37:18.496   349   349 E Layer   : [Surface(name=Task=1)/@0xc876d29 - animation-leash#0] No local sync point found
+11-28 07:37:18.514   500  6057 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID_EMU_vulkan ANDROID_EMU_deferred_vulkan_commands ANDROID_EMU_vulkan_null_optional_strings ANDROID_EMU_vulkan_create_resources_with_requirements ANDROID_EMU_YUV_Cache ANDROID_EMU_vulkan_ignored_handles ANDROID_EMU_has_shared_slots_host_memory_allocator ANDROID_EMU_vulkan_free_memory_sync ANDROID_EMU_vulkan_shader_float16_int8 ANDROID_EMU_vulkan_async_queue_submit ANDROID_EMU_sync_buffer_data ANDROID_EMU_vulkan_async_qsri ANDROID_EMU_read_color_buffer_dma ANDROID_EMU_hwc_color_transform ANDROID_EMU_hwc_display_power_mode GL_OES_EGL_image_external_essl3 GL_OES_vertex_array_object GL_KHR_texture_compression_astc_ldr ANDROID_EMU_host_side_tracing ANDROID_EMU_gles_max_version_3_0
+11-28 07:37:18.516   500  6057 D EGL_emulation: eglCreateContext: 0x7c0b2bb35790: maj 3 min 0 rcv 3
+11-28 07:37:18.520   500  6057 D EGL_emulation: eglMakeCurrent: 0x7c0b2bb35790: ver 3 0 (tinfo 0x7c0acbc02090) (first time)
+11-28 07:37:18.529  5941  5962 I TestRunner: finished: salaryMigrationKeepsJobsAndAllowsSalaryRecords(com.shiftrovia.app.MigrationTest)

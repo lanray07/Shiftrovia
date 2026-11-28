@@ -1,0 +1,1197 @@
+# proto-message: google.testing.platform.proto.api.core.TestSuiteResult
+# 2026-11-28T07:39:23.899803885Z:
+test_suite_meta_data {
+  scheduled_test_case_count: 21
+  device {
+    id: "emulator-5554"
+    friendly_name: "primary"
+  }
+}
+test_status: PASSED
+test_result {
+  test_case {
+    test_class: "BackupTest"
+    test_package: "com.shiftrovia.app"
+    test_method: "wrongPasswordLeavesExistingRecordsUntouched"
+    start_time {
+      seconds: 1795851427
+      nanos: 753000000
+    }
+    end_time {
+      seconds: 1795851429
+      nanos: 721000000
+    }
+    device {
+      id: "emulator-5554"
+      friendly_name: "primary"
+    }
+  }
+  test_status: PASSED
+  output_artifact {
+    label {
+      label: "logcat"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/Shiftrovia/Shiftrovia/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 11/logcat-com.shiftrovia.app.BackupTest-wrongPasswordLeavesExistingRecordsUntouched.txt"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/Shiftrovia/Shiftrovia/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 11/device-info.pb"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info.meminfo"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/Shiftrovia/Shiftrovia/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 11/meminfo"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info.cpuinfo"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/Shiftrovia/Shiftrovia/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 11/cpuinfo"
+    }
+  }
+}
+test_result {
+  test_case {
+    test_class: "BackupTest"
+    test_package: "com.shiftrovia.app"
+    test_method: "encryptedRestorePreservesFinancialSnapshotsAndRekeysDocuments"
+    start_time {
+      seconds: 1795851429
+      nanos: 735000000
+    }
+    end_time {
+      seconds: 1795851431
+      nanos: 768000000
+    }
+    device {
+      id: "emulator-5554"
+      friendly_name: "primary"
+    }
+  }
+  test_status: PASSED
+  output_artifact {
+    label {
+      label: "logcat"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/Shiftrovia/Shiftrovia/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 11/logcat-com.shiftrovia.app.BackupTest-encryptedRestorePreservesFinancialSnapshotsAndRekeysDocuments.txt"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/Shiftrovia/Shiftrovia/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 11/device-info.pb"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info.meminfo"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/Shiftrovia/Shiftrovia/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 11/meminfo"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info.cpuinfo"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/Shiftrovia/Shiftrovia/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 11/cpuinfo"
+    }
+  }
+}
+test_result {
+  test_case {
+    test_class: "BackupTest"
+    test_package: "com.shiftrovia.app"
+    test_method: "versionThreeBackupUpgradesWithoutInventingSalary"
+    start_time {
+      seconds: 1795851431
+      nanos: 770000000
+    }
+    end_time {
+      seconds: 1795851435
+      nanos: 558000000
+    }
+    device {
+      id: "emulator-5554"
+      friendly_name: "primary"
+    }
+  }
+  test_status: PASSED
+  output_artifact {
+    label {
+      label: "logcat"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/Shiftrovia/Shiftrovia/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 11/logcat-com.shiftrovia.app.BackupTest-versionThreeBackupUpgradesWithoutInventingSalary.txt"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/Shiftrovia/Shiftrovia/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 11/device-info.pb"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info.meminfo"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/Shiftrovia/Shiftrovia/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 11/meminfo"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info.cpuinfo"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/Shiftrovia/Shiftrovia/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 11/cpuinfo"
+    }
+  }
+}
+test_result {
+  test_case {
+    test_class: "ComparisonUiTest"
+    test_package: "com.shiftrovia.app"
+    test_method: "savedComparisonShowsSeventyPoundReviewAndExportsScreenshot"
+    start_time {
+      seconds: 1795851435
+      nanos: 560000000
+    }
+    end_time {
+      seconds: 1795851438
+      nanos: 746000000
+    }
+    device {
+      id: "emulator-5554"
+      friendly_name: "primary"
+    }
+  }
+  test_status: PASSED
+  output_artifact {
+    label {
+      label: "logcat"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/Shiftrovia/Shiftrovia/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 11/logcat-com.shiftrovia.app.ComparisonUiTest-savedComparisonShowsSeventyPoundReviewAndExportsScreenshot.txt"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/Shiftrovia/Shiftrovia/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 11/device-info.pb"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info.meminfo"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/Shiftrovia/Shiftrovia/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 11/meminfo"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info.cpuinfo"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/Shiftrovia/Shiftrovia/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 11/cpuinfo"
+    }
+  }
+}
+test_result {
+  test_case {
+    test_class: "MigrationTest"
+    test_package: "com.shiftrovia.app"
+    test_method: "salaryMigrationKeepsJobsAndAllowsSalaryRecords"
+    start_time {
+      seconds: 1795851438
+      nanos: 752000000
+    }
+    end_time {
+      seconds: 1795851439
+      nanos: 195000000
+    }
+    device {
+      id: "emulator-5554"
+      friendly_name: "primary"
+    }
+  }
+  test_status: PASSED
+  output_artifact {
+    label {
+      label: "logcat"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/Shiftrovia/Shiftrovia/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 11/logcat-com.shiftrovia.app.MigrationTest-salaryMigrationKeepsJobsAndAllowsSalaryRecords.txt"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/Shiftrovia/Shiftrovia/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 11/device-info.pb"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info.meminfo"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/Shiftrovia/Shiftrovia/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 11/meminfo"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info.cpuinfo"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/Shiftrovia/Shiftrovia/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 11/cpuinfo"
+    }
+  }
+}
+test_result {
+  test_case {
+    test_class: "MigrationTest"
+    test_package: "com.shiftrovia.app"
+    test_method: "migrationPreservesExistingEmployerAndCreatesPlanningTables"
+    start_time {
+      seconds: 1795851439
+      nanos: 199000000
+    }
+    end_time {
+      seconds: 1795851439
+      nanos: 305000000
+    }
+    device {
+      id: "emulator-5554"
+      friendly_name: "primary"
+    }
+  }
+  test_status: PASSED
+  output_artifact {
+    label {
+      label: "logcat"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/Shiftrovia/Shiftrovia/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 11/logcat-com.shiftrovia.app.MigrationTest-migrationPreservesExistingEmployerAndCreatesPlanningTables.txt"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/Shiftrovia/Shiftrovia/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 11/device-info.pb"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info.meminfo"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/Shiftrovia/Shiftrovia/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 11/meminfo"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info.cpuinfo"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/Shiftrovia/Shiftrovia/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 11/cpuinfo"
+    }
+  }
+}
+test_result {
+  test_case {
+    test_class: "MigrationTest"
+    test_package: "com.shiftrovia.app"
+    test_method: "jobMigrationPreservesExistingPlanningRecords"
+    start_time {
+      seconds: 1795851439
+      nanos: 315000000
+    }
+    end_time {
+      seconds: 1795851439
+      nanos: 444000000
+    }
+    device {
+      id: "emulator-5554"
+      friendly_name: "primary"
+    }
+  }
+  test_status: PASSED
+  output_artifact {
+    label {
+      label: "logcat"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/Shiftrovia/Shiftrovia/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 11/logcat-com.shiftrovia.app.MigrationTest-jobMigrationPreservesExistingPlanningRecords.txt"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/Shiftrovia/Shiftrovia/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 11/device-info.pb"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info.meminfo"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/Shiftrovia/Shiftrovia/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 11/meminfo"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info.cpuinfo"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/Shiftrovia/Shiftrovia/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 11/cpuinfo"
+    }
+  }
+}
+test_result {
+  test_case {
+    test_class: "PayslipEntryTest"
+    test_package: "com.shiftrovia.app"
+    test_method: "manuallyEnteredPayslipAndCorrectionPreserveBothRevisions"
+    start_time {
+      seconds: 1795851439
+      nanos: 482000000
+    }
+    end_time {
+      seconds: 1795851450
+      nanos: 989000000
+    }
+    device {
+      id: "emulator-5554"
+      friendly_name: "primary"
+    }
+  }
+  test_status: PASSED
+  output_artifact {
+    label {
+      label: "logcat"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/Shiftrovia/Shiftrovia/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 11/logcat-com.shiftrovia.app.PayslipEntryTest-manuallyEnteredPayslipAndCorrectionPreserveBothRevisions.txt"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/Shiftrovia/Shiftrovia/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 11/device-info.pb"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info.meminfo"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/Shiftrovia/Shiftrovia/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 11/meminfo"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info.cpuinfo"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/Shiftrovia/Shiftrovia/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 11/cpuinfo"
+    }
+  }
+}
+test_result {
+  test_case {
+    test_class: "PersistenceTest"
+    test_package: "com.shiftrovia.app"
+    test_method: "completeCalculationRoundTripsWithoutDecimalLoss"
+    start_time {
+      seconds: 1795851451
+      nanos: 22000000
+    }
+    end_time {
+      seconds: 1795851451
+      nanos: 180000000
+    }
+    device {
+      id: "emulator-5554"
+      friendly_name: "primary"
+    }
+  }
+  test_status: PASSED
+  output_artifact {
+    label {
+      label: "logcat"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/Shiftrovia/Shiftrovia/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 11/logcat-com.shiftrovia.app.PersistenceTest-completeCalculationRoundTripsWithoutDecimalLoss.txt"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/Shiftrovia/Shiftrovia/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 11/device-info.pb"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info.meminfo"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/Shiftrovia/Shiftrovia/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 11/meminfo"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info.cpuinfo"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/Shiftrovia/Shiftrovia/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 11/cpuinfo"
+    }
+  }
+}
+test_result {
+  test_case {
+    test_class: "PersistenceTest"
+    test_package: "com.shiftrovia.app"
+    test_method: "comparisonRevisionIsNotOverwrittenByWorkCorrection"
+    start_time {
+      seconds: 1795851451
+      nanos: 187000000
+    }
+    end_time {
+      seconds: 1795851451
+      nanos: 291000000
+    }
+    device {
+      id: "emulator-5554"
+      friendly_name: "primary"
+    }
+  }
+  test_status: PASSED
+  output_artifact {
+    label {
+      label: "logcat"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/Shiftrovia/Shiftrovia/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 11/logcat-com.shiftrovia.app.PersistenceTest-comparisonRevisionIsNotOverwrittenByWorkCorrection.txt"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/Shiftrovia/Shiftrovia/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 11/device-info.pb"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info.meminfo"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/Shiftrovia/Shiftrovia/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 11/meminfo"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info.cpuinfo"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/Shiftrovia/Shiftrovia/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 11/cpuinfo"
+    }
+  }
+}
+test_result {
+  test_case {
+    test_class: "PersistenceTest"
+    test_package: "com.shiftrovia.app"
+    test_method: "documentVaultDecryptsAndRejectsTampering"
+    start_time {
+      seconds: 1795851451
+      nanos: 294000000
+    }
+    end_time {
+      seconds: 1795851451
+      nanos: 320000000
+    }
+    device {
+      id: "emulator-5554"
+      friendly_name: "primary"
+    }
+  }
+  test_status: PASSED
+  output_artifact {
+    label {
+      label: "logcat"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/Shiftrovia/Shiftrovia/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 11/logcat-com.shiftrovia.app.PersistenceTest-documentVaultDecryptsAndRejectsTampering.txt"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/Shiftrovia/Shiftrovia/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 11/device-info.pb"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info.meminfo"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/Shiftrovia/Shiftrovia/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 11/meminfo"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info.cpuinfo"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/Shiftrovia/Shiftrovia/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 11/cpuinfo"
+    }
+  }
+}
+test_result {
+  test_case {
+    test_class: "PersistenceTest"
+    test_package: "com.shiftrovia.app"
+    test_method: "generatedMultilingualPdfOpensAndPaginatesInAndroid"
+    start_time {
+      seconds: 1795851451
+      nanos: 323000000
+    }
+    end_time {
+      seconds: 1795851451
+      nanos: 524000000
+    }
+    device {
+      id: "emulator-5554"
+      friendly_name: "primary"
+    }
+  }
+  test_status: PASSED
+  output_artifact {
+    label {
+      label: "logcat"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/Shiftrovia/Shiftrovia/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 11/logcat-com.shiftrovia.app.PersistenceTest-generatedMultilingualPdfOpensAndPaginatesInAndroid.txt"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/Shiftrovia/Shiftrovia/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 11/device-info.pb"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info.meminfo"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/Shiftrovia/Shiftrovia/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 11/meminfo"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info.cpuinfo"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/Shiftrovia/Shiftrovia/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 11/cpuinfo"
+    }
+  }
+}
+test_result {
+  test_case {
+    test_class: "PersistenceTest"
+    test_package: "com.shiftrovia.app"
+    test_method: "csvNeutralizesFormulaPrefixesAndEscapesQuotes"
+    start_time {
+      seconds: 1795851451
+      nanos: 526000000
+    }
+    end_time {
+      seconds: 1795851451
+      nanos: 527000000
+    }
+    device {
+      id: "emulator-5554"
+      friendly_name: "primary"
+    }
+  }
+  test_status: PASSED
+  output_artifact {
+    label {
+      label: "logcat"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/Shiftrovia/Shiftrovia/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 11/logcat-com.shiftrovia.app.PersistenceTest-csvNeutralizesFormulaPrefixesAndEscapesQuotes.txt"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/Shiftrovia/Shiftrovia/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 11/device-info.pb"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info.meminfo"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/Shiftrovia/Shiftrovia/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 11/meminfo"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info.cpuinfo"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/Shiftrovia/Shiftrovia/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 11/cpuinfo"
+    }
+  }
+}
+test_result {
+  test_case {
+    test_class: "PersistenceTest"
+    test_package: "com.shiftrovia.app"
+    test_method: "recordsSurviveDatabaseCloseAndReopen"
+    start_time {
+      seconds: 1795851451
+      nanos: 531000000
+    }
+    end_time {
+      seconds: 1795851451
+      nanos: 582000000
+    }
+    device {
+      id: "emulator-5554"
+      friendly_name: "primary"
+    }
+  }
+  test_status: PASSED
+  output_artifact {
+    label {
+      label: "logcat"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/Shiftrovia/Shiftrovia/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 11/logcat-com.shiftrovia.app.PersistenceTest-recordsSurviveDatabaseCloseAndReopen.txt"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/Shiftrovia/Shiftrovia/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 11/device-info.pb"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info.meminfo"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/Shiftrovia/Shiftrovia/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 11/meminfo"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info.cpuinfo"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/Shiftrovia/Shiftrovia/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 11/cpuinfo"
+    }
+  }
+}
+test_result {
+  test_case {
+    test_class: "PersistenceTest"
+    test_package: "com.shiftrovia.app"
+    test_method: "documentVaultRejectsMislabeledContent"
+    start_time {
+      seconds: 1795851451
+      nanos: 585000000
+    }
+    end_time {
+      seconds: 1795851451
+      nanos: 586000000
+    }
+    device {
+      id: "emulator-5554"
+      friendly_name: "primary"
+    }
+  }
+  test_status: PASSED
+  output_artifact {
+    label {
+      label: "logcat"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/Shiftrovia/Shiftrovia/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 11/logcat-com.shiftrovia.app.PersistenceTest-documentVaultRejectsMislabeledContent.txt"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/Shiftrovia/Shiftrovia/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 11/device-info.pb"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info.meminfo"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/Shiftrovia/Shiftrovia/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 11/meminfo"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info.cpuinfo"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/Shiftrovia/Shiftrovia/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 11/cpuinfo"
+    }
+  }
+}
+test_result {
+  test_case {
+    test_class: "PlanningControlsTest"
+    test_package: "com.shiftrovia.app"
+    test_method: "fixedShiftAndCustomRotaSaveThroughRealForms"
+    start_time {
+      seconds: 1795851451
+      nanos: 587000000
+    }
+    end_time {
+      seconds: 1795851455
+      nanos: 904000000
+    }
+    device {
+      id: "emulator-5554"
+      friendly_name: "primary"
+    }
+  }
+  test_status: PASSED
+  output_artifact {
+    label {
+      label: "logcat"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/Shiftrovia/Shiftrovia/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 11/logcat-com.shiftrovia.app.PlanningControlsTest-fixedShiftAndCustomRotaSaveThroughRealForms.txt"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/Shiftrovia/Shiftrovia/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 11/device-info.pb"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info.meminfo"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/Shiftrovia/Shiftrovia/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 11/meminfo"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info.cpuinfo"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/Shiftrovia/Shiftrovia/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 11/cpuinfo"
+    }
+  }
+}
+test_result {
+  test_case {
+    test_class: "SalaryAssistantUiTest"
+    test_package: "com.shiftrovia.app"
+    test_method: "salaryPreparationComparisonAndLocalDraftAreRealPersistentFlows"
+    start_time {
+      seconds: 1795851455
+      nanos: 958000000
+    }
+    end_time {
+      seconds: 1795851468
+      nanos: 782000000
+    }
+    device {
+      id: "emulator-5554"
+      friendly_name: "primary"
+    }
+  }
+  test_status: PASSED
+  output_artifact {
+    label {
+      label: "logcat"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/Shiftrovia/Shiftrovia/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 11/logcat-com.shiftrovia.app.SalaryAssistantUiTest-salaryPreparationComparisonAndLocalDraftAreRealPersistentFlows.txt"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/Shiftrovia/Shiftrovia/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 11/device-info.pb"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info.meminfo"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/Shiftrovia/Shiftrovia/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 11/meminfo"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info.cpuinfo"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/Shiftrovia/Shiftrovia/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 11/cpuinfo"
+    }
+  }
+}
+test_result {
+  test_case {
+    test_class: "StoreCaptureTest"
+    test_package: "com.shiftrovia.app"
+    test_method: "captureEightActualScreensPerLocale"
+    start_time {
+      seconds: 1795851468
+      nanos: 784000000
+    }
+    end_time {
+      seconds: 1795851553
+      nanos: 475000000
+    }
+    device {
+      id: "emulator-5554"
+      friendly_name: "primary"
+    }
+  }
+  test_status: PASSED
+  output_artifact {
+    label {
+      label: "logcat"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/Shiftrovia/Shiftrovia/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 11/logcat-com.shiftrovia.app.StoreCaptureTest-captureEightActualScreensPerLocale.txt"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/Shiftrovia/Shiftrovia/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 11/device-info.pb"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info.meminfo"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/Shiftrovia/Shiftrovia/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 11/meminfo"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info.cpuinfo"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/Shiftrovia/Shiftrovia/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 11/cpuinfo"
+    }
+  }
+}
+test_result {
+  test_case {
+    test_class: "WorkloadNotificationTest"
+    test_package: "com.shiftrovia.app"
+    test_method: "receiverPostsGenericAlertAndDisablingCancelsIt"
+    start_time {
+      seconds: 1795851553
+      nanos: 478000000
+    }
+    end_time {
+      seconds: 1795851553
+      nanos: 995000000
+    }
+    device {
+      id: "emulator-5554"
+      friendly_name: "primary"
+    }
+  }
+  test_status: PASSED
+  output_artifact {
+    label {
+      label: "logcat"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/Shiftrovia/Shiftrovia/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 11/logcat-com.shiftrovia.app.WorkloadNotificationTest-receiverPostsGenericAlertAndDisablingCancelsIt.txt"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/Shiftrovia/Shiftrovia/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 11/device-info.pb"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info.meminfo"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/Shiftrovia/Shiftrovia/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 11/meminfo"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info.cpuinfo"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/Shiftrovia/Shiftrovia/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 11/cpuinfo"
+    }
+  }
+}
+test_result {
+  test_case {
+    test_class: "WorkloadSetupUiTest"
+    test_package: "com.shiftrovia.app"
+    test_method: "freshInstallCanSkipWithoutCreatingRecordsAndRepeatSetup"
+    start_time {
+      seconds: 1795851553
+      nanos: 997000000
+    }
+    end_time {
+      seconds: 1795851555
+      nanos: 273000000
+    }
+    device {
+      id: "emulator-5554"
+      friendly_name: "primary"
+    }
+  }
+  test_status: PASSED
+  output_artifact {
+    label {
+      label: "logcat"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/Shiftrovia/Shiftrovia/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 11/logcat-com.shiftrovia.app.WorkloadSetupUiTest-freshInstallCanSkipWithoutCreatingRecordsAndRepeatSetup.txt"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/Shiftrovia/Shiftrovia/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 11/device-info.pb"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info.meminfo"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/Shiftrovia/Shiftrovia/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 11/meminfo"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info.cpuinfo"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/Shiftrovia/Shiftrovia/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 11/cpuinfo"
+    }
+  }
+}
+test_result {
+  test_case {
+    test_class: "WorkloadSetupUiTest"
+    test_package: "com.shiftrovia.app"
+    test_method: "optionalSetupCreatesRealRecordsAndHelpSearchesLocalGuidance"
+    start_time {
+      seconds: 1795851555
+      nanos: 352000000
+    }
+    end_time {
+      seconds: 1795851562
+      nanos: 389000000
+    }
+    device {
+      id: "emulator-5554"
+      friendly_name: "primary"
+    }
+  }
+  test_status: PASSED
+  output_artifact {
+    label {
+      label: "logcat"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/Shiftrovia/Shiftrovia/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 11/logcat-com.shiftrovia.app.WorkloadSetupUiTest-optionalSetupCreatesRealRecordsAndHelpSearchesLocalGuidance.txt"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/Shiftrovia/Shiftrovia/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 11/device-info.pb"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info.meminfo"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/Shiftrovia/Shiftrovia/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 11/meminfo"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info.cpuinfo"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/Shiftrovia/Shiftrovia/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 11/cpuinfo"
+    }
+  }
+}
+output_artifact {
+  label {
+    label: "test-results.log"
+    namespace: "com.google.testing.platform.runtime.android.driver.AndroidInstrumentationDriver"
+  }
+  source_path {
+    path: "/home/runner/work/Shiftrovia/Shiftrovia/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 11/testlog/test-results.log"
+  }
+  type: TEST_DATA
+  mime_type: "text/plain"
+}

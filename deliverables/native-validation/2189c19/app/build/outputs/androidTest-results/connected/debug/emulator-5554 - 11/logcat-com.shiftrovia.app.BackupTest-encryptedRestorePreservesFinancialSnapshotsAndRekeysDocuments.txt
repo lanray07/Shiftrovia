@@ -1,0 +1,41 @@
+11-28 07:37:09.062  5941  5962 I TestRunner: started: encryptedRestorePreservesFinancialSnapshotsAndRekeysDocuments(com.shiftrovia.app.BackupTest)
+11-28 07:37:09.096   430   430 I keystore: del USRPKEY_shiftrovia_documents 10167
+11-28 07:37:09.096   430   430 I keystore: del USRSKEY_shiftrovia_documents 10167
+11-28 07:37:09.096   430   430 I keystore: del USRCERT_shiftrovia_documents 10167
+11-28 07:37:09.096   430   430 I keystore: del CACERT_shiftrovia_documents 10167
+11-28 07:37:09.187  5941  5952 I .shiftrovia.ap: JIT allocated 61KB for compiled code of com.shiftrovia.core.Estimate com.shiftrovia.core.EarningsEngine.calculate(com.shiftrovia.core.PayPeriod, java.util.List, boolean, com.shiftrovia.core.SalaryPayment)
+11-28 07:37:09.188  5941  5952 I .shiftrovia.ap: Compiler allocated 5382KB to compile com.shiftrovia.core.Estimate com.shiftrovia.core.EarningsEngine.calculate(com.shiftrovia.core.PayPeriod, java.util.List, boolean, com.shiftrovia.core.SalaryPayment)
+11-28 07:37:09.400  1479  5354 W ChimeraConfigurator: Error syncing flags: qiy: COMMIT_TIMEOUT
+11-28 07:37:09.400  1479  5354 I ChmraDebugLogger: [79] COMMIT_TIMEOUT
+11-28 07:37:09.405  1479  5354 I ChmraDebugLogger: [52] null
+11-28 07:37:09.410   285   285 I Zygote  : Process 3034 exited due to signal 9 (Killed)
+11-28 07:37:09.411  1479  5354 I ChimeraConfigService: Scheduling checkin for one-off execution between [3300,43200] seconds from now (1795851429410)
+11-28 07:37:09.439   500   544 I libprocessgroup: Successfully killed process cgroup uid 10118 pid 3034 in 43ms
+11-28 07:37:10.241  5357  5540 W YouTubeMusic: Could not register for notifications with InnerTube:
+11-28 07:37:10.241  5357  5540 W YouTubeMusic: rff: java.util.concurrent.ExecutionException: qjl: Precondition check failed.
+11-28 07:37:10.241  5357  5540 W YouTubeMusic: 	at rex.b(PG:18)
+11-28 07:37:10.241  5357  5540 W YouTubeMusic: 	at uqp.f(PG:65)
+11-28 07:37:10.241  5357  5540 W YouTubeMusic: 	at uqp.g(PG:134)
+11-28 07:37:10.241  5357  5540 W YouTubeMusic: 	at uqp.b(PG:99)
+11-28 07:37:10.241  5357  5540 W YouTubeMusic: 	at uqn.run(Unknown Source:1)
+11-28 07:37:10.241  5357  5540 W YouTubeMusic: 	at java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:462)
+11-28 07:37:10.241  5357  5540 W YouTubeMusic: 	at java.util.concurrent.FutureTask.run(FutureTask.java:266)
+11-28 07:37:10.241  5357  5540 W YouTubeMusic: 	at ywx.run(Unknown Source:1)
+11-28 07:37:10.241  5357  5540 W YouTubeMusic: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1167)
+11-28 07:37:10.241  5357  5540 W YouTubeMusic: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:641)
+11-28 07:37:10.241  5357  5540 W YouTubeMusic: 	at pqt.run(PG:13)
+11-28 07:37:10.241  5357  5540 W YouTubeMusic: 	at java.lang.Thread.run(Thread.java:923)
+11-28 07:37:10.241  5357  5540 W YouTubeMusic: Caused by: java.util.concurrent.ExecutionException: qjl: Precondition check failed.
+11-28 07:37:10.241  5357  5540 W YouTubeMusic: 	at zsp.a(PG:135)
+11-28 07:37:10.241  5357  5540 W YouTubeMusic: 	at zsp.get(PG:91)
+11-28 07:37:10.241  5357  5540 W YouTubeMusic: 	at rex.b(PG:17)
+11-28 07:37:10.241  5357  5540 W YouTubeMusic: 	... 11 more
+11-28 07:37:10.241  5357  5540 W YouTubeMusic: Caused by: qjl: Precondition check failed.
+11-28 07:37:10.241  5357  5540 W YouTubeMusic: 	at rdu.b(PG:106)
+11-28 07:37:10.241  5357  5540 W YouTubeMusic: 	at pyo.a(PG:61)
+11-28 07:37:10.241  5357  5540 W YouTubeMusic: 	at pxo.run(Unknown Source:17)
+11-28 07:37:10.241  5357  5540 W YouTubeMusic: 	... 4 more
+11-28 07:37:10.241  5357  5540 W YouTubeMusic: Caused by: bjj
+11-28 07:37:10.241  5357  5540 W YouTubeMusic: 	at pxo.run(Unknown Source:13)
+11-28 07:37:10.241  5357  5540 W YouTubeMusic: 	... 4 more
+11-28 07:37:11.127  5941  5962 I TestRunner: finished: encryptedRestorePreservesFinancialSnapshotsAndRekeysDocuments(com.shiftrovia.app.BackupTest)

@@ -51,3 +51,12 @@ Estimate.salary freezes the complete prepared period (annual inputs, base, bonus
 LocalAssistant returns typed deterministic facts and conservative date/time drafts. All drafts require the standard shift form and Save; ambiguous dates/offsets fail closed. It is a constrained extractor, not a general language model. Enquiry text is editable before a separate clipboard action; nothing is sent to an employer. Recognition is optional and provider-dependent. Financial spoken summaries require selection of an offline-capable TTS voice and an explicit user action; no remote AI is configured.
 
 Unknown monetary ledger lines use an explicit amountKnown flag. Estimates expose nullable display totals/gross while retaining recorded minutes; comparison, preview, ledger and export surfaces preserve that distinction. Missing continuing salary, conflicting salary periods and missing rates cannot create a confirmed zero or hourly fallback. Snapshot Codec preserves the flag and accepts legacy known lines.
+
+
+## Workload and guided setup extension
+
+WorkloadPolicy and workloadAlerts are deterministic core functions independent of payroll totals. They merge recorded occupied context for rest gaps, count device-zone occupied dates with difference events, and combine employers/currencies without converting money. The UI observes app-private preferences and Room state for live Home/Calendar alerts. WorkloadReminderReceiver reads current records at each optional daily check, emits generic private-channel notification text and schedules the next inexact alarm. Boot/time/time-zone changes, app launch and restore reestablish alarms; deletion disables them.
+
+DisplayPreferences is a tested value object for formatting region, default new-employer currency, ISO/regional dates and device/12/24-hour clocks. Translation resource language remains independent of formatting region. Setup completion and device preferences use SharedPreferences, outside the encrypted financial backup format. Five setup steps reuse ordinary record forms; Help is local, translated and searchable. Room schema and backup format stay at 4. Existing audit dates and frozen financial calculations remain explicit.
+
+AppState.payZone centralizes employer-scoped pay-zone defaults for estimate callers and new comparison forms. Dashboard and timesheet memoization include this zone, so configuration changes invalidate estimates. Existing comparison edits keep the zone in their frozen estimate; workload checks remain device-zone based.

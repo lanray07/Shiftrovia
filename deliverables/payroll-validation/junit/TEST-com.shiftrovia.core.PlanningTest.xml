@@ -1,12 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testsuite name="com.shiftrovia.core.PlanningTest" tests="7" skipped="0" failures="0" errors="0" timestamp="2026-11-27T21:25:21.367Z" hostname="DESKTOP-MAKK9CA" time="0.02">
+<testsuite name="com.shiftrovia.core.PlanningTest" tests="7" skipped="0" failures="0" errors="0" timestamp="2026-11-28T06:32:26.594Z" hostname="DESKTOP-MAKK9CA" time="0.019">
   <properties/>
-  <testcase name="requestedLeaveDoesNotReduceApprovedBalance" classname="com.shiftrovia.core.PlanningTest" time="0.004"/>
+  <testcase name="requestedLeaveDoesNotReduceApprovedBalance" classname="com.shiftrovia.core.PlanningTest" time="0.003"/>
   <testcase name="ambiguousRotaTimeRequiresCorrection" classname="com.shiftrovia.core.PlanningTest" time="0.01"/>
   <testcase name="fourDayRotationProducesFourShiftsInEightDays" classname="com.shiftrovia.core.PlanningTest" time="0.002"/>
   <testcase name="regenerationPreservesEditedOccurrences" classname="com.shiftrovia.core.PlanningTest" time="0.001"/>
   <testcase name="leapYearBoundary" classname="com.shiftrovia.core.PlanningTest" time="0.001"/>
-  <testcase name="hourlyLeaveAndEmployerIsolation" classname="com.shiftrovia.core.PlanningTest" time="0.001"/>
+  <testcase name="hourlyLeaveAndEmployerIsolation" classname="com.shiftrovia.core.PlanningTest" time="0.0"/>
   <testcase name="datesBeforeAnchorUseCycleCorrectly" classname="com.shiftrovia.core.PlanningTest" time="0.001"/>
   <system-out><![CDATA[]]></system-out>
   <system-err><![CDATA[]]></system-err>

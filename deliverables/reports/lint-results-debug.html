@@ -177,9 +177,9 @@ document.getElementById(id).style.display = 'none';
 <div class="mdl-layout mdl-js-layout mdl-layout--fixed-header">
   <header class="mdl-layout__header">
     <div class="mdl-layout__header-row">
-      <span class="mdl-layout-title">Lint Report: 345 warnings</span>
+      <span class="mdl-layout-title">Lint Report: 384 warnings</span>
       <div class="mdl-layout-spacer"></div>
-      <nav class="mdl-navigation mdl-layout--large-screen-only">Check performed at Fri Nov 27 21:30:15 GMT 2026 by AGP (8.9.2)</nav>
+      <nav class="mdl-navigation mdl-layout--large-screen-only">Check performed at Sat Nov 28 07:10:26 GMT 2026 by AGP (8.9.2)</nav>
     </div>
   </header>
   <div class="mdl-layout__drawer">
@@ -188,14 +188,15 @@ document.getElementById(id).style.display = 'none';
       <a class="mdl-navigation__link" href="#overview"><i class="material-icons">dashboard</i>Overview</a>
       <a class="mdl-navigation__link" href="#GradleDependency"><i class="material-icons warning-icon">warning</i>Obsolete Gradle Dependency (11)</a>
       <a class="mdl-navigation__link" href="#ComposableNaming"><i class="material-icons warning-icon">warning</i>Incorrect naming for @Composable functions (2)</a>
-      <a class="mdl-navigation__link" href="#Typos"><i class="material-icons warning-icon">warning</i>Spelling error (210)</a>
-      <a class="mdl-navigation__link" href="#PluralsCandidate"><i class="material-icons warning-icon">warning</i>Potential Plurals (24)</a>
+      <a class="mdl-navigation__link" href="#Typos"><i class="material-icons warning-icon">warning</i>Spelling error (217)</a>
+      <a class="mdl-navigation__link" href="#PluralsCandidate"><i class="material-icons warning-icon">warning</i>Potential Plurals (32)</a>
       <a class="mdl-navigation__link" href="#ObsoleteSdkInt"><i class="material-icons warning-icon">warning</i>Obsolete SDK_INT Version Check (1)</a>
-      <a class="mdl-navigation__link" href="#UnusedResources"><i class="material-icons warning-icon">warning</i>Unused resources (12)</a>
-      <a class="mdl-navigation__link" href="#TypographyDashes"><i class="material-icons warning-icon">warning</i>Hyphen can be replaced with dash (53)</a>
+      <a class="mdl-navigation__link" href="#AutoboxingStateCreation"><i class="material-icons warning-icon">warning</i><code>State&lt;T></code> will autobox values assigned to this state. Use a specialized state type instead. (1)</a>
+      <a class="mdl-navigation__link" href="#UnusedResources"><i class="material-icons warning-icon">warning</i>Unused resources (13)</a>
+      <a class="mdl-navigation__link" href="#TypographyDashes"><i class="material-icons warning-icon">warning</i>Hyphen can be replaced with dash (72)</a>
       <a class="mdl-navigation__link" href="#TypographyEllipsis"><i class="material-icons warning-icon">warning</i>Ellipsis string can be replaced with ellipsis character (21)</a>
       <a class="mdl-navigation__link" href="#MonochromeLauncherIcon"><i class="material-icons warning-icon">warning</i>Monochrome icon is not defined (1)</a>
-      <a class="mdl-navigation__link" href="#UseKtx"><i class="material-icons warning-icon">warning</i>Use KTX extension function (10)</a>
+      <a class="mdl-navigation__link" href="#UseKtx"><i class="material-icons warning-icon">warning</i>Use KTX extension function (14)</a>
     </nav>
   </div>
   <main class="mdl-layout__content">
@@ -219,10 +220,10 @@ document.getElementById(id).style.display = 'none';
 <tr><td class="countColumn"></td><td class="categoryColumn"><a href="#Correctness:Messages">Correctness:Messages</a>
 </td></tr>
 <tr>
-<td class="countColumn">210</td><td class="issueColumn"><i class="material-icons warning-icon">warning</i>
+<td class="countColumn">217</td><td class="issueColumn"><i class="material-icons warning-icon">warning</i>
 <a href="#Typos">Typos</a>: Spelling error</td></tr>
 <tr>
-<td class="countColumn">24</td><td class="issueColumn"><i class="material-icons warning-icon">warning</i>
+<td class="countColumn">32</td><td class="issueColumn"><i class="material-icons warning-icon">warning</i>
 <a href="#PluralsCandidate">PluralsCandidate</a>: Potential Plurals</td></tr>
 <tr><td class="countColumn"></td><td class="categoryColumn"><a href="#Performance">Performance</a>
 </td></tr>
@@ -230,12 +231,15 @@ document.getElementById(id).style.display = 'none';
 <td class="countColumn">1</td><td class="issueColumn"><i class="material-icons warning-icon">warning</i>
 <a href="#ObsoleteSdkInt">ObsoleteSdkInt</a>: Obsolete SDK_INT Version Check</td></tr>
 <tr>
-<td class="countColumn">12</td><td class="issueColumn"><i class="material-icons warning-icon">warning</i>
+<td class="countColumn">1</td><td class="issueColumn"><i class="material-icons warning-icon">warning</i>
+<a href="#AutoboxingStateCreation">AutoboxingStateCreation</a>: <code>State&lt;T></code> will autobox values assigned to this state. Use a specialized state type instead.</td></tr>
+<tr>
+<td class="countColumn">13</td><td class="issueColumn"><i class="material-icons warning-icon">warning</i>
 <a href="#UnusedResources">UnusedResources</a>: Unused resources</td></tr>
 <tr><td class="countColumn"></td><td class="categoryColumn"><a href="#Usability:Typography">Usability:Typography</a>
 </td></tr>
 <tr>
-<td class="countColumn">53</td><td class="issueColumn"><i class="material-icons warning-icon">warning</i>
+<td class="countColumn">72</td><td class="issueColumn"><i class="material-icons warning-icon">warning</i>
 <a href="#TypographyDashes">TypographyDashes</a>: Hyphen can be replaced with dash</td></tr>
 <tr>
 <td class="countColumn">21</td><td class="issueColumn"><i class="material-icons warning-icon">warning</i>
@@ -248,7 +252,7 @@ document.getElementById(id).style.display = 'none';
 <tr><td class="countColumn"></td><td class="categoryColumn"><a href="#Productivity">Productivity</a>
 </td></tr>
 <tr>
-<td class="countColumn">10</td><td class="issueColumn"><i class="material-icons warning-icon">warning</i>
+<td class="countColumn">14</td><td class="issueColumn"><i class="material-icons warning-icon">warning</i>
 <a href="#UseKtx">UseKtx</a>: Use KTX extension function</td></tr>
 <tr><td></td><td class="categoryColumn"><a href="#ExtraIssues">Included Additional Checks (54)</a>
 </td></tr>
@@ -532,7 +536,7 @@ Dismiss</button>            </div>
 <span class="lineno"> 124 </span>  <span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"blank_is_unknown"</span>>Bilinmeyen rakamları boş bırakın. 0\'ı yalnızca değerin sıfır olduğunu bildiğinizde girin.<span class="tag">&lt;/string></span>
 </pre>
 
-<button class="mdl-button mdl-js-button mdl-button--primary" id="TyposDivLink" onclick="reveal('TyposDiv');" />+ 205 More Occurrences...</button>
+<button class="mdl-button mdl-js-button mdl-button--primary" id="TyposDivLink" onclick="reveal('TyposDiv');" />+ 212 More Occurrences...</button>
 <div id="TyposDiv" style="display: none">
 <span class="location"><a href="../../src/main/res/values-de/strings.xml">../../src/main/res/values-de/strings.xml</a>:134</span>: <span class="message">"grosses" is a common misspelling; did you mean "großes"?</span><br /><pre class="errorlines">
 <span class="lineno"> 131 </span>  <span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"saving"</span>>Sparen...<span class="tag">&lt;/string></span>
@@ -984,7 +988,7 @@ Dismiss</button>            </div>
 <span class="lineno"> 338 </span>  <span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"salary_period_mismatch"</span>>Um registro de salários ultrapassa esse ramo. selecione seu período exato; o salário não é automaticamente prorrogado.<span class="tag">&lt;/string></span>
 </pre>
 
-<br/><b>NOTE: 160 results omitted.</b><br/><br/></div>
+<br/><b>NOTE: 167 results omitted.</b><br/><br/></div>
 </div>
 <div class="metadata"><div class="explanation" id="explanationTypos" style="display: none;">
 This check looks through the string definitions, and if it finds any words that look like likely misspellings, they are flagged.<br/>Note: This issue has an associated quickfix operation in Android Studio and IntelliJ IDEA.<br>
@@ -1074,7 +1078,7 @@ Dismiss</button>            </div>
 <span class="lineno"> 248 </span>  <span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"add_job"</span>>Add job profile<span class="tag">&lt;/string></span>
 </pre>
 
-<button class="mdl-button mdl-js-button mdl-button--primary" id="PluralsCandidateDivLink" onclick="reveal('PluralsCandidateDiv');" />+ 19 More Occurrences...</button>
+<button class="mdl-button mdl-js-button mdl-button--primary" id="PluralsCandidateDivLink" onclick="reveal('PluralsCandidateDiv');" />+ 27 More Occurrences...</button>
 <div id="PluralsCandidateDiv" style="display: none">
 <span class="location"><a href="../../src/main/res/values-en-rGB/strings.xml">../../src/main/res/values-en-rGB/strings.xml</a>:245</span>: <span class="message">Formatting %d followed by words ("completed"): This should probably be a plural rather than a string</span><br /><pre class="errorlines">
 <span class="lineno"> 242 </span>  <span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"locked"</span>>Your private work records are locked<span class="tag">&lt;/string></span>
@@ -1266,6 +1270,86 @@ Dismiss</button>            </div>
 <span class="lineno"> 317 </span>    <span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"nav_calendar"</span>>Calendar<span class="tag">&lt;/string></span>
 </pre>
 
+<span class="location"><a href="../../src/main/res/values-en-rAU/strings.xml">../../src/main/res/values-en-rAU/strings.xml</a>:369</span>: <span class="message">Formatting %d followed by words ("minutes"): This should probably be a plural rather than a string</span><br /><pre class="errorlines">
+<span class="lineno"> 366 </span>  <span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"workload_saved"</span>>Workload preferences saved<span class="tag">&lt;/string></span>
+<span class="lineno"> 367 </span>  <span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"workload_alert_count"</span>>Recorded alerts: %1$d<span class="tag">&lt;/string></span>
+<span class="lineno"> 368 </span>  <span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"workload_no_alerts"</span>>No recorded shifts cross your saved thresholds in this range. Missing work is not assessed.<span class="tag">&lt;/string></span>
+<span class="caretline"><span class="lineno"> 369 </span>  <span class="warning"><span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"workload_overlap_alert"</span>>Overlapping recorded work: %1$d minutes<span class="tag">&lt;/string></span></span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>
+<span class="lineno"> 370 </span>  <span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"workload_rest_alert"</span>>Recorded rest gap: %1$d minutes<span class="tag">&lt;/string></span>
+<span class="lineno"> 371 </span>  <span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"workload_days_alert"</span>>Consecutive recorded working days: %1$d<span class="tag">&lt;/string></span>
+<span class="lineno"> 372 </span>  <span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"workload_more_alerts"</span>>Showing the first 12 alerts. Use the calendar to inspect individual dates.<span class="tag">&lt;/string></span>
+</pre>
+
+<span class="location"><a href="../../src/main/res/values-en-rGB/strings.xml">../../src/main/res/values-en-rGB/strings.xml</a>:369</span>: <span class="message">Formatting %d followed by words ("minutes"): This should probably be a plural rather than a string</span><br /><pre class="errorlines">
+<span class="lineno"> 366 </span>  <span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"workload_saved"</span>>Workload preferences saved<span class="tag">&lt;/string></span>
+<span class="lineno"> 367 </span>  <span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"workload_alert_count"</span>>Recorded alerts: %1$d<span class="tag">&lt;/string></span>
+<span class="lineno"> 368 </span>  <span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"workload_no_alerts"</span>>No recorded shifts cross your saved thresholds in this range. Missing work is not assessed.<span class="tag">&lt;/string></span>
+<span class="caretline"><span class="lineno"> 369 </span>  <span class="warning"><span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"workload_overlap_alert"</span>>Overlapping recorded work: %1$d minutes<span class="tag">&lt;/string></span></span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>
+<span class="lineno"> 370 </span>  <span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"workload_rest_alert"</span>>Recorded rest gap: %1$d minutes<span class="tag">&lt;/string></span>
+<span class="lineno"> 371 </span>  <span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"workload_days_alert"</span>>Consecutive recorded working days: %1$d<span class="tag">&lt;/string></span>
+<span class="lineno"> 372 </span>  <span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"workload_more_alerts"</span>>Showing the first 12 alerts. Use the calendar to inspect individual dates.<span class="tag">&lt;/string></span>
+</pre>
+
+<span class="location"><a href="../../src/main/res/values-en-rUS/strings.xml">../../src/main/res/values-en-rUS/strings.xml</a>:369</span>: <span class="message">Formatting %d followed by words ("minutes"): This should probably be a plural rather than a string</span><br /><pre class="errorlines">
+<span class="lineno"> 366 </span>  <span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"workload_saved"</span>>Workload preferences saved<span class="tag">&lt;/string></span>
+<span class="lineno"> 367 </span>  <span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"workload_alert_count"</span>>Recorded alerts: %1$d<span class="tag">&lt;/string></span>
+<span class="lineno"> 368 </span>  <span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"workload_no_alerts"</span>>No recorded shifts cross your saved thresholds in this range. Missing work is not assessed.<span class="tag">&lt;/string></span>
+<span class="caretline"><span class="lineno"> 369 </span>  <span class="warning"><span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"workload_overlap_alert"</span>>Overlapping recorded work: %1$d minutes<span class="tag">&lt;/string></span></span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>
+<span class="lineno"> 370 </span>  <span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"workload_rest_alert"</span>>Recorded rest gap: %1$d minutes<span class="tag">&lt;/string></span>
+<span class="lineno"> 371 </span>  <span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"workload_days_alert"</span>>Consecutive recorded working days: %1$d<span class="tag">&lt;/string></span>
+<span class="lineno"> 372 </span>  <span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"workload_more_alerts"</span>>Showing the first 12 alerts. Use the calendar to inspect individual dates.<span class="tag">&lt;/string></span>
+</pre>
+
+<span class="location"><a href="../../src/main/res/values/strings.xml">../../src/main/res/values/strings.xml</a>:369</span>: <span class="message">Formatting %d followed by words ("minutes"): This should probably be a plural rather than a string</span><br /><pre class="errorlines">
+<span class="lineno"> 366 </span>  <span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"workload_saved"</span>>Workload preferences saved<span class="tag">&lt;/string></span>
+<span class="lineno"> 367 </span>  <span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"workload_alert_count"</span>>Recorded alerts: %1$d<span class="tag">&lt;/string></span>
+<span class="lineno"> 368 </span>  <span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"workload_no_alerts"</span>>No recorded shifts cross your saved thresholds in this range. Missing work is not assessed.<span class="tag">&lt;/string></span>
+<span class="caretline"><span class="lineno"> 369 </span>  <span class="warning"><span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"workload_overlap_alert"</span>>Overlapping recorded work: %1$d minutes<span class="tag">&lt;/string></span></span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>
+<span class="lineno"> 370 </span>  <span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"workload_rest_alert"</span>>Recorded rest gap: %1$d minutes<span class="tag">&lt;/string></span>
+<span class="lineno"> 371 </span>  <span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"workload_days_alert"</span>>Consecutive recorded working days: %1$d<span class="tag">&lt;/string></span>
+<span class="lineno"> 372 </span>  <span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"workload_more_alerts"</span>>Showing the first 12 alerts. Use the calendar to inspect individual dates.<span class="tag">&lt;/string></span>
+</pre>
+
+<span class="location"><a href="../../src/main/res/values-en-rAU/strings.xml">../../src/main/res/values-en-rAU/strings.xml</a>:370</span>: <span class="message">Formatting %d followed by words ("minutes"): This should probably be a plural rather than a string</span><br /><pre class="errorlines">
+<span class="lineno"> 367 </span>  <span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"workload_alert_count"</span>>Recorded alerts: %1$d<span class="tag">&lt;/string></span>
+<span class="lineno"> 368 </span>  <span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"workload_no_alerts"</span>>No recorded shifts cross your saved thresholds in this range. Missing work is not assessed.<span class="tag">&lt;/string></span>
+<span class="lineno"> 369 </span>  <span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"workload_overlap_alert"</span>>Overlapping recorded work: %1$d minutes<span class="tag">&lt;/string></span>
+<span class="caretline"><span class="lineno"> 370 </span>  <span class="warning"><span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"workload_rest_alert"</span>>Recorded rest gap: %1$d minutes<span class="tag">&lt;/string></span></span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>
+<span class="lineno"> 371 </span>  <span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"workload_days_alert"</span>>Consecutive recorded working days: %1$d<span class="tag">&lt;/string></span>
+<span class="lineno"> 372 </span>  <span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"workload_more_alerts"</span>>Showing the first 12 alerts. Use the calendar to inspect individual dates.<span class="tag">&lt;/string></span>
+<span class="lineno"> 373 </span>  <span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"workload_notification"</span>>Your recorded schedule has workload alerts in the next seven days. Open Shiftrovia to review them.<span class="tag">&lt;/string></span>
+</pre>
+
+<span class="location"><a href="../../src/main/res/values-en-rGB/strings.xml">../../src/main/res/values-en-rGB/strings.xml</a>:370</span>: <span class="message">Formatting %d followed by words ("minutes"): This should probably be a plural rather than a string</span><br /><pre class="errorlines">
+<span class="lineno"> 367 </span>  <span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"workload_alert_count"</span>>Recorded alerts: %1$d<span class="tag">&lt;/string></span>
+<span class="lineno"> 368 </span>  <span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"workload_no_alerts"</span>>No recorded shifts cross your saved thresholds in this range. Missing work is not assessed.<span class="tag">&lt;/string></span>
+<span class="lineno"> 369 </span>  <span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"workload_overlap_alert"</span>>Overlapping recorded work: %1$d minutes<span class="tag">&lt;/string></span>
+<span class="caretline"><span class="lineno"> 370 </span>  <span class="warning"><span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"workload_rest_alert"</span>>Recorded rest gap: %1$d minutes<span class="tag">&lt;/string></span></span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>
+<span class="lineno"> 371 </span>  <span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"workload_days_alert"</span>>Consecutive recorded working days: %1$d<span class="tag">&lt;/string></span>
+<span class="lineno"> 372 </span>  <span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"workload_more_alerts"</span>>Showing the first 12 alerts. Use the calendar to inspect individual dates.<span class="tag">&lt;/string></span>
+<span class="lineno"> 373 </span>  <span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"workload_notification"</span>>Your recorded schedule has workload alerts in the next seven days. Open Shiftrovia to review them.<span class="tag">&lt;/string></span>
+</pre>
+
+<span class="location"><a href="../../src/main/res/values-en-rUS/strings.xml">../../src/main/res/values-en-rUS/strings.xml</a>:370</span>: <span class="message">Formatting %d followed by words ("minutes"): This should probably be a plural rather than a string</span><br /><pre class="errorlines">
+<span class="lineno"> 367 </span>  <span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"workload_alert_count"</span>>Recorded alerts: %1$d<span class="tag">&lt;/string></span>
+<span class="lineno"> 368 </span>  <span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"workload_no_alerts"</span>>No recorded shifts cross your saved thresholds in this range. Missing work is not assessed.<span class="tag">&lt;/string></span>
+<span class="lineno"> 369 </span>  <span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"workload_overlap_alert"</span>>Overlapping recorded work: %1$d minutes<span class="tag">&lt;/string></span>
+<span class="caretline"><span class="lineno"> 370 </span>  <span class="warning"><span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"workload_rest_alert"</span>>Recorded rest gap: %1$d minutes<span class="tag">&lt;/string></span></span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>
+<span class="lineno"> 371 </span>  <span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"workload_days_alert"</span>>Consecutive recorded working days: %1$d<span class="tag">&lt;/string></span>
+<span class="lineno"> 372 </span>  <span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"workload_more_alerts"</span>>Showing the first 12 alerts. Use the calendar to inspect individual dates.<span class="tag">&lt;/string></span>
+<span class="lineno"> 373 </span>  <span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"workload_notification"</span>>Your recorded schedule has workload alerts in the next seven days. Open Shiftrovia to review them.<span class="tag">&lt;/string></span>
+</pre>
+
+<span class="location"><a href="../../src/main/res/values/strings.xml">../../src/main/res/values/strings.xml</a>:370</span>: <span class="message">Formatting %d followed by words ("minutes"): This should probably be a plural rather than a string</span><br /><pre class="errorlines">
+<span class="lineno"> 367 </span>  <span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"workload_alert_count"</span>>Recorded alerts: %1$d<span class="tag">&lt;/string></span>
+<span class="lineno"> 368 </span>  <span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"workload_no_alerts"</span>>No recorded shifts cross your saved thresholds in this range. Missing work is not assessed.<span class="tag">&lt;/string></span>
+<span class="lineno"> 369 </span>  <span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"workload_overlap_alert"</span>>Overlapping recorded work: %1$d minutes<span class="tag">&lt;/string></span>
+<span class="caretline"><span class="lineno"> 370 </span>  <span class="warning"><span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"workload_rest_alert"</span>>Recorded rest gap: %1$d minutes<span class="tag">&lt;/string></span></span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>
+<span class="lineno"> 371 </span>  <span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"workload_days_alert"</span>>Consecutive recorded working days: %1$d<span class="tag">&lt;/string></span>
+<span class="lineno"> 372 </span>  <span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"workload_more_alerts"</span>>Showing the first 12 alerts. Use the calendar to inspect individual dates.<span class="tag">&lt;/string></span>
+<span class="lineno"> 373 </span>  <span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"workload_notification"</span>>Your recorded schedule has workload alerts in the next seven days. Open Shiftrovia to review them.<span class="tag">&lt;/string></span>
+</pre>
+
 </div>
 </div>
 <div class="metadata"><div class="explanation" id="explanationPluralsCandidate" style="display: none;">
@@ -1353,6 +1437,56 @@ To suppress this error, use the issue id "ObsoleteSdkInt" as explained in the <a
 Explain</button><button class="mdl-button mdl-js-button mdl-js-ripple-effect" id="ObsoleteSdkIntCardLink" onclick="hideid('ObsoleteSdkIntCard');">
 Dismiss</button>            </div>
             </div>
+          </section><a name="AutoboxingStateCreation"></a>
+<section class="section--center mdl-grid mdl-grid--no-spacing mdl-shadow--2dp" id="AutoboxingStateCreationCard" style="display: block;">
+            <div class="mdl-card mdl-cell mdl-cell--12-col">
+  <div class="mdl-card__title">
+    <h2 class="mdl-card__title-text">State&lt;T> will autobox values assigned to this state. Use a specialized state type instead.</h2>
+  </div>
+              <div class="mdl-card__supporting-text">
+<div class="issue">
+<div class="warningslist">
+<span class="location"><a href="../../src/main/java/com/shiftrovia/app/ui/SetupHelpUi.kt">../../src/main/java/com/shiftrovia/app/ui/SetupHelpUi.kt</a>:71</span>: <span class="message">Prefer <code>mutableIntStateOf</code> instead of <code>mutableStateOf</code></span><br /><pre class="errorlines">
+<span class="lineno"> 68 </span>    <span class="keyword">if</span>(shift&amp;&amp;selected!=<span class="keyword">null</span>)ShiftDialog(state,selected.id,<span class="keyword">null</span>,{shift=<span class="keyword">false</span>}){model.shift(it);shift=<span class="keyword">false</span>}
+<span class="lineno"> 69 </span>}
+<span class="lineno"> 70 </span><span class="annotation">@Composable</span> <span class="keyword">fun</span> HelpPage(back:()->Unit) {
+<span class="caretline"><span class="lineno"> 71 </span>    <span class="keyword">var</span> query by rememberSaveable{mutableStateOf(<span class="string">""</span>)};<span class="keyword">var</span> expanded by rememberSaveable{<span class="warning">mutableStateOf</span>(-<span class="number">1</span>)}</span>
+<span class="lineno"> 72 </span>    TextButton(back){Text(tr(R.string.back))};PageTitle(tr(R.string.help_title),tr(R.string.help_intro))
+<span class="lineno"> 73 </span>    Field(R.string.help_search,query,{query=it.take(<span class="number">200</span>)})
+<span class="lineno"> 74 </span>    <span class="keyword">val</span> topics=listOf(R.string.help_start to R.string.help_start_body,R.string.help_pay to R.string.help_pay_body,R.string.help_comparison to R.string.help_comparison_body,R.string.help_workload to R.string.help_workload_body,R.string.help_assistant to R.string.help_assistant_body,R.string.help_privacy to R.string.help_privacy_body)
+</pre>
+
+</div>
+<div class="metadata"><div class="explanation" id="explanationAutoboxingStateCreation" style="display: none;">
+Calling <code>mutableStateOf&lt;T>()</code> when <code>T</code> is either backed by a primitive type on the JVM or is a value class results in a state implementation that requires all state values to be boxed. This usually causes an additional allocation for each state write, and adds some additional work to auto-unbox values when reading the value of the state. Instead, prefer to use a specialized primitive state implementation for <code>Int</code>, <code>Long</code>, <code>Float</code>, and <code>Double</code> when the state does not need to track null values and does not override the default <code>SnapshotMutationPolicy</code>. See <code>mutableIntStateOf()</code>, <code>mutableLongStateOf()</code>, <code>mutableFloatStateOf()</code>, and <code>mutableDoubleStateOf()</code> for more information.<br/>To suppress this error, use the issue id "AutoboxingStateCreation" as explained in the <a href="#SuppressInfo">Suppressing Warnings and Errors</a> section.<br/>
+<br/></div>
+</div>
+</div>
+<div class="vendor">
+Vendor: Jetpack Compose<br/>
+Identifier: androidx.compose.runtime<br/>
+Feedback: <a href="https://issuetracker.google.com/issues/new?component=612128">https://issuetracker.google.com/issues/new?component=612128</a><br/>
+</div>
+<div class="chips">
+<span class="mdl-chip">
+    <span class="mdl-chip__text">AutoboxingStateCreation</span>
+</span>
+<span class="mdl-chip">
+    <span class="mdl-chip__text">Performance</span>
+</span>
+<span class="mdl-chip">
+    <span class="mdl-chip__text">Information</span>
+</span>
+<span class="mdl-chip">
+    <span class="mdl-chip__text">Priority 3/10</span>
+</span>
+</div>
+              </div>
+              <div class="mdl-card__actions mdl-card--border">
+<button class="mdl-button mdl-js-button mdl-js-ripple-effect" id="explanationAutoboxingStateCreationLink" onclick="reveal('explanationAutoboxingStateCreation');">
+Explain</button><button class="mdl-button mdl-js-button mdl-js-ripple-effect" id="AutoboxingStateCreationCardLink" onclick="hideid('AutoboxingStateCreationCard');">
+Dismiss</button>            </div>
+            </div>
           </section><a name="UnusedResources"></a>
 <section class="section--center mdl-grid mdl-grid--no-spacing mdl-shadow--2dp" id="UnusedResourcesCard" style="display: block;">
             <div class="mdl-card mdl-cell mdl-cell--12-col">
@@ -1409,14 +1543,24 @@ Dismiss</button>            </div>
 <span class="lineno"> 116 </span>  <span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"period_start"</span>>Pay period start · YYYY-MM-DD<span class="tag">&lt;/string></span>
 </pre>
 
-<button class="mdl-button mdl-js-button mdl-button--primary" id="UnusedResourcesDivLink" onclick="reveal('UnusedResourcesDiv');" />+ 7 More Occurrences...</button>
+<button class="mdl-button mdl-js-button mdl-button--primary" id="UnusedResourcesDivLink" onclick="reveal('UnusedResourcesDiv');" />+ 8 More Occurrences...</button>
 <div id="UnusedResourcesDiv" style="display: none">
+<span class="location"><a href="../../src/main/res/values/strings.xml">../../src/main/res/values/strings.xml</a>:161</span>: <span class="message">The resource <code>R.string.language</code> appears to be unused</span><br /><pre class="errorlines">
+<span class="lineno"> 158 </span>  <span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"export_notice_title"</span>>Export private financial information?<span class="tag">&lt;/string></span>
+<span class="lineno"> 159 </span>  <span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"export_notice"</span>>The exported file will contain your recorded pay figures. Save it somewhere you trust. The exported copy is not encrypted by Shiftrovia.<span class="tag">&lt;/string></span>
+<span class="lineno"> 160 </span>  <span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"export"</span>>Export<span class="tag">&lt;/string></span>
+<span class="caretline"><span class="lineno"> 161 </span>  <span class="tag">&lt;string</span><span class="attribute"> </span><span class="warning"><span class="attribute">name</span>=<span class="value">"language"</span></span>>Language<span class="tag">&lt;/string></span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>
+<span class="lineno"> 162 </span>  <span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"translation_preview"</span>>Translation preview: wording and financial terminology still need review. Check figures against your original payslip.<span class="tag">&lt;/string></span>
+<span class="lineno"> 163 </span>  <span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"device_language"</span>>Use device language<span class="tag">&lt;/string></span>
+<span class="lineno"> 164 </span>  <span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"employers"</span>>Employers<span class="tag">&lt;/string></span>
+</pre>
+
 <span class="location"><a href="../../src/main/res/values/strings.xml">../../src/main/res/values/strings.xml</a>:170</span>: <span class="message">The resource <code>R.string.billing_unavailable</code> appears to be unused</span><br /><pre class="errorlines">
 <span class="lineno"> 167 </span>  <span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"delete_all"</span>>Delete all local records<span class="tag">&lt;/string></span>
 <span class="lineno"> 168 </span>  <span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"delete_all_note"</span>>This permanently deletes employers, shifts, payslip revisions, timer records and encrypted attachments. Exported files and clipboard copies will remain outside this app.<span class="tag">&lt;/string></span>
 <span class="lineno"> 169 </span>  <span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"premium"</span>>Premium<span class="tag">&lt;/string></span>
 <span class="caretline"><span class="lineno"> 170 </span>  <span class="tag">&lt;string</span><span class="attribute"> </span><span class="warning"><span class="attribute">name</span>=<span class="value">"billing_unavailable"</span></span>>Purchasing is unavailable in this development build. There is no charge and no simulated entitlement. Pricing and feature limits are not final.<span class="tag">&lt;/string></span></span>
-<span class="lineno"> 171 </span>  <span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"version"</span>>Development build 0.2.0 · release validation pending<span class="tag">&lt;/string></span>
+<span class="lineno"> 171 </span>  <span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"version"</span>>Development build 0.3.0 · release validation pending<span class="tag">&lt;/string></span>
 <span class="lineno"> 172 </span>  <span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"voice"</span>>Voice navigation<span class="tag">&lt;/string></span>
 <span class="lineno"> 173 </span>  <span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"voice_privacy"</span>>Voice uses an installed speech provider, which may send your speech to its own service. Only start it if you agree to that provider’s handling. Shift and payslip records are not supplied. Touch controls remain available.<span class="tag">&lt;/string></span>
 </pre>
@@ -1576,7 +1720,7 @@ Dismiss</button>            </div>
 <span class="lineno">  99 </span>  <span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"time_zone"</span>>Time zone<span class="tag">&lt;/string></span>
 </pre>
 
-<button class="mdl-button mdl-js-button mdl-button--primary" id="TypographyDashesDivLink" onclick="reveal('TypographyDashesDiv');" />+ 48 More Occurrences...</button>
+<button class="mdl-button mdl-js-button mdl-button--primary" id="TypographyDashesDivLink" onclick="reveal('TypographyDashesDiv');" />+ 67 More Occurrences...</button>
 <div id="TypographyDashesDiv" style="display: none">
 <span class="location"><a href="../../src/main/res/values-en-rUS/strings.xml">../../src/main/res/values-en-rUS/strings.xml</a>:96</span>: <span class="message">Replace "-" with an "en dash" character (&#8211;, &amp;#8211;) ?</span><br /><pre class="errorlines">
 <span class="lineno">  93 </span>  <span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"calculation_trail"</span>>Follow the calculation<span class="tag">&lt;/string></span>
@@ -2028,7 +2172,7 @@ Dismiss</button>            </div>
 <span class="lineno"> 349 </span>  <span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"assistant_clarify"</span>>Tarih ve iki 24 saat süren açıklama. Çok sayıda tarih, eşit zaman ve gün ışığı tasarrufu için çelişkili offsetler manuel giriş gerektirir.<span class="tag">&lt;/string></span>
 </pre>
 
-<br/><b>NOTE: 3 results omitted.</b><br/><br/></div>
+<br/><b>NOTE: 22 results omitted.</b><br/><br/></div>
 </div>
 <div class="metadata"><div class="explanation" id="explanationTypographyDashes" style="display: none;">
 The "n dash" (u2013, &amp;#8211;) and the "m dash" (u2014, &amp;#8212;) characters are used for ranges (n dash) and breaks (m dash). Using these instead of plain hyphens can make text easier to read and your application will look more polished.<br/><div class="moreinfo">More info: <a href="https://en.wikipedia.org/wiki/Dash">https://en.wikipedia.org/wiki/Dash</a>
@@ -2422,7 +2566,7 @@ Dismiss</button>            </div>
 <span class="lineno"> 22 </span>    <span class="keyword">fun</span> leadMinutes(context:Context)=context.getSharedPreferences(<span class="string">"device_options"</span>,Context.MODE_PRIVATE).getInt(<span class="string">"reminder_minutes"</span>,<span class="number">30</span>)
 </pre>
 
-<button class="mdl-button mdl-js-button mdl-button--primary" id="UseKtxDivLink" onclick="reveal('UseKtxDiv');" />+ 5 More Occurrences...</button>
+<button class="mdl-button mdl-js-button mdl-button--primary" id="UseKtxDivLink" onclick="reveal('UseKtxDiv');" />+ 9 More Occurrences...</button>
 <div id="UseKtxDiv" style="display: none">
 <span class="location"><a href="../../src/main/java/com/shiftrovia/app/Reminders.kt">../../src/main/java/com/shiftrovia/app/Reminders.kt</a>:21</span>: <span class="message">Use the KTX extension function <code>SharedPreferences.edit</code> instead?</span><br /><pre class="errorlines">
 <span class="lineno"> 18 </span>  <span class="keyword">fun</span> enabled(context:Context)=context.getSharedPreferences(<span class="string">"device_options"</span>,Context.MODE_PRIVATE).getBoolean(<span class="string">"reminders"</span>,<span class="keyword">false</span>)
@@ -2463,15 +2607,54 @@ Dismiss</button>            </div>
 <span class="lineno"> 36 </span>      cancelPay(context,value.employerId)
 </pre>
 
-<span class="location"><a href="../../src/main/java/com/shiftrovia/app/ui/Ui.kt">../../src/main/java/com/shiftrovia/app/ui/Ui.kt</a>:378</span>: <span class="message">Use the KTX function <code>createBitmap</code> instead?</span><br /><pre class="errorlines">
-<span class="lineno"> 375 </span>  <span class="keyword">val</span> (info, bytes) = model.attachment(revision.attachmentId)
-<span class="lineno"> 376 </span>  image = <span class="keyword">if</span> (info.mimeType == <span class="string">"application/pdf"</span>) {
-<span class="lineno"> 377 </span>      <span class="keyword">val</span> temp = java.io.File(context.cacheDir, <span class="string">"document-preview.pdf"</span>)
-<span class="caretline"><span class="lineno"> 378 </span>      <span class="keyword">try</span> { temp.writeBytes(bytes); ParcelFileDescriptor.open(temp, ParcelFileDescriptor.MODE_READ_ONLY).use { fd -> PdfRenderer(fd).use { renderer -> renderer.openPage(<span class="number">0</span>).use { page -> <span class="keyword">val</span> scale = minOf(<span class="number">2f</span>, <span class="number">1400f</span> / page.width, <span class="number">1800f</span> / page.height); <span class="warning">Bitmap.createBitmap((page.width * scale).toInt().coerceAtLeast(<span class="number">1</span>), (page.height * scale).toInt().coerceAtLeast(<span class="number">1</span>), Bitmap.Config.ARGB_8888)</span>.also { bitmap -> bitmap.eraseColor(android.graphics.Color.WHITE); page.render(bitmap, <span class="keyword">null</span>, <span class="keyword">null</span>, PdfRenderer.Page.RENDER_MODE_FOR_DISPLAY) } } } } } finally { temp.delete() }</span>
-<span class="lineno"> 379 </span>  } <span class="keyword">else</span> {
-<span class="lineno"> 380 </span>      <span class="keyword">val</span> options = android.graphics.BitmapFactory.Options().apply { inJustDecodeBounds = <span class="keyword">true</span> }
-<span class="lineno"> 381 </span>      android.graphics.BitmapFactory.decodeByteArray(bytes, <span class="number">0</span>, bytes.size, options)
+<span class="location"><a href="../../src/main/java/com/shiftrovia/app/ui/SetupHelpUi.kt">../../src/main/java/com/shiftrovia/app/ui/SetupHelpUi.kt</a>:39</span>: <span class="message">Use the KTX extension function <code>SharedPreferences.edit</code> instead?</span><br /><pre class="errorlines">
+<span class="lineno"> 36 </span>  Text(tr(R.string.setup_region_note));Toggle(R.string.setup_iso,iso,{iso=it;saved=<span class="keyword">false</span>})
+<span class="lineno"> 37 </span>  FlowRow(horizontalArrangement=Arrangement.spacedBy(<span class="number">8.d</span>p)) { listOf(<span class="string">"device"</span> to R.string.setup_clock_device,<span class="string">"12"</span> to R.string.setup_clock_12,<span class="string">"24"</span> to R.string.setup_clock_24).forEach{(key,label)->FilterChip(clock==key,{clock=key;saved=<span class="keyword">false</span>},label={Text(tr(label))})} }
+<span class="lineno"> 38 </span>  Action(R.string.save_preferences) {
+<span class="caretline"><span class="lineno"> 39 </span>      runCatching { <span class="keyword">val</span> v=DisplayPreferences(region.trim(),currency.trim(),iso,clock);<span class="warning">WorkloadOptions.preferences(context).edit()</span>.putString(<span class="string">"display_region"</span>,v.region).putString(<span class="string">"display_currency"</span>,v.currency).putBoolean(<span class="string">"display_iso"</span>,v.isoDates).putString(<span class="string">"display_clock"</span>,v.clock).apply();invalid=<span class="keyword">false</span>;saved=<span class="keyword">true</span> }.onFailure{invalid=<span class="keyword">true</span>;saved=<span class="keyword">false</span>}</span>
+<span class="lineno"> 40 </span>  }
+<span class="lineno"> 41 </span>  <span class="keyword">if</span>(invalid)Text(tr(R.string.invalid_input),color=MaterialTheme.colorScheme.error)
+<span class="lineno"> 42 </span>  <span class="keyword">if</span>(saved)Text(tr(R.string.preferences_saved))
 </pre>
+
+<span class="location"><a href="../../src/main/java/com/shiftrovia/app/ui/Ui.kt">../../src/main/java/com/shiftrovia/app/ui/Ui.kt</a>:104</span>: <span class="message">Use the KTX extension function <code>SharedPreferences.edit</code> instead?</span><br /><pre class="errorlines">
+<span class="lineno"> 101 </span>  <span class="keyword">var</span> planning by rememberSaveable { mutableStateOf(<span class="keyword">false</span>) }
+<span class="lineno"> 102 </span>  <span class="keyword">var</span> setup by rememberSaveable { mutableStateOf(<span class="keyword">false</span>) };<span class="keyword">var</span> help by rememberSaveable{mutableStateOf(<span class="keyword">false</span>)}
+<span class="lineno"> 103 </span>  LaunchedEffect(state.loaded){<span class="keyword">if</span>(state.loaded &amp;&amp; state.employers.isEmpty() &amp;&amp; !devicePreferences.getBoolean(<span class="string">"setup_complete"</span>,<span class="keyword">false</span>))setup=<span class="keyword">true</span>}
+<span class="caretline"><span class="lineno"> 104 </span>  <span class="keyword">fun</span> finishSetup(){<span class="warning">devicePreferences.edit()</span>.putBoolean(<span class="string">"setup_complete"</span>,<span class="keyword">true</span>).apply();setup=<span class="keyword">false</span>}</span>
+<span class="lineno"> 105 </span>
+<span class="lineno"> 106 </span>  <span class="keyword">val</span> pageScroll=rememberScrollState()
+<span class="lineno"> 107 </span>  LaunchedEffect(tab,detail?.id,planning,tag,setup,help){pageScroll.scrollTo(<span class="number">0</span>)}
+</pre>
+
+<span class="location"><a href="../../src/main/java/com/shiftrovia/app/ui/Ui.kt">../../src/main/java/com/shiftrovia/app/ui/Ui.kt</a>:389</span>: <span class="message">Use the KTX function <code>createBitmap</code> instead?</span><br /><pre class="errorlines">
+<span class="lineno"> 386 </span>  <span class="keyword">val</span> (info, bytes) = model.attachment(revision.attachmentId)
+<span class="lineno"> 387 </span>  image = <span class="keyword">if</span> (info.mimeType == <span class="string">"application/pdf"</span>) {
+<span class="lineno"> 388 </span>      <span class="keyword">val</span> temp = java.io.File(context.cacheDir, <span class="string">"document-preview.pdf"</span>)
+<span class="caretline"><span class="lineno"> 389 </span>      <span class="keyword">try</span> { temp.writeBytes(bytes); ParcelFileDescriptor.open(temp, ParcelFileDescriptor.MODE_READ_ONLY).use { fd -> PdfRenderer(fd).use { renderer -> renderer.openPage(<span class="number">0</span>).use { page -> <span class="keyword">val</span> scale = minOf(<span class="number">2f</span>, <span class="number">1400f</span> / page.width, <span class="number">1800f</span> / page.height); <span class="warning">Bitmap.createBitmap((page.width * scale).toInt().coerceAtLeast(<span class="number">1</span>), (page.height * scale).toInt().coerceAtLeast(<span class="number">1</span>), Bitmap.Config.ARGB_8888)</span>.also { bitmap -> bitmap.eraseColor(android.graphics.Color.WHITE); page.render(bitmap, <span class="keyword">null</span>, <span class="keyword">null</span>, PdfRenderer.Page.RENDER_MODE_FOR_DISPLAY) } } } } } finally { temp.delete() }</span>
+<span class="lineno"> 390 </span>  } <span class="keyword">else</span> {
+<span class="lineno"> 391 </span>      <span class="keyword">val</span> options = android.graphics.BitmapFactory.Options().apply { inJustDecodeBounds = <span class="keyword">true</span> }
+<span class="lineno"> 392 </span>      android.graphics.BitmapFactory.decodeByteArray(bytes, <span class="number">0</span>, bytes.size, options)
+</pre>
+
+<span class="location"><a href="../../src/main/java/com/shiftrovia/app/WorkloadReminders.kt">../../src/main/java/com/shiftrovia/app/WorkloadReminders.kt</a>:19</span>: <span class="message">Use the KTX extension function <code>SharedPreferences.edit</code> instead?</span><br /><pre class="errorlines">
+<span class="lineno"> 16 </span>    <span class="keyword">fun</span> policy(c:Context)=preferences(c).let { WorkloadPolicy(it.getBoolean(<span class="string">"workload_enabled"</span>,<span class="keyword">false</span>),it.getBoolean(<span class="string">"workload_overlap"</span>,<span class="keyword">true</span>),it.getInt(<span class="string">"workload_rest"</span>,<span class="number">660</span>),it.getInt(<span class="string">"workload_days"</span>,<span class="number">6</span>)) }
+<span class="lineno"> 17 </span>    <span class="keyword">fun</span> save(c:Context,p:WorkloadPolicy,daily:Boolean,hour:Int):Boolean {
+<span class="lineno"> 18 </span>        require(hour <span class="keyword">in</span> <span class="number">0..23</span>)
+<span class="caretline"><span class="lineno"> 19 </span>        <span class="warning">preferences(c).edit()</span>.putBoolean(<span class="string">"workload_enabled"</span>,p.enabled).putBoolean(<span class="string">"workload_overlap"</span>,p.overlaps).putInt(<span class="string">"workload_rest"</span>,p.minimumRestMinutes).putInt(<span class="string">"workload_days"</span>,p.maximumConsecutiveDays).putBoolean(<span class="string">"workload_daily"</span>,daily).putInt(<span class="string">"workload_hour"</span>,hour).apply()</span>
+<span class="lineno"> 20 </span>        <span class="keyword">return</span> WorkloadReminders.schedule(c)
+<span class="lineno"> 21 </span>    }
+<span class="lineno"> 22 </span>}
+</pre>
+
+<span class="location"><a href="../../src/main/java/com/shiftrovia/app/WorkloadReminders.kt">../../src/main/java/com/shiftrovia/app/WorkloadReminders.kt</a>:34</span>: <span class="message">Use the KTX extension function <code>SharedPreferences.edit</code> instead?</span><br /><pre class="errorlines">
+<span class="lineno"> 31 </span>      <span class="keyword">if</span>(next&lt;=now)next=next.plusDays(<span class="number">1</span>)
+<span class="lineno"> 32 </span>      alarms.setAndAllowWhileIdle(AlarmManager.RTC_WAKEUP,next.toInstant().toEpochMilli(),intent(c))
+<span class="lineno"> 33 </span>  }.isSuccess
+<span class="caretline"><span class="lineno"> 34 </span>  <span class="keyword">fun</span> clear(c:Context) { <span class="warning">WorkloadOptions.preferences(c).edit()</span>.putBoolean(<span class="string">"workload_enabled"</span>,<span class="keyword">false</span>).putBoolean(<span class="string">"workload_daily"</span>,<span class="keyword">false</span>).apply();schedule(c) }</span>
+<span class="lineno"> 35 </span>  <span class="keyword">fun</span> post(c:Context) {
+<span class="lineno"> 36 </span>      <span class="keyword">if</span>(!WorkloadOptions.policy(c).enabled || !WorkloadOptions.preferences(c).getBoolean(<span class="string">"workload_daily"</span>,<span class="keyword">false</span>))<span class="keyword">return</span>
+<span class="lineno"> 37 </span>      <span class="keyword">if</span>(Build.VERSION.SDK_INT>=<span class="number">33</span> &amp;&amp; c.checkSelfPermission(Manifest.permission.POST_NOTIFICATIONS)!=PackageManager.PERMISSION_GRANTED)<span class="keyword">return</span></pre>
 
 </div>
 </div>

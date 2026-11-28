@@ -30,3 +30,8 @@ Source permissions include INTERNET, optional microphone declaration, POST_NOTIF
 ## Salary and local assistant extension (0.2.0)
 
 Salary records and frozen calculation snapshots remain local app data and are included in encrypted backups. Explicit amount-known flags survive snapshot serialization; unknown pay cannot be displayed as a confirmed zero. The assistant prepares drafts and editable enquiry text locally. Copy is an explicit user action; no enquiry is sent. Optional dictation delegates to the installed recognition provider after notice, and spoken financial summaries require an installed offline-capable voice. Physical-device/provider behavior and legal review remain unverified. Native salary, encrypted-restore, migration and explicit edited-clipboard journeys are recorded in the release-readiness report.
+
+
+## Workload, onboarding and help extension
+
+Workload alerts inspect local recorded shifts across employers. Optional notifications use generic text without employer names, shift times, amounts or alert counts. Personal thresholds and display/setup preferences stay in app-private device settings and are excluded from record backups. Disabling cancels the workload alarm and notification; record deletion disables workload notifications. Setup and help do not introduce account collection, external support requests, analytics or remote AI. API 33+ permission denial, OEM alarm behavior and physical Fire review remain separate untested release gates.
