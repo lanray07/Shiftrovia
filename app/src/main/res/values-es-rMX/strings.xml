@@ -168,7 +168,7 @@
     <string name="delete_all_note">Se eliminarán permanentemente empleadores, turnos, revisiones de nómina, registros del temporizador y documentos cifrados. Los archivos exportados y las copias del portapapeles permanecerán fuera de la aplicación.</string>
     <string name="premium">Premium</string>
     <string name="billing_unavailable">Las compras no están disponibles en esta versión de desarrollo. No hay cobro ni acceso simulado. Precios y límites no son definitivos.</string>
-    <string name="version">Versión de desarrollo 0.4.3 · validación de lanzamiento pendiente</string>
+    <string name="version">Versión de desarrollo 0.4.4 · validación de lanzamiento pendiente</string>
     <string name="voice">Navegación por voz</string>
     <string name="voice_privacy">La voz utiliza un proveedor instalado que puede enviar tu voz a su servicio. Iníciala solo si aceptas su tratamiento de datos. No se le envían registros de turnos ni nóminas. Los controles táctiles siguen disponibles.</string>
     <string name="voice_commands">Di Inicio, Calendario, Ingresos, Nóminas o Más. Estos comandos solo abren pantallas y no cambian registros financieros.</string>
@@ -428,6 +428,7 @@
     <string name="assistant_query_missing">Listar turnos sin tarifa por hora</string>
     <string name="assistant_query_comparison">Explicar una comparación guardada</string>
     <string name="assistant_run_command">Previsualizar comando</string>
+    <string name="unknown_value">Desconocido</string>
     <string-array name="voice_commands">
         <item>inicio</item>
         <item>calendario</item>

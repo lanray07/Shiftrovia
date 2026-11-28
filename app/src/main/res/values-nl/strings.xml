@@ -168,7 +168,7 @@
     <string name="delete_all_note">Werkgevers, diensten, loonversies, timergegevens en versleutelde bijlagen worden permanent verwijderd. Exports en klembordkopieën buiten de app blijven bestaan.</string>
     <string name="premium">Premium</string>
     <string name="billing_unavailable">Kopen is niet beschikbaar in deze ontwikkelversie. Geen betaling of gesimuleerd recht. Prijzen en grenzen staan niet vast.</string>
-    <string name="version">Ontwikkelversie 0.4.3 · uitgiftecontrole nog nodig</string>
+    <string name="version">Ontwikkelversie 0.4.4 · uitgiftecontrole nog nodig</string>
     <string name="voice">Spraaknavigatie</string>
     <string name="voice_privacy">Spraak gebruikt een geïnstalleerde aanbieder die je stem naar zijn dienst kan sturen. Start alleen als je akkoord bent met diens gegevensverwerking. Dienst- en loonstrookgegevens worden niet doorgegeven. Aanraakbediening blijft beschikbaar.</string>
     <string name="voice_commands">Zeg Overzicht, Kalender, Inkomsten, Loonstroken of Meer. De opdrachten openen alleen schermen en wijzigen geen financiële gegevens.</string>
@@ -428,6 +428,7 @@
     <string name="assistant_query_missing">Diensten zonder uurloon tonen</string>
     <string name="assistant_query_comparison">Opgeslagen vergelijking uitleggen</string>
     <string name="assistant_run_command">Opdracht vooraf bekijken</string>
+    <string name="unknown_value">Onbekend</string>
     <string-array name="voice_commands">
         <item>overzicht</item>
         <item>kalender</item>

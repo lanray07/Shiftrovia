@@ -168,7 +168,7 @@
     <string name="delete_all_note">यह स्थायी रूप से नियोक्ताओं, स्विच, payslip समीक्षाओं, टाइमर रिकॉर्ड और एन्क्रिप्टेड एप्लिकेशन को हटा देता है. निर्यात किए गए फ़ाइलों और क्लिपबोर्ड प्रतियां इस ऐप से बाहर रहेंगी.</string>
     <string name="premium">प्रीमियम</string>
     <string name="billing_unavailable">खरीद इस विकास निर्माण में उपलब्ध नहीं है. कोई शुल्क और कोई सिमुलेटेड योग्यता नहीं है. कीमत और सुविधा सीमाएं अंतिम नहीं हैं.</string>
-    <string name="version">विकास बिल्डिंग 0.4.3 · रिलीज वैधता जारी</string>
+    <string name="version">विकास बिल्डिंग 0.4.4 · रिलीज वैधता जारी</string>
     <string name="voice">वॉयस नेविगेशन</string>
     <string name="voice_privacy">वॉयस एक स्थापित भाषण प्रदाता का उपयोग करता है, जो अपनी सेवा में अपने भाषण को भेज सकता है. केवल यदि आप उस प्रदाता के प्रबंधन से सहमत हैं तो इसे शुरू करें. शिफ्ट और payslip रिकॉर्ड प्रदान नहीं किए जाते. टच नियंत्रण उपलब्ध रहते हैं.</string>
     <string name="voice_commands">इनमें से एक नेविगेशन लेबल कहें: डैशबोर्ड, कैलेंडर, आय, Payslips या अधिक. कोई वित्तीय रिकॉर्ड एक वॉयस कमांड द्वारा परिवर्तित नहीं होता है.</string>
@@ -428,11 +428,12 @@
     <string name="assistant_query_missing">बिना घंटे के दरों के स्विच</string>
     <string name="assistant_query_comparison">एक बचाए गए तुलना की व्याख्या करें</string>
     <string name="assistant_run_command">प्रारंभिक कमांड</string>
+    <string name="unknown_value">अज्ञात</string>
     <string-array name="voice_commands">
-        <item>डैशबोर्ड</item>
+        <item>डैशबोर्ड|मुखपृष्ठ</item>
         <item>कैलेंडर</item>
-        <item>लाभ</item>
-        <item>वेतन पर्चियाँ</item>
-        <item>और अधिक</item>
+        <item>लाभ|कमाई</item>
+        <item>वेतन पर्चियाँ|वेतन पर्ची</item>
+        <item>और अधिक|और</item>
     </string-array>
 </resources>

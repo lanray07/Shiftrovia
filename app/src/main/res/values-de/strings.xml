@@ -168,7 +168,7 @@
     <string name="delete_all_note">Alle Arbeitgeber, Schichten, Abrechnungsrevisionen, Zeitaufzeichnungen und verschlüsselten Anhänge werden dauerhaft gelöscht. Exporte und Zwischenablagekopien außerhalb dieser App bleiben bestehen.</string>
     <string name="premium">Premium</string>
     <string name="billing_unavailable">Käufe sind in dieser Entwicklungsversion nicht verfügbar. Keine Belastung und kein simulierter Zugang. Preise und Funktionsgrenzen sind nicht endgültig.</string>
-    <string name="version">Entwicklungsversion 0.4.3 · Freigabeprüfung ausstehend</string>
+    <string name="version">Entwicklungsversion 0.4.4 · Freigabeprüfung ausstehend</string>
     <string name="voice">Sprachnavigation</string>
     <string name="voice_privacy">Die Sprachfunktion nutzt einen installierten Anbieter, der Sprache an seinen Dienst senden kann. Starte nur, wenn du dessen Datenverarbeitung akzeptierst. Schicht- und Abrechnungsdaten werden nicht übergeben. Touch-Bedienung bleibt verfügbar.</string>
     <string name="voice_commands">Sage Übersicht, Kalender, Verdienst, Abrechnung oder Mehr. Sprachbefehle öffnen nur Ansichten und ändern keine Finanzdaten.</string>
@@ -428,6 +428,7 @@
     <string name="assistant_query_missing">Schichten ohne Stundensatz auflisten</string>
     <string name="assistant_query_comparison">Gespeicherten Vergleich erklären</string>
     <string name="assistant_run_command">Befehl als Vorschau prüfen</string>
+    <string name="unknown_value">Unbekannt</string>
     <string-array name="voice_commands">
         <item>übersicht</item>
         <item>kalender</item>

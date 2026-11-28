@@ -13,6 +13,7 @@ parser.add_argument('--archive', required=True)
 parser.add_argument('--sha256', required=True)
 parser.add_argument('--commit', required=True)
 parser.add_argument('--run', required=True, type=int)
+parser.add_argument('--tests', required=True, type=int, help='Exact expected executed native test count')
 args = parser.parse_args()
 archive = Path(args.archive)
 assert hashlib.sha256(archive.read_bytes()).hexdigest() == args.sha256
@@ -39,7 +40,8 @@ suites = list(destination.rglob('TEST-*.xml'))
 assert len(suites) == 1, suites
 suite = ET.parse(suites[0]).getroot()
 counts = {key: int(suite.attrib[key]) for key in ('tests', 'failures', 'errors', 'skipped')}
-assert counts == {'tests': 25, 'failures': 0, 'errors': 0, 'skipped': 0}, counts
+assert args.tests>0
+assert counts == {'tests': args.tests, 'failures': 0, 'errors': 0, 'skipped': 0}, counts
 shutil.copy2(suites[0], destination / 'native-results.xml')
 evidence = {'sourceCommit': args.commit, 'workflowRun': args.run, **counts,
             'artifactSha256': args.sha256,

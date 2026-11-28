@@ -168,7 +168,7 @@
     <string name="delete_all_note">هذا يزيل بشكل دائم أصحاب العمل، والتبديلات، والتحليلات payslip، وتاريخ السجلات، والمرفقات المشفرة.</string>
     <string name="premium">مكافأة</string>
     <string name="billing_unavailable">الشراء غير متوفر في هذا البناء التطوير.لا يوجد أي رسوم ولا أي حق محاكاة.الأسعار والحدود المميزة ليست نهائية.</string>
-    <string name="version">تطوير بناء 0.4.3 · إصدار التحقق متوقعة</string>
+    <string name="version">تطوير بناء 0.4.4 · إصدار التحقق متوقعة</string>
     <string name="voice">صوت الملاحة</string>
     <string name="voice_privacy">صوت يستخدم مزود الكلام المثبت، والتي يمكن أن ترسل الكلام إلى الخدمة الخاصة بها. فقط بدء ذلك إذا كنت توافق على المعالجة من هذا المزود. لا يتم توفير تسجيلات التغيير والخروج. لا تزال التحكمات لمس متاحة.</string>
     <string name="voice_commands">قل واحدة من علامات الملاحة: لوحة المفاتيح، التقويم، الأرباح، Payslips أو أكثر.</string>
@@ -428,11 +428,12 @@
     <string name="assistant_query_missing">التغيرات في القائمة دون أسعار ساعات</string>
     <string name="assistant_query_comparison">شرح مقارنة مخفية</string>
     <string name="assistant_run_command">الأوامر المسبقة</string>
+    <string name="unknown_value">غير معروف</string>
     <string-array name="voice_commands">
-        <item>لوحة التحكم</item>
+        <item>لوحة التحكم|الرئيسية|لوحة dashboard</item>
         <item>التقويم</item>
         <item>الأرباح</item>
-        <item>كشوف الرواتب</item>
+        <item>كشوف الرواتب|الرواتب</item>
         <item>المزيد</item>
     </string-array>
 </resources>

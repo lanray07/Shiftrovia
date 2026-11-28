@@ -168,7 +168,7 @@
     <string name="delete_all_note">Os empregadores, turnos, revisões de recibos, registos do cronómetro e anexos cifrados serão eliminados definitivamente. Os ficheiros exportados e cópias na área de transferência permanecerão fora da aplicação.</string>
     <string name="premium">Premium</string>
     <string name="billing_unavailable">Compras indisponíveis nesta versão de desenvolvimento. Sem cobrança nem acesso simulado. Os preços e limites não são definitivos.</string>
-    <string name="version">Versão de desenvolvimento 0.4.3 · validação de lançamento pendente</string>
+    <string name="version">Versão de desenvolvimento 0.4.4 · validação de lançamento pendente</string>
     <string name="voice">Navegação por voz</string>
     <string name="voice_privacy">A voz utiliza um fornecedor instalado que pode enviar o áudio ao seu serviço. Inicie apenas se aceitar o tratamento de dados desse fornecedor. Os registos de turnos e recibos não são enviados. Os controlos táteis continuam disponíveis.</string>
     <string name="voice_commands">Diga Início, Calendário, Ganhos, Recibos ou Mais. Os comandos apenas abrem ecrãs e não alteram registos financeiros.</string>
@@ -428,6 +428,7 @@
     <string name="assistant_query_missing">Listar turnos sem valor por hora</string>
     <string name="assistant_query_comparison">Explicar comparação guardada</string>
     <string name="assistant_run_command">Pré-visualizar comando</string>
+    <string name="unknown_value">Desconhecido</string>
     <string-array name="voice_commands">
         <item>início</item>
         <item>calendário</item>

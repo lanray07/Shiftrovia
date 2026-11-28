@@ -26,6 +26,12 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.asImageBitmap
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.platform.LocalDensity
+import androidx.compose.ui.platform.LocalFocusManager
+import androidx.compose.ui.focus.FocusDirection
+import androidx.compose.ui.input.key.*
+import androidx.compose.foundation.text.KeyboardActions
+import androidx.compose.foundation.text.KeyboardOptions
+import androidx.compose.ui.text.input.ImeAction
 import androidx.compose.ui.semantics.*
 import androidx.compose.foundation.selection.toggleable
 import androidx.compose.foundation.selection.selectable
@@ -82,14 +88,15 @@ private val statusLabels = mapOf(ComparisonStatus.MATCH to R.string.match, Compa
 @Composable fun PageTitle(title: String, subtitle: String? = null) { Column(verticalArrangement = Arrangement.spacedBy(8.dp)) { Text(title, modifier=Modifier.semantics { heading() }, style = MaterialTheme.typography.headlineLarge, fontWeight = FontWeight.Bold); subtitle?.let { Text(it, style = MaterialTheme.typography.bodyLarge, color = MaterialTheme.colorScheme.onSurfaceVariant) } } }
 @Composable fun Panel(content: @Composable ColumnScope.() -> Unit) { Card(shape = RoundedCornerShape(22.dp), colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.surface), modifier = Modifier.fillMaxWidth()) { Column(Modifier.padding(22.dp), verticalArrangement = Arrangement.spacedBy(14.dp), content = content) } }
 @Composable fun Action(id: Int, action: () -> Unit) { Button(onClick = action, modifier = Modifier.heightIn(min = 48.dp)) { Text(tr(id)) } }
-@Composable fun Field(id: Int, value: String, change: (String) -> Unit, hint: String? = null) { val key=LocalContext.current.resources.getResourceEntryName(id); OutlinedTextField(value, change, label = { Text(tr(id)) }, placeholder = hint?.let { { Text(it) } }, singleLine = true, modifier = Modifier.fillMaxWidth().testTag("field:$key")) }
-@Composable fun Toggle(id: Int, value: Boolean, change: (Boolean) -> Unit) { val key=LocalContext.current.resources.getResourceEntryName(id); Row(Modifier.fillMaxWidth().testTag("toggle:$key").toggleable(value=value,role=Role.Checkbox,onValueChange=change).heightIn(min = 48.dp), verticalAlignment = Alignment.CenterVertically) { Checkbox(value, null); Text(tr(id), Modifier.weight(1f)) } }
+@Composable fun Field(id: Int, value: String, change: (String) -> Unit, hint: String? = null) { val key=LocalContext.current.resources.getResourceEntryName(id); val focus=LocalFocusManager.current; OutlinedTextField(value, change, label = { Text(tr(id)) }, placeholder = hint?.let { { Text(it) } }, singleLine = true, keyboardOptions=KeyboardOptions(imeAction=ImeAction.Next),keyboardActions=KeyboardActions(onNext={focus.moveFocus(FocusDirection.Next)}),modifier = Modifier.fillMaxWidth().testTag("field:$key")) }
+@Composable fun Toggle(id: Int, value: Boolean, change: (Boolean) -> Unit) { val key=LocalContext.current.resources.getResourceEntryName(id); Row(Modifier.fillMaxWidth().testTag("toggle:$key").keyboardFocusOutline().spaceActivate{change(!value)}.toggleable(value=value,role=Role.Checkbox,onValueChange=change).heightIn(min = 48.dp), verticalAlignment = Alignment.CenterVertically) { Checkbox(value, null); Text(tr(id), Modifier.weight(1f)) } }
 @Composable fun PairLine(label: String, value: String,valueTag:String?=null) {
     val scale=LocalDensity.current.fontScale
+    val spoken=if(value=="—")tr(R.string.unknown_value)else value
     // Tagged values remain individual nodes, with their label included for assistive services.
-    val valueModifier=if(valueTag==null)Modifier else Modifier.testTag(valueTag).semantics { contentDescription="$label, $value" }
+    val valueModifier=if(valueTag==null)Modifier else Modifier.testTag(valueTag).semantics { contentDescription="$label, $spoken" }
     val labelModifier=if(valueTag==null)Modifier else Modifier.clearAndSetSemantics{}
-    val group=if(valueTag==null)Modifier.semantics(mergeDescendants=true){} else Modifier
+    val group=if(valueTag==null)Modifier.semantics(mergeDescendants=true) { contentDescription="$label, $spoken" } else Modifier
     BoxWithConstraints(Modifier.fillMaxWidth()) {
         val valueWidth=maxWidth/2
         if(maxWidth<400.dp || scale>1.3f) Column(group.fillMaxWidth(),verticalArrangement=Arrangement.spacedBy(4.dp)) {
@@ -136,6 +143,7 @@ private val statusLabels = mapOf(ComparisonStatus.MATCH to R.string.match, Compa
             val pageScroll=rememberScrollState()
             LaunchedEffect(tab,detail?.id,planning,tag,setup,help){pageScroll.scrollTo(0)}
             val error by model.error.collectAsState()
+            val pageName=tr(when { setup->R.string.setup_title;help->R.string.help_title;planning->R.string.planning_title;detail!=null->R.string.side_by_side;else->tabs[tab] })
             BoxWithConstraints(Modifier.fillMaxSize().background(MaterialTheme.colorScheme.background)) {
                 val scale=LocalDensity.current.fontScale
                 val tablet = maxWidth >= 760.dp && scale<=1.15f && maxHeight >= (440*scale).dp
@@ -143,7 +151,7 @@ private val statusLabels = mapOf(ComparisonStatus.MATCH to R.string.match, Compa
                 Scaffold(modifier=Modifier.testTag("locale:$tag"), bottomBar = { if(menuNavigation) NavigationMenu(tabs,tab){tab=it;detail=null;planning=false} else if (!tablet) NavigationBar { tabs.forEachIndexed { i, label -> NavigationBarItem(tab == i, { tab = i; detail = null; planning = false }, { Icon(icons[i], null) }, modifier=Modifier.testTag("nav:$i"), label = { Text(tr(label), maxLines = 2) }) } } }) { padding ->
                     Row(Modifier.fillMaxSize().padding(padding)) {
                         if (tablet) NavigationRail(modifier=Modifier.verticalScroll(rememberScrollState())) { Spacer(Modifier.height(24.dp)); Icon(AppIcons.CalendarMonth, tr(R.string.app_name), tint = MaterialTheme.colorScheme.primary, modifier = Modifier.size(36.dp)); Spacer(Modifier.height(32.dp)); tabs.forEachIndexed { i, label -> NavigationRailItem(tab == i, { tab = i; detail = null; planning = false }, { Icon(icons[i], null) }, modifier=Modifier.testTag("nav:$i"), label = { Text(tr(label),modifier=Modifier.widthIn(max=76.dp),fontSize=12.sp,textAlign=androidx.compose.ui.text.style.TextAlign.Center) }) } }
-                        Column(Modifier.weight(1f).testTag("page:scroll").verticalScroll(pageScroll).padding(if (tablet) 36.dp else 20.dp).widthIn(max = 1200.dp), verticalArrangement = Arrangement.spacedBy(22.dp)) {
+                        Column(Modifier.weight(1f).testTag("page:scroll").semantics{paneTitle=pageName;isTraversalGroup=true}.verticalScroll(pageScroll).padding(if (tablet) 36.dp else 20.dp).widthIn(max = 1200.dp), verticalArrangement = Arrangement.spacedBy(22.dp)) {
                             Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.SpaceBetween, verticalAlignment = Alignment.CenterVertically) { Text("SHIFTROVIA", modifier=Modifier.weight(1f), fontWeight = FontWeight.Black, letterSpacing = 3.sp, color = MaterialTheme.colorScheme.primary); VoiceButton { tab = it; detail = null } }
                             if (locale().language != "en") Text(tr(R.string.translation_preview), color = MaterialTheme.colorScheme.error)
                             when {
@@ -234,7 +242,7 @@ private val statusLabels = mapOf(ComparisonStatus.MATCH to R.string.match, Compa
                             val date=if(valid)month.atDay(number)else null
                             val recorded=valid && shifts.any { it.start.dayOfMonth==number }
                             val description=date?.format(dateFormatter(FormatStyle.FULL)).orEmpty()+(if(recorded)" · "+tr(R.string.shift_recorded)else "")
-                            Column(Modifier.weight(1f).heightIn(min=56.dp).then(if(valid)Modifier.selectable(selected=view=="day"&&selectedDay==date.toString(),role=Role.Button,onClick={selectedDay=date.toString();view="day"}).semantics{contentDescription=description}.testTag("calendar:day:$number")else Modifier),horizontalAlignment=Alignment.CenterHorizontally) {
+                            Column(Modifier.weight(1f).heightIn(min=56.dp).then(if(valid)Modifier.keyboardFocusOutline().selectable(selected=view=="day"&&selectedDay==date.toString(),role=Role.Button,onClick={selectedDay=date.toString();view="day"}).semantics{contentDescription=description}.testTag("calendar:day:$number")else Modifier),horizontalAlignment=Alignment.CenterHorizontally) {
                                 if(valid){Text(formatNumber(BigDecimal(number),locale()),Modifier.clearAndSetSemantics{});if(recorded)Icon(AppIcons.Circle,null,Modifier.size(9.dp),tint=MaterialTheme.colorScheme.primary)}
                             }
                         }
@@ -265,11 +273,14 @@ private val statusLabels = mapOf(ComparisonStatus.MATCH to R.string.match, Compa
 }
 
 @Composable fun FormDialog(title: Int, dismiss: () -> Unit, content: @Composable ColumnScope.() -> Unit) {
+    val pane=tr(title)
     Dialog(onDismissRequest=dismiss,properties=DialogProperties(usePlatformDefaultWidth=false)) {
         AppLanguageContent {
             BoxWithConstraints(Modifier.fillMaxSize().safeDrawingPadding().imePadding().padding(16.dp),contentAlignment=Alignment.Center) {
                 Surface(Modifier.widthIn(max=650.dp).fillMaxWidth().heightIn(max=maxHeight),shape=RoundedCornerShape(24.dp)) {
-                    Column {
+                    Column(Modifier.semantics { paneTitle=pane; isTraversalGroup=true }.onPreviewKeyEvent {
+                        if(it.key==Key.Escape) { if(it.type==KeyEventType.KeyUp)dismiss();true } else false
+                    }) {
                         Row(Modifier.fillMaxWidth().padding(horizontal=20.dp,vertical=8.dp),verticalAlignment=Alignment.CenterVertically) {
                             Text(tr(title),Modifier.weight(1f).semantics { heading() },style=MaterialTheme.typography.titleLarge)
                             IconButton(dismiss){Icon(AppIcons.Close,tr(R.string.close))}

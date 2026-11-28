@@ -1,10 +1,17 @@
 package com.shiftrovia.app.ui
 
 import androidx.compose.foundation.layout.*
+import androidx.compose.foundation.border
+import androidx.compose.foundation.focusGroup
+import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material3.*
 import androidx.compose.runtime.*
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.rotate
+import androidx.compose.ui.composed
+import androidx.compose.ui.focus.onFocusChanged
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.input.key.*
 import androidx.compose.ui.platform.LocalDensity
 import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.semantics.*
@@ -13,10 +20,22 @@ import androidx.compose.ui.unit.dp
 import com.shiftrovia.app.R
 import com.shiftrovia.core.ComparisonRow
 
+/** Custom targets need the same visible keyboard cue as Material buttons. */
+fun Modifier.keyboardFocusOutline():Modifier = composed {
+    var focused by remember { mutableStateOf(false) }
+    onFocusChanged { focused=it.isFocused }
+        .border(2.dp,if(focused)MaterialTheme.colorScheme.primary else Color.Transparent,RoundedCornerShape(8.dp))
+}
+
+/** Compose's custom clickable targets handle Enter/D-pad; also support hardware Space. */
+fun Modifier.spaceActivate(action:()->Unit):Modifier = onPreviewKeyEvent {
+    if(it.key==Key.Spacebar) { if(it.type==KeyEventType.KeyUp)action();true } else false
+}
+
 /** Reflow controls and money rather than reducing the user's requested text size. */
 @OptIn(ExperimentalLayoutApi::class)
 @Composable fun ActionGroup(content:@Composable ()->Unit) {
-    FlowRow(Modifier.fillMaxWidth(),horizontalArrangement=Arrangement.spacedBy(12.dp),verticalArrangement=Arrangement.spacedBy(8.dp)){content()}
+    FlowRow(Modifier.fillMaxWidth().focusGroup(),horizontalArrangement=Arrangement.spacedBy(12.dp),verticalArrangement=Arrangement.spacedBy(8.dp)){content()}
 }
 
 @Composable fun NavigationMenu(tabs:List<Int>,selected:Int,select:(Int)->Unit) {
@@ -56,9 +75,12 @@ import com.shiftrovia.core.ComparisonRow
                     listOf(R.string.expected,R.string.payslip,R.string.difference).forEachIndexed { index,id ->
                         PairLine(tr(id),values[index],"comparison:${row.key}:$index")
                     }
-                } else Row(Modifier.fillMaxWidth().semantics(mergeDescendants=true){},horizontalArrangement=Arrangement.spacedBy(6.dp)) {
+                } else {
+                    val spoken=listOf(label)+listOf(R.string.expected,R.string.payslip,R.string.difference).mapIndexed { index,id -> tr(id)+", "+if(values[index]=="—")tr(R.string.unknown_value)else values[index] }
+                    Row(Modifier.fillMaxWidth().testTag("comparison:row:${row.key}").semantics(mergeDescendants=true) { contentDescription=spoken.joinToString("; ") },horizontalArrangement=Arrangement.spacedBy(6.dp)) {
                     Text(label,Modifier.weight(1f))
                     values.forEachIndexed { index,value -> Text(value,Modifier.weight(1f).testTag("comparison:${row.key}:$index"),style=MaterialTheme.typography.bodyMedium) }
+                    }
                 }
                 HorizontalDivider()
             }

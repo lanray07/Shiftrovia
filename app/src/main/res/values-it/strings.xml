@@ -168,7 +168,7 @@
     <string name="delete_all_note">Verranno eliminati definitivamente datori di lavoro, turni, revisioni delle buste paga, registrazioni del timer e allegati cifrati. Esportazioni e copie negli appunti esterne all’app rimarranno.</string>
     <string name="premium">Premium</string>
     <string name="billing_unavailable">Acquisti non disponibili in questa versione di sviluppo. Nessun addebito o accesso simulato. Prezzi e limiti non sono definitivi.</string>
-    <string name="version">Versione di sviluppo 0.4.3 · verifica del rilascio in attesa</string>
+    <string name="version">Versione di sviluppo 0.4.4 · verifica del rilascio in attesa</string>
     <string name="voice">Navigazione vocale</string>
     <string name="voice_privacy">La voce usa un fornitore installato che può inviare l’audio al proprio servizio. Avvia solo se ne accetti il trattamento dei dati. I dati di turni e buste paga non vengono forniti. I comandi touch restano disponibili.</string>
     <string name="voice_commands">Pronuncia Riepilogo, Calendario, Guadagni, Buste paga o Altro. I comandi aprono solo schermate e non modificano dati finanziari.</string>
@@ -428,6 +428,7 @@
     <string name="assistant_query_missing">Elenca turni senza tariffa oraria</string>
     <string name="assistant_query_comparison">Spiega un confronto salvato</string>
     <string name="assistant_run_command">Anteprima comando</string>
+    <string name="unknown_value">Sconosciuto</string>
     <string-array name="voice_commands">
         <item>riepilogo</item>
         <item>calendario</item>

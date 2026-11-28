@@ -167,7 +167,7 @@
   "delete_all_note": "This permanently deletes employers, shifts, payslip revisions, timer records and encrypted attachments. Exported files and clipboard copies will remain outside this app.",
   "premium": "Premium",
   "billing_unavailable": "Purchasing is unavailable in this development build. There is no charge and no simulated entitlement. Pricing and feature limits are not final.",
-  "version": "Development build 0.4.3 · release validation pending",
+  "version": "Development build 0.4.4 · release validation pending",
   "voice": "Voice navigation",
   "voice_privacy": "Voice uses an installed speech provider, which may send your speech to its own service. Only start it if you agree to that provider’s handling. Shift and payslip records are not supplied. Touch controls remain available.",
   "voice_commands": "Say Home, Calendar, Earnings, Payslips or More. These commands only open screens and do not change financial records.",
@@ -426,5 +426,6 @@
   "assistant_query_summary": "Summarize this period",
   "assistant_query_missing": "List shifts without hourly rates",
   "assistant_query_comparison": "Explain a saved comparison",
-  "assistant_run_command": "Preview command"
+  "assistant_run_command": "Preview command",
+  "unknown_value": "Unknown"
 }

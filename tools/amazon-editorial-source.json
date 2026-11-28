@@ -426,5 +426,6 @@
   "assistant_query_summary": "Summarize this period",
   "assistant_query_missing": "List shifts without hourly rates",
   "assistant_query_comparison": "Explain a saved comparison",
-  "assistant_run_command": "Preview command"
+  "assistant_run_command": "Preview command",
+  "unknown_value": "Unknown"
 }

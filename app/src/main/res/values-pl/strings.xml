@@ -168,7 +168,7 @@
     <string name="delete_all_note">Pracodawcy, zmiany, wersje pasków, zapisy licznika i zaszyfrowane załączniki zostaną trwale usunięte. Eksporty i kopie w schowku poza aplikacją pozostaną.</string>
     <string name="premium">Premium</string>
     <string name="billing_unavailable">Zakupy są niedostępne w wersji rozwojowej. Bez opłat i symulowanych uprawnień. Ceny i limity nie są ostateczne.</string>
-    <string name="version">Wersja rozwojowa 0.4.3 · walidacja wydania w toku</string>
+    <string name="version">Wersja rozwojowa 0.4.4 · walidacja wydania w toku</string>
     <string name="voice">Nawigacja głosowa</string>
     <string name="voice_privacy">Funkcja głosowa używa zainstalowanego dostawcy, który może przesyłać mowę do swojej usługi. Uruchom ją tylko, jeśli akceptujesz jego zasady przetwarzania. Dane zmian i pasków nie są przekazywane. Obsługa dotykowa pozostaje dostępna.</string>
     <string name="voice_commands">Powiedz Pulpit, Kalendarz, Zarobki, Paski płac lub Więcej. Polecenia otwierają tylko ekrany i nie zmieniają danych finansowych.</string>
@@ -428,6 +428,7 @@
     <string name="assistant_query_missing">Pokaż zmiany bez stawki godzinowej</string>
     <string name="assistant_query_comparison">Wyjaśnij zapisane porównanie</string>
     <string name="assistant_run_command">Podgląd polecenia</string>
+    <string name="unknown_value">Nieznane</string>
     <string-array name="voice_commands">
         <item>pulpit</item>
         <item>kalendarz</item>
