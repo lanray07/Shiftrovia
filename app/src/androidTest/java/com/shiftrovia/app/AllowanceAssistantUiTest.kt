@@ -40,7 +40,7 @@ class AllowanceAssistantUiTest {
             act(compose.onNodeWithTag("allowance:add"));field("allowance_label","Monday night");act(compose.onNodeWithTag("allowance:kind:PERCENT_BASE"));field("allowance_value","10");field("night_window_start","22:00");field("night_window_end","00:00")
             DayOfWeek.entries.filter{it!=date.dayOfWeek}.forEach{act(compose.onNodeWithTag("allowance:day:${it.name}"))}
             act(compose.onNodeWithTag("toggle:allowance_include_ot"));act(compose.onNodeWithTag("allowance:save"))
-            act(compose.onNodeWithTag("allowance:duplicate:2"));act(compose.onNodeWithTag("allowance:delete:1"));click(R.string.delete);click(R.string.save)
+            act(compose.onNodeWithTag("allowance:duplicate:2"));act(compose.onNodeWithTag("allowance:delete:1"));act(compose.onNodeWithTag("allowance:confirm-delete"),false);click(R.string.save)
             compose.waitUntil(10000){runBlocking{Codec.readShift(db.records().shifts().first().single().payload).allowances.size==3}}
             val updated=runBlocking{Codec.readShift(db.records().shifts().first().single().payload)}
             assertEquals("USD",updated.currency);assertEquals(3,updated.allowances.map{it.id}.distinct().size);assertEquals(decimal("20"),updated.allowances.first{it.id=="meal"}.value)

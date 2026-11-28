@@ -35,7 +35,7 @@ internal fun allowanceKindLabel(kind:AllowanceKind)=when(kind){AllowanceKind.FIX
         Text(tr(R.string.allowance_save_shift_note))
     }
     if(open)AllowanceDialog(edited,{open=false}) { value -> change(if(values.any{it.id==value.id})values.map{if(it.id==value.id)value else it}else values+value);open=false }
-    remove?.let { a -> AlertDialog(onDismissRequest={remove=null},title={Text(tr(R.string.delete_allowance))},text={Text(a.label.ifBlank{tr(allowanceKindLabel(a.kind))})},confirmButton={TextButton({change(values.filterNot{it.id==a.id});remove=null}){Text(tr(R.string.delete))}},dismissButton={TextButton({remove=null}){Text(tr(R.string.cancel))}}) }
+    remove?.let { a -> AlertDialog(onDismissRequest={remove=null},title={Text(tr(R.string.delete_allowance))},text={Text(a.label.ifBlank{tr(allowanceKindLabel(a.kind))})},confirmButton={TextButton({change(values.filterNot{it.id==a.id});remove=null},modifier=Modifier.testTag("allowance:confirm-delete")){Text(tr(R.string.delete))}},dismissButton={TextButton({remove=null}){Text(tr(R.string.cancel))}}) }
 }
 @OptIn(ExperimentalLayoutApi::class)
 @Composable fun AllowanceDialog(old:Allowance?,dismiss:()->Unit,save:(Allowance)->Unit) {
