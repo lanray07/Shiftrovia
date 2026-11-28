@@ -1,0 +1,5 @@
+11-28 11:46:38.741  5762  5782 I TestRunner: started: salaryMigrationKeepsJobsAndAllowsSalaryRecords(com.shiftrovia.app.MigrationTest)
+11-28 11:46:38.766  1890  1890 I BgTaskExecutorImpl: Starting EXCLUSIVE background task TNG_MINUS_ONE_SYNC.
+11-28 11:46:38.802  1890  2099 I TngMinusOneSync: Syncing TNG:-1
+11-28 11:46:38.824   721   735 I ndroid.systemu: NativeAlloc concurrent copying GC freed 3242(292KB) AllocSpace objects, 2(40KB) LOS objects, 49% free, 9581KB/18MB, paused 19us total 199.576ms
+11-28 11:46:38.849  5762  5782 I TestRunner: finished: salaryMigrationKeepsJobsAndAllowsSalaryRecords(com.shiftrovia.app.MigrationTest)

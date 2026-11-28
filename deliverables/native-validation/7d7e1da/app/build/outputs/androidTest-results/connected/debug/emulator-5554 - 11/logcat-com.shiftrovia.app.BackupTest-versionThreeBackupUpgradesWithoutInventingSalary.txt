@@ -1,0 +1,32 @@
+11-28 11:46:33.444  5762  5782 I TestRunner: started: versionThreeBackupUpgradesWithoutInventingSalary(com.shiftrovia.app.BackupTest)
+11-28 11:46:33.490  1472  1577 I PeriodicStatsRunner: PeriodicStatsRunner.call():180 call()
+11-28 11:46:33.490  1472  1577 I PeriodicStatsRunner: PeriodicStatsRunner.call():184 No submit PeriodicStats since input started.
+11-28 11:46:33.711  1472  1577 I PeriodicStatsRunner: PeriodicStatsRunner.call():180 call()
+11-28 11:46:33.711  1472  1577 I PeriodicStatsRunner: PeriodicStatsRunner.call():184 No submit PeriodicStats since input started.
+11-28 11:46:33.958  1472  1577 I PeriodicStatsRunner: PeriodicStatsRunner.call():180 call()
+11-28 11:46:33.958  1472  1577 I PeriodicStatsRunner: PeriodicStatsRunner.call():184 No submit PeriodicStats since input started.
+11-28 11:46:34.079  1472  1577 I PeriodicStatsRunner: PeriodicStatsRunner.call():180 call()
+11-28 11:46:34.079  1472  1577 I PeriodicStatsRunner: PeriodicStatsRunner.call():184 No submit PeriodicStats since input started.
+11-28 11:46:34.544  1472  1577 I PeriodicStatsRunner: PeriodicStatsRunner.call():180 call()
+11-28 11:46:34.544  1472  1577 I PeriodicStatsRunner: PeriodicStatsRunner.call():184 No submit PeriodicStats since input started.
+11-28 11:46:34.642   418   418 I perfetto: probes_producer.cc:329  Producer stop (id=7)
+11-28 11:46:34.643   418   418 I perfetto: ftrace_procfs.cc:183    disabled ftrace
+11-28 11:46:34.644   419   419 E libc    : The property "ro.build.fingerprint" has a value with length 92 that is too large for __system_property_get()/__system_property_read(); use __system_property_read_callback() instead.
+11-28 11:46:34.644   419   419 I perfetto: ng_service_impl.cc:1948 Tracing session 7 ended, total sessions:0
+11-28 11:46:34.979  1472  1577 I PeriodicStatsRunner: PeriodicStatsRunner.call():180 call()
+11-28 11:46:34.979  1472  1577 I PeriodicStatsRunner: PeriodicStatsRunner.call():184 No submit PeriodicStats since input started.
+11-28 11:46:35.095  1472  1577 I VoiceInputManagerWrapper: VoiceInputManagerWrapper.shutdownVoiceInternal():95 shutdownVoiceInternal()
+11-28 11:46:36.007  1556  2883 I Dialer  : OmtpVvmCarrierCfgHlpr - OmtpEvent:CONFIG_STATUS_SMS_TIME_OUT
+11-28 11:46:36.007  1556  1556 I Dialer  : RetryPolicy - discarding deferred status: configuration_state=4
+11-28 11:46:36.008  1556  1556 I Dialer  : VvmTaskExecutor - no more tasks, stopping service if no task are added in 5000 millis
+11-28 11:46:36.009  1556  1556 I Dialer  : VvmTaskReceiver - task received
+11-28 11:46:36.009  1556  1556 I Dialer  : VvmTaskReceiver - TaskExecutor already running
+11-28 11:46:36.009  1556  1556 I Dialer  : Task.createTask - create task:com.android.voicemail.impl.ActivationTask
+11-28 11:46:36.009  1556  1556 I Dialer  : RetryPolicy - retry #2 for com.android.voicemail.impl.ActivationTask@d2ac4bd queued, executing in 5000
+11-28 11:46:36.009  1556  1556 I Dialer  : VvmTaskExecutor - com.android.voicemail.impl.ActivationTask@d2ac4bd added
+11-28 11:46:36.009  1556  1556 I Dialer  : VvmTaskExecutor - minimal wait time:5000
+11-28 11:46:36.009  1556  1556 I Dialer  : VvmTaskExecutor - sleep for 5000 millis
+11-28 11:46:36.014  1890  2100 W OpaSSRequestSender: Failed to get ZeroStateResponse from AssistantClientSyncWorker with error java.util.concurrent.TimeoutException
+11-28 11:46:36.436  1360  6233 I Vision  : Requesting optional module download of ocr.
+11-28 11:46:36.436  1360  6233 I Vision  : Checking for download completion for 183726 -- ocr
+11-28 11:46:36.558  5762  5782 I TestRunner: finished: versionThreeBackupUpgradesWithoutInventingSalary(com.shiftrovia.app.BackupTest)

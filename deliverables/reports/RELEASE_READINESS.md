@@ -1,4 +1,4 @@
-# Shiftrovia 0.4.2 — development delivery
+# Shiftrovia 0.4.3 — development delivery
 
 Date: 28 November 2026. **Overall release status: BLOCKED.** No app-store publication, submission, publisher signing or production deployment occurred. Source and delivery files are pushed to https://github.com/lanray07/Shiftrovia.
 
@@ -6,14 +6,14 @@ Date: 28 November 2026. **Overall release status: BLOCKED.** No app-store public
 
 | Item | Status | Evidence |
 |---|---|---|
-| Final source | PASS | 6e5facf199ca03fc6c24b5de35baf8b7340a2398; both CI jobs passed: https://github.com/lanray07/Shiftrovia/actions/runs/46133022230 |
+| Final source | PASS | 7d7e1da26410b89b4f8975b4c0d5dddd9950e2b4; both CI jobs passed: https://github.com/lanray07/Shiftrovia/actions/runs/46141158015 |
 | JVM tests | PASS | 180 tests, zero failures/errors. Includes 14 workload-alert, 4 display-preference and 2 pay-zone context cases, 24 salary/assistant cases and exact salary snapshot/continuation persistence, alongside the existing payroll/time/planning/backup/format/receipt suites. |
-| Native tests | PASS | 23 tests, zero failures/errors on API 30 x86_64 KVM, tablet window 1920×1200, density 240. Raw JUnit, logs and captures: native-validation/6e5facf/. |
+| Native tests | PASS | 25 tests, zero failures/errors on API 30 x86_64 KVM, tablet window 1920×1200, density 240. Raw JUnit, logs and captures: native-validation/7d7e1da/. |
 | Real salary journey | PASS | Annual 36,000 / 12 prepares 3,000; salary payslip matches without double-counting hourly base. Changing current salary preserves the saved comparison. |
 | Real setup/help/workload journeys | PASS | Create employer/pay period/shift through setup; persist/validate preferences; repeat/skip without inventing records; cross-employer in-app overlap; searchable help with Arabic RTL rendering; generic notification receiver, fresh-data recheck and cancellation. |
 | Real assistant journey | PASS | Edited enquiry copied only on request; overnight draft preview creates no record; reviewed Save persists a scheduled shift. |
 | Migration and backup | PASS | Room 3→4 retains existing employer/job data. Salary survives encrypted restore; version-3 backup upgrades without inventing salary records. Earlier migrations remain covered. |
-| APK packaging | PASS | Debug, unsigned release and instrumentation APKs built for version 0.4.2 (code 6). See android/BUILD_PROVENANCE.json and current build logs. Older 0.1.0/0.2.0/0.3.0/0.4.0/0.4.1 artifacts are historical. |
+| APK packaging | PASS | Debug, unsigned release and instrumentation APKs built for version 0.4.3 (code 7). See android/BUILD_PROVENANCE.json and current build logs. Older 0.1.0/0.2.0/0.3.0/0.4.0/0.4.1/0.4.2 artifacts are historical. |
 | Android lint | PASS | Zero errors, 144 warnings and one informational finding. Most are translation spelling/typography/plural candidates, with dependency, unused-resource, KTX/naming and icon suggestions. They are retained, not suppressed or treated as editorial approval. |
 | Receipt verifier unit tests | PASS | 9 synthetic Node tests in CI; no real Amazon purchase or deployed verifier is implied. |
 | Localization regression tests | PASS | 13 Python checks cover all 428 protected keys per Amazon variant, reviewed-source drift, placeholders, technical formats, rounding, repetition and speech aliases. |
@@ -44,10 +44,10 @@ See SALARY_ASSISTANT.md for detailed behavior and limits. Existing employer/jobs
 
 1. **Features — PASS for the verified scope above.** Other device-only functionality retains separate statuses below.
 2. **Source — PASS:** D:/App Projects/Shiftrovia; app/, core/, optional backend/receipt-verifier/; architecture/setup in README and ARCHITECTURE.md.
-3. **Debug APK — PASS:** android/debug/Shiftrovia-0.4.2-debug.apk; development signature only.
-4. **Release packaging — PASS:** android/release/Shiftrovia-0.4.2-release-unsigned.apk. Publisher signing is BLOCKED on the approved owner-controlled signing process.
-5. **Build — PASS:** ./gradlew :core:test :app:testDebugUnitTest :app:assembleDebug :app:assembleRelease :app:assembleDebugAndroidTest :app:lintDebug --console=plain. JDK 17, Gradle 8.13, SDK 35, minSdk 26; local final log: android/build-logs/localization-polish-build.log.
-6. **Automated evidence — PASS:** payroll-validation/ has executed JVM JUnit/HTML; native-validation/6e5facf/ has native JUnit, screenshots and run provenance. node --test backend/receipt-verifier/verify.test.mjs passed in CI.
+3. **Debug APK — PASS:** android/debug/Shiftrovia-0.4.3-debug.apk; development signature only.
+4. **Release packaging — PASS:** android/release/Shiftrovia-0.4.3-release-unsigned.apk. Publisher signing is BLOCKED on the approved owner-controlled signing process.
+5. **Build — PASS:** ./gradlew :core:test :app:testDebugUnitTest :app:assembleDebug :app:assembleRelease :app:assembleDebugAndroidTest :app:lintDebug --console=plain. JDK 17, Gradle 8.13, SDK 35, minSdk 26; local final log: android/build-logs/accessibility-build.log.
+6. **Automated evidence — PASS:** payroll-validation/ has executed JVM JUnit/HTML; native-validation/7d7e1da/ has native JUnit, screenshots and run provenance. node --test backend/receipt-verifier/verify.test.mjs passed in CI.
 7. **Fire hardware — NOT TESTED:** no physical Fire model/OS certified. Hosted emulator testing is PASS; Windows software QEMU remains FAIL before boot with native access violation and firmware virtualization disabled.
 8. **Hours — PASS:** existing minute/break/overnight/DST/time-zone cases; salary retains separate recorded hours. Full timer/lifecycle/permission hardware review remains NOT TESTED.
 9. **Overtime — PASS:** daily/weekly/period/manual rules, priority, context and double-counting guards; salary extras are explicit. Physical rule-editor QA remains NOT TESTED.
@@ -55,7 +55,7 @@ See SALARY_ASSISTANT.md for detailed behavior and limits. Existing employer/jobs
 11. **Payslip engine — PASS:** £70 discrepancy and corrected immutable revisions remain covered, alongside the new matching salary journey. Gross and net remain separate; unknown data is not silently zero-filled.
 12. **OCR — NOT TESTED:** not implemented. Manual transcription with explicit confirmation is the supported path.
 13. **Voice — NOT TESTED for device/provider compatibility:** availability/fallback, opt-in dictation and offline-capable TTS selection are implemented. No speech language/device/accent combination is certified.
-14. **Localization — PASS for structure only:** English GB/US/AU/IN; French FR/CA; Spanish ES/Latin America/MX; German; Italian; Portuguese BR/PT; Dutch; Polish; Swedish; Arabic; Hindi; Japanese; Korean; Turkish; Indonesian; Simplified/Traditional Chinese. Financial/editorial/regional, screen-reader and large-text approval remains NOT TESTED; non-English UI is a preview.
+14. **Localization — PASS for structure only:** English GB/US/AU/IN; French FR/CA; Spanish ES/Latin America/MX; German; Italian; Portuguese BR/PT; Dutch; Polish; Swedish; Arabic; Hindi; Japanese; Korean; Turkish; Indonesian; Simplified/Traditional Chinese. Financial/editorial/regional, screen-reader approval and large-text coverage beyond the documented matrix remain NOT TESTED; non-English UI is a preview.
 15. **Store assets — PASS for generation:** eight native compositions per preview locale, 24 localized metadata drafts, original icon and hash manifest. Listing approval is NOT TESTED; no submission occurred.
 16. **Amazon purchasing — BLOCKED for commercial execution:** SDK/receipt boundary and deterministic tests exist; approved product, store keys, HTTPS verifier, Amazon sandbox/device verification and final tier rules remain required. No fabricated price or purchase entitlement.
 17. **Assistant — PASS for tested deterministic scope:** summaries and saved-component explanations use the financial engine; editable enquiry, rich command review/save and scoped queries passed natively. Arbitrary natural language and provider speech behavior are NOT TESTED/unsupported as described above.
@@ -65,7 +65,7 @@ See SALARY_ASSISTANT.md for detailed behavior and limits. Existing employer/jobs
 
 ## Remaining master-brief work
 
-Further natural-language grammar beyond explicit clauses, further onboarding illustrations and guidance refinement, plural/editorial refinement, remaining promotional/empty-state artwork and complete accessibility/orientation/lifecycle/permission/performance/device QA remain. The known Japanese gross/underpayment errors and audited English payroll leakage are corrected. Native-speaker review of Amazon editorial text, other preview machine text, plurals and regional terminology remains required. See LOCALIZATION_FIXES.md. Optional OCR, remote AI and employer payroll integration are absent. Decimal input still uses canonical dot notation; there is no automatic currency conversion or jurisdiction-specific tax engine.
+Further natural-language grammar beyond explicit clauses, further onboarding illustrations and guidance refinement, plural/editorial refinement, remaining promotional/empty-state artwork and complete screen-reader/keyboard/lifecycle/permission/performance/device QA and layout coverage beyond the tested matrix remain. The known Japanese gross/underpayment errors and audited English payroll leakage are corrected. Native-speaker review of Amazon editorial text, other preview machine text, plurals and regional terminology remains required. See LOCALIZATION_FIXES.md. Optional OCR, remote AI and employer payroll integration are absent. Decimal input still uses canonical dot notation; there is no automatic currency conversion or jurisdiction-specific tax engine.
 
 ## Reproduce and inspect
 
@@ -76,3 +76,5 @@ Amazon draft: all 15 offered description locales filled; 11 offered media locale
 Localization correction scope: 4,280 protected AI editorial corrections across 10 language variants, six Mexican Spanish overrides and 13 localization regression tests. The Amazon gate checks 20 default/regional resource sets; professional language approval remains NOT TESTED.
 
 Selected-language consistency: the expanded native capture journey checks localized salary calculator/close controls, 36,000 / 12 = 3,000, cancel without persistence and repeated setup in all 15 Amazon description locales. Financial dialogs/date pickers retain app-language resources independently of the device language. Exact visible navigation labels are accepted alongside legacy voice aliases; actual provider recognition remains NOT TESTED.
+
+Accessibility 0.4.3: 12 comparison captures cover phone/tablet-sized windows, portrait/landscape and 200% system text in English GB, German and Arabic. A thirteenth capture records a rotated unsaved shift after a live 150% font change. Calendar minimum targets, headings, single checkbox actions, error semantics and cancellation are checked. See ACCESSIBILITY_LAYOUTS.md for exact scope and remaining review; no general accessibility or device certification is implied.

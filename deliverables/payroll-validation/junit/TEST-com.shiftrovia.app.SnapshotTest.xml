@@ -1,15 +1,15 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testsuite name="com.shiftrovia.app.SnapshotTest" tests="10" skipped="0" failures="0" errors="0" timestamp="2026-11-28T10:00:08.839Z" hostname="DESKTOP-MAKK9CA" time="0.209">
+<testsuite name="com.shiftrovia.app.SnapshotTest" tests="10" skipped="0" failures="0" errors="0" timestamp="2026-11-28T11:43:13.750Z" hostname="DESKTOP-MAKK9CA" time="0.095">
   <properties/>
-  <testcase name="csvEscapesQuotationMarksAndFormulaStarts" classname="com.shiftrovia.app.SnapshotTest" time="0.006"/>
-  <testcase name="repeatingFractionLedgerAmountsPersistAsStrings" classname="com.shiftrovia.app.SnapshotTest" time="0.029"/>
-  <testcase name="futureRateEditCannotMutateSerializedSnapshot" classname="com.shiftrovia.app.SnapshotTest" time="0.022"/>
-  <testcase name="fixedPaymentAndSelectedRoundingSurviveSnapshot" classname="com.shiftrovia.app.SnapshotTest" time="0.03"/>
-  <testcase name="unknownLedgerAmountsDoNotBecomeZeroAfterSerialization" classname="com.shiftrovia.app.SnapshotTest" time="0.014"/>
-  <testcase name="salarySnapshotKeepsAnnualInputsAndConfirmedPeriod" classname="com.shiftrovia.app.SnapshotTest" time="0.028"/>
-  <testcase name="savedComparisonRetainsAllRowsAndFindings" classname="com.shiftrovia.app.SnapshotTest" time="0.059"/>
-  <testcase name="shiftRateAndRulesRoundTripExactly" classname="com.shiftrovia.app.SnapshotTest" time="0.003"/>
-  <testcase name="historicalSnapshotsDefaultToOriginalRounding" classname="com.shiftrovia.app.SnapshotTest" time="0.013"/>
+  <testcase name="csvEscapesQuotationMarksAndFormulaStarts" classname="com.shiftrovia.app.SnapshotTest" time="0.003"/>
+  <testcase name="repeatingFractionLedgerAmountsPersistAsStrings" classname="com.shiftrovia.app.SnapshotTest" time="0.024"/>
+  <testcase name="futureRateEditCannotMutateSerializedSnapshot" classname="com.shiftrovia.app.SnapshotTest" time="0.013"/>
+  <testcase name="fixedPaymentAndSelectedRoundingSurviveSnapshot" classname="com.shiftrovia.app.SnapshotTest" time="0.016"/>
+  <testcase name="unknownLedgerAmountsDoNotBecomeZeroAfterSerialization" classname="com.shiftrovia.app.SnapshotTest" time="0.005"/>
+  <testcase name="salarySnapshotKeepsAnnualInputsAndConfirmedPeriod" classname="com.shiftrovia.app.SnapshotTest" time="0.012"/>
+  <testcase name="savedComparisonRetainsAllRowsAndFindings" classname="com.shiftrovia.app.SnapshotTest" time="0.013"/>
+  <testcase name="shiftRateAndRulesRoundTripExactly" classname="com.shiftrovia.app.SnapshotTest" time="0.001"/>
+  <testcase name="historicalSnapshotsDefaultToOriginalRounding" classname="com.shiftrovia.app.SnapshotTest" time="0.006"/>
   <testcase name="optionalPayslipAmountsRetainNullAndScale" classname="com.shiftrovia.app.SnapshotTest" time="0.001"/>
   <system-out><![CDATA[]]></system-out>
   <system-err><![CDATA[]]></system-err>

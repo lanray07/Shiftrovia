@@ -6,7 +6,7 @@ Date: 28 November 2026. No physical Fire model is certified.
 
 |---|---|---|
 
-| Native API 30 Android emulator | PASS | GitHub Actions run 46133022230, commit 6e5facf; all 23 instrumented tests passed. KVM, x86_64 google_apis image, tablet window 1920×1200, density 240. Native Compose captures exclude system chrome. |
+| Native API 30 Android emulator | PASS | GitHub Actions run 46141158015, commit 7d7e1da; all 25 instrumented tests passed. KVM, x86_64 google_apis image, tablet window 1920×1200, density 240. Native Compose captures exclude system chrome. |
 
 | Payslip entry and correction | PASS | Actual manual form entry, £70 review, corrected match, immutable prior revision. |
 
@@ -20,7 +20,9 @@ Date: 28 November 2026. No physical Fire model is certified.
 
 | Other Android APIs/devices | NOT TESTED | minSdk 26 / target 35 are build settings, not a compatibility promise. |
 
-| Orientation, large fonts, screen readers | NOT TESTED | Captures establish one landscape emulator configuration only. |
+| Orientation and large text | PASS for tested matrix | Phone/tablet-sized API 30 windows, portrait/landscape, 200% text in English GB/German/Arabic; strict monetary text-layout checks, landscape calendar targets and rotation/live 150% font-change form retention. See ACCESSIBILITY_LAYOUTS.md. |
+
+| TalkBack, Fire VoiceView and other accessibility combinations | NOT TESTED | Semantics tests are not screen-reader/device certification. |
 
 | Amazon purchase sandbox | BLOCKED | Approved SKU, store authentication public key, signed-verifier deployment/key and App Tester/device setup required. |
 
@@ -41,6 +43,8 @@ Workload/setup extension: configured policy and display choices, real employer/p
 
 Allowance/command extension: full independent allowance editing, duplication/removal, cancelling unsaved edits, historical currency preservation and richer reviewed command saving are covered by the hosted native suite. Store captures now include English India and Mexican Spanish locale sessions; these remain preview assets, not local tax or physical-device certification.
 
-Localization 0.4.2: the hosted native suite passed after the Amazon language corrections and captured all 24 locale sessions. This provides emulator rendering evidence; native-speaker, screen-reader, large-font and physical Fire review remain pending.
+Localization 0.4.3: the hosted native suite passed after the Amazon language corrections and captured all 24 locale sessions. This provides emulator rendering evidence; native-speaker, screen-reader, large-font and physical Fire review remain pending.
 
-The 0.4.2 capture journey also checks the localized salary dialog, annual/payment-count calculation and cancellation, plus repeated setup, in every one of the 15 Amazon description locales. This caught and verifies the selected-app-language/device-language dialog boundary. It retains 45 additional QA images. Exact visible navigation labels are structurally accepted as speech aliases; installed speech-provider behavior remains NOT TESTED.
+The 0.4.3 capture journey also checks the localized salary dialog, annual/payment-count calculation and cancellation, plus repeated setup, in every one of the 15 Amazon description locales. This caught and verifies the selected-app-language/device-language dialog boundary. It retains 45 additional QA images. Exact visible navigation labels are structurally accepted as speech aliases; installed speech-provider behavior remains NOT TESTED.
+
+Accessibility 0.4.3: 12 comparison captures cover phone/tablet-sized windows, portrait/landscape and 200% system text in English GB, German and Arabic. A thirteenth capture records a rotated unsaved shift after a live 150% font change. Calendar minimum targets, headings, single checkbox actions, error semantics and cancellation are checked. See ACCESSIBILITY_LAYOUTS.md for exact scope and remaining review; no general accessibility or device certification is implied.

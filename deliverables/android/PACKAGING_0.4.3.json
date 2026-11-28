@@ -1,0 +1,25 @@
+{
+  "sourceCommit": "7d7e1da26410b89b4f8975b4c0d5dddd9950e2b4",
+  "appVersion": "0.4.3",
+  "versionCode": 7,
+  "debugSignature": "Verifies\nVerified using v1 scheme (JAR signing): false\nVerified using v2 scheme (APK Signature Scheme v2): true\nVerified using v3 scheme (APK Signature Scheme v3): false\nVerified using v3.1 scheme (APK Signature Scheme v3.1): false\nVerified using v4 scheme (APK Signature Scheme v4): false\nVerified for SourceStamp: false\nNumber of signers: 1\n",
+  "unsignedReleaseAlignment": "Verification succesful",
+  "debugPackageMetadata": "package: name='com.shiftrovia.app' versionCode='7' versionName='0.4.3' platformBuildVersionName='15' platformBuildVersionCode='35' compileSdkVersion='35' compileSdkVersionCodename='15'",
+  "artifacts": [
+    {
+      "path": "app/build/outputs/apk/debug/app-debug.apk",
+      "sha256": "79d2ab13bd1453467aa967008c1d1695ca3cf749b86e4246c67140b80076f238"
+    },
+    {
+      "path": "app/build/outputs/apk/release/app-release-unsigned.apk",
+      "sha256": "651302363a660e6d46317df67ac849912a18adb1b91cdeadfd06bf64f1dd82c3"
+    },
+    {
+      "path": "app/build/outputs/apk/androidTest/debug/app-debug-androidTest.apk",
+      "sha256": "b7bb5fa5d4ee9f88fb5253b476c3f004c4a7007e080da32320d0ac1d8ea4396d"
+    }
+  ],
+  "publisherSigning": "NOT DONE",
+  "submitted": false,
+  "published": false
+}

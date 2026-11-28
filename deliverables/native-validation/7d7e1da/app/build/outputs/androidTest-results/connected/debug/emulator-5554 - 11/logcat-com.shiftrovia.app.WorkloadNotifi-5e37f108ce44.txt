@@ -1,0 +1,7 @@
+11-28 11:49:09.738  5762  5782 I TestRunner: started: receiverPostsGenericAlertAndDisablingCancelsIt(com.shiftrovia.app.WorkloadNotificationTest)
+11-28 11:49:09.755  1890  2099 I TngMinusOneSync: Syncing TNG:-1
+11-28 11:49:09.781  1154  2688 W GCoreFlp: No location to return for getLastLocation()
+11-28 11:49:09.851  1360  6503 I GmscoreIpa: Starting mediastore instant index
+11-28 11:49:09.993   721   721 D InterruptionStateProvider: No bubble up: not allowed to bubble: 0|com.shiftrovia.app|9071|null|10167
+11-28 11:49:09.993   721   721 D InterruptionStateProvider: No heads up: unimportant notification: 0|com.shiftrovia.app|9071|null|10167
+11-28 11:49:10.027  5762  5782 I TestRunner: finished: receiverPostsGenericAlertAndDisablingCancelsIt(com.shiftrovia.app.WorkloadNotificationTest)

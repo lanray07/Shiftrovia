@@ -1,0 +1,147 @@
+{
+  "sourceCommit": "7d7e1da26410b89b4f8975b4c0d5dddd9950e2b4",
+  "workflowRun": 46141158015,
+  "tests": 25,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0,
+  "artifactSha256": "43b2c3e76c2abdf8c5ab00b7e60bed18f5b02a849b0eea1385d74317e16f78f7",
+  "windowsShortenedPaths": {
+    "app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 11/logcat-com.shiftrovia.app.AccessibilityLayoutTest-financialValuesReflowAtTwoHundredPercentInBothOrientationsAndThreeLanguages.txt": "app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 11/logcat-com.shiftrovia.app.AccessibilityL-52546b75f657.txt",
+    "app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 11/logcat-com.shiftrovia.app.AccessibilityLayoutTest-rotationRetainsUnsavedFinancialFormAndCheckboxHasOneLabeledTarget.txt": "app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 11/logcat-com.shiftrovia.app.AccessibilityL-d64c1573b786.txt",
+    "app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 11/logcat-com.shiftrovia.app.AllowanceAssistantUiTest-allAllowanceEntriesAreEditableAndHistoricalCurrencyAndSnapshotsSurvive.txt": "app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 11/logcat-com.shiftrovia.app.AllowanceAssis-f8564a02b410.txt",
+    "app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 11/logcat-com.shiftrovia.app.AllowanceAssistantUiTest-richAssistantDraftIsReviewedAndSavedWithoutInventingEmployerOrCurrency.txt": "app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 11/logcat-com.shiftrovia.app.AllowanceAssis-1ced7230d3aa.txt",
+    "app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 11/logcat-com.shiftrovia.app.BackupTest-encryptedRestorePreservesFinancialSnapshotsAndRekeysDocuments.txt": "app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 11/logcat-com.shiftrovia.app.BackupTest-enc-a64b7c715a33.txt",
+    "app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 11/logcat-com.shiftrovia.app.ComparisonUiTest-savedComparisonShowsSeventyPoundReviewAndExportsScreenshot.txt": "app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 11/logcat-com.shiftrovia.app.ComparisonUiTe-5d81a5486ebc.txt",
+    "app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 11/logcat-com.shiftrovia.app.MigrationTest-migrationPreservesExistingEmployerAndCreatesPlanningTables.txt": "app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 11/logcat-com.shiftrovia.app.MigrationTest--e57207b14e2f.txt",
+    "app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 11/logcat-com.shiftrovia.app.PayslipEntryTest-manuallyEnteredPayslipAndCorrectionPreserveBothRevisions.txt": "app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 11/logcat-com.shiftrovia.app.PayslipEntryTe-dbd980b63fa4.txt",
+    "app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 11/logcat-com.shiftrovia.app.SalaryAssistantUiTest-salaryPreparationComparisonAndLocalDraftAreRealPersistentFlows.txt": "app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 11/logcat-com.shiftrovia.app.SalaryAssistan-bc81f1c2f335.txt",
+    "app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 11/logcat-com.shiftrovia.app.WorkloadNotificationTest-receiverPostsGenericAlertAndDisablingCancelsIt.txt": "app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 11/logcat-com.shiftrovia.app.WorkloadNotifi-5e37f108ce44.txt",
+    "app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 11/logcat-com.shiftrovia.app.WorkloadSetupUiTest-freshInstallCanSkipWithoutCreatingRecordsAndRepeatSetup.txt": "app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 11/logcat-com.shiftrovia.app.WorkloadSetupU-9b1bfe3acde1.txt",
+    "app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 11/logcat-com.shiftrovia.app.WorkloadSetupUiTest-optionalSetupCreatesRealRecordsAndHelpSearchesLocalGuidance.txt": "app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 11/logcat-com.shiftrovia.app.WorkloadSetupU-ab46016f4d11.txt"
+  },
+  "platform": "API 30 x86_64 KVM; 1920x1200 density240; not physical Fire",
+  "accessibilityMatrix": {
+    "systemFontScales": [
+      2.0,
+      1.5
+    ],
+    "comparisonCases": 12,
+    "comparisonLocales": [
+      "en-GB",
+      "de-DE",
+      "ar"
+    ],
+    "displaySizesPixels": [
+      [
+        540,
+        960
+      ],
+      [
+        1920,
+        1200
+      ]
+    ],
+    "densityDpi": 240,
+    "orientations": [
+      "portrait",
+      "landscape"
+    ],
+    "calendarTargetChecks": "landscape for each size/locale",
+    "physicalDeviceCertification": false,
+    "screenReaderExecution": "NOT TESTED",
+    "captures": [
+      {
+        "path": "native-captures/ar/20-large-text-phone-landscape.png",
+        "pixels": [
+          888,
+          504
+        ]
+      },
+      {
+        "path": "native-captures/ar/20-large-text-phone-portrait.png",
+        "pixels": [
+          540,
+          852
+        ]
+      },
+      {
+        "path": "native-captures/ar/20-large-text-tablet-landscape.png",
+        "pixels": [
+          1920,
+          1092
+        ]
+      },
+      {
+        "path": "native-captures/ar/20-large-text-tablet-portrait.png",
+        "pixels": [
+          1200,
+          1812
+        ]
+      },
+      {
+        "path": "native-captures/de-DE/20-large-text-phone-landscape.png",
+        "pixels": [
+          888,
+          504
+        ]
+      },
+      {
+        "path": "native-captures/de-DE/20-large-text-phone-portrait.png",
+        "pixels": [
+          540,
+          852
+        ]
+      },
+      {
+        "path": "native-captures/de-DE/20-large-text-tablet-landscape.png",
+        "pixels": [
+          1920,
+          1092
+        ]
+      },
+      {
+        "path": "native-captures/de-DE/20-large-text-tablet-portrait.png",
+        "pixels": [
+          1200,
+          1812
+        ]
+      },
+      {
+        "path": "native-captures/en-GB/20-large-text-phone-landscape.png",
+        "pixels": [
+          888,
+          504
+        ]
+      },
+      {
+        "path": "native-captures/en-GB/20-large-text-phone-portrait.png",
+        "pixels": [
+          540,
+          852
+        ]
+      },
+      {
+        "path": "native-captures/en-GB/20-large-text-tablet-landscape.png",
+        "pixels": [
+          1920,
+          1092
+        ]
+      },
+      {
+        "path": "native-captures/en-GB/20-large-text-tablet-portrait.png",
+        "pixels": [
+          1200,
+          1812
+        ]
+      },
+      {
+        "path": "native-captures/en-GB/21-rotated-unsaved-shift.png",
+        "pixels": [
+          888,
+          504
+        ]
+      }
+    ]
+  }
+}

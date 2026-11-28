@@ -1,14 +1,15 @@
 {
-  "checkedAtUtc": "2026-11-28T10:34:36.106Z",
-  "sourceCommit": "6e5facf199ca03fc6c24b5de35baf8b7340a2398",
-  "workflowRun": 46133022230,
+  "checkedAtUtc": "2026-11-28T12:37:14.418Z",
+  "appVersion": "0.4.3",
+  "sourceCommit": "7d7e1da26410b89b4f8975b4c0d5dddd9950e2b4",
+  "workflowRun": 46141158015,
   "descriptionLocalesComplete": 15,
   "mediaLocales": [
     {
       "locale": "en-US",
       "images": 8,
       "status": "Complete",
-      "action": "retained; identical regenerated SHA-256"
+      "action": "replaced all eight images"
     },
     {
       "locale": "de-DE",
@@ -20,7 +21,7 @@
       "locale": "en-AU",
       "images": 8,
       "status": "Complete",
-      "action": "retained; identical regenerated SHA-256"
+      "action": "replaced all eight images"
     },
     {
       "locale": "en-GB",
@@ -32,7 +33,7 @@
       "locale": "en-IN",
       "images": 8,
       "status": "Complete",
-      "action": "retained; identical regenerated SHA-256"
+      "action": "replaced all eight images"
     },
     {
       "locale": "es-ES",
@@ -72,14 +73,15 @@
     }
   ],
   "totalUploadedImages": 88,
-  "replacedImagesThisPass": 64,
-  "retainedIdenticalImages": 24,
+  "replacedImagesThisPass": 88,
+  "retainedIdenticalImages": 0,
   "mediaLocalesNotOffered": [
     "nl-NL",
     "pl-PL",
     "pt-PT",
     "sv-SE"
   ],
+  "draftRecovery": "Australian English resumed from three persisted images after Server Busy; final eight-image count verified.",
   "binaryUploaded": false,
   "submitted": false,
   "published": false

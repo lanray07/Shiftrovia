@@ -95,3 +95,10 @@ Amazon draft localization covers all 15 description locales currently offered by
 ## Amazon localization corrections (0.4.2)
 
 Persistent correction tables protect all 428 interface, financial, privacy, shift and help keys in each of ten language variants, with additional Mexican Spanish terminology. India English and Mexican Spanish have explicit Android resource sets. Run `python tools/localize.py --editorial-only`, `python tools/validate_localization.py`, `python tools/verify_amazon_localization.py` and `python -m unittest discover -s tools -p "test_*.py"`. CI runs the resource checks and 13 localization regression tests. Displayed navigation labels remain accepted speech commands alongside legacy aliases. Dialogs retain the manually selected app language independently of device language. These AI editorial corrections retain the translation-preview notice and do not establish professional language, payroll-law or device approval. See [correction scope and evidence](deliverables/reports/LOCALIZATION_FIXES.md).
+
+
+## Accessible layouts and orientation (0.4.3)
+
+Financial comparisons use labeled stacked values in narrow windows and at larger text sizes. Action groups wrap, navigation exposes full labels in large-text/short-window layouts, and calendar dates keep minimum touch targets with complete date descriptions. Headings, single-target checkboxes/radio choices and polite error semantics improve assistive-service information.
+
+Financial forms keep a fixed title and Close control above their scrolling content. Compose handles orientation, window-size and font-scale changes in place, retaining current unsaved state and refreshing selected-language resources. This does not persist arbitrary drafts across process death or every other configuration change. See [accessibility scope and executed evidence](deliverables/reports/ACCESSIBILITY_LAYOUTS.md) for the native matrix and remaining TalkBack/VoiceView, keyboard and physical-device review.
