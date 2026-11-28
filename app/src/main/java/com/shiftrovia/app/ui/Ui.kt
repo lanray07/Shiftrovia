@@ -422,7 +422,7 @@ private val statusLabels = mapOf(ComparisonStatus.MATCH to R.string.match, Compa
 
 @Composable fun VoiceButton(navigate: (Int) -> Unit) {
     val context = LocalContext.current; val activity = LocalHostActivity.current
-    var notice by remember { mutableStateOf(false) }; var unsupported by remember { mutableStateOf(false) }; var spoken by rememberSaveable { mutableStateOf(false) }; val locale = locale()
+    var notice by remember { mutableStateOf(false) }; var unsupported by remember { mutableStateOf(false) }; var spoken by rememberSaveable { mutableStateOf(false) }; val locale = context.resources.configuration.locales[0]
     val feedback = remember(activity) { activity?.let(::SpokenFeedback) }; DisposableEffect(feedback) { onDispose { feedback?.close() } }
     val launcher = rememberLauncherForActivityResult(ActivityResultContracts.StartActivityForResult()) { result ->
         val text = result.data?.getStringArrayListExtra(RecognizerIntent.EXTRA_RESULTS)?.firstOrNull()?.lowercase(locale)

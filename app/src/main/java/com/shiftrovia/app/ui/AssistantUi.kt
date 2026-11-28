@@ -18,7 +18,7 @@ import java.time.*
 import java.util.UUID
 
 @Composable fun AssistantPanel(state:AppState,employer:String,model:AppModel){
-    val context=LocalContext.current;val language=locale();val activity=LocalHostActivity.current
+    val context=LocalContext.current;val language=locale();val speechLanguage=context.resources.configuration.locales[0];val activity=LocalHostActivity.current
     val focus=LocalFocusManager.current;val keyboard=LocalSoftwareKeyboardController.current
     var request by rememberSaveable{mutableStateOf("")};var parsed by remember{mutableStateOf<ShiftDraft?>(null)};var review by remember{mutableStateOf<Shift?>(null)};var invalid by remember{mutableStateOf(false)};var voiceNotice by remember{mutableStateOf(false)};var voiceError by remember{mutableStateOf(false)}
     val spoken=remember(activity){activity?.let(::SpokenFeedback)};DisposableEffect(spoken){onDispose{spoken?.close()}}
@@ -52,7 +52,7 @@ import java.util.UUID
             Text(tr(R.string.review_guidance))
             EnquiryAction(Codec.readPayslip(revision.slipJson),Codec.readEstimate(revision.estimateJson))
         }
-        Text(tr(R.string.assistant_speech_note));OutlinedButton({if(spoken?.say(summary,language,offlineOnly=true)!=true)voiceError=true}){Text(tr(R.string.read_summary))}
+        Text(tr(R.string.assistant_speech_note));OutlinedButton({if(spoken?.say(summary,speechLanguage,offlineOnly=true)!=true)voiceError=true}){Text(tr(R.string.read_summary))}
         Field(R.string.assistant_request,request,{request=it.take(1024);parsed=null});Text(tr(R.string.assistant_draft_help))
         Action(R.string.preview_shift_draft){focus.clearFocus();keyboard?.hide();runCatching{parsed=LocalAssistant.draft(request,LocalDate.now(),ZoneId.systemDefault(),language.language);invalid=false}.onFailure{invalid=true;parsed=null}}
         OutlinedButton({voiceNotice=true}){Text(tr(R.string.dictate_request))}
@@ -64,5 +64,5 @@ import java.util.UUID
         }
     }
     review?.let{draft->ShiftDialog(state,employer,draft,{review=null}){model.shift(it);review=null;parsed=null;request=""}}
-    if(voiceNotice)AlertDialog(onDismissRequest={voiceNotice=false},title={Text(tr(R.string.dictate_request))},text={Text(tr(R.string.voice_privacy))},confirmButton={TextButton({voiceNotice=false;if(activity!=null&&canRecognize(activity))runCatching{recognition.launch(voiceIntent(language))}.onFailure{voiceError=true}else voiceError=true}){Text(tr(R.string.start_listening))}},dismissButton={TextButton({voiceNotice=false}){Text(tr(R.string.cancel))}})
+    if(voiceNotice)AlertDialog(onDismissRequest={voiceNotice=false},title={Text(tr(R.string.dictate_request))},text={Text(tr(R.string.voice_privacy))},confirmButton={TextButton({voiceNotice=false;if(activity!=null&&canRecognize(activity))runCatching{recognition.launch(voiceIntent(speechLanguage))}.onFailure{voiceError=true}else voiceError=true}){Text(tr(R.string.start_listening))}},dismissButton={TextButton({voiceNotice=false}){Text(tr(R.string.cancel))}})
 }
