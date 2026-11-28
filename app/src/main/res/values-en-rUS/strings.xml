@@ -168,7 +168,7 @@
     <string name="delete_all_note">This permanently deletes employers, shifts, payslip revisions, timer records and encrypted attachments. Exported files and clipboard copies will remain outside this app.</string>
     <string name="premium">Premium</string>
     <string name="billing_unavailable">Purchasing is unavailable in this development build. There is no charge and no simulated entitlement. Pricing and feature limits are not final.</string>
-    <string name="version">Development build 0.4.0 · release validation pending</string>
+    <string name="version">Development build 0.4.1 · release validation pending</string>
     <string name="voice">Voice navigation</string>
     <string name="voice_privacy">Voice uses an installed speech provider, which may send your speech to its own service. Only start it if you agree to that provider’s handling. Shift and payslip records are not supplied. Touch controls remain available.</string>
     <string name="voice_commands">Say one of the navigation labels: Dashboard, Calendar, Earnings, Payslips or More. No financial record is changed by a voice command.</string>

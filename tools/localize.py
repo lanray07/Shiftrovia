@@ -3,6 +3,7 @@ Machine translations require human review; structural coverage does not certify 
 Usage: python tools/localize.py --model PATH [--translate]
 """
 import argparse, json, re, shutil
+from editorial import apply_editorial
 from pathlib import Path
 from xml.sax.saxutils import escape
 
@@ -43,10 +44,12 @@ def write_resource(qualifier, values, commands):
     (folder / "strings.xml").write_text("\n".join(lines) + "\n", encoding="utf-8")
 
 def main():
-    parser = argparse.ArgumentParser(); parser.add_argument("--model"); parser.add_argument("--translate", action="store_true"); args = parser.parse_args()
+    parser = argparse.ArgumentParser(); parser.add_argument("--model"); parser.add_argument("--translate", action="store_true"); parser.add_argument('--editorial-only', action='store_true'); args = parser.parse_args()
     write_resource("", SOURCE, COMMANDS["en"])
     for qualifier in ["en-rGB", "en-rUS", "en-rAU"]: write_resource(qualifier, SOURCE, COMMANDS["en"])
-    if not args.translate: return
+    if not args.translate:
+        apply_editorial(SOURCE, json.loads((ROOT/'tools/translations.json').read_text(encoding='utf8')), write_resource, COMMANDS)
+        return
     import ctranslate2, sentencepiece
     model = Path(args.model)
     processor = sentencepiece.SentencePieceProcessor(model_file=str(model / "sentencepiece.bpe.model"))
@@ -105,5 +108,6 @@ def main():
     output = ROOT / "deliverables/localization/validation"; output.mkdir(parents=True, exist_ok=True)
     cache_file.write_text(json.dumps(cache, ensure_ascii=False, indent=2), encoding="utf-8")
     (output / "machine-coverage.json").write_text(json.dumps(report, ensure_ascii=False, indent=2), encoding="utf-8")
+    apply_editorial(SOURCE, cache, write_resource, COMMANDS)
 
 if __name__ == "__main__": main()
