@@ -3,6 +3,7 @@ package com.shiftrovia.app
 import androidx.compose.ui.test.*
 import androidx.compose.ui.test.junit4.createEmptyComposeRule
 import androidx.compose.ui.graphics.asAndroidBitmap
+import androidx.compose.ui.semantics.SemanticsActions
 import androidx.lifecycle.ViewModelProvider
 import androidx.test.core.app.ActivityScenario
 import androidx.test.ext.junit.runners.AndroidJUnit4
@@ -74,7 +75,11 @@ class WorkloadSetupUiTest {
                 }
                 compose.waitUntil(10000){runBlocking{db.records().shifts().first().size==3}}
                 compose.waitUntil(10000){compose.onAllNodesWithText("Recorded alerts: 1").fetchSemanticsNodes().isNotEmpty()}
-                compose.onNodeWithText("Recorded alerts: 1").performScrollTo()
+                val title=compose.onNodeWithText(context.getString(R.string.workload_alerts)).performScrollTo()
+                val viewport=compose.onNodeWithTag("page:scroll")
+                val delta=title.fetchSemanticsNode().boundsInRoot.top-viewport.fetchSemanticsNode().boundsInRoot.top-36f
+                viewport.performSemanticsAction(SemanticsActions.ScrollBy){scroll->scroll(0f,delta)}
+                compose.waitForIdle()
                 saveQaCapture(context,"en-GB","14-workload-alerts",compose.onRoot().captureToImage().asAndroidBitmap())
                 compose.onNodeWithTag("nav:4").performClick();click(R.string.help_title);field("help_search","snapshot")
                 compose.onNodeWithTag("help:topic:2").assertExists();compose.onNodeWithTag("help:topic:0").assertDoesNotExist()

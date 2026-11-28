@@ -38,6 +38,9 @@ class PlanningControlsTest {
             compose.onNodeWithText("Plan, leave and reports").performScrollTo().performClick()
             compose.onNodeWithText("Create a pattern").performScrollTo().performClick()
             compose.onNodeWithTag("field:pattern_name").performScrollTo().performTextReplacement("Studio cycle")
+            // Settle the IME before scrolling/tapping a button whose position changes with it.
+            androidx.test.espresso.Espresso.closeSoftKeyboard()
+            compose.waitForIdle()
             compose.onNodeWithTag("pattern:edit-cycle").performScrollTo().performClick()
             compose.waitUntil(15000){compose.onAllNodesWithTag("cycle:add-rest").fetchSemanticsNodes().isNotEmpty()}
             compose.onNodeWithTag("cycle:add-rest").performScrollTo().performClick()
