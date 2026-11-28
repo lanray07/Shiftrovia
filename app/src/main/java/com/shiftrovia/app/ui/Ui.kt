@@ -65,7 +65,7 @@ private val findingLabels = mapOf(Finding.EMPLOYER_MISMATCH to R.string.employer
     Finding.HOURS_DIFFERENCE to R.string.hours_difference, Finding.COMPONENT_DIFFERENCE to R.string.component_difference)
 private val statusLabels = mapOf(ComparisonStatus.MATCH to R.string.match, ComparisonStatus.REVIEW to R.string.review,
     ComparisonStatus.INCOMPLETE to R.string.incomplete, ComparisonStatus.BLOCKED to R.string.blocked)
-@Composable fun locale(): Locale = LocalContext.current.resources.configuration.locales[0]
+@Composable fun locale(): Locale = LocalDisplayPreferences.current.regionalLocale(LocalContext.current.resources.configuration.locales[0])
 @Composable fun PageTitle(title: String, subtitle: String? = null) { Column(verticalArrangement = Arrangement.spacedBy(8.dp)) { Text(title, style = MaterialTheme.typography.headlineLarge, fontWeight = FontWeight.Bold); subtitle?.let { Text(it, style = MaterialTheme.typography.bodyLarge, color = MaterialTheme.colorScheme.onSurfaceVariant) } } }
 @Composable fun Panel(content: @Composable ColumnScope.() -> Unit) { Card(shape = RoundedCornerShape(22.dp), colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.surface), modifier = Modifier.fillMaxWidth()) { Column(Modifier.padding(22.dp), verticalArrangement = Arrangement.spacedBy(14.dp), content = content) } }
 @Composable fun Action(id: Int, action: () -> Unit) { Button(onClick = action, modifier = Modifier.heightIn(min = 48.dp)) { Text(tr(id)) } }
@@ -77,10 +77,12 @@ private val statusLabels = mapOf(ComparisonStatus.MATCH to R.string.match, Compa
 @Composable fun Shiftrovia(model: AppModel) {
     val state by model.state.collectAsState()
     val tag by model.settings.collectAsState()
+    val devicePreferences=deviceOptions()
     val original = LocalContext.current
+    LaunchedEffect(Unit){WorkloadReminders.schedule(original)}
     val context = remember(original, tag) { if (tag.isEmpty()) original else original.createConfigurationContext(Configuration(original.resources.configuration).apply { setLocale(Locale.forLanguageTag(tag)); setLayoutDirection(Locale.forLanguageTag(tag)) }) }
     val activity = remember(original) { generateSequence(original) { (it as? android.content.ContextWrapper)?.baseContext }.filterIsInstance<Activity>().firstOrNull() }
-    CompositionLocalProvider(LocalHostActivity provides activity, LocalActivityResultRegistryOwner provides checkNotNull(activity as? ActivityResultRegistryOwner), LocalContext provides context, LocalLayoutDirection provides if (context.resources.configuration.layoutDirection == 1) LayoutDirection.Rtl else LayoutDirection.Ltr) {
+    CompositionLocalProvider(LocalDisplayPreferences provides readDisplay(devicePreferences), LocalHostActivity provides activity, LocalActivityResultRegistryOwner provides checkNotNull(activity as? ActivityResultRegistryOwner), LocalContext provides context, LocalLayoutDirection provides if (context.resources.configuration.layoutDirection == 1) LayoutDirection.Rtl else LayoutDirection.Ltr) {
         ShiftroviaTheme {
             val tabs = listOf(R.string.nav_dashboard, R.string.nav_calendar, R.string.nav_earnings, R.string.nav_payslips, R.string.nav_more)
             val icons = listOf(AppIcons.SpaceDashboard, AppIcons.CalendarMonth, AppIcons.Insights, AppIcons.ReceiptLong, AppIcons.Tune)
@@ -97,8 +99,12 @@ private val statusLabels = mapOf(ComparisonStatus.MATCH to R.string.match, Compa
             var detail by remember { mutableStateOf<PayslipRevision?>(null) }
             var confirmDelete by remember { mutableStateOf<Shift?>(null) }
             var planning by rememberSaveable { mutableStateOf(false) }
+            var setup by rememberSaveable { mutableStateOf(false) };var help by rememberSaveable{mutableStateOf(false)}
+            LaunchedEffect(state.loaded){if(state.loaded && state.employers.isEmpty() && !devicePreferences.getBoolean("setup_complete",false))setup=true}
+            fun finishSetup(){devicePreferences.edit().putBoolean("setup_complete",true).apply();setup=false}
+
             val pageScroll=rememberScrollState()
-            LaunchedEffect(tab,detail?.id,planning,tag){pageScroll.scrollTo(0)}
+            LaunchedEffect(tab,detail?.id,planning,tag,setup,help){pageScroll.scrollTo(0)}
             val error by model.error.collectAsState()
             BoxWithConstraints(Modifier.fillMaxSize().background(MaterialTheme.colorScheme.background)) {
                 val tablet = maxWidth >= 760.dp
@@ -110,7 +116,9 @@ private val statusLabels = mapOf(ComparisonStatus.MATCH to R.string.match, Compa
                             if (locale().language != "en") Text(tr(R.string.translation_preview), color = MaterialTheme.colorScheme.error)
                             when {
                                 !state.loaded -> CircularProgressIndicator()
-                                state.employers.isEmpty() -> { PageTitle(tr(R.string.welcome), tr(R.string.tagline)); Image(painterResource(R.drawable.onboarding_workers), null, Modifier.fillMaxWidth().heightIn(max = 320.dp), contentScale = ContentScale.Crop); Panel { Text(tr(R.string.local_first)); Action(R.string.add_employer) { addEmployer = true }; LanguagePicker(tag, model::locale) } }
+                                setup -> SetupPage(state,model,tag,::finishSetup)
+                                help -> HelpPage{help=false}
+                                state.employers.isEmpty() -> { PageTitle(tr(R.string.welcome), tr(R.string.tagline)); Image(painterResource(R.drawable.onboarding_workers), null, Modifier.fillMaxWidth().heightIn(max = 320.dp), contentScale = ContentScale.Crop); Panel { Text(tr(R.string.local_first)); Action(R.string.add_employer) { addEmployer = true }; Action(R.string.setup_title){setup=true};Action(R.string.help_title){help=true};LanguagePicker(tag, model::locale) } }
                                 planning -> PlanningPage(state, model) { planning = false }
                                 detail != null -> ComparisonDetail(detail!!, state, model, { detail = null }, { slipEditor = detail; addSlip = true })
                                 else -> {
@@ -124,7 +132,7 @@ private val statusLabels = mapOf(ComparisonStatus.MATCH to R.string.match, Compa
                                             val slip = Codec.readPayslip(r.slipJson); val comparison = Codec.readComparison(r.comparisonJson)
                                             Card(onClick = { detail = r }, modifier = Modifier.fillMaxWidth(), shape = RoundedCornerShape(18.dp)) { Column(Modifier.padding(20.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) { Text("${slip.periodStart} — ${slip.periodEnd}", fontWeight = FontWeight.Bold); Text(tr(statusLabels.getValue(comparison.status))); Text(tr(R.string.revision_number).format(locale(), r.revision)); Text(formatMoney(comparison.grossDifference, slip.currency, locale())) } }
                                         } }
-                                        4 -> { Action(R.string.planning_title) { planning = true }; SettingsPage(state, model, tag, { employerEditor = it; addEmployer = true }, { addEmployer = true }) }
+                                        4 -> { Action(R.string.planning_title) { planning = true }; SettingsPage(state, model, tag, { employerEditor = it; addEmployer = true }, { addEmployer = true },{setup=true},{help=true}) }
                                     }
                                 }
                             }
@@ -153,12 +161,13 @@ private val statusLabels = mapOf(ComparisonStatus.MATCH to R.string.match, Compa
     Row(horizontalArrangement = Arrangement.spacedBy(12.dp)) { Action(R.string.add_shift, addShift); OutlinedButton(addSlip) { Text(tr(R.string.add_payslip)) } }
     Panel { Text(tr(R.string.your_work), style = MaterialTheme.typography.titleLarge); PairLine(tr(R.string.regular_hours), formatNumber(BigDecimal(estimate.regularMinutes).divide(BigDecimal(60), 2, java.math.RoundingMode.HALF_UP), locale())); PairLine(tr(R.string.overtime_hours), formatNumber(BigDecimal(estimate.overtimeMinutes).divide(BigDecimal(60), 2, java.math.RoundingMode.HALF_UP), locale())); PairLine(tr(R.string.allowances), formatMoney(estimate.displayTotal(Category.ALLOWANCE), currency, locale())); estimate.issues.forEach { Text(tr(issueLabels.getValue(it)), color = MaterialTheme.colorScheme.error) } }
     val next = state.shifts.filter { it.employerId == employer && it.status == ShiftStatus.SCHEDULED && it.end.toInstant() > Instant.now() }.minByOrNull { it.start.toInstant() }
-    Panel { Text(tr(R.string.next_shift), style = MaterialTheme.typography.titleLarge); Text(next?.let { it.start.format(DateTimeFormatter.ofLocalizedDateTime(FormatStyle.MEDIUM).withLocale(locale())) } ?: tr(R.string.no_next_shift)) }
+    Panel { Text(tr(R.string.next_shift), style = MaterialTheme.typography.titleLarge); Text(next?.let { it.start.format(dateTimeFormatter(FormatStyle.MEDIUM)) } ?: tr(R.string.no_next_shift)) }
     Panel { Text(tr(R.string.payslip_spotlight), style = MaterialTheme.typography.titleLarge); Text(tr(R.string.payslip_intro)); Action(R.string.review_comparisons, payslips) }
+    WorkloadAlertPanel(state)
     Panel { Text(tr(R.string.work_timer), style = MaterialTheme.typography.titleLarge)
         val timer = state.timer
         if (timer == null) Action(R.string.start_work) { model.startTimer(employer) }
-        else { Text(Instant.parse(timer.start).atZone(zone).format(DateTimeFormatter.ofLocalizedDateTime(FormatStyle.SHORT).withLocale(locale()))); Text(tr(if (timer.breakStart == null) R.string.timer_running else R.string.break_running)); Action(if (timer.breakStart == null) R.string.start_break else R.string.end_break) { model.toggleBreak() }; Text(tr(R.string.timer_note)); Action(R.string.end_work) {
+        else { Text(Instant.parse(timer.start).atZone(zone).format(dateTimeFormatter(FormatStyle.SHORT))); Text(tr(if (timer.breakStart == null) R.string.timer_running else R.string.break_running)); Action(if (timer.breakStart == null) R.string.start_break else R.string.end_break) { model.toggleBreak() }; Text(tr(R.string.timer_note)); Action(R.string.end_work) {
             runCatching {
                 val end = Instant.now().truncatedTo(java.time.temporal.ChronoUnit.MINUTES)
                 val start = Instant.parse(timer.start).truncatedTo(java.time.temporal.ChronoUnit.MINUTES)
@@ -188,10 +197,11 @@ private val statusLabels = mapOf(ComparisonStatus.MATCH to R.string.match, Compa
     Row(Modifier.horizontalScroll(rememberScrollState()),horizontalArrangement=Arrangement.spacedBy(8.dp)){listOf("all" to R.string.all_records,"scheduled" to R.string.scheduled,"completed" to R.string.completed,"overtime" to R.string.overtime_hours,"leave" to R.string.annual_leave).forEach{(key,label)->FilterChip(filter==key,{filter=key},label={Text(tr(label))})}}
     val date=LocalDate.parse(selectedDay);val from=when(view){"day"->date;"week"->date.with(java.time.temporal.TemporalAdjusters.previousOrSame(DayOfWeek.MONDAY));else->month.atDay(1)};val through=when(view){"day"->date;"week"->from.plusDays(6);else->month.atEndOfMonth()}
     val visible = state.shifts.filter { it.employerId == employer && it.start.toLocalDate()<=through && it.end.minusNanos(1).toLocalDate()>=from && when(filter){"scheduled"->it.status==ShiftStatus.SCHEDULED;"completed"->it.status==ShiftStatus.COMPLETED;"overtime"->it.manualOvertimeMinutes>0||it.rules.isNotEmpty();"leave"->false;else->true} }.sortedBy { it.start.toInstant() }
+    WorkloadAlertPanel(state,from,through)
     WorkloadPanel(state,employer,from,through)
     if(filter=="all"||filter=="leave")state.planning.leave.filter{it.employerId==employer&&LocalDate.parse(it.date)>=from&&LocalDate.parse(it.date)<=through}.forEach{Panel{Text(tr(R.string.annual_leave)+" · "+it.date);Text(tr(if(it.approved)R.string.leave_approved else R.string.leave_requested));Text("${it.minutes} "+tr(R.string.minutes))}}
     if (visible.isEmpty()) Text(tr(R.string.no_shifts))
-    visible.forEach { s -> Panel { Text(s.start.format(DateTimeFormatter.ofLocalizedDateTime(FormatStyle.MEDIUM).withLocale(locale())), fontWeight = FontWeight.Bold); Text(s.end.format(DateTimeFormatter.ofLocalizedDateTime(FormatStyle.MEDIUM).withLocale(locale()))); Text(tr(when (s.status) { ShiftStatus.SCHEDULED -> R.string.scheduled; ShiftStatus.COMPLETED -> R.string.completed; else -> R.string.cancelled })); Row { TextButton({ edit(s) }) { Text(tr(R.string.edit)) }; TextButton({ duplicate(s) }) { Text(tr(R.string.duplicate)) }; TextButton({ delete(s) }) { Text(tr(R.string.delete)) } } } }
+    visible.forEach { s -> Panel { Text(s.start.format(dateTimeFormatter(FormatStyle.MEDIUM)), fontWeight = FontWeight.Bold); Text(s.end.format(dateTimeFormatter(FormatStyle.MEDIUM))); Text(tr(when (s.status) { ShiftStatus.SCHEDULED -> R.string.scheduled; ShiftStatus.COMPLETED -> R.string.completed; else -> R.string.cancelled })); Row { TextButton({ edit(s) }) { Text(tr(R.string.edit)) }; TextButton({ duplicate(s) }) { Text(tr(R.string.duplicate)) }; TextButton({ delete(s) }) { Text(tr(R.string.delete)) } } } }
 }
 
 @Composable fun EarningsPage(state: AppState, employer: EmployerEntity?) {
@@ -205,7 +215,8 @@ private val statusLabels = mapOf(ComparisonStatus.MATCH to R.string.match, Compa
 
 @Composable fun FormDialog(title: Int, dismiss: () -> Unit, content: @Composable ColumnScope.() -> Unit) { Dialog(onDismissRequest = dismiss) { Surface(shape = RoundedCornerShape(24.dp)) { Column(Modifier.widthIn(max = 650.dp).heightIn(max = 820.dp).verticalScroll(rememberScrollState()).padding(24.dp).imePadding(), verticalArrangement = Arrangement.spacedBy(14.dp)) { Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.SpaceBetween, verticalAlignment = Alignment.CenterVertically) { Text(tr(title), style = MaterialTheme.typography.titleLarge, modifier = Modifier.weight(1f)); IconButton(dismiss) { Icon(AppIcons.Close, tr(R.string.close)) } }; content() } } } }
 @Composable fun EmployerDialog(existing: EmployerEntity?, dismiss: () -> Unit, save: (EmployerEntity) -> Unit) {
-    var name by rememberSaveable { mutableStateOf(existing?.name ?: "") }; var rate by rememberSaveable { mutableStateOf(existing?.rate ?: "") }; var currency by rememberSaveable { mutableStateOf(existing?.currency ?: "GBP") }; var archived by rememberSaveable { mutableStateOf(existing?.archived ?: false) }; var invalid by remember { mutableStateOf(false) }
+    val defaultCurrency=LocalDisplayPreferences.current.currency
+    var name by rememberSaveable { mutableStateOf(existing?.name ?: "") }; var rate by rememberSaveable { mutableStateOf(existing?.rate ?: "") }; var currency by rememberSaveable { mutableStateOf(existing?.currency ?: defaultCurrency) }; var archived by rememberSaveable { mutableStateOf(existing?.archived ?: false) }; var invalid by remember { mutableStateOf(false) }
     FormDialog(R.string.add_employer, dismiss) { Field(R.string.employer_name, name, { name = it }); Field(R.string.currency, currency, { currency = it.uppercase(Locale.ROOT) }, "GBP"); Field(R.string.hourly_rate, rate, { rate = it }, "15.00"); Text(tr(R.string.rate_snapshot)); Toggle(R.string.archived, archived, { archived = it }); if (invalid) Text(tr(R.string.invalid_input), color = MaterialTheme.colorScheme.error); Action(R.string.save) { runCatching { require(name.isNotBlank()); MoneyPolicy(currency); val amount = rate.takeIf { it.isNotBlank() }?.let(::decimal); require(amount == null || amount >= ZERO); amount?.let(::validateAmount); save(EmployerEntity(existing?.id ?: UUID.randomUUID().toString(), name.trim(), currency, amount?.toPlainString(), archived)) }.onFailure { invalid = true } } }
 }
 
@@ -256,7 +267,7 @@ private val statusLabels = mapOf(ComparisonStatus.MATCH to R.string.match, Compa
         if(useFixedPay){Field(R.string.fixed_shift_payment,fixedPay,{fixedPay=it});Text(tr(R.string.fixed_payment_note))}else Field(R.string.hourly_rate, rate, { rate = it })
         Toggle(R.string.completed, completed, { completed = it; if(it)cancelled=false }); Toggle(R.string.cancelled,cancelled,{cancelled=it;if(it)completed=false}); Toggle(R.string.contractual_clock, contractual, { contractual = it })
         DateTimeField(R.string.break_start, breakStart, zone) { breakStart = it }; Field(R.string.break_minutes, breakMinutes, { breakMinutes = it }); Toggle(R.string.paid_break, paid, { paid = it })
-        extraBreaks.forEach { b -> Row { Text(b.start.atZone(ZoneId.of(zone)).format(DateTimeFormatter.ofLocalizedDateTime(FormatStyle.SHORT).withLocale(locale())), Modifier.weight(1f)); TextButton({ extraBreaks = extraBreaks - b }) { Text(tr(R.string.delete)) } } }
+        extraBreaks.forEach { b -> Row { Text(b.start.atZone(ZoneId.of(zone)).format(dateTimeFormatter(FormatStyle.SHORT)), Modifier.weight(1f)); TextButton({ extraBreaks = extraBreaks - b }) { Text(tr(R.string.delete)) } } }
         Action(R.string.add_break) { runCatching { val beginning=OffsetDateTime.parse(breakStart).toInstant(); val length=breakMinutes.toLong(); require(length>0); extraBreaks=extraBreaks+Break(beginning,beginning.plusSeconds(length*60),paid); breakStart=""; breakMinutes="0" }.onFailure { invalid=true } }
         Field(R.string.overtime_minutes, overtime, { overtime = it }); Field(R.string.overtime_multiplier, multiplier, { multiplier = it }); Field(R.string.fixed_allowance, fixed, { fixed = it }); Field(R.string.percentage_allowance, percent, { percent = it }); Field(R.string.hourly_allowance, perHour, {perHour=it}); Field(R.string.night_window_start,windowStart,{windowStart=it}); Field(R.string.night_window_end,windowEnd,{windowEnd=it}); Toggle(R.string.allowance_include_ot,includeOt,{includeOt=it})
         Row(Modifier.horizontalScroll(rememberScrollState()),horizontalArrangement=Arrangement.spacedBy(6.dp)) { DayOfWeek.entries.forEach { day -> FilterChip(day in days,{days=if(day in days)days-day else days+day},label={Text(day.getDisplayName(java.time.format.TextStyle.SHORT,locale()))}) } }
@@ -394,10 +405,13 @@ private val statusLabels = mapOf(ComparisonStatus.MATCH to R.string.match, Compa
     val languages = linkedMapOf("" to tr(R.string.device_language), "en-GB" to "English (UK)", "en-US" to "English (US)", "en-AU" to "English (Australia)", "fr" to "Français", "fr-CA" to "Français (Canada)", "es" to "Español", "es-419" to "Español (Latinoamérica)", "de" to "Deutsch", "it" to "Italiano", "pt-BR" to "Português (Brasil)", "pt-PT" to "Português (Portugal)", "nl" to "Nederlands", "pl" to "Polski", "sv" to "Svenska", "ar" to "العربية", "hi" to "हिन्दी", "ja" to "日本語", "ko" to "한국어", "zh-CN" to "简体中文", "zh-TW" to "繁體中文", "tr" to "Türkçe", "id" to "Bahasa Indonesia")
     Box { OutlinedButton({ expanded = true }) { Icon(AppIcons.Language, null); Text(languages[tag] ?: tr(R.string.device_language)) }; DropdownMenu(expanded, { expanded = false }) { languages.forEach { (key, value) -> DropdownMenuItem({ Text(value) }, { change(key); expanded = false }) } } }
 }
-@Composable fun SettingsPage(state: AppState, model: AppModel, tag: String, edit: (EmployerEntity) -> Unit, add: () -> Unit) {
+@Composable fun SettingsPage(state: AppState, model: AppModel, tag: String, edit: (EmployerEntity) -> Unit, add: () -> Unit,setup:()->Unit,help:()->Unit) {
     var erase by remember { mutableStateOf(false) }
-    PageTitle(tr(R.string.more)); Panel { Text(tr(R.string.language), style = MaterialTheme.typography.titleLarge); LanguagePicker(tag, model::locale) }
+    PageTitle(tr(R.string.more))
+    Panel {Action(R.string.setup_title,setup);Action(R.string.help_title,help)}
+    DisplayControls(tag,model::locale)
     ReminderControls(state)
+    WorkloadAlertControls()
     AppLockControls()
     BackupControls(model)
     Panel { Text(tr(R.string.employers), style = MaterialTheme.typography.titleLarge); Action(R.string.add_employer, add); state.employers.forEach { e -> TextButton({ edit(e) }) { Text(e.name + if (e.archived) " · ${tr(R.string.archived)}" else "") } } }

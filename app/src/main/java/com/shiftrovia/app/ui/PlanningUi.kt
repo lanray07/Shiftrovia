@@ -162,10 +162,12 @@ import org.json.JSONObject
 
 @Composable fun PaySettingsDialog(state: AppState, employer: String, model: AppModel, dismiss: () -> Unit) {
     val old=state.planning.pay.find {it.employerId==employer}
+    var zone by rememberSaveable{mutableStateOf(old?.zone ?: ZoneId.systemDefault().id)}
     var anchor by rememberSaveable {mutableStateOf(old?.anchor ?: LocalDate.now().withDayOfMonth(1).toString())}; var payday by rememberSaveable {mutableStateOf(old?.payday ?: "")}; var frequency by rememberSaveable {mutableStateOf(old?.frequency ?: PayFrequency.MONTHLY.name)}; var invalid by remember {mutableStateOf(false)}
     FormDialog(R.string.pay_settings,dismiss) {
+        Field(R.string.time_zone,zone,{zone=it})
         DateField(R.string.pattern_anchor,anchor){anchor=it}; Field(R.string.payment_date,payday,{payday=it},"YYYY-MM-DD")
         PayFrequency.entries.forEach { choice -> Row {RadioButton(frequency==choice.name,{frequency=choice.name});Text(tr(when(choice){PayFrequency.WEEKLY->R.string.frequency_weekly;PayFrequency.FORTNIGHTLY->R.string.frequency_fortnightly;PayFrequency.FOUR_WEEKLY->R.string.frequency_four_weekly;PayFrequency.MONTHLY->R.string.frequency_monthly}))} }
-        if(invalid) Text(tr(R.string.invalid_input)); Action(R.string.save){runCatching{LocalDate.parse(anchor);payday.takeIf{it.isNotBlank()}?.let(LocalDate::parse);model.payConfig(PayConfig(employer,frequency,anchor,payday.takeIf{it.isNotBlank()},ZoneId.systemDefault().id,Allocation.SPLIT.name));dismiss()}.onFailure{invalid=true}}
+        if(invalid) Text(tr(R.string.invalid_input)); Action(R.string.save){runCatching{LocalDate.parse(anchor);payday.takeIf{it.isNotBlank()}?.let(LocalDate::parse);model.payConfig(PayConfig(employer,frequency,anchor,payday.takeIf{it.isNotBlank()},ZoneId.of(zone).id,Allocation.SPLIT.name));dismiss()}.onFailure{invalid=true}}
     }
 }

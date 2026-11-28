@@ -98,6 +98,6 @@ class AppModel(app: Application) : AndroidViewModel(app) {
         }
     }
     fun clearTimer() = run { dao.clearTimer() }
-    fun erase() = run { state.value.shifts.forEach{Reminders.cancel(getApplication(),it.id)};state.value.planning.pay.forEach{Reminders.cancelPay(getApplication(),it.employerId)}; database.withTransaction { dao.eraseRecords() }; withContext(Dispatchers.IO) { vault.erase() };billing.clearLocalProof() }
+    fun erase() = run { WorkloadReminders.clear(getApplication()); state.value.shifts.forEach{Reminders.cancel(getApplication(),it.id)};state.value.planning.pay.forEach{Reminders.cancelPay(getApplication(),it.employerId)}; database.withTransaction { dao.eraseRecords() }; withContext(Dispatchers.IO) { vault.erase() };billing.clearLocalProof() }
     override fun onCleared() { database.close() }
 }

@@ -51,7 +51,7 @@ object Reminders {
         val body=when(kind){"payday"->R.string.payday_reminder_body;"timesheet"->R.string.timesheet_reminder_body;else->R.string.reminder_body}
         manager.notify(701+kind.hashCode(),Notification.Builder(context,CHANNEL).setSmallIcon(R.drawable.ic_monochrome).setContentTitle(strings.getString(R.string.reminder_title)).setContentText(strings.getString(body)).setVisibility(Notification.VISIBILITY_PRIVATE).setContentIntent(open).setAutoCancel(true).build())
     }
-    suspend fun reschedule(context:Context){val db=ShiftroviaDatabase.open(context);try{db.records().shifts().first().map{Codec.readShift(it.payload)}.forEach{schedule(context,it)};db.records().payConfigs().first().forEach{schedulePay(context,it)}}finally{db.close()}}
+    suspend fun reschedule(context:Context){WorkloadReminders.schedule(context);val db=ShiftroviaDatabase.open(context);try{db.records().shifts().first().map{Codec.readShift(it.payload)}.forEach{schedule(context,it)};db.records().payConfigs().first().forEach{schedulePay(context,it)}}finally{db.close()}}
 }
 class ShiftReminderReceiver:BroadcastReceiver(){override fun onReceive(context:Context,intent:Intent){
     val pending=goAsync();CoroutineScope(Dispatchers.IO).launch{val db=ShiftroviaDatabase.open(context);try{
@@ -63,4 +63,4 @@ class ShiftReminderReceiver:BroadcastReceiver(){override fun onReceive(context:C
         }
     }finally{db.close();pending.finish()}}
 }}
-class RestoreRemindersReceiver:BroadcastReceiver(){override fun onReceive(context:Context,intent:Intent){if(intent.action!=Intent.ACTION_BOOT_COMPLETED)return;val pending=goAsync();CoroutineScope(Dispatchers.IO).launch{try{Reminders.reschedule(context)}finally{pending.finish()}}}}
+class RestoreRemindersReceiver:BroadcastReceiver(){override fun onReceive(context:Context,intent:Intent){if(intent.action !in listOf(Intent.ACTION_BOOT_COMPLETED,Intent.ACTION_TIMEZONE_CHANGED,Intent.ACTION_TIME_CHANGED))return;val pending=goAsync();CoroutineScope(Dispatchers.IO).launch{try{Reminders.reschedule(context)}finally{pending.finish()}}}}
