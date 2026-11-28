@@ -111,3 +111,15 @@ Six additional isolated ProviderPrivacyTest cases passed (zero skips/failures) a
 - [ ] Verify other devices/providers/languages and audio listening quality; obtain final publisher/privacy approval.
 
 See PROVIDER_PRIVACY.md and native-privacy-validation/20261128/EVIDENCE.json. Production source, screenshots, version and APKs are unchanged; the new instrumentation APK is retained separately. No full-suite rerun, hosted-CI run, binary upload, privacy questionnaire submission, release submission or publication is claimed.
+
+
+## Provider network and installed-store boundary supplement
+
+Seven isolated native cases passed on the unchanged 0.4.4 app, with zero failures/skips; 18 Python checks passed. Explicitly polled UID history recorded no RX/TX increase for the app, IVONA, Pico or Appstore in 20-second control, 22.125-second test and 20-second post-test windows. Three UIDs had no history; this is not packet/retention verification. The Appstore holds the signature-protected notification permission owned by android.amazon.perm, and Android rejected an unprivileged broadcast to the SDK receiver. All 15 localized offline-provider privacy notes were saved and reread after reload. Privacy remains Saved for review.
+
+- [x] Scoped UID accounting, native provider regressions, installed-store permission metadata and rejected unprivileged broadcast.
+- [x] Preserve and verify descriptions, privacy review status and conservative categories.
+- [ ] Authentic store callbacks/DRM and configured billing: blocked by missing approved product and store/verifier configuration.
+- [ ] Provider network payloads, identifiers, later activity and retention; final publisher review.
+
+See PROVIDER_NETWORK_STORE.md and native-privacy-network/20261128/EVIDENCE.json. No real-account lookup, purchase, privacy-setting change, binary upload or questionnaire/release submission/publication occurred. Earlier six-case/full-suite evidence is retained separately.

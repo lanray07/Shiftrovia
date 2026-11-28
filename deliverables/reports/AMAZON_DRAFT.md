@@ -60,3 +60,8 @@ Dutch, Polish, Portuguese (Portugal) and Swedish image slots were not offered; t
 ## Current provider verification supplement — 28 November 2026
 
 All 15 live description locales now include a localized statement that voice input is not available on every Fire tablet and text input remains available. Each complete description was reread after reload and matched the expected original text plus the new paragraph. See AMAZON_VOICE_DESCRIPTION_UPDATES.json. Six native Fire provider/privacy tests passed; see PROVIDER_PRIVACY.md. Privacy remains Saved for review with the existing conservative categories; the test does not certify provider network/retention behaviour. No binary or questionnaire/release submission or publication occurred.
+
+
+## Current bounded network/store supplement
+
+All 15 description locales now additionally state that the speech provider's privacy terms apply to offline voices. Complete descriptions were compared after reload and local preview metadata updated; professional editorial review remains pending. See AMAZON_NETWORK_DESCRIPTION_UPDATES.json. Privacy remains Saved for review, with categories retained conservatively. Seven Fire native tests and 18 Python checks passed; accounting and installed-store permission-boundary findings do not establish authentic SDK callback or retention behaviour. See PROVIDER_NETWORK_STORE.md. No submission or publication occurred.

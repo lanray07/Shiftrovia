@@ -48,3 +48,8 @@ Audience, content-rating and privacy draft answers are now saved and verified; s
 ## Physical provider/SDK supplement
 
 Six isolated Fire provider/privacy tests passed; see PROVIDER_PRIVACY.md. The device has no compatible dictation provider; fictional offline IVONA/Pico synthesis and the production wrapper passed. Current inactive billing did not register the SDK listener. The manifest and artifact identity are recorded. Provider network/retention practices and real-store receiver behaviour remain release gates. No private work records or actual microphone audio were used; system settings are unchanged.
+
+
+## Bounded provider network/store supplement
+
+Seven native cases and 18 Python checks passed. UID accounting, its absent-history limitations and the installed-store receiver permission boundary are documented in PROVIDER_NETWORK_STORE.md. Authentic SDK callbacks and provider payloads/retention remain unverified. No root/VPN/certificate, device privacy change, real-account lookup or transaction was used. All 15 draft descriptions clarify offline-provider privacy terms; categories remain conservative and Saved for review.

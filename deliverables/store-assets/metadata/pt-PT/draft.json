@@ -4,7 +4,7 @@
   "publication": "Do not publish. Financial terminology, regional wording, trademark and physical Fire compatibility require approval.",
   "displayTitle": "Shiftrovia - Calendário - Recibos de vencimento",
   "shortDescription": "Registe horas de trabalho, horas extraordinárias e suplementos. Compare a remuneração bruta estimada com os valores do seu recibo de vencimento.",
-  "longDescription": "Registe horas de trabalho, horas extraordinárias e suplementos. Compare a remuneração bruta estimada com os valores do seu recibo de vencimento.\n\nPlaneie cada turno com clareza\nHoras, horas extra e suplementos\nCompreenda as diferenças no vencimento\nConsulte cada cálculo da remuneração\nOrganize turnos recorrentes e férias\n\nAs estimativas dependem dos seus registos. Introduza manualmente os dados do recibo de vencimento. Uma diferença justifica uma verificação e não comprova um pagamento insuficiente. A aplicação não calcula impostos nem determina direitos legais.\n\nA introdução por voz não está disponível em todos os tablets Fire. A introdução de texto continua disponível.",
+  "longDescription": "Registe horas de trabalho, horas extraordinárias e suplementos. Compare a remuneração bruta estimada com os valores do seu recibo de vencimento.\n\nPlaneie cada turno com clareza\nHoras, horas extra e suplementos\nCompreenda as diferenças no vencimento\nConsulte cada cálculo da remuneração\nOrganize turnos recorrentes e férias\n\nAs estimativas dependem dos seus registos. Introduza manualmente os dados do recibo de vencimento. Uma diferença justifica uma verificação e não comprova um pagamento insuficiente. A aplicação não calcula impostos nem determina direitos legais.\n\nA introdução por voz não está disponível em todos os tablets Fire. A introdução de texto continua disponível.\n\nOs termos de privacidade do fornecedor de voz também se aplicam ao utilizar uma voz offline.",
   "featureBullets": [
     "Planeie cada turno com clareza",
     "Horas, horas extra e suplementos",
@@ -24,9 +24,10 @@
   "screenshots": "../../screenshots/pt-PT/ — eight actual native compositions; editorial approval pending.",
   "limitsChecked": {
     "shortDescriptionBytes": 147,
-    "longDescriptionCharacters": 679,
+    "longDescriptionCharacters": 773,
     "featureBullets": 5
   },
   "requirementsSource": "https://developer.amazon.com/docs/app-submission/add-store-listing-information",
-  "voiceAvailabilityNote": "A introdução por voz não está disponível em todos os tablets Fire. A introdução de texto continua disponível."
+  "voiceAvailabilityNote": "A introdução por voz não está disponível em todos os tablets Fire. A introdução de texto continua disponível.",
+  "voicePrivacyNote": "Os termos de privacidade do fornecedor de voz também se aplicam ao utilizar uma voz offline."
 }

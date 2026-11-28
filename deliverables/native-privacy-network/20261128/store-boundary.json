@@ -1,0 +1,11 @@
+{
+  "storePackage": "com.amazon.venezia",
+  "storeVersion": "release-9.2810.1.3.9711.0_2002796410",
+  "permissionOwner": "android.amazon.perm",
+  "signatureProtection": true,
+  "storePermissionGranted": true,
+  "appPermissionGranted": false,
+  "receiverExported": true,
+  "receiverPermission": "com.amazon.inapp.purchasing.Permission.NOTIFY",
+  "accountLookupOrPurchaseAttempted": false
+}

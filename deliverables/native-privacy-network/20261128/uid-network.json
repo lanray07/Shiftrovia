@@ -1,0 +1,201 @@
+{
+  "method": "Android netstats UID history, explicit poll followed by detail; tag-zero UID section only",
+  "controlSeconds": 20,
+  "testSeconds": 22.125,
+  "settleSeconds": 20,
+  "testClass": "com.shiftrovia.app.ProviderPrivacyTest,com.shiftrovia.app.StoreServiceBoundaryTest",
+  "expectedTests": 7,
+  "packageUids": {
+    "com.shiftrovia.app": {
+      "uid": 10585,
+      "sharedUidDeclared": false
+    },
+    "com.ivona.tts.oem": {
+      "uid": 10112,
+      "sharedUidDeclared": true
+    },
+    "com.svox.pico": {
+      "uid": 10164,
+      "sharedUidDeclared": false
+    },
+    "com.amazon.venezia": {
+      "uid": 10084,
+      "sharedUidDeclared": false
+    }
+  },
+  "snapshots": [
+    {
+      "utc": "2026-11-28T18:31:44.570197+00:00",
+      "packages": {
+        "com.shiftrovia.app": {
+          "rxBytes": 0,
+          "txBytes": 0,
+          "historyPresent": false
+        },
+        "com.ivona.tts.oem": {
+          "rxBytes": 0,
+          "txBytes": 0,
+          "historyPresent": false
+        },
+        "com.svox.pico": {
+          "rxBytes": 0,
+          "txBytes": 0,
+          "historyPresent": false
+        },
+        "com.amazon.venezia": {
+          "rxBytes": 27158,
+          "txBytes": 48075,
+          "historyPresent": true
+        }
+      }
+    },
+    {
+      "utc": "2026-11-28T18:32:04.973928+00:00",
+      "packages": {
+        "com.shiftrovia.app": {
+          "rxBytes": 0,
+          "txBytes": 0,
+          "historyPresent": false
+        },
+        "com.ivona.tts.oem": {
+          "rxBytes": 0,
+          "txBytes": 0,
+          "historyPresent": false
+        },
+        "com.svox.pico": {
+          "rxBytes": 0,
+          "txBytes": 0,
+          "historyPresent": false
+        },
+        "com.amazon.venezia": {
+          "rxBytes": 27158,
+          "txBytes": 48075,
+          "historyPresent": true
+        }
+      }
+    },
+    {
+      "utc": "2026-11-28T18:32:27.414730+00:00",
+      "packages": {
+        "com.shiftrovia.app": {
+          "rxBytes": 0,
+          "txBytes": 0,
+          "historyPresent": false
+        },
+        "com.ivona.tts.oem": {
+          "rxBytes": 0,
+          "txBytes": 0,
+          "historyPresent": false
+        },
+        "com.svox.pico": {
+          "rxBytes": 0,
+          "txBytes": 0,
+          "historyPresent": false
+        },
+        "com.amazon.venezia": {
+          "rxBytes": 27158,
+          "txBytes": 48075,
+          "historyPresent": true
+        }
+      }
+    },
+    {
+      "utc": "2026-11-28T18:32:47.792698+00:00",
+      "packages": {
+        "com.shiftrovia.app": {
+          "rxBytes": 0,
+          "txBytes": 0,
+          "historyPresent": false
+        },
+        "com.ivona.tts.oem": {
+          "rxBytes": 0,
+          "txBytes": 0,
+          "historyPresent": false
+        },
+        "com.svox.pico": {
+          "rxBytes": 0,
+          "txBytes": 0,
+          "historyPresent": false
+        },
+        "com.amazon.venezia": {
+          "rxBytes": 27158,
+          "txBytes": 48075,
+          "historyPresent": true
+        }
+      }
+    }
+  ],
+  "controlDelta": {
+    "com.shiftrovia.app": {
+      "rxBytes": 0,
+      "txBytes": 0,
+      "historyPresentAfter": false
+    },
+    "com.ivona.tts.oem": {
+      "rxBytes": 0,
+      "txBytes": 0,
+      "historyPresentAfter": false
+    },
+    "com.svox.pico": {
+      "rxBytes": 0,
+      "txBytes": 0,
+      "historyPresentAfter": false
+    },
+    "com.amazon.venezia": {
+      "rxBytes": 0,
+      "txBytes": 0,
+      "historyPresentAfter": true
+    }
+  },
+  "testDelta": {
+    "com.shiftrovia.app": {
+      "rxBytes": 0,
+      "txBytes": 0,
+      "historyPresentAfter": false
+    },
+    "com.ivona.tts.oem": {
+      "rxBytes": 0,
+      "txBytes": 0,
+      "historyPresentAfter": false
+    },
+    "com.svox.pico": {
+      "rxBytes": 0,
+      "txBytes": 0,
+      "historyPresentAfter": false
+    },
+    "com.amazon.venezia": {
+      "rxBytes": 0,
+      "txBytes": 0,
+      "historyPresentAfter": true
+    }
+  },
+  "settleDelta": {
+    "com.shiftrovia.app": {
+      "rxBytes": 0,
+      "txBytes": 0,
+      "historyPresentAfter": false
+    },
+    "com.ivona.tts.oem": {
+      "rxBytes": 0,
+      "txBytes": 0,
+      "historyPresentAfter": false
+    },
+    "com.svox.pico": {
+      "rxBytes": 0,
+      "txBytes": 0,
+      "historyPresentAfter": false
+    },
+    "com.amazon.venezia": {
+      "rxBytes": 0,
+      "txBytes": 0,
+      "historyPresentAfter": true
+    }
+  },
+  "nativeTestsPassed": true,
+  "limitations": [
+    "Bounded aggregate OS accounting, not packet payloads or destinations",
+    "No causal attribution for shared UIDs, other same-UID work or store IPC",
+    "Zero delta or absent history does not prove no transmission or retention",
+    "System services and deferred traffic outside the window are not covered"
+  ]
+}

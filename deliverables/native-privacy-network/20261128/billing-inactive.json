@@ -1,0 +1,9 @@
+{
+  "configured": false,
+  "registered": false,
+  "rxBytesBefore": 0,
+  "rxBytesAfter": 0,
+  "txBytesBefore": 0,
+  "txBytesAfter": 0,
+  "limitation": "Immediate app-UID counters only; not packet inspection, provider-UID traffic, IPC or retention verification"
+}

@@ -4,7 +4,7 @@
   "publication": "Do not publish. Financial terminology, regional wording, trademark and physical Fire compatibility require approval.",
   "displayTitle": "Shiftrovia - Calendário - Contracheques",
   "shortDescription": "Registre horas trabalhadas, horas extras e adicionais. Compare seus ganhos brutos estimados com os valores do seu contracheque.",
-  "longDescription": "Registre horas trabalhadas, horas extras e adicionais. Compare seus ganhos brutos estimados com os valores do seu contracheque.\n\nPlaneje cada turno com clareza\nHoras, horas extras e adicionais\nEntenda as diferenças no pagamento\nConfira cada cálculo do pagamento\nOrganize turnos recorrentes e férias\n\nAs estimativas dependem dos seus registros. Insira manualmente os dados do contracheque. Uma diferença é motivo para conferir os registros e não comprova pagamento a menor. O aplicativo não calcula impostos nem determina direitos legais.\n\nA entrada por voz não está disponível em todos os tablets Fire. A entrada de texto continua disponível.",
+  "longDescription": "Registre horas trabalhadas, horas extras e adicionais. Compare seus ganhos brutos estimados com os valores do seu contracheque.\n\nPlaneje cada turno com clareza\nHoras, horas extras e adicionais\nEntenda as diferenças no pagamento\nConfira cada cálculo do pagamento\nOrganize turnos recorrentes e férias\n\nAs estimativas dependem dos seus registros. Insira manualmente os dados do contracheque. Uma diferença é motivo para conferir os registros e não comprova pagamento a menor. O aplicativo não calcula impostos nem determina direitos legais.\n\nA entrada por voz não está disponível em todos os tablets Fire. A entrada de texto continua disponível.\n\nOs termos de privacidade do provedor de voz também se aplicam ao usar uma voz offline.",
   "featureBullets": [
     "Planeje cada turno com clareza",
     "Horas, horas extras e adicionais",
@@ -24,9 +24,10 @@
   "screenshots": "../../screenshots/pt-BR/ — eight actual native compositions; editorial approval pending.",
   "limitsChecked": {
     "shortDescriptionBytes": 127,
-    "longDescriptionCharacters": 642,
+    "longDescriptionCharacters": 730,
     "featureBullets": 5
   },
   "requirementsSource": "https://developer.amazon.com/docs/app-submission/add-store-listing-information",
-  "voiceAvailabilityNote": "A entrada por voz não está disponível em todos os tablets Fire. A entrada de texto continua disponível."
+  "voiceAvailabilityNote": "A entrada por voz não está disponível em todos os tablets Fire. A entrada de texto continua disponível.",
+  "voicePrivacyNote": "Os termos de privacidade do provedor de voz também se aplicam ao usar uma voz offline."
 }

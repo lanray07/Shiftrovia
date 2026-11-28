@@ -116,3 +116,6 @@ Amazon policy draft: adult 18+ audience saved, all 13 content-rating answers Com
 
 
 Fire provider privacy checks: six isolated native tests passed on KFTRWI / Android 9. Compatible dictation was unavailable; its notice and text fallback passed. IVONA, Pico and the production financial-speech wrapper completed fictional offline synthesis. Disabled billing did not register its SDK listener. All 15 Amazon description locales now clarify voice availability and were verified after reload. See [scoped provider evidence and remaining privacy gates](deliverables/reports/PROVIDER_PRIVACY.md). No submission or publication occurred.
+
+
+Further Fire network/store verification: seven native tests and 18 Python checks passed. Bounded UID accounting recorded no byte increase during control, fictional speech/test and post-test windows; absent histories and attribution limits are explicit. The installed store holds the receiver's signature permission, and an unprivileged broadcast was rejected. All 15 draft descriptions now clarify offline-provider privacy terms. [Actual findings and blocked store paths](deliverables/reports/PROVIDER_NETWORK_STORE.md) distinguish these checks from authentic SDK callbacks and retention verification. No submission or publication occurred.

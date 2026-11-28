@@ -20,6 +20,8 @@ Recognition is delegated to an installed speech provider only when you choose di
 
 On the Fire KFTRWI / Android 9 configuration checked on 28 November 2026, no compatible dictation provider was available. The app displayed its text-input fallback. IVONA and Pico completed fictional text-to-speech samples with voices reporting no network requirement. IVONA itself has internet permission: these checks do not establish that a provider never communicates with its services or retains no data. An Alexa service installed on a device does not by itself make it compatible with the app's dictation interface.
 
+Further checks recorded no increase in the app's or tested speech providers' Android UID network counters during short idle, fictional-speech and post-test windows. Some UIDs had no accounting history. These aggregate observations do not inspect network payloads, service-to-service traffic, later activity or retention. Speech-provider privacy terms still apply when using an offline voice.
+
 Optional Amazon purchase/restore support, when commercially configured, uses Amazon and a receipt-verification service. Receipt/user identifiers needed for verification may be processed by those services; shift and payslip records are not sent to the verifier. The current development build has no approved product or production verifier configured. Amazon and installed providers have their own terms and data practices.
 
 ## Delete your data

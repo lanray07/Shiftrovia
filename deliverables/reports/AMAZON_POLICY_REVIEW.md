@@ -55,3 +55,8 @@ Amazon's [policy/compliance workflow](https://developer.amazon.com/docs/app-subm
 ## Subsequent physical Fire verification
 
 Six isolated provider/privacy tests now pass on the unchanged 0.4.4 app. SDK manifest/startup and inactive-billing boundaries, missing dictation fallback and fictional offline IVONA/Pico/production speech are checked. See PROVIDER_PRIVACY.md for actual evidence and limitations. All 15 description locales now clarify availability and were verified after reload. Provider network payloads/retention, real-store broadcasts and configured billing remain unverified; the publisher/provider approval gates above remain open. The original draft-only verification and its saved answers are retained as historical observations, not relabeled as this native run.
+
+
+## Subsequent bounded network/store evidence
+
+See PROVIDER_NETWORK_STORE.md for seven native cases, 18 Python checks, bounded provider/store UID observations and the actual receiver permission owner. An unprivileged broadcast rejection is verified; authentic SDK callbacks/DRM and configured billing are still blocked by missing commercial test configuration. All 15 localized descriptions now clarify that offline voices retain provider privacy terms. Privacy labels remain Saved for review and unchanged; no retention or zero-network certification is inferred.

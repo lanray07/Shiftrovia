@@ -309,5 +309,17 @@
     "descriptionLocalesUpdated": 15,
     "privacyLabelsRetained": true,
     "retentionAndNetworkPayloadReview": "Not verified; publisher gate remains"
+  },
+  "subsequentNetworkVerification": {
+    "report": "PROVIDER_NETWORK_STORE.md",
+    "evidence": "../native-privacy-network/20261128/EVIDENCE.json",
+    "nativeTestsPassed": 7,
+    "pythonTestsPassed": 18,
+    "unprivilegedBroadcastRejected": true,
+    "permissionOwner": "android.amazon.perm",
+    "authenticStoreCallbacksTested": false,
+    "providerPayloadsOrRetentionVerified": false,
+    "descriptionLocalesUpdated": 15,
+    "privacyLabelsRetained": true
   }
 }

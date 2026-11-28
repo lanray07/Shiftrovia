@@ -1,0 +1,8 @@
+{
+  "authenticStoreCallback": false,
+  "purchaseAttempted": false,
+  "sender": "unprivileged adb shell",
+  "broadcastResult": "Broadcasting: Intent { act=com.amazon.inapp.purchasing.NOTIFY flg=0x400000 cmp=com.shiftrovia.app/com.amazon.device.iap.ResponseReceiver }\nBroadcast completed: result=0",
+  "utc": "2026-11-28T18:32:23.1574997Z",
+  "permissionDenial": "W/BroadcastQueue(  638): Permission Denial: broadcasting Intent { act=com.amazon.inapp.purchasing.NOTIFY flg=0x400010 cmp=com.shiftrovia.app/com.amazon.device.iap.ResponseReceiver } from null (pid=16811, uid=2000) requires com.amazon.inapp.purchasing.Permission.NOTIFY due to receiver com.shiftrovia.app/com.amazon.device.iap.ResponseReceiver"
+}

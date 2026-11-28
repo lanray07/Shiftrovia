@@ -4,7 +4,7 @@
   "publication": "Do not publish. Financial terminology, regional wording, trademark and physical Fire compatibility require approval.",
   "displayTitle": "Shiftrovia - カレンダー - 給与明細",
   "shortDescription": "勤務時間、残業、手当を記録。記録から計算した総支給額の見積もりと、給与明細の金額を比較できます。",
-  "longDescription": "勤務時間、残業、手当を記録。記録から計算した総支給額の見積もりと、給与明細の金額を比較できます。\n\n毎日のシフトを見やすく管理\n勤務時間・時間外手当・諸手当を確認\n給与の差額を理解する\n給与の計算根拠をたどる\n繰り返しシフトと休暇を管理\n\n見積もりは入力した記録に基づきます。給与明細の数値は手動で入力します。差額があれば記録を確認してください。差額だけでは給与の未払いを証明できません。税額の計算や法的な権利の判定は行いません。\n\nすべてのFireタブレットで音声入力を利用できるわけではありません。テキスト入力は引き続き利用できます。",
+  "longDescription": "勤務時間、残業、手当を記録。記録から計算した総支給額の見積もりと、給与明細の金額を比較できます。\n\n毎日のシフトを見やすく管理\n勤務時間・時間外手当・諸手当を確認\n給与の差額を理解する\n給与の計算根拠をたどる\n繰り返しシフトと休暇を管理\n\n見積もりは入力した記録に基づきます。給与明細の数値は手動で入力します。差額があれば記録を確認してください。差額だけでは給与の未払いを証明できません。税額の計算や法的な権利の判定は行いません。\n\nすべてのFireタブレットで音声入力を利用できるわけではありません。テキスト入力は引き続き利用できます。\n\nオフライン音声を使用する場合も、音声サービス提供元のプライバシー規約が適用されます。",
   "featureBullets": [
     "毎日のシフトを見やすく管理",
     "勤務時間・時間外手当・諸手当を確認",
@@ -24,9 +24,10 @@
   "screenshots": "../../screenshots/ja-JP/ — eight actual native compositions; editorial approval pending.",
   "limitsChecked": {
     "shortDescriptionBytes": 144,
-    "longDescriptionCharacters": 269,
+    "longDescriptionCharacters": 313,
     "featureBullets": 5
   },
   "requirementsSource": "https://developer.amazon.com/docs/app-submission/add-store-listing-information",
-  "voiceAvailabilityNote": "すべてのFireタブレットで音声入力を利用できるわけではありません。テキスト入力は引き続き利用できます。"
+  "voiceAvailabilityNote": "すべてのFireタブレットで音声入力を利用できるわけではありません。テキスト入力は引き続き利用できます。",
+  "voicePrivacyNote": "オフライン音声を使用する場合も、音声サービス提供元のプライバシー規約が適用されます。"
 }

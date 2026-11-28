@@ -52,3 +52,8 @@ Current logs, six JSON observations, SDK inventory, dependency tree, monitor, AP
 - [ ] Existing signing, professional translation and remaining release acceptance gates.
 
 Reference boundaries: Android's [recognition intent](https://developer.android.com/reference/android/speech/RecognizerIntent), [voice network-requirement API](https://developer.android.com/reference/android/speech/tts/Voice#isNetworkConnectionRequired()), Amazon's [SDK integration guide](https://developer.amazon.com/docs/appstore-sdk/integrate-appstore-sdk), [privacy labels](https://developer.amazon.com/docs/app-submission/appstore-privacy-labels) and [device privacy settings](https://digprjsurvey.amazon.co.uk/csad/help/node/GQFYXZHZB2H629WN?theme=light). Device-wide Amazon OS data practices are distinct from the app-UID measurements; no device-wide settings were changed.
+
+
+## Subsequent bounded network/store check
+
+Seven native cases and 18 Python checks now pass in the separate run documented in PROVIDER_NETWORK_STORE.md. Explicitly polled provider/store UID history showed no increase in the measured windows, with absent histories preserved. Installed-store permission metadata and an unprivileged broadcast rejection were checked. Authentic store callbacks and provider payloads/retention remain unverified. This supplements rather than relabels the original six-case evidence.

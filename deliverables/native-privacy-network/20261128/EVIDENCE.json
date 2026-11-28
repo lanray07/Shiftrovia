@@ -1,0 +1,51 @@
+{
+  "checkedAtUtc": "2026-11-28T18:36:58.120760+00:00",
+  "appSourceCommit": "f55b5c55aee4906caa68fafedfce25b2eba3c5cb",
+  "appVersion": "0.4.4",
+  "device": "Fire KFTRWI / Android 9 API 28",
+  "installedAppSha256": "bae64fd30e8cd80384ba556a9a5fe4627980c8ab4de4a7a4ff7e387680cb43b8",
+  "testApkSha256": "6ea3b7ba5aa87e044b83ac946c1c919b0474c93ff95030ef8cb7b769adb8a9c3",
+  "sourceSha256": {
+    "app/src/androidTest/java/com/shiftrovia/app/ProviderPrivacyTest.kt": "f000c2006d1a955af3f438a02d9de298ac801b9fe8c0b689ec86797cba12b387",
+    "app/src/androidTest/java/com/shiftrovia/app/StoreServiceBoundaryTest.kt": "bec4009b50564567ff177299a3910384fb231b8b017c246a9dab3425009c52ff",
+    "tools/measure_provider_network.py": "c2b87413e4eef8f51458a297865e6b37fd866f699af069e5046e3b69aa93cc3a",
+    "tools/test_provider_network.py": "02cde5abb4c1464a17c78daefa4401a6fb887efaff24a4f578c4b7d49b5d400d"
+  },
+  "nativeTests": 7,
+  "nativePassed": 7,
+  "nativeFailures": 0,
+  "nativeSkipped": 0,
+  "nativeTestNames": [
+    "unconfiguredBillingCallsStayInactiveAndDoNotRegisterSdkListener",
+    "productionFinancialSpeechRejectsAnUnsupportedLanguage",
+    "providerInventoryAndRecognitionIntentContainNoWorkRecords",
+    "unavailableRecognitionShowsNoticeAndTextFallbackWithoutMicrophoneUse",
+    "installedTtsCompletesOnlyFictionalOfflineSpeechWhenVoiceAvailable",
+    "installedPicoOfflineSpeechIsCheckedWithoutChangingDefaultEngine",
+    "installedStoreOwnsNotificationPermissionButTargetAppDoesNot"
+  ],
+  "pythonTestsPassed": 18,
+  "networkObservation": "No recorded UID RX/TX increases in control, native-test and post-test windows",
+  "windowSeconds": {
+    "control": 20,
+    "tests": 22.125,
+    "postTest": 20
+  },
+  "unprivilegedBroadcastRejected": true,
+  "permissionOwner": "android.amazon.perm",
+  "installedStoreHoldsPermission": true,
+  "targetAppHoldsPermission": false,
+  "authenticStoreCallbacksTested": false,
+  "providerPayloadsOrRetentionVerified": false,
+  "storeProductOrKeysConfigured": false,
+  "realAccountOrReceiptLookupAttempted": false,
+  "purchaseAttempted": false,
+  "systemSettingsChanged": false,
+  "microphoneAppOps": "No operations",
+  "amazonDescriptionLocalesUpdated": 15,
+  "privacyQuestionnaireSubmitted": false,
+  "releaseSubmitted": false,
+  "published": false,
+  "rawNativeRunRevalidatedWithFinalStatusParser": true,
+  "testWindowIncludesRejectedUnprivilegedBroadcast": true
+}

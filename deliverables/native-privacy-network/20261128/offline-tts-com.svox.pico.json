@@ -1,0 +1,68 @@
+{
+  "initializationStatus": 0,
+  "requestedEngine": "com.svox.pico",
+  "audioContent": "Shiftrovia privacy verification. Fictional work summary.",
+  "defaultEngine": "com.ivona.tts.oem",
+  "voices": [
+    {
+      "name": "de",
+      "locale": "de",
+      "networkRequired": false
+    },
+    {
+      "name": "de-DE",
+      "locale": "de-DE",
+      "networkRequired": false
+    },
+    {
+      "name": "en",
+      "locale": "en",
+      "networkRequired": false
+    },
+    {
+      "name": "en-GB",
+      "locale": "en-GB",
+      "networkRequired": false
+    },
+    {
+      "name": "en-US",
+      "locale": "en-US",
+      "networkRequired": false
+    },
+    {
+      "name": "es",
+      "locale": "es",
+      "networkRequired": false
+    },
+    {
+      "name": "es-ES",
+      "locale": "es-ES",
+      "networkRequired": false
+    },
+    {
+      "name": "fr",
+      "locale": "fr",
+      "networkRequired": false
+    },
+    {
+      "name": "fr-FR",
+      "locale": "fr-FR",
+      "networkRequired": false
+    },
+    {
+      "name": "it",
+      "locale": "it",
+      "networkRequired": false
+    },
+    {
+      "name": "it-IT",
+      "locale": "it-IT",
+      "networkRequired": false
+    }
+  ],
+  "selectedVoice": "en-GB",
+  "selectedNetworkRequired": false,
+  "speakResult": 0,
+  "callbackReceived": true,
+  "outcome": "DONE"
+}
