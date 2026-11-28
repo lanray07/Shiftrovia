@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.shiftrovia.core.AllowanceEditingTest" tests="5" skipped="0" failures="0" errors="0" timestamp="2026-11-28T08:03:12.290Z" hostname="DESKTOP-MAKK9CA" time="0.051">
+  <properties/>
+  <testcase name="multipleEntriesUseIndependentFiltersAndDoNotCompound" classname="com.shiftrovia.core.AllowanceEditingTest" time="0.031"/>
+  <testcase name="editedCopiesCannotMutatePreviousRecords" classname="com.shiftrovia.core.AllowanceEditingTest" time="0.002"/>
+  <testcase name="labelIsBounded" classname="com.shiftrovia.core.AllowanceEditingTest" time="0.001"/>
+  <testcase name="duplicateIdentifiersCannotDoubleCount" classname="com.shiftrovia.core.AllowanceEditingTest" time="0.001"/>
+  <testcase name="overtimeEligibilityIsPerEntry" classname="com.shiftrovia.core.AllowanceEditingTest" time="0.016"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

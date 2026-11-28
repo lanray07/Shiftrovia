@@ -224,3 +224,19 @@ Scoped PASS; commercial release BLOCKED. Ten qualified final-source native invoc
 - [ ] Production verifier/SKU/pricing/signing, paid live-store/DevTest/DRM, approved translations, final publisher/privacy, TalkBack/spoken-output and broader device approval.
 
 See AMAZON_BOOT_RECOVERY.md and native-billing-boot/20261128/EVIDENCE.json. Existing debug APK matches the prior recovery artifact; the current unsigned-release build is archived separately. No screenshots/layouts changed. The submit-only-if-all-required-jobs-are-complete condition is unmet; no submission or publication occurred.
+
+
+## Product-data and user-data callback loss
+
+Scoped metadata PASS; commercial release BLOCKED. This closes the product-data/user-data callback-loss item in the preceding historical checklist. Twenty-nine qualified native invocations passed on the Fire: seven metadata, six page-recovery, four boot-related (including the earlier initial-loss case), two ordering, six empty/in-flight cancellation, one complete purchase/cache/tamper workflow and three forced SDK failure cases. Expected interrupted runs are excluded. Two pre-fix metadata failures and an additional intermittent reboot history failure are retained. Its diagnostic repeat passed; the original cause remains unestablished and is recorded in the evidence.
+
+- [x] Independent request-scoped product/user deadlines end indefinite busy state; expired quote removed and missing user fails access closed while retaining proof for later validation.
+- [x] Actual visible Restore action retries failed metadata and real paginated history; newer authoritative SDK identity supersedes obsolete user lookups.
+- [x] Product-only, user-only, both, no-proof and overlapping-load cases pass; late replies cannot alter accepted state or clear current errors.
+- [x] Existing page failures/retries, initial loss, hardware reboot, out-of-order callbacks, empty restores, in-flight deletion/cancellation and SDK failures rechecked with the same production implementation.
+- [x] Default/sandbox builds pass; 180 JVM results, 24 Python and 11 Node checks; lint zero errors/144 warnings/one information finding. Default billing remains disabled and sandbox trust stays isolated.
+- [x] Amazon test draft saved/reloaded and no-release/privacy/rating state verified; original test routing/fixture restored, sandbox removed and primary APK unchanged.
+- [ ] Production verifier/SKU/pricing/signing, paid live-store/DevTest/DRM, approved launch translations, publisher/privacy, TalkBack/spoken-output and broader device approval.
+- [ ] Loss on the very first listener-registration calls, arbitrary account/transport transitions, offline/abrupt-power-loss recovery and continuous reconciliation; explain the intermittent reboot deadline failure across further cold runs.
+
+See AMAZON_METADATA_CALLBACKS.md and native-billing-metadata/20261128/EVIDENCE.json for test bounds and actual artifacts. No customer screenshot layouts changed. Submission condition is unmet; no submission/publication occurred.

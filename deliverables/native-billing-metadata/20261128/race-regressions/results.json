@@ -1,0 +1,32 @@
+[
+  {
+    "phase": "restore-active",
+    "evidence": "01-restore-active",
+    "passed": true
+  },
+  {
+    "phase": "empty",
+    "evidence": "02-empty",
+    "passed": true
+  },
+  {
+    "phase": "restore-active",
+    "evidence": "03-restore-active",
+    "passed": true
+  },
+  {
+    "phase": "empty-inflight",
+    "evidence": "04-empty-inflight",
+    "passed": true
+  },
+  {
+    "phase": "restore-active",
+    "evidence": "05-restore-active",
+    "passed": true
+  },
+  {
+    "phase": "cancel-inflight",
+    "evidence": "06-cancel-inflight",
+    "passed": true
+  }
+]

@@ -209,6 +209,88 @@ class SandboxBillingTest {
         } finally { record() }
     }
 
+    @Test fun metadataCallbackLossScenario(){
+        assertEquals("com.shiftrovia.app.sandbox",BuildConfig.APPLICATION_ID)
+        assertTrue(BuildConfig.RECEIPT_SANDBOX)
+        val loss=InstrumentationRegistry.getArguments().getString("metadataLoss")?:error("metadataLoss required")
+        assertTrue(loss in listOf("product","user","both","uncached-both","overlap"))
+        lateinit var model:AppModel
+        compose.runOnUiThread{model=ViewModelProvider(compose.activity)[AppModel::class.java]}
+        val billing=model.billing
+        compose.setContent{ShiftroviaTheme{PremiumPanel(model)}}
+        val products=CopyOnWriteArrayList<ProductDataResponse>()
+        val users=CopyOnWriteArrayList<UserDataResponse>()
+        var retry=false
+        try{
+            await("initial healthy metadata and real signed cache"){billing.state.value.price!=null&&!billing.state.value.busy&&billing.state.value.active}
+            if(loss=="uncached-both")compose.runOnUiThread{billing.clearLocalProof()}
+            val started=SystemClock.uptimeMillis()
+            compose.runOnUiThread{
+                PurchasingService.registerListener(instrumentation.targetContext,object:PurchasingListener{
+                    override fun onProductDataResponse(r:ProductDataResponse){
+                        products+=r;events+="product:${r.requestStatus}"
+                        if(!retry&&loss=="user")billing.onProductDataResponse(r)
+                    }
+                    override fun onUserDataResponse(r:UserDataResponse){
+                        users+=r;events+="user:${r.requestStatus}"
+                        if(!retry&&loss=="product")billing.onUserDataResponse(r)
+                    }
+                    override fun onPurchaseResponse(r:PurchaseResponse){billing.onPurchaseResponse(r)}
+                    override fun onPurchaseUpdatesResponse(r:PurchaseUpdatesResponse){
+                        events+="updates:${r.requestStatus}"
+                        billing.onPurchaseUpdatesResponse(r)
+                    }
+                });billing.load()
+            }
+            await("unchanged real metadata callbacks captured"){products.size==1&&users.size==1}
+            assertEquals(ProductDataResponse.RequestStatus.SUCCESSFUL,products[0].requestStatus)
+            assertEquals(UserDataResponse.RequestStatus.SUCCESSFUL,users[0].requestStatus)
+            if(loss=="overlap"){
+                SystemClock.sleep(20000)
+                compose.runOnUiThread{billing.load()}
+                await("newer actual metadata callbacks"){products.size==2&&users.size==2}
+                await("older callback deadline elapsed",15000){SystemClock.uptimeMillis()-started>=32000}
+                assertTrue("Older request deadline cannot finish the newer load",billing.state.value.busy)
+                assertFalse("Older deadline cannot fail a newer request",billing.state.value.error)
+                compose.runOnUiThread{billing.onUserDataResponse(users[1]);billing.onProductDataResponse(products[1])}
+                await("newer healthy metadata accepted"){!billing.state.value.busy&&!billing.state.value.error}
+                val accepted=billing.state.value
+                compose.runOnUiThread{billing.onProductDataResponse(products[0]);billing.onUserDataResponse(users[0])}
+                assertEquals("Stale metadata cannot change the accepted state",accepted,billing.state.value)
+                stages+="superseded-metadata-deadlines-and-late-callbacks-ignored"
+                return
+            }
+            await("missing metadata releases busy with a recoverable error",40000){!billing.state.value.busy&&billing.state.value.error}
+            stages+="$loss-callback-timeout-recoverable"
+            if(loss!="user"){assertNull(billing.state.value.price);assertNull(billing.state.value.title)}
+            if(loss!="product")assertFalse("An unknown SDK user cannot keep access active",billing.state.value.active)
+            else assertTrue("Product lookup failure preserves independently verified access",billing.state.value.active)
+            val prefs=instrumentation.targetContext.getSharedPreferences("verified_entitlements",0)
+            assertEquals("Timeout does not invent or erase a stored proof",loss!="uncached-both",prefs.contains("receipt"))
+            val expired=billing.state.value
+            compose.runOnUiThread{billing.onProductDataResponse(products[0]);billing.onUserDataResponse(users[0])}
+            assertEquals("Late expired responses cannot hide errors or restore price/access",expired,billing.state.value)
+            compose.onNodeWithText(instrumentation.targetContext.getString(R.string.restore_purchases)).assertIsEnabled()
+            retry=true
+            compose.onNodeWithText(instrumentation.targetContext.getString(R.string.restore_purchases)).performClick()
+            await("Restore retries actual product and user requests"){products.size==2&&users.size==2}
+            assertNotEquals(products[0].requestId,products[1].requestId)
+            assertNotEquals(users[0].requestId,users[1].requestId)
+            if(loss=="user"){
+                await("newer store identity verified before held user reply"){billing.state.value.active&&events.contains("updates:SUCCESSFUL")}
+                assertFalse("Authoritative store user supersedes the older failed lookup",billing.state.value.error)
+                stages+="newer-store-user-supersedes-missing-user-lookup"
+            }
+            compose.runOnUiThread{billing.onProductDataResponse(products[0]);billing.onUserDataResponse(users[0])}
+            assertTrue("Late old responses cannot consume the retry",billing.state.value.busy)
+            compose.runOnUiThread{billing.onUserDataResponse(users[1]);billing.onProductDataResponse(products[1])}
+            await("metadata retry and signed full-history restore complete"){!billing.state.value.busy&&billing.state.value.active&&billing.state.value.price!=null}
+            assertFalse(billing.state.value.error)
+            assertTrue(prefs.contains("receipt"))
+            stages+="restore-button-retries-metadata-and-revalidates-signed-access"
+        }finally{record()}
+    }
+
     @Test fun pageRecoveryScenario() {
         assertEquals("com.shiftrovia.app.sandbox",BuildConfig.APPLICATION_ID)
         assertTrue(BuildConfig.RECEIPT_SANDBOX)
@@ -301,12 +383,14 @@ class SandboxBillingTest {
         assertEquals("com.shiftrovia.app.sandbox",BuildConfig.APPLICATION_ID)
         assertTrue(BuildConfig.RECEIPT_SANDBOX)
         val phase=InstrumentationRegistry.getArguments().getString("restoreInterruption")?:error("restoreInterruption required")
+        val clockStart=SystemClock.uptimeMillis()
         val directory=File(instrumentation.targetContext.getExternalFilesDir(null),"billing-evidence").apply{mkdirs()}
         lateinit var model:AppModel
         compose.runOnUiThread{model=ViewModelProvider(compose.activity)[AppModel::class.java]}
         val billing=model.billing
         compose.setContent{ShiftroviaTheme{PremiumPanel(model)}}
         val pages=CopyOnWriteArrayList<PurchaseUpdatesResponse>()
+        fun expects(page:PurchaseUpdatesResponse)=AmazonBilling::class.java.getDeclaredField("updatesRequest").apply{isAccessible=true}.get(billing)==page.requestId.toString()
         try{
             await("reopened app metadata and idle billing"){billing.state.value.price!=null&&!billing.state.value.busy}
             if(phase=="reboot-resume"){
@@ -318,7 +402,7 @@ class SandboxBillingTest {
                     override fun onUserDataResponse(r:UserDataResponse){billing.onUserDataResponse(r)}
                     override fun onProductDataResponse(r:ProductDataResponse){billing.onProductDataResponse(r)}
                     override fun onPurchaseResponse(r:PurchaseResponse){billing.onPurchaseResponse(r)}
-                    override fun onPurchaseUpdatesResponse(r:PurchaseUpdatesResponse){pages+=r}
+                    override fun onPurchaseUpdatesResponse(r:PurchaseUpdatesResponse){events+="captured-restart:ms:${SystemClock.uptimeMillis()-clockStart}:expected:${expects(r)}:busy:${billing.state.value.busy}:error:${billing.state.value.error}";pages+=r}
                 });billing.restore()
             }
             await("actual reset first page"){pages.isNotEmpty()}
@@ -347,7 +431,7 @@ class SandboxBillingTest {
                     assertEquals(PurchaseUpdatesResponse.RequestStatus.SUCCESSFUL,page.requestStatus)
                     skus+=page.receipts.map{it.sku}
                     events+="restarted-page:$index:count:${page.receipts.size}:more:${page.hasMore()}"
-                    compose.runOnUiThread{billing.onPurchaseUpdatesResponse(page)}
+                    compose.runOnUiThread{events+="deliver-restart:ms:${SystemClock.uptimeMillis()-clockStart}:expected:${expects(page)}:busy:${billing.state.value.busy}:error:${billing.state.value.error}";billing.onPurchaseUpdatesResponse(page)}
                     if(!page.hasMore())break
                     index++;check(index<20)
                 }

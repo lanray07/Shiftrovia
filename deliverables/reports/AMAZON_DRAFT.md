@@ -105,3 +105,10 @@ Conditional submission is not eligible: production SKU/pricing/verifier/signing,
 The unpublished test entitlement description now includes initial callback loss and device-reboot recovery. The portal returned Server Busy and the first edit did not persist. After recovery, the description was saved again and reread after reload; exact text and Ready to Submit were confirmed. Main Release Tracks remains No releases created; audience 18+, rating Complete and privacy Saved for review remain saved with existing GitHub URLs. No customer-facing metadata/privacy answers or screenshots changed.
 
 See AMAZON_BOOT_RECOVERY.md and native-billing-boot/20261128/EVIDENCE.json. Ten final-source native invocations passed; the earlier successful boot run is archived separately. Production commercial billing/signing, paid/live-store/DevTest/DRM, approved translations, publisher/privacy/accessibility and broader device requirements remain incomplete. Conditional submission is ineligible; no binary upload, IAP/app submission or publication occurred.
+
+
+## Product-data/user-data callback-loss draft update
+
+The unpublished test entitlement description now explicitly includes product-data and user-data callback loss. Exact saved wording and Ready to Submit were verified after reload. Main Release Tracks remains No releases created; audience 18+, rating Complete and privacy Saved for review remain saved with existing GitHub URLs. Consumer screenshots and privacy answers are unchanged because these changes add no strings, layouts or data collection.
+
+See AMAZON_METADATA_CALLBACKS.md and native-billing-metadata/20261128/EVIDENCE.json. Twenty-nine qualified native invocations passed, with pre-fix metadata failures and a separate intermittent reboot failure retained honestly. Production billing/signing, paid live-store/DevTest/DRM, approved translations, publisher/privacy/accessibility and broader device approval remain incomplete. The conditional submission requirement is unmet. No binary upload, IAP/app submission or publication occurred.

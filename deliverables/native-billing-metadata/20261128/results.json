@@ -1,0 +1,30 @@
+[
+  {
+    "scenario": "baseline",
+    "passed": true
+  },
+  {
+    "scenario": "pagination-fixture-preflight",
+    "passed": true
+  },
+  {
+    "scenario": "product",
+    "passed": true
+  },
+  {
+    "scenario": "user",
+    "passed": true
+  },
+  {
+    "scenario": "both",
+    "passed": true
+  },
+  {
+    "scenario": "uncached-both",
+    "passed": true
+  },
+  {
+    "scenario": "overlap",
+    "passed": true
+  }
+]

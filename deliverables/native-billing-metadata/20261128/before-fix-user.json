@@ -1,0 +1,10 @@
+{
+  "events": [
+    "product:SUCCESSFUL",
+    "user:SUCCESSFUL"
+  ],
+  "stages": [],
+  "sku": "com.shiftrovia.premium.sandbox",
+  "applicationId": "com.shiftrovia.app.sandbox",
+  "sandbox": true
+}

@@ -1,0 +1,41 @@
+INSTRUMENTATION_STATUS: class=com.shiftrovia.app.SandboxBillingTest
+INSTRUMENTATION_STATUS: current=1
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=1
+INSTRUMENTATION_STATUS: stream=
+com.shiftrovia.app.SandboxBillingTest:
+INSTRUMENTATION_STATUS: test=metadataCallbackLossScenario
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.shiftrovia.app.SandboxBillingTest
+INSTRUMENTATION_STATUS: current=1
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=1
+INSTRUMENTATION_STATUS: stack=java.lang.AssertionError: Timed out: missing metadata releases busy with a recoverable error; stages=[]; events=[product:SUCCESSFUL, user:SUCCESSFUL]
+	at org.junit.Assert.fail(Assert.java:89)
+	at com.shiftrovia.app.SandboxBillingTest.await(SandboxBillingTest.kt:47)
+	at com.shiftrovia.app.SandboxBillingTest.metadataCallbackLossScenario(SandboxBillingTest.kt:263)
+
+INSTRUMENTATION_STATUS: stream=
+Error in metadataCallbackLossScenario(com.shiftrovia.app.SandboxBillingTest):
+java.lang.AssertionError: Timed out: missing metadata releases busy with a recoverable error; stages=[]; events=[product:SUCCESSFUL, user:SUCCESSFUL]
+	at org.junit.Assert.fail(Assert.java:89)
+	at com.shiftrovia.app.SandboxBillingTest.await(SandboxBillingTest.kt:47)
+	at com.shiftrovia.app.SandboxBillingTest.metadataCallbackLossScenario(SandboxBillingTest.kt:263)
+
+INSTRUMENTATION_STATUS: test=metadataCallbackLossScenario
+INSTRUMENTATION_STATUS_CODE: -2
+INSTRUMENTATION_RESULT: stream=
+
+Time: 41.946
+There was 1 failure:
+1) metadataCallbackLossScenario(com.shiftrovia.app.SandboxBillingTest)
+java.lang.AssertionError: Timed out: missing metadata releases busy with a recoverable error; stages=[]; events=[product:SUCCESSFUL, user:SUCCESSFUL]
+	at org.junit.Assert.fail(Assert.java:89)
+	at com.shiftrovia.app.SandboxBillingTest.await(SandboxBillingTest.kt:47)
+	at com.shiftrovia.app.SandboxBillingTest.metadataCallbackLossScenario(SandboxBillingTest.kt:263)
+
+FAILURES!!!
+Tests run: 1,  Failures: 1
+
+
+INSTRUMENTATION_CODE: -1

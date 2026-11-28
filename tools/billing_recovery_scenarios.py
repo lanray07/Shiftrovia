@@ -6,9 +6,9 @@ import time
 from measure_provider_network import native_run_passed
 
 
-def run(adb, local, package, only=None, boot=False):
+def run(adb, local, package, only=None, boot=False, metadata=None):
     boot_profile=boot or only in ('initial-loss','device-reboot')
-    output=local/('boot-flows' if boot_profile else 'recovery-flows');output.mkdir(exist_ok=True)
+    output=local/('metadata-flows' if metadata else 'boot-flows' if boot_profile else 'recovery-flows');output.mkdir(exist_ok=True)
     tester='com.amazon.sdktestclient'
     results=[];audit=[];child=None;touched=False
     def note(event):
@@ -168,6 +168,11 @@ def run(adb, local, package, only=None, boot=False):
         user(3)
         if not invoke('sdkFailureAndRevocationScenario','baseline',('-e','billingPhase','restore-active')):return False
         if not invoke('realPaginationScenario','pagination-fixture-preflight'):return False
+        if metadata:
+            for case in ('product','user','both','uncached-both','overlap'):
+                if metadata not in ('all',case):continue
+                if not invoke('metadataCallbackLossScenario',case,('-e','metadataLoss',case)):return False
+            return True
         cases=[('initial-loss',0),('device-reboot',0)] if boot_profile else [('fail-second',1),('fail-final',2),('missing-page',1),('process-restart',1)]
         for case,index in cases:
             if only and only!=case:continue

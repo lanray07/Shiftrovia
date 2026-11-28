@@ -1,0 +1,18 @@
+							328 text Complete
+							369 text Complete
+						476 checkbox (settable, integer, opacity: 0) Description: 18+ years of age, Value: 1
+						477 text 18+ years of age
+					488 text Complete
+							225 radio button (settable, integer, opacity: 0) Description: Yes, Value: 1
+							228 radio button (settable, integer, opacity: 0) Description: No, Value: 0
+					491 text Saved for review
+					230 heading Privacy policy URL, Value: 4
+						231 text Privacy policy URL
+					233 text field (settable) Privacy policy URL, Value: https://github.com/lanray07/Shiftrovia/blob/main/PRIVACY.md, ID: content-rating-privacy-policy-url
+							499 radio button (settable, integer, opacity: 0) Description: Yes, Value: 0
+							502 radio button (settable, integer, opacity: 0) Description: No, Value: 1
+					508 PLDataDeletion
+							510 radio button (settable, integer, opacity: 0) Description: Yes, Value: 1
+							513 radio button (settable, integer, opacity: 0) Description: No, Value: 0
+					517 text field (settable) Value: https://github.com/lanray07/Shiftrovia/blob/main/PRIVACY.md#delete-your-data, ID: PLDataDeletion
+					518 container PLDataDeletion-footer

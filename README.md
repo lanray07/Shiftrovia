@@ -137,3 +137,6 @@ Fire restore-recovery checks passed. SDK page errors remain visible through meta
 
 
 First restore-callback loss and actual Fire reboot recovery now pass. The visible Restore button becomes usable after callback timeout and its retry recovers the complete history. A normal reboot preserves a flushed signed cache, which is revalidated against the SDK user before an explicit full restore. See [the boot recovery report](deliverables/reports/AMAZON_BOOT_RECOVERY.md). Existing production billing logic passed unchanged; test-only reboot orchestration and foreground-specific UI checks were added. Amazon draft saved and verified; commercial release requirements remain open.
+
+
+Product/user callback loss now recovers on the Fire: independent metadata deadlines release busy state, reject late replies and let Restore retry metadata and signed purchase history. Twenty-nine qualified native invocations passed; a separate intermittent reboot regression failure and its successful diagnostic repeat are retained. See [the metadata callback report](deliverables/reports/AMAZON_METADATA_CALLBACKS.md). Amazon draft saved and verified; production release gates remain open.
