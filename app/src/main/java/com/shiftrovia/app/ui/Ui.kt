@@ -130,7 +130,7 @@ private val statusLabels = mapOf(ComparisonStatus.MATCH to R.string.match, Compa
             val error by model.error.collectAsState()
             BoxWithConstraints(Modifier.fillMaxSize().background(MaterialTheme.colorScheme.background)) {
                 val scale=LocalDensity.current.fontScale
-                val tablet = maxWidth >= 760.dp && maxHeight >= (440*scale).dp
+                val tablet = maxWidth >= 760.dp && scale<=1.15f && maxHeight >= (440*scale).dp
                 val menuNavigation=!tablet && (scale>1.15f || maxHeight<480.dp)
                 Scaffold(modifier=Modifier.testTag("locale:$tag"), bottomBar = { if(menuNavigation) NavigationMenu(tabs,tab){tab=it;detail=null;planning=false} else if (!tablet) NavigationBar { tabs.forEachIndexed { i, label -> NavigationBarItem(tab == i, { tab = i; detail = null; planning = false }, { Icon(icons[i], null) }, modifier=Modifier.testTag("nav:$i"), label = { Text(tr(label), maxLines = 2) }) } } }) { padding ->
                     Row(Modifier.fillMaxSize().padding(padding)) {

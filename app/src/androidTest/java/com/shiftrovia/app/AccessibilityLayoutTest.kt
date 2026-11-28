@@ -78,6 +78,8 @@ class AccessibilityLayoutTest {
         try {
             shell("wm size 540x960");shell("settings put system font_scale 2.0")
             ActivityScenario.launch(MainActivity::class.java).use { scenario ->
+                for((device,size) in listOf("phone" to "540x960","tablet" to "1920x1200")) {
+                shell("wm size $size")
                 for(language in listOf("en-GB","de-DE","ar")) {
                     scenario.onActivity{ViewModelProvider(it)[AppModel::class.java].locale(language)}
                     compose.waitUntil(20000){compose.onAllNodesWithTag("locale:$language").fetchSemanticsNodes().isNotEmpty()}
@@ -91,7 +93,7 @@ class AccessibilityLayoutTest {
                         compose.onNodeWithTag("comparison:stacked").assertExists()
                         for(index in 0..2) noOverflow("comparison:gross:$index",2f)
                         assertTrue(compose.onAllNodes(SemanticsMatcher.keyIsDefined(SemanticsProperties.Heading)).fetchSemanticsNodes().isNotEmpty())
-                        saveQaCapture(context,language,"20-large-text-${if(portrait)"portrait" else "landscape"}",compose.onRoot().captureToImage().asAndroidBitmap())
+                        saveQaCapture(context,language,"20-large-text-$device-${if(portrait)"portrait" else "landscape"}",compose.onRoot().captureToImage().asAndroidBitmap())
                     }
                     click(strings.getString(R.string.back))
                     navigate(1)
@@ -101,6 +103,7 @@ class AccessibilityLayoutTest {
                     assertTrue(bounds.width>=48*context.resources.displayMetrics.density-1)
                     assertTrue(bounds.height>=48*context.resources.displayMetrics.density-1)
                     assertTrue(day.fetchSemanticsNode().config[SemanticsProperties.ContentDescription].single().length>10)
+                }
                 }
                 scenario.onActivity{it.requestedOrientation=ActivityInfo.SCREEN_ORIENTATION_UNSPECIFIED}
             }

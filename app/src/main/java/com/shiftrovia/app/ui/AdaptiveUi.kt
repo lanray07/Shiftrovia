@@ -4,6 +4,7 @@ import androidx.compose.foundation.layout.*
 import androidx.compose.material3.*
 import androidx.compose.runtime.*
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.draw.rotate
 import androidx.compose.ui.platform.LocalDensity
 import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.semantics.*
@@ -24,7 +25,7 @@ import com.shiftrovia.core.ComparisonRow
         Box(Modifier.fillMaxWidth().navigationBarsPadding().padding(horizontal=16.dp,vertical=4.dp)) {
             OutlinedButton({open=true},Modifier.fillMaxWidth().heightIn(min=48.dp).testTag("navigation:menu")) {
                 Text(tr(tabs[selected]),Modifier.weight(1f))
-                Icon(AppIcons.Tune,null)
+                Icon(AppIcons.ChevronRight,null,Modifier.rotate(90f))
             }
             DropdownMenu(open,{open=false}) {
                 tabs.forEachIndexed { i,label -> DropdownMenuItem(
