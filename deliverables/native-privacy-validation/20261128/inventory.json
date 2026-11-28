@@ -1,0 +1,22 @@
+{
+  "recognitionServices": [],
+  "recognitionActivities": [],
+  "canRecognize": false,
+  "ttsProviders": [
+    {
+      "package": "com.ivona.tts.oem",
+      "versionName": "337310",
+      "internetPermissionDeclared": true
+    },
+    {
+      "package": "com.svox.pico",
+      "versionName": "1.0",
+      "internetPermissionDeclared": false
+    }
+  ],
+  "recognitionIntentKeys": [
+    "android.speech.extra.LANGUAGE",
+    "android.speech.extra.LANGUAGE_MODEL",
+    "android.speech.extra.MAX_RESULTS"
+  ]
+}

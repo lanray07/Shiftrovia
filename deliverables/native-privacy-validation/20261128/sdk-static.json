@@ -1,0 +1,72 @@
+{
+  "artifact": "com.amazon.device:amazon-appstore-sdk:3.0.9",
+  "sha256": "a179aaeec903d6a871dec732d94f16c67d12691fd0aa076995bd3943dc79ca09",
+  "mergedManifestSha256": "2eb5044a303751d9b1fb2a5a1cd15a5da8f08d8f362a27a0dd44c5977cc961db",
+  "permissions": [
+    "android.permission.INTERNET",
+    "android.permission.RECORD_AUDIO",
+    "android.permission.POST_NOTIFICATIONS",
+    "android.permission.RECEIVE_BOOT_COMPLETED",
+    "com.shiftrovia.app.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+  ],
+  "components": [
+    {
+      "type": "receiver",
+      "name": "com.shiftrovia.app.WorkloadReminderReceiver",
+      "exported": "false",
+      "permission": null,
+      "metadata": []
+    },
+    {
+      "type": "receiver",
+      "name": "com.shiftrovia.app.ShiftReminderReceiver",
+      "exported": "false",
+      "permission": null,
+      "metadata": []
+    },
+    {
+      "type": "receiver",
+      "name": "com.amazon.device.iap.ResponseReceiver",
+      "exported": "true",
+      "permission": "com.amazon.inapp.purchasing.Permission.NOTIFY",
+      "metadata": []
+    },
+    {
+      "type": "receiver",
+      "name": "com.shiftrovia.app.RestoreRemindersReceiver",
+      "exported": "true",
+      "permission": null,
+      "metadata": []
+    },
+    {
+      "type": "provider",
+      "name": "androidx.startup.InitializationProvider",
+      "exported": "false",
+      "permission": null,
+      "metadata": [
+        "androidx.emoji2.text.EmojiCompatInitializer",
+        "androidx.lifecycle.ProcessLifecycleInitializer",
+        "androidx.profileinstaller.ProfileInstallerInitializer"
+      ]
+    },
+    {
+      "type": "service",
+      "name": "androidx.room.MultiInstanceInvalidationService",
+      "exported": "false",
+      "permission": null,
+      "metadata": []
+    },
+    {
+      "type": "receiver",
+      "name": "androidx.profileinstaller.ProfileInstallReceiver",
+      "exported": "true",
+      "permission": "android.permission.DUMP",
+      "metadata": []
+    }
+  ],
+  "releaseBillingConfigured": false,
+  "limitations": [
+    "Static manifest and guarded source inspection do not establish SDK server retention or all receiver behaviour",
+    "Amazon receiver is permission-protected and has not been exercised with real store broadcasts"
+  ]
+}

@@ -4,7 +4,7 @@
   "publication": "Do not publish. Financial terminology, regional wording, trademark and physical Fire compatibility require approval.",
   "displayTitle": "Shiftrovia - Kalender - Lönebesked",
   "shortDescription": "Registrera arbetstid, övertid och tillägg. Jämför din beräknade bruttolön med beloppen på ditt lönebesked.",
-  "longDescription": "Registrera arbetstid, övertid och tillägg. Jämför din beräknade bruttolön med beloppen på ditt lönebesked.\n\nPlanera varje arbetspass med överblick\nTimmar, övertid och tillägg\nFörstå skillnader i din lön\nFölj beräkningen bakom din lön\nPlanera återkommande pass och ledighet\n\nUppskattningarna bygger på dina uppgifter. Ange uppgifterna från lönebeskedet manuellt. En skillnad är en anledning att kontrollera uppgifterna och bevisar inte att lönen är för låg. Appen beräknar inte skatt eller rättsliga anspråk.",
+  "longDescription": "Registrera arbetstid, övertid och tillägg. Jämför din beräknade bruttolön med beloppen på ditt lönebesked.\n\nPlanera varje arbetspass med överblick\nTimmar, övertid och tillägg\nFörstå skillnader i din lön\nFölj beräkningen bakom din lön\nPlanera återkommande pass och ledighet\n\nUppskattningarna bygger på dina uppgifter. Ange uppgifterna från lönebeskedet manuellt. En skillnad är en anledning att kontrollera uppgifterna och bevisar inte att lönen är för låg. Appen beräknar inte skatt eller rättsliga anspråk.\n\nRöstinmatning är inte tillgänglig på alla Fire-surfplattor. Textinmatning är fortfarande tillgänglig.",
   "featureBullets": [
     "Planera varje arbetspass med överblick",
     "Timmar, övertid och tillägg",
@@ -24,8 +24,9 @@
   "screenshots": "../../screenshots/sv-SE/ — eight actual native compositions; editorial approval pending.",
   "limitsChecked": {
     "shortDescriptionBytes": 114,
-    "longDescriptionCharacters": 507,
+    "longDescriptionCharacters": 610,
     "featureBullets": 5
   },
-  "requirementsSource": "https://developer.amazon.com/docs/app-submission/add-store-listing-information"
+  "requirementsSource": "https://developer.amazon.com/docs/app-submission/add-store-listing-information",
+  "voiceAvailabilityNote": "Röstinmatning är inte tillgänglig på alla Fire-surfplattor. Textinmatning är fortfarande tillgänglig."
 }

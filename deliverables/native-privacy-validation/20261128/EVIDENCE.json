@@ -1,0 +1,67 @@
+{
+  "checkedAtUtc": "2026-11-28T17:23:48.749078+00:00",
+  "appVersion": "0.4.4",
+  "appSourceCommit": "f55b5c55aee4906caa68fafedfce25b2eba3c5cb",
+  "testSource": "app/src/androidTest/java/com/shiftrovia/app/ProviderPrivacyTest.kt",
+  "testSourceSha256": "f000c2006d1a955af3f438a02d9de298ac801b9fe8c0b689ec86797cba12b387",
+  "testPackageSha256": "7e1199a5cd88d459d4bc5a44e33fa445176e710e2e5ee45a98c5793759ba48f0",
+  "installedAppSha256": "bae64fd30e8cd80384ba556a9a5fe4627980c8ab4de4a7a4ff7e387680cb43b8",
+  "device": "Fire KFTRWI / Android 9 / API 28",
+  "tests": 6,
+  "passed": 6,
+  "failures": 0,
+  "skipped": 0,
+  "testNames": [
+    "unconfiguredBillingCallsStayInactiveAndDoNotRegisterSdkListener",
+    "productionFinancialSpeechRejectsAnUnsupportedLanguage",
+    "providerInventoryAndRecognitionIntentContainNoWorkRecords",
+    "unavailableRecognitionShowsNoticeAndTextFallbackWithoutMicrophoneUse",
+    "installedTtsCompletesOnlyFictionalOfflineSpeechWhenVoiceAvailable",
+    "installedPicoOfflineSpeechIsCheckedWithoutChangingDefaultEngine"
+  ],
+  "recognitionAvailable": false,
+  "microphoneAppOps": "No operations before and after",
+  "systemSettingsChanged": false,
+  "userRecordsReadOrErased": false,
+  "ttsSynthesesCompleted": [
+    "IVONA default amy offline English",
+    "Pico requested engine en-GB offline English",
+    "Production SpokenFeedback offline English"
+  ],
+  "audioListeningReviewed": false,
+  "serviceMonitor": {
+    "samples": 119,
+    "picoBindingObserved": true,
+    "ivonaBindingObserved": true,
+    "limitation": "Sampler did not observe IVONA app binding; do not infer absence of service use from that negative observation"
+  },
+  "sdkListenerRegistered": false,
+  "appUidCounterDelta": {
+    "rx": 0,
+    "tx": 0,
+    "scope": "immediate unconfigured billing calls only"
+  },
+  "networkPayloadInspection": false,
+  "providerRetentionVerified": false,
+  "storeReceiverBroadcastsTested": false,
+  "amazonDescriptionsUpdatedAndVerified": [
+    "en-US",
+    "de-DE",
+    "en-AU",
+    "en-GB",
+    "en-IN",
+    "es-ES",
+    "es-MX",
+    "fr-FR",
+    "it-IT",
+    "ja-JP",
+    "nl-NL",
+    "pl-PL",
+    "pt-BR",
+    "pt-PT",
+    "sv-SE"
+  ],
+  "privacyLabels": "Saved for review; categories retained conservatively",
+  "releaseSubmitted": false,
+  "published": false
+}

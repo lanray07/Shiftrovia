@@ -18,6 +18,8 @@ Timesheet/document exports, clipboard copies and files you share leave the app's
 
 Recognition is delegated to an installed speech provider only when you choose dictation. That provider may process speech using its own services and privacy terms. Work-record payloads are not attached to recognition requests. Reading a financial summary explicitly supplies its text to an installed offline-capable text-to-speech voice. Provider availability and behavior require device-specific verification; touch and text alternatives remain available.
 
+On the Fire KFTRWI / Android 9 configuration checked on 28 November 2026, no compatible dictation provider was available. The app displayed its text-input fallback. IVONA and Pico completed fictional text-to-speech samples with voices reporting no network requirement. IVONA itself has internet permission: these checks do not establish that a provider never communicates with its services or retains no data. An Alexa service installed on a device does not by itself make it compatible with the app's dictation interface.
+
 Optional Amazon purchase/restore support, when commercially configured, uses Amazon and a receipt-verification service. Receipt/user identifiers needed for verification may be processed by those services; shift and payslip records are not sent to the verifier. The current development build has no approved product or production verifier configured. Amazon and installed providers have their own terms and data practices.
 
 ## Delete your data

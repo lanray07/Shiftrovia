@@ -6,6 +6,8 @@ GitHub issues are public. Do not include payslips, wages, employer details, priv
 
 Core records work offline. Speech and notification behavior depends on the installed provider, system permissions and device power settings. Purchases require an approved Amazon product and verifier configuration. The current build is a development delivery; review the [release-readiness report](deliverables/reports/RELEASE_READINESS.md) for tested scope and remaining requirements.
 
+On the tested Fire KFTRWI / Android 9, compatible dictation was unavailable and the text-input fallback passed. IVONA's installed English voice, Pico's English voice and the production financial-speech wrapper completed fictional offline speech. Other voices, speech recognition on other devices, listening quality and provider network/retention practices remain unverified. See the [provider privacy evidence](deliverables/reports/PROVIDER_PRIVACY.md). The tests did not change the default TTS engine or microphone permissions.
+
 ## Keyboard and screen-reader use
 
 Use Tab and Shift+Tab to move between controls. Enter activates buttons and menu choices; arrow keys move spatially between calendar dates. Space changes custom checkboxes and calendar/radio selections. Escape closes forms and selector menus. Closing an unsaved form cancels its edits; Save remains explicit. Text fields offer IME Next.

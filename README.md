@@ -113,3 +113,6 @@ The localization regression suite now requires `python -m pip install opencc-pyt
 
 
 Amazon policy draft: adult 18+ audience saved, all 13 content-rating answers Complete, and 39 privacy categories Saved for review and verified after reload. The [policy review](deliverables/reports/AMAZON_POLICY_REVIEW.md) explains the app's local-data and optional-provider boundaries. Publisher/provider approval and remaining release gates are still open. No submission or publication occurred.
+
+
+Fire provider privacy checks: six isolated native tests passed on KFTRWI / Android 9. Compatible dictation was unavailable; its notice and text fallback passed. IVONA, Pico and the production financial-speech wrapper completed fictional offline synthesis. Disabled billing did not register its SDK listener. All 15 Amazon description locales now clarify voice availability and were verified after reload. See [scoped provider evidence and remaining privacy gates](deliverables/reports/PROVIDER_PRIVACY.md). No submission or publication occurred.

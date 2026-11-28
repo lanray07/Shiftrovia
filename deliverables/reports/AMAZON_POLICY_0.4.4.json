@@ -301,5 +301,13 @@
   "binaryUploaded": false,
   "privacyQuestionnaireSubmitted": false,
   "releaseSubmitted": false,
-  "published": false
+  "published": false,
+  "subsequentProviderVerification": {
+    "report": "PROVIDER_PRIVACY.md",
+    "evidence": "../native-privacy-validation/20261128/EVIDENCE.json",
+    "testsPassed": 6,
+    "descriptionLocalesUpdated": 15,
+    "privacyLabelsRetained": true,
+    "retentionAndNetworkPayloadReview": "Not verified; publisher gate remains"
+  }
 }

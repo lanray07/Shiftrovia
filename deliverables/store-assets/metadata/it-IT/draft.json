@@ -4,7 +4,7 @@
   "publication": "Do not publish. Financial terminology, regional wording, trademark and physical Fire compatibility require approval.",
   "displayTitle": "Shiftrovia - Calendario - Buste paga",
   "shortDescription": "Registra ore di lavoro, straordinari e indennità. Confronta la retribuzione lorda stimata con gli importi della tua busta paga.",
-  "longDescription": "Registra ore di lavoro, straordinari e indennità. Confronta la retribuzione lorda stimata con gli importi della tua busta paga.\n\nPianifica ogni turno con chiarezza\nOre, straordinari e indennità\nComprendi le differenze nella retribuzione\nSegui ogni calcolo della retribuzione\nOrganizza turni ricorrenti e ferie\n\nLe stime dipendono dai dati inseriti. Inserisci manualmente i dati della busta paga. Una differenza richiede una verifica e non dimostra un pagamento insufficiente. Non vengono calcolate imposte né determinati diritti legali.",
+  "longDescription": "Registra ore di lavoro, straordinari e indennità. Confronta la retribuzione lorda stimata con gli importi della tua busta paga.\n\nPianifica ogni turno con chiarezza\nOre, straordinari e indennità\nComprendi le differenze nella retribuzione\nSegui ogni calcolo della retribuzione\nOrganizza turni ricorrenti e ferie\n\nLe stime dipendono dai dati inseriti. Inserisci manualmente i dati della busta paga. Una differenza richiede una verifica e non dimostra un pagamento insufficiente. Non vengono calcolate imposte né determinati diritti legali.\n\nL’input vocale non è disponibile su tutti i tablet Fire. L’inserimento di testo rimane disponibile.",
   "featureBullets": [
     "Pianifica ogni turno con chiarezza",
     "Ore, straordinari e indennità",
@@ -24,8 +24,9 @@
   "screenshots": "../../screenshots/it-IT/ — eight actual native compositions; editorial approval pending.",
   "limitsChecked": {
     "shortDescriptionBytes": 128,
-    "longDescriptionCharacters": 536,
+    "longDescriptionCharacters": 637,
     "featureBullets": 5
   },
-  "requirementsSource": "https://developer.amazon.com/docs/app-submission/add-store-listing-information"
+  "requirementsSource": "https://developer.amazon.com/docs/app-submission/add-store-listing-information",
+  "voiceAvailabilityNote": "L’input vocale non è disponibile su tutti i tablet Fire. L’inserimento di testo rimane disponibile."
 }

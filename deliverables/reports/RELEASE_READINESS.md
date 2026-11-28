@@ -97,3 +97,17 @@ All 88 refreshed screenshots are saved across Amazon's 11 media locales, eight p
 - [ ] Existing signing, billing sandbox, professional language and remaining device/accessibility release gates.
 
 See AMAZON_POLICY_REVIEW.md for exact behaviour, interpretation and evidence. No app-source change or new app test pass is claimed. No questionnaire submission, store binary upload, release submission or publication occurred.
+
+
+## Fire provider privacy verification — 28 November 2026
+
+Six additional isolated ProviderPrivacyTest cases passed (zero skips/failures) against the unchanged delivered 0.4.4 application. This is a targeted run, separate from the earlier full-suite and VoiceView results. Default IVONA and explicit Pico voices and the production offline financial wrapper completed fictional English synthesis. No compatible dictation provider exists on the tested Fire; notice/text fallback and unsupported-language handling passed. No microphone operation was recorded. The inactive SDK listener and immediate app-UID counter checks passed; SDK/provider remote privacy behaviour is not thereby certified.
+
+- [x] Inventory installed providers, permission declarations and current SDK artifact/startup components.
+- [x] Test unavailable recognition, fictional offline synthesis and production speech fallback without reading/erasing user work records.
+- [x] Verify inactive purchase/restore paths do not register the SDK listener.
+- [x] Save and reload the availability clarification in all 15 Amazon description locales.
+- [ ] Verify provider network payloads, telemetry/identifiers and retention, real-store receiver/DRM paths and configured billing.
+- [ ] Verify other devices/providers/languages and audio listening quality; obtain final publisher/privacy approval.
+
+See PROVIDER_PRIVACY.md and native-privacy-validation/20261128/EVIDENCE.json. Production source, screenshots, version and APKs are unchanged; the new instrumentation APK is retained separately. No full-suite rerun, hosted-CI run, binary upload, privacy questionnaire submission, release submission or publication is claimed.

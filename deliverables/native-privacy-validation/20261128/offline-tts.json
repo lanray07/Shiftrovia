@@ -1,0 +1,18 @@
+{
+  "initializationStatus": 0,
+  "requestedEngine": "system-default",
+  "audioContent": "Shiftrovia privacy verification. Fictional work summary.",
+  "defaultEngine": "com.ivona.tts.oem",
+  "voices": [
+    {
+      "name": "amy",
+      "locale": "en-GB-x-lvariant-amy",
+      "networkRequired": false
+    }
+  ],
+  "selectedVoice": "amy",
+  "selectedNetworkRequired": false,
+  "speakResult": 0,
+  "callbackReceived": true,
+  "outcome": "DONE"
+}

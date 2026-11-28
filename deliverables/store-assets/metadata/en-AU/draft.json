@@ -4,7 +4,7 @@
   "publication": "Do not publish. Financial terminology, regional wording, trademark and physical Fire compatibility require approval.",
   "displayTitle": "Shiftrovia - Calendar - Payslips",
   "shortDescription": "Record working hours, overtime and allowances. Compare your recorded gross earnings with the figures on your payslip.",
-  "longDescription": "Record working hours, overtime and allowances. Compare your recorded gross earnings with the figures on your payslip.\n\nPlan every shift with confidence\nSee hours, overtime and allowances\nMake sense of pay differences\nFollow the calculation behind your pay\nPlan repeating shifts and leave\n\nEstimates depend on your records. Enter payslip figures manually. A difference is a reason to review your records, not proof of underpayment. No tax calculation or legal entitlement is inferred.",
+  "longDescription": "Record working hours, overtime and allowances. Compare your recorded gross earnings with the figures on your payslip.\n\nPlan every shift with confidence\nSee hours, overtime and allowances\nMake sense of pay differences\nFollow the calculation behind your pay\nPlan repeating shifts and leave\n\nEstimates depend on your records. Enter payslip figures manually. A difference is a reason to review your records, not proof of underpayment. No tax calculation or legal entitlement is inferred.\n\nVoice input is not available on every Fire tablet. Text input remains available.",
   "featureBullets": [
     "Plan every shift with confidence",
     "See hours, overtime and allowances",
@@ -24,8 +24,9 @@
   "screenshots": "../../screenshots/en-AU/ — eight actual native compositions; editorial approval pending.",
   "limitsChecked": {
     "shortDescriptionBytes": 117,
-    "longDescriptionCharacters": 483,
+    "longDescriptionCharacters": 565,
     "featureBullets": 5
   },
-  "requirementsSource": "https://developer.amazon.com/docs/app-submission/add-store-listing-information"
+  "requirementsSource": "https://developer.amazon.com/docs/app-submission/add-store-listing-information",
+  "voiceAvailabilityNote": "Voice input is not available on every Fire tablet. Text input remains available."
 }

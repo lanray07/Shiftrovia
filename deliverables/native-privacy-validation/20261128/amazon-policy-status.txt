@@ -1,0 +1,82 @@
+heading Target audience, Value: 3
+						373 text Target audience
+					374 text Target audience for your app
+					375 target-audience-radio-group
+						376 container
+							377 radio button (settable, integer, opacity: 0) Description: All age groups, Value: 0
+							378 text All age groups
+						379 container
+							380 radio button (settable, integer, opacity: 0) Description: Restricted age groups, Value: 1
+							381 text Restricted age groups
+					382 container
+						383 checkbox (settable, integer, opacity: 0) Description: 0-12 years of age, Value: 0
+						384 text 0-12 years of age
+					385 container
+						386 checkbox (settable, integer, opacity: 0) Description: 13-15 years of age, Value: 0
+						387 text 13-15 years of age
+					388 container
+						389 checkbox (settable, integer, opacity: 0) Description: 16-17 years of age, Value: 0
+						390 text 16-17 years of age
+					391 container
+						392 checkbox (settable, integer, opacity: 0) Description: 18+ years of age, Value: 1
+						393 text 18+ years of age
+					394 container
+						395 text By selecting "0-12 years of age" (or “13-15 years of age,” depending on where you distribute your app), you certify that you will not use Amazon Advertising programs (such as Amazon Publisher Services) or Amazon Associates programs to deliver advertising to anyone you know is a child, or child-directed areas of your app. If the target audience for your app includes these age groups, you must comply with our 
+						396 link Description: child-directed app policies, Value: developer.amazon.com/docs/policy-center/privacy-children.html
+					397 heading Content rating, Value: 3
+						398 text Content rating
+					399 text Fill out a small questionnaire to receive your app's content rating. This rating would indicate the audience your app is appropriate for.
+					400 heading Rating questionnaire, Value: 4
+						401 text Rating questionnaire
+					402 button View questionnaire
+					403 text Opens the rating questionnaire dialog
+					404 text Complete
+					405 heading User data privacy, Value: 3
+						406 text User data privacy
+					407 text Review your user data privacy information and update it, if it has changed with this app version.
+					408 heading Does your app collect user data or transfer user data to third parties?, Value: 4
+						409 text Does your app collect user data or transfer user data to third parties?
+					410 collectPrivacyLabels
+						411 container
+							412 radio button (settable, integer, opacity: 0) Description: Yes, Value: 1
+							413 text Yes
+						414 container
+							415 radio button (settable, integer, opacity: 0) Description: No, Value: 0
+							416 text No
+					417 text Fill out this questionnaire to declare the user data collected or transferred to third parties by your app.
+					418 text User Data Privacy Questionnaire
+					419 text Saved for review
+					420 heading Privacy policy URL, Value: 4
+						421 text Privacy policy URL
+					422 text Required if app collects personal information
+					423 text field (settable) Privacy policy URL, Value: https://github.com/lanray07/Shiftrovia/blob/main/PRIVACY.md, ID: content-rating-privacy-policy-url
+					424 container content-rating-privacy-policy-url-footer
+						425 text 59/250
+					426 heading Account deletion, Value: 4
+						427 text Account deletion
+					428 heading Do you allow users to create an account within or outside your app?, Value: 4
+						429 text Do you allow users to create an account within or outside your app?
+					430 PLAccountDeletion
+						431 container
+							432 radio button (settable, integer, opacity: 0) Description: Yes, Value: 0
+							433 text Yes
+						434 container
+							435 radio button (settable, integer, opacity: 0) Description: No, Value: 1
+							436 text No
+					437 heading Only data deletion from the account, Value: 4
+						438 text Only data deletion from the account
+					439 heading Value: 4, Do you provide a way for users to request that some or all of their data is deleted, without requiring them to delete their account?
+						440 text Do you provide a way for users to request that some or all of their data is deleted, without requiring them to delete their account?
+					441 PLDataDeletion
+						442 container
+							443 radio button (settable, integer, opacity: 0) Description: Yes, Value: 1
+							444 text Yes
+						445 container
+							446 radio button (settable, integer, opacity: 0) Description: No, Value: 0
+							447 text No
+					448 heading Value: 4, Please enter the data deletion link that users can use to request that their data is deleted without requiring them to delete their account
+						449 text Please enter the data deletion link that users can use to request that their data is deleted without requiring them to delete their account
+					450 text field (settable) Value: https://github.com/lanray07/Shiftrovia/blob/main/PRIVACY.md#delete-your-data, ID: PLDataDeletion
+					451 container PLDataDeletion-footer
+						452 text 76/250
+					453 

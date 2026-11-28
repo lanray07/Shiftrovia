@@ -43,3 +43,8 @@ Allowance labels remain local record/snapshot data. Assistant parsing and employ
 ## Amazon policy draft review — 0.4.4
 
 Audience, content-rating and privacy draft answers are now saved and verified; see AMAZON_POLICY_REVIEW.md and AMAZON_POLICY_0.4.4.json. Public PRIVACY.md includes the actual local-record deletion steps and limitations. This does not replace final publisher, installed-provider/SDK or legal review. No privacy questionnaire or app release was submitted.
+
+
+## Physical provider/SDK supplement
+
+Six isolated Fire provider/privacy tests passed; see PROVIDER_PRIVACY.md. The device has no compatible dictation provider; fictional offline IVONA/Pico synthesis and the production wrapper passed. Current inactive billing did not register the SDK listener. The manifest and artifact identity are recorded. Provider network/retention practices and real-store receiver behaviour remain release gates. No private work records or actual microphone audio were used; system settings are unchanged.

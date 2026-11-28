@@ -4,7 +4,7 @@
   "publication": "Do not publish. Financial terminology, regional wording, trademark and physical Fire compatibility require approval.",
   "displayTitle": "Shiftrovia - Calendario - Recibos de nómina",
   "shortDescription": "Registra horas de trabajo, horas extra y complementos. Compara tus ingresos brutos estimados con los importes de tu recibo de nómina.",
-  "longDescription": "Registra horas de trabajo, horas extra y complementos. Compara tus ingresos brutos estimados con los importes de tu recibo de nómina.\n\nPlanifica cada turno con confianza\nHoras, horas extra y complementos\nComprende las diferencias en tu pago\nConsulta cómo se calcula tu salario\nOrganiza turnos rotativos y vacaciones\n\nLas estimaciones dependen de tus registros. Ingresa manualmente los datos de tu recibo de nómina. Una diferencia es motivo para revisar los registros y no demuestra un pago insuficiente. No se calculan impuestos ni derechos laborales.",
+  "longDescription": "Registra horas de trabajo, horas extra y complementos. Compara tus ingresos brutos estimados con los importes de tu recibo de nómina.\n\nPlanifica cada turno con confianza\nHoras, horas extra y complementos\nComprende las diferencias en tu pago\nConsulta cómo se calcula tu salario\nOrganiza turnos rotativos y vacaciones\n\nLas estimaciones dependen de tus registros. Ingresa manualmente los datos de tu recibo de nómina. Una diferencia es motivo para revisar los registros y no demuestra un pago insuficiente. No se calculan impuestos ni derechos laborales.\n\nLa entrada por voz no está disponible en todas las tabletas Fire. La entrada de texto sigue disponible.",
   "featureBullets": [
     "Planifica cada turno con confianza",
     "Horas, horas extra y complementos",
@@ -24,8 +24,9 @@
   "screenshots": "../../screenshots/es-MX/ — eight actual native compositions; editorial approval pending.",
   "limitsChecked": {
     "shortDescriptionBytes": 134,
-    "longDescriptionCharacters": 551,
+    "longDescriptionCharacters": 656,
     "featureBullets": 5
   },
-  "requirementsSource": "https://developer.amazon.com/docs/app-submission/add-store-listing-information"
+  "requirementsSource": "https://developer.amazon.com/docs/app-submission/add-store-listing-information",
+  "voiceAvailabilityNote": "La entrada por voz no está disponible en todas las tabletas Fire. La entrada de texto sigue disponible."
 }

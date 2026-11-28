@@ -4,7 +4,7 @@
   "publication": "Do not publish. Financial terminology, regional wording, trademark and physical Fire compatibility require approval.",
   "displayTitle": "Shiftrovia - Kalendarz - Paski wynagrodzeń",
   "shortDescription": "Zapisuj godziny pracy, nadgodziny i dodatki. Porównuj szacowane wynagrodzenie brutto z kwotami na pasku płacowym.",
-  "longDescription": "Zapisuj godziny pracy, nadgodziny i dodatki. Porównuj szacowane wynagrodzenie brutto z kwotami na pasku płacowym.\n\nPlanuj każdą zmianę przejrzyście\nGodziny, nadgodziny i dodatki\nZrozum różnice w wynagrodzeniu\nSprawdź obliczenia wynagrodzenia\nPlanuj cykle zmian i urlopy\n\nSzacunki zależą od zapisanych danych. Dane z paska wynagrodzenia wpisuje się ręcznie. Różnica jest powodem do sprawdzenia danych, a nie dowodem zaniżonej wypłaty. Aplikacja nie oblicza podatków ani uprawnień prawnych.",
+  "longDescription": "Zapisuj godziny pracy, nadgodziny i dodatki. Porównuj szacowane wynagrodzenie brutto z kwotami na pasku płacowym.\n\nPlanuj każdą zmianę przejrzyście\nGodziny, nadgodziny i dodatki\nZrozum różnice w wynagrodzeniu\nSprawdź obliczenia wynagrodzenia\nPlanuj cykle zmian i urlopy\n\nSzacunki zależą od zapisanych danych. Dane z paska wynagrodzenia wpisuje się ręcznie. Różnica jest powodem do sprawdzenia danych, a nie dowodem zaniżonej wypłaty. Aplikacja nie oblicza podatków ani uprawnień prawnych.\n\nWprowadzanie głosowe nie jest dostępne na każdym tablecie Fire. Wprowadzanie tekstu pozostaje dostępne.",
   "featureBullets": [
     "Planuj każdą zmianę przejrzyście",
     "Godziny, nadgodziny i dodatki",
@@ -24,8 +24,9 @@
   "screenshots": "../../screenshots/pl-PL/ — eight actual native compositions; editorial approval pending.",
   "limitsChecked": {
     "shortDescriptionBytes": 115,
-    "longDescriptionCharacters": 488,
+    "longDescriptionCharacters": 593,
     "featureBullets": 5
   },
-  "requirementsSource": "https://developer.amazon.com/docs/app-submission/add-store-listing-information"
+  "requirementsSource": "https://developer.amazon.com/docs/app-submission/add-store-listing-information",
+  "voiceAvailabilityNote": "Wprowadzanie głosowe nie jest dostępne na każdym tablecie Fire. Wprowadzanie tekstu pozostaje dostępne."
 }

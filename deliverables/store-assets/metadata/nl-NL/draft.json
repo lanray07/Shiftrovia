@@ -4,7 +4,7 @@
   "publication": "Do not publish. Financial terminology, regional wording, trademark and physical Fire compatibility require approval.",
   "displayTitle": "Shiftrovia - Kalender - Loonstroken",
   "shortDescription": "Registreer werkuren, overuren en toeslagen. Vergelijk je geschatte brutoloon met de bedragen op je loonstrook.",
-  "longDescription": "Registreer werkuren, overuren en toeslagen. Vergelijk je geschatte brutoloon met de bedragen op je loonstrook.\n\nPlan elke dienst met overzicht\nUren, overwerk en toeslagen\nBegrijp verschillen op je loonstrook\nBekijk de berekening achter je loon\nPlan terugkerende diensten en verlof\n\nSchattingen zijn gebaseerd op je gegevens. Voer de bedragen van je loonstrook handmatig in. Een verschil vraagt om controle en bewijst geen onderbetaling. Belastingen en wettelijke aanspraken worden niet berekend.",
+  "longDescription": "Registreer werkuren, overuren en toeslagen. Vergelijk je geschatte brutoloon met de bedragen op je loonstrook.\n\nPlan elke dienst met overzicht\nUren, overwerk en toeslagen\nBegrijp verschillen op je loonstrook\nBekijk de berekening achter je loon\nPlan terugkerende diensten en verlof\n\nSchattingen zijn gebaseerd op je gegevens. Voer de bedragen van je loonstrook handmatig in. Een verschil vraagt om controle en bewijst geen onderbetaling. Belastingen en wettelijke aanspraken worden niet berekend.\n\nSpraakinvoer is niet op elke Fire-tablet beschikbaar. Tekstinvoer blijft beschikbaar.",
   "featureBullets": [
     "Plan elke dienst met overzicht",
     "Uren, overwerk en toeslagen",
@@ -24,8 +24,9 @@
   "screenshots": "../../screenshots/nl-NL/ — eight actual native compositions; editorial approval pending.",
   "limitsChecked": {
     "shortDescriptionBytes": 110,
-    "longDescriptionCharacters": 495,
+    "longDescriptionCharacters": 582,
     "featureBullets": 5
   },
-  "requirementsSource": "https://developer.amazon.com/docs/app-submission/add-store-listing-information"
+  "requirementsSource": "https://developer.amazon.com/docs/app-submission/add-store-listing-information",
+  "voiceAvailabilityNote": "Spraakinvoer is niet op elke Fire-tablet beschikbaar. Tekstinvoer blijft beschikbaar."
 }

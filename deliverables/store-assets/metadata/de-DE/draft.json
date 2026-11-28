@@ -4,7 +4,7 @@
   "publication": "Do not publish. Financial terminology, regional wording, trademark and physical Fire compatibility require approval.",
   "displayTitle": "Shiftrovia - Kalender - Gehaltsabrechnungen",
   "shortDescription": "Erfasse Arbeitsstunden, Überstunden und Zulagen. Vergleiche deinen geschätzten Bruttoverdienst mit den Angaben auf deiner Gehaltsabrechnung.",
-  "longDescription": "Erfasse Arbeitsstunden, Überstunden und Zulagen. Vergleiche deinen geschätzten Bruttoverdienst mit den Angaben auf deiner Gehaltsabrechnung.\n\nPlane jede Schicht mit Überblick\nStunden, Überstunden und Zulagen\nVerstehe Unterschiede in deiner Abrechnung\nSieh nach, wie sich dein Lohn berechnet\nPlane Schichtfolgen und Urlaub\n\nDie Schätzungen beruhen auf deinen Aufzeichnungen. Gib die Angaben der Gehaltsabrechnung manuell ein. Eine Abweichung ist ein Anlass zur Prüfung und kein Nachweis einer Unterzahlung. Steuern oder rechtliche Ansprüche werden nicht ermittelt.",
+  "longDescription": "Erfasse Arbeitsstunden, Überstunden und Zulagen. Vergleiche deinen geschätzten Bruttoverdienst mit den Angaben auf deiner Gehaltsabrechnung.\n\nPlane jede Schicht mit Überblick\nStunden, Überstunden und Zulagen\nVerstehe Unterschiede in deiner Abrechnung\nSieh nach, wie sich dein Lohn berechnet\nPlane Schichtfolgen und Urlaub\n\nDie Schätzungen beruhen auf deinen Aufzeichnungen. Gib die Angaben der Gehaltsabrechnung manuell ein. Eine Abweichung ist ein Anlass zur Prüfung und kein Nachweis einer Unterzahlung. Steuern oder rechtliche Ansprüche werden nicht ermittelt.\n\nDie Spracheingabe ist nicht auf jedem Fire-Tablet verfügbar. Die Texteingabe bleibt verfügbar.",
   "featureBullets": [
     "Plane jede Schicht mit Überblick",
     "Stunden, Überstunden und Zulagen",
@@ -24,8 +24,9 @@
   "screenshots": "../../screenshots/de-DE/ — eight actual native compositions; editorial approval pending.",
   "limitsChecked": {
     "shortDescriptionBytes": 142,
-    "longDescriptionCharacters": 563,
+    "longDescriptionCharacters": 659,
     "featureBullets": 5
   },
-  "requirementsSource": "https://developer.amazon.com/docs/app-submission/add-store-listing-information"
+  "requirementsSource": "https://developer.amazon.com/docs/app-submission/add-store-listing-information",
+  "voiceAvailabilityNote": "Die Spracheingabe ist nicht auf jedem Fire-Tablet verfügbar. Die Texteingabe bleibt verfügbar."
 }
