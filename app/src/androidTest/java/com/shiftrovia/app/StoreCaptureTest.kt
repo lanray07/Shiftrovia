@@ -36,7 +36,7 @@ class StoreCaptureTest {
             db.records().saveLeave(LeaveEntity("leave","capture","2026-11-25",480,true,""))
             db.records().savePayConfig(PayConfig("capture",PayFrequency.MONTHLY.name,"2026-01-01","2026-12-01","Europe/London",Allocation.SPLIT.name))
         }
-        val locales=listOf("en-GB","en-US","en-AU","fr-FR","fr-CA","es-ES","es-419","de-DE","it-IT","pt-BR","pt-PT","nl-NL","pl-PL","sv-SE","ar","hi-IN","ja-JP","ko-KR","tr-TR","id-ID","zh-CN","zh-TW")
+        val locales=listOf("en-GB","en-US","en-AU","en-IN","fr-FR","fr-CA","es-ES","es-419","es-MX","de-DE","it-IT","pt-BR","pt-PT","nl-NL","pl-PL","sv-SE","ar","hi-IN","ja-JP","ko-KR","tr-TR","id-ID","zh-CN","zh-TW")
         ActivityScenario.launch(MainActivity::class.java).use { scenario ->
             locales.forEach { locale ->
                 scenario.onActivity{ViewModelProvider(it)[AppModel::class.java].locale(locale)}
