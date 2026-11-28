@@ -3,6 +3,7 @@ package com.shiftrovia.app.ui
 import androidx.compose.foundation.layout.*
 import androidx.compose.material3.*
 import androidx.compose.runtime.*
+import androidx.compose.ui.Modifier
 import androidx.compose.runtime.saveable.rememberSaveable
 import com.shiftrovia.app.AppState
 import com.shiftrovia.app.R

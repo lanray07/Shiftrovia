@@ -2,6 +2,7 @@ package com.shiftrovia.app.ui
 
 import androidx.compose.material3.*
 import androidx.compose.runtime.*
+import androidx.compose.ui.Modifier
 import androidx.compose.foundation.layout.Box
 import com.shiftrovia.app.R
 import java.math.RoundingMode
