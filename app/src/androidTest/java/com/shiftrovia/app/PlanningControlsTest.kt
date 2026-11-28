@@ -38,10 +38,9 @@ class PlanningControlsTest {
             compose.onNodeWithText("Plan, leave and reports").performScrollTo().performClick()
             compose.onNodeWithText("Create a pattern").performScrollTo().performClick()
             compose.onNodeWithTag("field:pattern_name").performScrollTo().performTextReplacement("Studio cycle")
-            // Settle the IME before scrolling/tapping a button whose position changes with it.
-            androidx.test.espresso.Espresso.closeSoftKeyboard()
-            compose.waitForIdle()
-            compose.onNodeWithTag("pattern:edit-cycle").performScrollTo().performClick()
+            // Invoke the real button action; an opening IME can move its touch coordinates.
+            compose.onNodeWithTag("pattern:edit-cycle").performScrollTo()
+                .performSemanticsAction(androidx.compose.ui.semantics.SemanticsActions.OnClick){click->click()}
             compose.waitUntil(15000){compose.onAllNodesWithTag("cycle:add-rest").fetchSemanticsNodes().isNotEmpty()}
             compose.onNodeWithTag("cycle:add-rest").performScrollTo().performClick()
             compose.onNodeWithTag("cycle:save").performScrollTo().performClick()
