@@ -38,7 +38,7 @@ internal fun readDisplay(p:android.content.SharedPreferences)=DisplayPreferences
         Action(R.string.save_preferences) {
             runCatching { val v=DisplayPreferences(region.trim(),currency.trim(),iso,clock);WorkloadOptions.preferences(context).edit().putString("display_region",v.region).putString("display_currency",v.currency).putBoolean("display_iso",v.isoDates).putString("display_clock",v.clock).apply();invalid=false;saved=true }.onFailure{invalid=true;saved=false}
         }
-        if(invalid)Text(tr(R.string.invalid_input),color=MaterialTheme.colorScheme.error)
+        if(invalid)InputError()
         if(saved)Text(tr(R.string.preferences_saved))
         Text(tr(R.string.setup_format_note))
     }
@@ -56,7 +56,7 @@ internal fun readDisplay(p:android.content.SharedPreferences)=DisplayPreferences
         3 -> Panel { Text(tr(R.string.setup_shift_note));if(selected!=null){EmployerChoice(state,selected.id){employer=it};Action(R.string.add_shift){shift=true};Text(tr(R.string.setup_shift_count).format(locale(),state.shifts.count{it.employerId==selected.id}))}else Text(tr(R.string.setup_needs_employer)) }
         4 -> { Panel{Text(tr(R.string.local_first));Text(tr(R.string.privacy_detail));Text(tr(R.string.voice_privacy));Text(tr(R.string.setup_privacy_note))};ReminderControls(state);WorkloadAlertControls();AppLockControls() }
     }
-    Row(horizontalArrangement=Arrangement.spacedBy(12.dp)) {
+    ActionGroup {
         if(step>0)TextButton({step--}){Text(tr(R.string.back))}
         if(step<4)Button({step++},modifier=Modifier.testTag("setup:next")){Text(tr(R.string.next))}else Button(finish,modifier=Modifier.testTag("setup:finish")){Text(tr(R.string.setup_finish))}
         TextButton(finish,modifier=Modifier.testTag("setup:skip")){Text(tr(R.string.setup_skip))}

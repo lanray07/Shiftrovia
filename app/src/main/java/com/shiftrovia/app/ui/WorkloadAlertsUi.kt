@@ -64,7 +64,7 @@ import java.time.*
             }.onFailure{invalid=true;saved=false}
         }
         if(saved)Text(tr(R.string.workload_saved))
-        if(invalid)Text(tr(R.string.invalid_input),color=MaterialTheme.colorScheme.error)
+        if(invalid)InputError()
         if(denied)Text(tr(R.string.notification_denied),color=MaterialTheme.colorScheme.error)
     }
 }

@@ -25,7 +25,7 @@ internal fun allowanceKindLabel(kind:AllowanceKind)=when(kind){AllowanceKind.FIX
             Text(if(a.startTime==null)tr(R.string.allowance_whole_day)else "${a.startTime} — ${a.endTime}")
             Text(a.days.sortedBy{it.value}.joinToString(" · "){it.getDisplayName(java.time.format.TextStyle.SHORT,language)})
             Text(tr(if(a.includeOvertime)R.string.allowance_ot_included else R.string.allowance_ot_excluded))
-            Row(horizontalArrangement=Arrangement.spacedBy(8.dp)) {
+            ActionGroup {
                 TextButton({edited=a;open=true},modifier=Modifier.testTag("allowance:edit:$index")){Text(tr(R.string.edit))}
                 TextButton({change(values+ a.copy(id=UUID.randomUUID().toString()))},modifier=Modifier.testTag("allowance:duplicate:$index")){Text(tr(R.string.duplicate))}
                 TextButton({remove=a},modifier=Modifier.testTag("allowance:delete:$index")){Text(tr(R.string.delete))}
@@ -49,7 +49,7 @@ internal fun allowanceKindLabel(kind:AllowanceKind)=when(kind){AllowanceKind.FIX
         Text(tr(R.string.allowance_window_note))
         FlowRow(horizontalArrangement=Arrangement.spacedBy(6.dp)){DayOfWeek.entries.forEach{day->FilterChip(day in days,{days=if(day in days)days-day else days+day},label={Text(day.getDisplayName(java.time.format.TextStyle.SHORT,locale()))},modifier=Modifier.testTag("allowance:day:${day.name}"))}}
         Toggle(R.string.allowance_include_ot,overtime,{overtime=it})
-        if(invalid)Text(tr(R.string.invalid_input),color=MaterialTheme.colorScheme.error)
+        if(invalid)InputError()
         Button({runCatching{require(first.isBlank()==last.isBlank());require(days.isNotEmpty());save(Allowance(id,kind,decimal(value),first.takeIf{it.isNotBlank()}?.let(LocalTime::parse),last.takeIf{it.isNotBlank()}?.let(LocalTime::parse),days,overtime,label.trim()))}.onFailure{invalid=true}},modifier=Modifier.testTag("allowance:save")){Text(tr(R.string.save_allowance))}
     }
 }

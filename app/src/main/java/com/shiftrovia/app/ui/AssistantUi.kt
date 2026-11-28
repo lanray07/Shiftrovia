@@ -82,7 +82,7 @@ import java.util.UUID
             };invalid=false
         }.onFailure{invalid=true;parsed=null;candidate=null;query=null}}
         OutlinedButton({voiceNotice=true}){Text(tr(R.string.dictate_request))}
-        if(invalid)Text(tr(R.string.invalid_input),color=MaterialTheme.colorScheme.error)
+        if(invalid)InputError()
         if(voiceError)Text(tr(R.string.voice_fallback),color=MaterialTheme.colorScheme.error)
         parsed?.let{draft->
             Text(draft.request);candidate?.let{c->Text((state.employers.find{it.id==c.employerId}?.name ?: "")+" · "+c.currency);c.hourlyRate?.let{PairLine(tr(R.string.hourly_rate),formatRate(it,c.currency,language))};Text(tr(R.string.overtime_minutes)+" · ${c.manualOvertimeMinutes} · ×${c.overtimeMultiplier}");c.breaks.forEach{b->Text(b.start.atZone(c.start.zone).toString()+" · "+java.time.Duration.between(b.start,b.end).toMinutes()+" · "+tr(if(b.paid)R.string.paid_break else R.string.unpaid_break))}}

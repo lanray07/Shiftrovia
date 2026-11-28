@@ -29,7 +29,7 @@ import com.shiftrovia.app.AppState
         Toggle(R.string.payday_reminders,payday){payday=it;Reminders.setOption(context,"payday",it);refresh()}
         Toggle(R.string.timesheet_reminders,timesheet){timesheet=it;Reminders.setOption(context,"timesheet",it);refresh()}
         Text(tr(R.string.reminder_cadence_note));Text(tr(R.string.reminder_note))
-        if(invalid)Text(tr(R.string.invalid_input),color=MaterialTheme.colorScheme.error)
+        if(invalid)InputError()
         if(denied)Text(tr(R.string.notification_denied),color=MaterialTheme.colorScheme.error)
     }
 }

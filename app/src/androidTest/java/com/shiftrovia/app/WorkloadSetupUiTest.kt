@@ -66,7 +66,7 @@ class WorkloadSetupUiTest {
                 compose.onNodeWithTag("setup:finish").performScrollTo().assertIsEnabled().performSemanticsAction(SemanticsActions.OnClick){action->assertTrue(action())};compose.waitUntil(5000){prefs.getBoolean("setup_complete",false)}
                 compose.onNodeWithTag("nav:3").assertIsEnabled().performSemanticsAction(SemanticsActions.OnClick){action->assertTrue(action())};click(R.string.add_payslip)
                 compose.onNodeWithTag("field:time_zone").performScrollTo().assertTextContains("Europe/Paris")
-                compose.onNodeWithContentDescription(context.getString(R.string.close)).performScrollTo().assertIsEnabled().performSemanticsAction(SemanticsActions.OnClick){action->assertTrue(action())};compose.onNodeWithTag("nav:0").assertIsEnabled().performSemanticsAction(SemanticsActions.OnClick){action->assertTrue(action())}
+                compose.onNodeWithContentDescription(context.getString(R.string.close)).assertIsDisplayed().assertIsEnabled().performSemanticsAction(SemanticsActions.OnClick){action->assertTrue(action())};compose.onNodeWithTag("nav:0").assertIsEnabled().performSemanticsAction(SemanticsActions.OnClick){action->assertTrue(action())}
                 val e=runBlocking{db.records().employers().first().single()}
                 scenario.onActivity{ViewModelProvider(it)[AppModel::class.java].employer(EmployerEntity("second-setup","Other fictional employer","EUR","18.75"))}
                 compose.waitUntil(10000){runBlocking{db.records().employers().first().size==2}}

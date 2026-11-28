@@ -49,5 +49,5 @@ import androidx.compose.ui.platform.LocalContext
             else->AlertDialog(onDismissRequest={candidate=null},title={Text(tr(R.string.time_zone))},text={androidx.compose.foundation.layout.Column{offsets.forEach{offset->TextButton({change(OffsetDateTime.of(local,offset).toString());candidate=null}){Text(local.format(dateTimeFormatter(FormatStyle.MEDIUM))+" · "+offset.id)}}}},confirmButton={},dismissButton={TextButton({candidate=null}){Text(tr(R.string.cancel))}})
         }
     }
-    if(invalid) Text(tr(R.string.invalid_input),color=MaterialTheme.colorScheme.error)
+    if(invalid) InputError()
 }

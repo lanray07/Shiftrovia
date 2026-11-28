@@ -25,6 +25,11 @@ import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.asImageBitmap
 import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.platform.LocalDensity
+import androidx.compose.ui.semantics.*
+import androidx.compose.foundation.selection.toggleable
+import androidx.compose.foundation.selection.selectable
+import androidx.compose.ui.window.DialogProperties
 import androidx.compose.ui.platform.LocalConfiguration
 import androidx.compose.ui.platform.LocalLayoutDirection
 import androidx.compose.ui.platform.testTag
@@ -74,12 +79,20 @@ private val findingLabels = mapOf(Finding.EMPLOYER_MISMATCH to R.string.employer
 private val statusLabels = mapOf(ComparisonStatus.MATCH to R.string.match, ComparisonStatus.REVIEW to R.string.review,
     ComparisonStatus.INCOMPLETE to R.string.incomplete, ComparisonStatus.BLOCKED to R.string.blocked)
 @Composable fun locale(): Locale = LocalDisplayPreferences.current.regionalLocale(languageContext().resources.configuration.locales[0])
-@Composable fun PageTitle(title: String, subtitle: String? = null) { Column(verticalArrangement = Arrangement.spacedBy(8.dp)) { Text(title, style = MaterialTheme.typography.headlineLarge, fontWeight = FontWeight.Bold); subtitle?.let { Text(it, style = MaterialTheme.typography.bodyLarge, color = MaterialTheme.colorScheme.onSurfaceVariant) } } }
+@Composable fun PageTitle(title: String, subtitle: String? = null) { Column(verticalArrangement = Arrangement.spacedBy(8.dp)) { Text(title, modifier=Modifier.semantics { heading() }, style = MaterialTheme.typography.headlineLarge, fontWeight = FontWeight.Bold); subtitle?.let { Text(it, style = MaterialTheme.typography.bodyLarge, color = MaterialTheme.colorScheme.onSurfaceVariant) } } }
 @Composable fun Panel(content: @Composable ColumnScope.() -> Unit) { Card(shape = RoundedCornerShape(22.dp), colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.surface), modifier = Modifier.fillMaxWidth()) { Column(Modifier.padding(22.dp), verticalArrangement = Arrangement.spacedBy(14.dp), content = content) } }
 @Composable fun Action(id: Int, action: () -> Unit) { Button(onClick = action, modifier = Modifier.heightIn(min = 48.dp)) { Text(tr(id)) } }
 @Composable fun Field(id: Int, value: String, change: (String) -> Unit, hint: String? = null) { val key=LocalContext.current.resources.getResourceEntryName(id); OutlinedTextField(value, change, label = { Text(tr(id)) }, placeholder = hint?.let { { Text(it) } }, singleLine = true, modifier = Modifier.fillMaxWidth().testTag("field:$key")) }
-@Composable fun Toggle(id: Int, value: Boolean, change: (Boolean) -> Unit) { val key=LocalContext.current.resources.getResourceEntryName(id); Row(Modifier.fillMaxWidth().testTag("toggle:$key").clickable { change(!value) }.heightIn(min = 48.dp), verticalAlignment = Alignment.CenterVertically) { Checkbox(value, change); Text(tr(id), Modifier.weight(1f)) } }
-@Composable fun PairLine(label: String, value: String,valueTag:String?=null) { Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.SpaceBetween) { Text(label, Modifier.weight(1f)); Text(value, modifier=if(valueTag==null)Modifier else Modifier.testTag(valueTag),fontWeight = FontWeight.SemiBold) } }
+@Composable fun Toggle(id: Int, value: Boolean, change: (Boolean) -> Unit) { val key=LocalContext.current.resources.getResourceEntryName(id); Row(Modifier.fillMaxWidth().testTag("toggle:$key").toggleable(value=value,role=Role.Checkbox,onValueChange=change).heightIn(min = 48.dp), verticalAlignment = Alignment.CenterVertically) { Checkbox(value, null); Text(tr(id), Modifier.weight(1f)) } }
+@Composable fun PairLine(label: String, value: String,valueTag:String?=null) {
+    val scale=LocalDensity.current.fontScale
+    val valueModifier=if(valueTag==null)Modifier else Modifier.testTag(valueTag)
+    BoxWithConstraints(Modifier.fillMaxWidth().semantics(mergeDescendants=true){}) {
+        val valueWidth=maxWidth/2
+        if(maxWidth<400.dp || scale>1.3f) Column(verticalArrangement=Arrangement.spacedBy(4.dp)) { Text(label);Text(value,valueModifier,fontWeight=FontWeight.SemiBold) }
+        else Row(Modifier.fillMaxWidth(),horizontalArrangement=Arrangement.spacedBy(16.dp)) { Text(label,Modifier.weight(1f));Text(value,valueModifier.widthIn(max=valueWidth),fontWeight=FontWeight.SemiBold) }
+    }
+}
 @Composable fun EmployerChoice(state: AppState, selected: String, change: (String) -> Unit) { var expanded by remember { mutableStateOf(false) }; Box { OutlinedButton({ expanded = true }) { Text(state.employers.find { it.id == selected }?.name ?: tr(R.string.employer)) }; DropdownMenu(expanded, { expanded = false }) { state.employers.forEach { e -> DropdownMenuItem({ Text(e.name) }, { change(e.id); expanded = false }) } } } }
 
 @Composable fun Shiftrovia(model: AppModel) {
@@ -88,7 +101,8 @@ private val statusLabels = mapOf(ComparisonStatus.MATCH to R.string.match, Compa
     val devicePreferences=deviceOptions()
     val original = LocalContext.current
     LaunchedEffect(Unit){WorkloadReminders.schedule(original)}
-    val context = remember(original, tag) { if (tag.isEmpty()) original else original.createConfigurationContext(Configuration(original.resources.configuration).apply { setLocale(Locale.forLanguageTag(tag)); setLayoutDirection(Locale.forLanguageTag(tag)) }) }
+    val configuration=Configuration(LocalConfiguration.current)
+    val context = remember(original, tag, configuration) { if (tag.isEmpty()) original else original.createConfigurationContext(Configuration(configuration).apply { setLocale(Locale.forLanguageTag(tag)); setLayoutDirection(Locale.forLanguageTag(tag)) }) }
     val activity = remember(original) { generateSequence(original) { (it as? android.content.ContextWrapper)?.baseContext }.filterIsInstance<Activity>().firstOrNull() }
     CompositionLocalProvider(LocalLanguageContext provides context,LocalConfiguration provides context.resources.configuration,LocalDisplayPreferences provides readDisplay(devicePreferences), LocalHostActivity provides activity, LocalActivityResultRegistryOwner provides checkNotNull(activity as? ActivityResultRegistryOwner), LocalContext provides context, LocalLayoutDirection provides if (context.resources.configuration.layoutDirection == 1) LayoutDirection.Rtl else LayoutDirection.Ltr) {
         ShiftroviaTheme {
@@ -115,12 +129,14 @@ private val statusLabels = mapOf(ComparisonStatus.MATCH to R.string.match, Compa
             LaunchedEffect(tab,detail?.id,planning,tag,setup,help){pageScroll.scrollTo(0)}
             val error by model.error.collectAsState()
             BoxWithConstraints(Modifier.fillMaxSize().background(MaterialTheme.colorScheme.background)) {
-                val tablet = maxWidth >= 760.dp
-                Scaffold(modifier=Modifier.testTag("locale:$tag"), bottomBar = { if (!tablet) NavigationBar { tabs.forEachIndexed { i, label -> NavigationBarItem(tab == i, { tab = i; detail = null; planning = false }, { Icon(icons[i], null) }, modifier=Modifier.testTag("nav:$i"), label = { Text(tr(label), maxLines = 1) }) } } }) { padding ->
+                val scale=LocalDensity.current.fontScale
+                val tablet = maxWidth >= 760.dp && maxHeight >= (440*scale).dp
+                val menuNavigation=!tablet && (scale>1.15f || maxHeight<480.dp)
+                Scaffold(modifier=Modifier.testTag("locale:$tag"), bottomBar = { if(menuNavigation) NavigationMenu(tabs,tab){tab=it;detail=null;planning=false} else if (!tablet) NavigationBar { tabs.forEachIndexed { i, label -> NavigationBarItem(tab == i, { tab = i; detail = null; planning = false }, { Icon(icons[i], null) }, modifier=Modifier.testTag("nav:$i"), label = { Text(tr(label), maxLines = 2) }) } } }) { padding ->
                     Row(Modifier.fillMaxSize().padding(padding)) {
-                        if (tablet) NavigationRail { Spacer(Modifier.height(24.dp)); Icon(AppIcons.CalendarMonth, tr(R.string.app_name), tint = MaterialTheme.colorScheme.primary, modifier = Modifier.size(36.dp)); Spacer(Modifier.height(32.dp)); tabs.forEachIndexed { i, label -> NavigationRailItem(tab == i, { tab = i; detail = null; planning = false }, { Icon(icons[i], null) }, modifier=Modifier.testTag("nav:$i"), label = { Text(tr(label),modifier=Modifier.widthIn(max=76.dp),fontSize=12.sp,maxLines=2,textAlign=androidx.compose.ui.text.style.TextAlign.Center,overflow=androidx.compose.ui.text.style.TextOverflow.Ellipsis) }) } }
+                        if (tablet) NavigationRail(modifier=Modifier.verticalScroll(rememberScrollState())) { Spacer(Modifier.height(24.dp)); Icon(AppIcons.CalendarMonth, tr(R.string.app_name), tint = MaterialTheme.colorScheme.primary, modifier = Modifier.size(36.dp)); Spacer(Modifier.height(32.dp)); tabs.forEachIndexed { i, label -> NavigationRailItem(tab == i, { tab = i; detail = null; planning = false }, { Icon(icons[i], null) }, modifier=Modifier.testTag("nav:$i"), label = { Text(tr(label),modifier=Modifier.widthIn(max=76.dp),fontSize=12.sp,textAlign=androidx.compose.ui.text.style.TextAlign.Center) }) } }
                         Column(Modifier.weight(1f).testTag("page:scroll").verticalScroll(pageScroll).padding(if (tablet) 36.dp else 20.dp).widthIn(max = 1200.dp), verticalArrangement = Arrangement.spacedBy(22.dp)) {
-                            Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.SpaceBetween, verticalAlignment = Alignment.CenterVertically) { Text("SHIFTROVIA", fontWeight = FontWeight.Black, letterSpacing = 3.sp, color = MaterialTheme.colorScheme.primary); VoiceButton { tab = it; detail = null } }
+                            Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.SpaceBetween, verticalAlignment = Alignment.CenterVertically) { Text("SHIFTROVIA", modifier=Modifier.weight(1f), fontWeight = FontWeight.Black, letterSpacing = 3.sp, color = MaterialTheme.colorScheme.primary); VoiceButton { tab = it; detail = null } }
                             if (locale().language != "en") Text(tr(R.string.translation_preview), color = MaterialTheme.colorScheme.error)
                             when {
                                 !state.loaded -> CircularProgressIndicator()
@@ -166,7 +182,7 @@ private val statusLabels = mapOf(ComparisonStatus.MATCH to R.string.match, Compa
     var rounding by rememberSaveable{mutableStateOf(java.math.RoundingMode.HALF_UP)};RoundingSelector(rounding){rounding=it}
     val estimate = remember(state.shifts, state.salaries, employer, dates,currency,rounding,payZone) { PayEngine.calculate(PayPeriod(employer, dates.start, dates.endInclusive, payZone, currency,rounding=rounding), state.shifts.filter{it.currency==currency},state.salaries) }
     Card(colors = CardDefaults.cardColors(containerColor = Navy), shape = RoundedCornerShape(26.dp), modifier = Modifier.fillMaxWidth()) { Column(Modifier.padding(28.dp), verticalArrangement = Arrangement.spacedBy(16.dp)) { Text(tr(R.string.estimated_gross), color = androidx.compose.ui.graphics.Color(0xFF83D7C3)); Text(formatMoney(estimate.displayGross, currency, locale()), color = androidx.compose.ui.graphics.Color.White, fontSize = 42.sp, fontWeight = FontWeight.Bold); Text(tr(if (estimate.complete) R.string.estimated_gross else R.string.incomplete_estimate), color = androidx.compose.ui.graphics.Color.White); Text(tr(R.string.gross_not_net), color = androidx.compose.ui.graphics.Color.White) } }
-    Row(horizontalArrangement = Arrangement.spacedBy(12.dp)) { Action(R.string.add_shift, addShift); OutlinedButton(addSlip) { Text(tr(R.string.add_payslip)) } }
+    ActionGroup { Action(R.string.add_shift, addShift); OutlinedButton(addSlip) { Text(tr(R.string.add_payslip)) } }
     Panel { Text(tr(R.string.your_work), style = MaterialTheme.typography.titleLarge); PairLine(tr(R.string.regular_hours), formatNumber(BigDecimal(estimate.regularMinutes).divide(BigDecimal(60), 2, java.math.RoundingMode.HALF_UP), locale())); PairLine(tr(R.string.overtime_hours), formatNumber(BigDecimal(estimate.overtimeMinutes).divide(BigDecimal(60), 2, java.math.RoundingMode.HALF_UP), locale())); PairLine(tr(R.string.allowances), formatMoney(estimate.displayTotal(Category.ALLOWANCE), currency, locale())); estimate.issues.forEach { Text(tr(issueLabels.getValue(it)), color = MaterialTheme.colorScheme.error) } }
     val next = state.shifts.filter { it.employerId == employer && it.status == ShiftStatus.SCHEDULED && it.end.toInstant() > Instant.now() }.minByOrNull { it.start.toInstant() }
     Panel { Text(tr(R.string.next_shift), style = MaterialTheme.typography.titleLarge); Text(next?.let { it.start.format(dateTimeFormatter(FormatStyle.MEDIUM)) } ?: tr(R.string.no_next_shift)) }
@@ -195,10 +211,28 @@ private val statusLabels = mapOf(ComparisonStatus.MATCH to R.string.match, Compa
     var selectedDay by rememberSaveable{mutableStateOf(LocalDate.now().toString())};var view by rememberSaveable{mutableStateOf("month")};var filter by rememberSaveable{mutableStateOf("all")}
     PageTitle(tr(R.string.calendar)); Action(R.string.add_shift, add)
     Panel {
-        Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.SpaceBetween, verticalAlignment = Alignment.CenterVertically) { IconButton({ monthString = month.minusMonths(1).toString();selectedDay=YearMonth.parse(monthString).atDay(1).toString() }) { Icon(AppIcons.ChevronLeft, tr(R.string.previous)) }; Text(month.format(DateTimeFormatter.ofPattern("MMMM yyyy", locale())), fontWeight = FontWeight.Bold); IconButton({ monthString = month.plusMonths(1).toString();selectedDay=YearMonth.parse(monthString).atDay(1).toString() }) { Icon(AppIcons.ChevronRight, tr(R.string.next)) } }
+        Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.SpaceBetween, verticalAlignment = Alignment.CenterVertically) { IconButton({ monthString = month.minusMonths(1).toString();selectedDay=YearMonth.parse(monthString).atDay(1).toString() }) { Icon(AppIcons.ChevronLeft, tr(R.string.previous)) }; Text(month.format(DateTimeFormatter.ofPattern("MMMM yyyy", locale())),modifier=Modifier.weight(1f),textAlign=androidx.compose.ui.text.style.TextAlign.Center, fontWeight = FontWeight.Bold); IconButton({ monthString = month.plusMonths(1).toString();selectedDay=YearMonth.parse(monthString).atDay(1).toString() }) { Icon(AppIcons.ChevronRight, tr(R.string.next)) } }
         val leading = month.atDay(1).dayOfWeek.value - 1
         val shifts = state.shifts.filter { it.employerId == employer && YearMonth.from(it.start) == month }
-        (0 until (leading + month.lengthOfMonth() + 6) / 7).forEach { week -> Row(Modifier.fillMaxWidth()) { (0..6).forEach { day -> val number = week * 7 + day - leading + 1; Column(Modifier.weight(1f).heightIn(min = 56.dp).clickable(enabled=number in 1..month.lengthOfMonth()){selectedDay=month.atDay(number).toString();view="day"}, horizontalAlignment = Alignment.CenterHorizontally) { if (number in 1..month.lengthOfMonth()) { Text(formatNumber(BigDecimal(number), locale())); if (shifts.any { it.start.dayOfMonth == number }) Icon(AppIcons.Circle, tr(R.string.shift_recorded), Modifier.size(9.dp), tint = MaterialTheme.colorScheme.primary) } } } } }
+        BoxWithConstraints(Modifier.fillMaxWidth()) {
+            val gridWidth=maxOf(maxWidth,336.dp)
+            Column(Modifier.horizontalScroll(rememberScrollState())) {
+                Column(Modifier.width(gridWidth)) {
+                    (0 until (leading+month.lengthOfMonth()+6)/7).forEach { week -> Row(Modifier.fillMaxWidth()) {
+                        (0..6).forEach { day ->
+                            val number=week*7+day-leading+1
+                            val valid=number in 1..month.lengthOfMonth()
+                            val date=if(valid)month.atDay(number)else null
+                            val recorded=valid && shifts.any { it.start.dayOfMonth==number }
+                            val description=date?.format(dateFormatter(FormatStyle.FULL)).orEmpty()+(if(recorded)" · "+tr(R.string.shift_recorded)else "")
+                            Column(Modifier.weight(1f).heightIn(min=56.dp).then(if(valid)Modifier.selectable(selected=view=="day"&&selectedDay==date.toString(),role=Role.Button,onClick={selectedDay=date.toString();view="day"}).semantics{contentDescription=description}.testTag("calendar:day:$number")else Modifier),horizontalAlignment=Alignment.CenterHorizontally) {
+                                if(valid){Text(formatNumber(BigDecimal(number),locale()),Modifier.clearAndSetSemantics{});if(recorded)Icon(AppIcons.Circle,null,Modifier.size(9.dp),tint=MaterialTheme.colorScheme.primary)}
+                            }
+                        }
+                    } }
+                }
+            }
+        }
     }
     Row(Modifier.horizontalScroll(rememberScrollState()),horizontalArrangement=Arrangement.spacedBy(8.dp)){listOf("month" to R.string.period_month,"week" to R.string.period_week,"day" to R.string.schedule_day).forEach{(key,label)->FilterChip(view==key,{view=key},label={Text(tr(label))})}}
     if(view!="month")DateField(R.string.schedule_date,selectedDay){selectedDay=it;monthString=YearMonth.from(LocalDate.parse(it)).toString()}
@@ -209,7 +243,7 @@ private val statusLabels = mapOf(ComparisonStatus.MATCH to R.string.match, Compa
     WorkloadPanel(state,employer,from,through)
     if(filter=="all"||filter=="leave")state.planning.leave.filter{it.employerId==employer&&LocalDate.parse(it.date)>=from&&LocalDate.parse(it.date)<=through}.forEach{Panel{Text(tr(R.string.annual_leave)+" · "+it.date);Text(tr(if(it.approved)R.string.leave_approved else R.string.leave_requested));Text("${it.minutes} "+tr(R.string.minutes))}}
     if (visible.isEmpty()) Text(tr(R.string.no_shifts))
-    visible.forEach { s -> Panel { Text(s.start.format(dateTimeFormatter(FormatStyle.MEDIUM)), fontWeight = FontWeight.Bold); Text(s.end.format(dateTimeFormatter(FormatStyle.MEDIUM))); Text(tr(when (s.status) { ShiftStatus.SCHEDULED -> R.string.scheduled; ShiftStatus.COMPLETED -> R.string.completed; else -> R.string.cancelled })); Row { TextButton({ edit(s) }) { Text(tr(R.string.edit)) }; TextButton({ duplicate(s) }) { Text(tr(R.string.duplicate)) }; TextButton({ delete(s) }) { Text(tr(R.string.delete)) } } } }
+    visible.forEach { s -> Panel { Text(s.start.format(dateTimeFormatter(FormatStyle.MEDIUM)), fontWeight = FontWeight.Bold); Text(s.end.format(dateTimeFormatter(FormatStyle.MEDIUM))); Text(tr(when (s.status) { ShiftStatus.SCHEDULED -> R.string.scheduled; ShiftStatus.COMPLETED -> R.string.completed; else -> R.string.cancelled })); ActionGroup { TextButton({ edit(s) }) { Text(tr(R.string.edit)) }; TextButton({ duplicate(s) }) { Text(tr(R.string.duplicate)) }; TextButton({ delete(s) }) { Text(tr(R.string.delete)) } } } }
 }
 
 @Composable fun EarningsPage(state: AppState, employer: EmployerEntity?) {
@@ -221,11 +255,27 @@ private val statusLabels = mapOf(ComparisonStatus.MATCH to R.string.match, Compa
     Panel { Text(tr(R.string.calculation_trail), style = MaterialTheme.typography.titleLarge); Text(tr(R.string.rounding_note)); e.lines.forEach { line -> PairLine("${line.shiftId.take(8)} · ${tr(when(line.category) { Category.REGULAR -> R.string.basic_pay; Category.OVERTIME -> R.string.overtime_pay; else -> R.string.allowances })}", formatMoney(if(e.lineAmountKnown(line))e.policy.round(line.exactAmount)else null, currency, locale())) } }
 }
 
-@Composable fun FormDialog(title: Int, dismiss: () -> Unit, content: @Composable ColumnScope.() -> Unit) { Dialog(onDismissRequest = dismiss) { AppLanguageContent { Surface(shape = RoundedCornerShape(24.dp)) { Column(Modifier.widthIn(max = 650.dp).heightIn(max = 820.dp).verticalScroll(rememberScrollState()).padding(24.dp).imePadding(), verticalArrangement = Arrangement.spacedBy(14.dp)) { Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.SpaceBetween, verticalAlignment = Alignment.CenterVertically) { Text(tr(title), style = MaterialTheme.typography.titleLarge, modifier = Modifier.weight(1f)); IconButton(dismiss) { Icon(AppIcons.Close, tr(R.string.close)) } }; content() } } } } }
+@Composable fun FormDialog(title: Int, dismiss: () -> Unit, content: @Composable ColumnScope.() -> Unit) {
+    Dialog(onDismissRequest=dismiss,properties=DialogProperties(usePlatformDefaultWidth=false)) {
+        AppLanguageContent {
+            BoxWithConstraints(Modifier.fillMaxSize().safeDrawingPadding().imePadding().padding(16.dp),contentAlignment=Alignment.Center) {
+                Surface(Modifier.widthIn(max=650.dp).fillMaxWidth().heightIn(max=maxHeight),shape=RoundedCornerShape(24.dp)) {
+                    Column {
+                        Row(Modifier.fillMaxWidth().padding(horizontal=20.dp,vertical=8.dp),verticalAlignment=Alignment.CenterVertically) {
+                            Text(tr(title),Modifier.weight(1f).semantics { heading() },style=MaterialTheme.typography.titleLarge)
+                            IconButton(dismiss){Icon(AppIcons.Close,tr(R.string.close))}
+                        }
+                        Column(Modifier.weight(1f,fill=false).verticalScroll(rememberScrollState()).padding(horizontal=24.dp,vertical=16.dp),verticalArrangement=Arrangement.spacedBy(14.dp),content=content)
+                    }
+                }
+            }
+        }
+    }
+}
 @Composable fun EmployerDialog(existing: EmployerEntity?, dismiss: () -> Unit, save: (EmployerEntity) -> Unit) {
     val defaultCurrency=LocalDisplayPreferences.current.currency
     var name by rememberSaveable { mutableStateOf(existing?.name ?: "") }; var rate by rememberSaveable { mutableStateOf(existing?.rate ?: "") }; var currency by rememberSaveable { mutableStateOf(existing?.currency ?: defaultCurrency) }; var archived by rememberSaveable { mutableStateOf(existing?.archived ?: false) }; var invalid by remember { mutableStateOf(false) }
-    FormDialog(R.string.add_employer, dismiss) { Field(R.string.employer_name, name, { name = it }); Field(R.string.currency, currency, { currency = it.uppercase(Locale.ROOT) }, "GBP"); Field(R.string.hourly_rate, rate, { rate = it }, "15.00"); Text(tr(R.string.rate_snapshot)); Toggle(R.string.archived, archived, { archived = it }); if (invalid) Text(tr(R.string.invalid_input), color = MaterialTheme.colorScheme.error); Action(R.string.save) { runCatching { require(name.isNotBlank()); MoneyPolicy(currency); val amount = rate.takeIf { it.isNotBlank() }?.let(::decimal); require(amount == null || amount >= ZERO); amount?.let(::validateAmount); save(EmployerEntity(existing?.id ?: UUID.randomUUID().toString(), name.trim(), currency, amount?.toPlainString(), archived)) }.onFailure { invalid = true } } }
+    FormDialog(R.string.add_employer, dismiss) { Field(R.string.employer_name, name, { name = it }); Field(R.string.currency, currency, { currency = it.uppercase(Locale.ROOT) }, "GBP"); Field(R.string.hourly_rate, rate, { rate = it }, "15.00"); Text(tr(R.string.rate_snapshot)); Toggle(R.string.archived, archived, { archived = it }); if (invalid) InputError(); Action(R.string.save) { runCatching { require(name.isNotBlank()); MoneyPolicy(currency); val amount = rate.takeIf { it.isNotBlank() }?.let(::decimal); require(amount == null || amount >= ZERO); amount?.let(::validateAmount); save(EmployerEntity(existing?.id ?: UUID.randomUUID().toString(), name.trim(), currency, amount?.toPlainString(), archived)) }.onFailure { invalid = true } } }
 }
 
 @Composable fun ShiftDialog(state: AppState, employerId: String, existing: Shift?, dismiss: () -> Unit, save: (Shift) -> Unit) {
@@ -281,7 +331,7 @@ private val statusLabels = mapOf(ComparisonStatus.MATCH to R.string.match, Compa
             TextButton({rules=rules.filterNot{it.id==rule.id}}){Text(tr(R.string.delete))}
         } }
         Action(R.string.add_overtime_band){ruleEditor=null;addRule=true}
-        if (invalid) Text(tr(R.string.invalid_input), color = MaterialTheme.colorScheme.error)
+        if (invalid) InputError()
         Action(R.string.save) {
             runCatching {
                 val zoneId = ZoneId.of(zone)
@@ -326,7 +376,7 @@ private val statusLabels = mapOf(ComparisonStatus.MATCH to R.string.match, Compa
         EmployerChoice(state, employer) { employer = it }
         RoundingSelector(rounding){rounding=it}
         Field(R.string.currency,currency,{currency=it.uppercase(Locale.ROOT)}); Text(tr(R.string.manual_entry_note)); Field(R.string.period_start, start, { start = it }, "2026-11-01"); Field(R.string.period_end, end, { end = it }, "2026-11-30"); Field(R.string.payment_date, payment, { payment = it }); Field(R.string.time_zone, zone, { zone = it })
-        Text(tr(R.string.boundary_allocation)); Allocation.entries.forEach { option -> Row(Modifier.fillMaxWidth().clickable { allocation = option.name }, verticalAlignment = Alignment.CenterVertically) { RadioButton(allocation == option.name, { allocation = option.name }); Text(tr(when (option) { Allocation.SPLIT -> R.string.split_at_boundary; Allocation.START_DATE -> R.string.allocate_start; Allocation.END_DATE -> R.string.allocate_end })) } }
+        Text(tr(R.string.boundary_allocation)); Allocation.entries.forEach { option -> Row(Modifier.fillMaxWidth().heightIn(min=48.dp).selectable(selected=allocation==option.name,role=Role.RadioButton,onClick={allocation=option.name}), verticalAlignment = Alignment.CenterVertically) { RadioButton(allocation == option.name, null); Text(tr(when (option) { Allocation.SPLIT -> R.string.split_at_boundary; Allocation.START_DATE -> R.string.allocate_start; Allocation.END_DATE -> R.string.allocate_end })) } }
         Toggle(R.string.weekly_context_confirmed, context, { context = it })
         estimate?.let { if(it.salary!=null)Text(tr(R.string.salary_scope_note));Panel { PairLine(tr(R.string.estimated_gross), formatMoney(it.displayGross, currency, locale()),"payslip:preview-gross"); it.issues.forEach { issue -> Text(tr(issueLabels.getValue(issue))) } } }
         Text(tr(R.string.blank_is_unknown), color = MaterialTheme.colorScheme.primary, fontWeight = FontWeight.Bold)
@@ -334,7 +384,7 @@ private val statusLabels = mapOf(ComparisonStatus.MATCH to R.string.match, Compa
         labels.forEachIndexed { index, label -> Field(label, values[index], { v -> values = values.toMutableList().apply { this[index] = v } }) }
         Field(R.string.notes, notes, { notes = it }); Toggle(R.string.confirm_payslip, confirmed, { confirmed = it }); Toggle(R.string.complete_breakdown, breakdown, { breakdown = it })
         OutlinedButton({ picker.launch(arrayOf("application/pdf", "image/jpeg", "image/png")) }) { Text(tr(if (attachment != null || previous?.attachmentId != null) R.string.attachment_selected else R.string.attach_document)) }
-        Text(tr(R.string.attachment_notice)); if (invalid) Text(tr(R.string.invalid_input), color = MaterialTheme.colorScheme.error)
+        Text(tr(R.string.attachment_notice)); if (invalid) InputError()
         Button(enabled = !saving && estimate != null, onClick = {
             val valid = runCatching {
                 val amounts = values.map { it.takeIf(String::isNotBlank)?.let(::decimal) }
@@ -368,12 +418,12 @@ private val statusLabels = mapOf(ComparisonStatus.MATCH to R.string.match, Compa
         Text(formatMoney(result.grossDifference, slip.currency, locale), style = MaterialTheme.typography.displaySmall, fontWeight = FontWeight.Bold)
         Text(tr(R.string.difference_direction)); Text(tr(R.string.review_guidance)); Text(tr(R.string.revision_number).format(locale, revision.revision)); Text(tr(R.string.snapshot_notice))
     }
-    Panel { Text(tr(R.string.side_by_side), modifier=Modifier.testTag("comparison:table"), style = MaterialTheme.typography.titleLarge); Row(Modifier.fillMaxWidth()) { listOf(R.string.item, R.string.expected, R.string.payslip, R.string.difference).forEach { Text(tr(it), Modifier.weight(1f), fontWeight = FontWeight.Bold, style = MaterialTheme.typography.labelSmall) } }; result.rows.forEach { row ->
-        Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.spacedBy(6.dp)) { Text(tr(rowLabels.getValue(row.key)), Modifier.weight(1f)); listOf(row.expected, row.actual, row.difference).forEach { value -> Text(if (row.monetary) formatMoney(value, slip.currency, locale) else formatNumber(value, locale), Modifier.weight(1f), style = MaterialTheme.typography.bodySmall) } }; HorizontalDivider()
-    }; result.unexplainedDifference?.let { PairLine(tr(R.string.unexplained), formatMoney(it, slip.currency, locale)) } }
+    Panel { Text(tr(R.string.side_by_side), modifier=Modifier.testTag("comparison:table").semantics { heading() }, style = MaterialTheme.typography.titleLarge)
+    ComparisonValues(result.rows,slip.currency,rowLabels)
+    result.unexplainedDifference?.let { PairLine(tr(R.string.unexplained), formatMoney(it, slip.currency, locale)) } }
     Panel { Text(tr(R.string.review_checklist), style = MaterialTheme.typography.titleLarge); result.findings.forEach { Text("• ${tr(findingLabels.getValue(it))}") }; expected.issues.forEach { Text("• ${tr(issueLabels.getValue(it))}") }; Text(tr(R.string.possible_causes)); Text(tr(R.string.no_tax_estimate)) }
     CalculationTrail(revision,expected)
-    Row(horizontalArrangement = Arrangement.spacedBy(12.dp)) { Action(R.string.new_revision, edit); OutlinedButton({ exportKind = "pdf"; exportConfirm = true }) { Text(tr(R.string.export_pdf)) } }
+    ActionGroup { Action(R.string.new_revision, edit); OutlinedButton({ exportKind = "pdf"; exportConfirm = true }) { Text(tr(R.string.export_pdf)) } }
     OutlinedButton({ exportKind = "csv"; exportConfirm = true }) { Text(tr(R.string.export_csv)) }
     EnquiryAction(slip,expected)
     if (revision.attachmentId != null) OutlinedButton({ scope.launch { runCatching {

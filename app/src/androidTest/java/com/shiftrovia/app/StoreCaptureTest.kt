@@ -70,7 +70,7 @@ class StoreCaptureTest {
                     compose.onNodeWithText(localeContext.getString(R.string.calculate_salary)).performScrollTo().performSemanticsAction(SemanticsActions.OnClick){it()}
                     compose.onNodeWithTag("field:salary_base").assertTextContains("3000.00")
                     saveQaCapture(context,locale,"18-salary-editor",compose.onNode(isDialog()).captureToImage().asAndroidBitmap())
-                    compose.onNodeWithContentDescription(localeContext.getString(R.string.close)).performScrollTo().performSemanticsAction(SemanticsActions.OnClick){it()}
+                    compose.onNodeWithContentDescription(localeContext.getString(R.string.close)).assertIsDisplayed().performSemanticsAction(SemanticsActions.OnClick){it()}
                     org.junit.Assert.assertEquals(salaryCount,runBlocking{db.records().salaries().first().size})
                     compose.onNodeWithTag("nav:4").performClick()
                     compose.onNodeWithText(localeContext.getString(R.string.setup_title)).performScrollTo().performSemanticsAction(SemanticsActions.OnClick){it()}

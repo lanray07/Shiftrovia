@@ -39,7 +39,7 @@ suites = list(destination.rglob('TEST-*.xml'))
 assert len(suites) == 1, suites
 suite = ET.parse(suites[0]).getroot()
 counts = {key: int(suite.attrib[key]) for key in ('tests', 'failures', 'errors', 'skipped')}
-assert counts == {'tests': 23, 'failures': 0, 'errors': 0, 'skipped': 0}, counts
+assert counts == {'tests': 25, 'failures': 0, 'errors': 0, 'skipped': 0}, counts
 shutil.copy2(suites[0], destination / 'native-results.xml')
 evidence = {'sourceCommit': args.commit, 'workflowRun': args.run, **counts,
             'artifactSha256': args.sha256,
