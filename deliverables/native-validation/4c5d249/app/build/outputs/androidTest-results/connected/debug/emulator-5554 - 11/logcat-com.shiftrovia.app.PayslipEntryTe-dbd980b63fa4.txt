@@ -1,0 +1,474 @@
+11-28 09:04:11.011  5635  5655 I TestRunner: started: manuallyEnteredPayslipAndCorrectionPreserveBothRevisions(com.shiftrovia.app.PayslipEntryTest)
+11-28 09:04:11.013  5635  5655 D IdlingRegistry: Registering idling resources: [androidx.compose.ui.test.EspressoLink@505f767]
+11-28 09:04:11.034  5635  5655 W Settings: Setting always_finish_activities has moved from android.provider.Settings.System to android.provider.Settings.Global, returning read-only value.
+11-28 09:04:11.038   496   529 D EventSequenceValidator: Transition from ACTIVITY_CANCELLED to INTENT_STARTED
+11-28 09:04:11.039   416   416 I perfetto: ing_service_impl.cc:758 Configured tracing session 9, #sources:1, duration:5000 ms, #buffers:1, total buffer size:4096 KB, total sessions:2, uid:1071 session name: ""
+11-28 09:04:11.039   415   415 I perfetto: probes_producer.cc:230  Ftrace setup (target_buf=9)
+11-28 09:04:11.042   496   529 D EventSequenceValidator: Transition from INTENT_STARTED to ACTIVITY_LAUNCHED
+11-28 09:04:11.047  5635  5635 D LifecycleMonitor: Lifecycle status change: com.shiftrovia.app.MainActivity@6e58857 in: PRE_ON_CREATE
+11-28 09:04:11.047  5635  5635 V ActivityScenario: Activity lifecycle changed event received but ignored because the reported transition was not ON_CREATE while the last known transition was PRE_ON_CREATE
+11-28 09:04:11.052  5635  5635 D LifecycleMonitor: Lifecycle status change: com.shiftrovia.app.MainActivity@6e58857 in: CREATED
+11-28 09:04:11.053  5635  5635 V ActivityScenario: Update currentActivityStage to CREATED, currentActivity=com.shiftrovia.app.MainActivity@6e58857
+11-28 09:04:11.054  5635  5635 D LifecycleMonitor: Lifecycle status change: com.shiftrovia.app.MainActivity@6e58857 in: STARTED
+11-28 09:04:11.054  5635  5635 V ActivityScenario: Update currentActivityStage to STARTED, currentActivity=com.shiftrovia.app.MainActivity@6e58857
+11-28 09:04:11.054  5635  5635 D LifecycleMonitor: Lifecycle status change: com.shiftrovia.app.MainActivity@6e58857 in: RESUMED
+11-28 09:04:11.054  5635  5635 V ActivityScenario: Update currentActivityStage to RESUMED, currentActivity=com.shiftrovia.app.MainActivity@6e58857
+11-28 09:04:11.105  5678  5678 I TTS.GoogleTTSService: Creating Google TTS service, version 22.10.313224691
+11-28 09:04:11.105  5635  5635 I TextToSpeech: Sucessfully bound to com.google.android.tts
+11-28 09:04:11.119  5678  5678 W TTS.Dispatcher: No network voice found, will fall back to local immediately
+11-28 09:04:11.169  5635  5635 I TextToSpeech: Connected to ComponentInfo{com.google.android.tts/com.google.android.tts.service.GoogleTTSService}
+11-28 09:04:11.175   496   534 D ArtManagerInternalImpl: /data/misc/iorapd/com.shiftrovia.app/5/com.shiftrovia.app.MainActivity/compiled_traces/compiled_trace.pb doesn't exist
+11-28 09:04:11.175   496   534 I ActivityTaskManager: Displayed com.shiftrovia.app/.MainActivity: +136ms
+11-28 09:04:11.176   496   529 D EventSequenceValidator: Transition from ACTIVITY_LAUNCHED to ACTIVITY_FINISHED
+11-28 09:04:11.197  5678  5695 W TTS.Dispatcher: The requested voice is not available for this app identifier
+11-28 09:04:11.198  5678  5695 I TTS.GoogleTTSServiceImp: currentLocale = en-US
+11-28 09:04:11.238  5678  5695 W TTS.Dispatcher: The requested voice is not available for this app identifier
+11-28 09:04:11.238  5678  5695 I TTS.GoogleTTSServiceImp: For default lang en-us is name en-US-language (en-us-x-sfg-server)
+11-28 09:04:11.241  5635  5712 I TextToSpeech: Set up connection to ComponentInfo{com.google.android.tts/com.google.android.tts.service.GoogleTTSService}
+11-28 09:04:11.250  1610  3278 I PBSessionCacheImpl: Deleted sessionId[7082650739401946] from persistence.
+11-28 09:04:11.264  1610  2066 W SearchServiceCore: Abort, client detached.
+11-28 09:04:12.507  1322  1322 W SessionManager: SessionManager.beginSession():53 Try to begin an already begun session [INPUT_SESSION], end it first
+11-28 09:04:12.564  1322  1322 I KeyboardViewUtil: KeyboardViewUtil.getKeyboardHeightRatio():128 systemKeyboardHeightRatio:1.000000; userKeyboardHeightRatio:1.000000.
+11-28 09:04:12.564  1322  1322 I AndroidIME: AbstractIme.onActivate():84 LatinIme.onActivate() : EditorInfo = Package = com.shiftrovia.app : Type = Text : Learning = Enable : Suggestion = Show : AutoCorrection = Enable : Microphone = Show : NoPersonalizedLearning = Disable : AutoStartVoiceInput = Disable, IncognitoMode = false
+11-28 09:04:12.564  1322  1322 I Delight5Facilitator: Delight5Facilitator.initializeForIme():561 initializeForIme() : Locale = [en_US], layout = qwerty
+11-28 09:04:12.564  1322  1322 I VoiceInputManagerWrapper: VoiceInputManagerWrapper.cancelShutdown():55 cancelShutdown()
+11-28 09:04:12.564  1322  1322 I VoiceInputManagerWrapper: VoiceInputManagerWrapper.syncLanguagePacks():67 syncLanguagePacks()
+11-28 09:04:12.565  1322  1322 I KeyboardWrapper: KeyboardWrapper.consumeEvent():264 Skip consuming an event as current keyboard is deactivated (state=0, keyboard existence=true)
+11-28 09:04:12.566  1322  5728 I SpeechFactory: SpeechRecognitionFactory.maybeScheduleAutoPackDownloadForFallback():160 maybeScheduleAutoPackDownloadForFallback()
+11-28 09:04:12.566  1322  5728 I FallbackOnDeviceRecognitionProvider: FallbackOnDeviceRecognitionProvider.maybeScheduleAutoPackDownload():197 maybeScheduleAutoPackDownload() for language tag en-US
+11-28 09:04:12.580  1322  1322 W KeyboardModeManager: KeyboardModeManager.setInputView():302 setInputView() : inputView = com.google.android.apps.inputmethod.libs.framework.core.InputView{b7cac1d V.E...... ......ID 0,0-1920,1092}
+11-28 09:04:12.580  1322  1322 I ConversationToQueryExtension: ConversationToQueryExtension.isEnabledForHostApp():252 Conv2Query not enabled due to current app [com.shiftrovia.app] not in whitelist
+11-28 09:04:12.580  1322  1322 I ConversationToQueryExtension: ConversationToQueryExtension.onActivate():162 onActivate() : Disabled by unsupported host app
+11-28 09:04:12.580  1322  1322 I VoiceImeExtension: VoiceImeExtension.shouldStartVoiceInputAutomatically():336 No private IME option set to start voice input.
+11-28 09:04:13.040  1322  1322 W SessionManager: SessionManager.beginSession():53 Try to begin an already begun session [INPUT_SESSION], end it first
+11-28 09:04:13.040  1322  1322 W SessionManager: SessionManager.endSession():96 Child session [INPUT_VIEW_SESSION] is not ended while ending session [{IME_SESSION=1795856652564, INPUT_VIEW_SESSION=1795856652508, INPUT_SESSION=1795856652507, TRAINING_CACHE_SESSION=1795856652564}], ending it now.
+11-28 09:04:13.040  1322  1322 W SessionManager: SessionManager.endSession():96 Child session [IME_SESSION] is not ended while ending session [{IME_SESSION=1795856652564, INPUT_VIEW_SESSION=1795856652508, INPUT_SESSION=1795856652507, TRAINING_CACHE_SESSION=1795856652564}], ending it now.
+11-28 09:04:13.040  1322  1322 W SessionManager: SessionManager.endSession():96 Child session [TRAINING_CACHE_SESSION] is not ended while ending session [{IME_SESSION=1795856652564, INPUT_VIEW_SESSION=1795856652508, INPUT_SESSION=1795856652507, TRAINING_CACHE_SESSION=1795856652564}], ending it now.
+11-28 09:04:13.055  1322  1322 I KeyboardViewUtil: KeyboardViewUtil.getKeyboardHeightRatio():128 systemKeyboardHeightRatio:1.000000; userKeyboardHeightRatio:1.000000.
+11-28 09:04:13.055  1322  1322 W TooltipLifecycleManager: TooltipLifecycleManager.dismissTooltip():130 dismissTooltip(): tooltip with id inline_suggestion_tooltip not found in tooltipManager.
+11-28 09:04:13.055  1322  1322 W TooltipLifecycleManager: TooltipLifecycleManager.dismissTooltip():130 dismissTooltip(): tooltip with id inline_suggestion_tooltip not found in tooltipManager.
+11-28 09:04:13.056  1322  1322 I KeyboardWrapper: KeyboardWrapper.consumeEvent():264 Skip consuming an event as current keyboard is deactivated (state=0, keyboard existence=true)
+11-28 09:04:13.056  1322  1322 I VoiceInputManagerWrapper: VoiceInputManagerWrapper.shutdown():77 shutdown()
+11-28 09:04:13.056  1322  1322 W SessionManager: SessionManager.endSession():88 Try to end a not begun session [TRAINING_CACHE_SESSION].
+11-28 09:04:13.056  1322  1322 I AndroidIME: AbstractIme.onDeactivate():161 LatinIme.onDeactivate()
+11-28 09:04:13.060  1322  1322 W SessionManager: SessionManager.endSession():88 Try to end a not begun session [IME_SESSION].
+11-28 09:04:13.060  1322  1322 I AndroidIME: AbstractIme.onActivate():84 LatinIme.onActivate() : EditorInfo = Package = com.shiftrovia.app : Type = Text : Learning = Enable : Suggestion = Show : AutoCorrection = Enable : Microphone = Show : NoPersonalizedLearning = Disable : AutoStartVoiceInput = Disable, IncognitoMode = false
+11-28 09:04:13.060  1322  1322 I Delight5Facilitator: Delight5Facilitator.initializeForIme():561 initializeForIme() : Locale = [en_US], layout = qwerty
+11-28 09:04:13.060  1322  1322 I VoiceInputManagerWrapper: VoiceInputManagerWrapper.cancelShutdown():55 cancelShutdown()
+11-28 09:04:13.060  1322  1322 I VoiceInputManagerWrapper: VoiceInputManagerWrapper.syncLanguagePacks():67 syncLanguagePacks()
+11-28 09:04:13.061  1322  1322 I KeyboardWrapper: KeyboardWrapper.consumeEvent():264 Skip consuming an event as current keyboard is deactivated (state=0, keyboard existence=true)
+11-28 09:04:13.062  1322  5728 I SpeechFactory: SpeechRecognitionFactory.maybeScheduleAutoPackDownloadForFallback():160 maybeScheduleAutoPackDownloadForFallback()
+11-28 09:04:13.062  1322  5728 I FallbackOnDeviceRecognitionProvider: FallbackOnDeviceRecognitionProvider.maybeScheduleAutoPackDownload():197 maybeScheduleAutoPackDownload() for language tag en-US
+11-28 09:04:13.072  1322  1322 W KeyboardModeManager: KeyboardModeManager.setInputView():302 setInputView() : inputView = com.google.android.apps.inputmethod.libs.framework.core.InputView{b7cac1d V.E...... ......ID 0,0-1920,1092}
+11-28 09:04:13.073  1322  1322 I ConversationToQueryExtension: ConversationToQueryExtension.isEnabledForHostApp():252 Conv2Query not enabled due to current app [com.shiftrovia.app] not in whitelist
+11-28 09:04:13.073  1322  1322 I ConversationToQueryExtension: ConversationToQueryExtension.onActivate():162 onActivate() : Disabled by unsupported host app
+11-28 09:04:13.073  1322  1322 I VoiceImeExtension: VoiceImeExtension.shouldStartVoiceInputAutomatically():336 No private IME option set to start voice input.
+11-28 09:04:13.171  2770  2770 W BugleDataModel: ActionExecutorImpl: Action started execution, but we can't guarantee it will complete, the app may be killed. Action: class com.google.android.apps.messaging.shared.datamodel.action.CountryCodeDetectorAction-CountryCodeDetectorAction:35707004
+11-28 09:04:13.171  2770  2770 W BugleDataModel: java.lang.IllegalStateException: Not allowed to start service Intent { cmp=com.google.android.apps.messaging/.shared.datamodel.action.execution.ActionExecutorImpl$EmptyService (has extras) }: app is in background uid UidRecord{41365ea u0a146 CEM  bg:+1m55s428ms idle procs:1 seq(0,0,0)}
+11-28 09:04:13.171  2770  2770 W BugleDataModel: 	at android.app.ContextImpl.startServiceCommon(ContextImpl.java:1715)
+11-28 09:04:13.171  2770  2770 W BugleDataModel: 	at android.app.ContextImpl.startService(ContextImpl.java:1670)
+11-28 09:04:13.171  2770  2770 W BugleDataModel: 	at android.content.ContextWrapper.startService(ContextWrapper.java:720)
+11-28 09:04:13.171  2770  2770 W BugleDataModel: 	at com.google.android.apps.messaging.shared.datamodel.action.execution.ActionExecutorImpl.a(PG:98)
+11-28 09:04:13.171  2770  2770 W BugleDataModel: 	at com.google.android.apps.messaging.shared.datamodel.action.execution.ActionExecutorImpl.a(PG:93)
+11-28 09:04:13.171  2770  2770 W BugleDataModel: 	at gjl.c(PG:119)
+11-28 09:04:13.171  2770  2770 W BugleDataModel: 	at gji.run(Unknown Source:1)
+11-28 09:04:13.171  2770  2770 W BugleDataModel: 	at afou.run(PG:3)
+11-28 09:04:13.171  2770  2770 W BugleDataModel: 	at android.os.Handler.handleCallback(Handler.java:938)
+11-28 09:04:13.171  2770  2770 W BugleDataModel: 	at android.os.Handler.dispatchMessage(Handler.java:99)
+11-28 09:04:13.171  2770  2770 W BugleDataModel: 	at android.os.Looper.loop(Looper.java:223)
+11-28 09:04:13.171  2770  2770 W BugleDataModel: 	at android.app.ActivityThread.main(ActivityThread.java:7656)
+11-28 09:04:13.171  2770  2770 W BugleDataModel: 	at java.lang.reflect.Method.invoke(Native Method)
+11-28 09:04:13.171  2770  2770 W BugleDataModel: 	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:592)
+11-28 09:04:13.171  2770  2770 W BugleDataModel: 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:947)
+11-28 09:04:13.194  2770  5844 I Bugle   : CountryCodeDetector: updateMainDeviceCountry from default subscription network country. detected country: us
+11-28 09:04:13.318  1322  1322 W SessionManager: SessionManager.beginSession():53 Try to begin an already begun session [INPUT_SESSION], end it first
+11-28 09:04:13.318  1322  1322 W SessionManager: SessionManager.endSession():96 Child session [INPUT_VIEW_SESSION] is not ended while ending session [{IME_SESSION=1795856653060, INPUT_VIEW_SESSION=1795856653041, INPUT_SESSION=1795856653040, TRAINING_CACHE_SESSION=1795856653060}], ending it now.
+11-28 09:04:13.318  1322  1322 W SessionManager: SessionManager.endSession():96 Child session [IME_SESSION] is not ended while ending session [{IME_SESSION=1795856653060, INPUT_VIEW_SESSION=1795856653041, INPUT_SESSION=1795856653040, TRAINING_CACHE_SESSION=1795856653060}], ending it now.
+11-28 09:04:13.318  1322  1322 W SessionManager: SessionManager.endSession():96 Child session [TRAINING_CACHE_SESSION] is not ended while ending session [{IME_SESSION=1795856653060, INPUT_VIEW_SESSION=1795856653041, INPUT_SESSION=1795856653040, TRAINING_CACHE_SESSION=1795856653060}], ending it now.
+11-28 09:04:13.337  1322  1322 I KeyboardViewUtil: KeyboardViewUtil.getKeyboardHeightRatio():128 systemKeyboardHeightRatio:1.000000; userKeyboardHeightRatio:1.000000.
+11-28 09:04:13.337  1322  1322 W TooltipLifecycleManager: TooltipLifecycleManager.dismissTooltip():130 dismissTooltip(): tooltip with id inline_suggestion_tooltip not found in tooltipManager.
+11-28 09:04:13.337  1322  1322 W TooltipLifecycleManager: TooltipLifecycleManager.dismissTooltip():130 dismissTooltip(): tooltip with id inline_suggestion_tooltip not found in tooltipManager.
+11-28 09:04:13.339  1322  1322 I KeyboardWrapper: KeyboardWrapper.consumeEvent():264 Skip consuming an event as current keyboard is deactivated (state=0, keyboard existence=true)
+11-28 09:04:13.339  1322  1322 I VoiceInputManagerWrapper: VoiceInputManagerWrapper.shutdown():77 shutdown()
+11-28 09:04:13.339  1322  1322 W SessionManager: SessionManager.endSession():88 Try to end a not begun session [TRAINING_CACHE_SESSION].
+11-28 09:04:13.339  1322  1322 I AndroidIME: AbstractIme.onDeactivate():161 LatinIme.onDeactivate()
+11-28 09:04:13.339  1322  1322 W SessionManager: SessionManager.endSession():88 Try to end a not begun session [IME_SESSION].
+11-28 09:04:13.339  1322  1322 I AndroidIME: AbstractIme.onActivate():84 LatinIme.onActivate() : EditorInfo = Package = com.shiftrovia.app : Type = Text : Learning = Enable : Suggestion = Show : AutoCorrection = Enable : Microphone = Show : NoPersonalizedLearning = Disable : AutoStartVoiceInput = Disable, IncognitoMode = false
+11-28 09:04:13.339  1322  1322 I Delight5Facilitator: Delight5Facilitator.initializeForIme():561 initializeForIme() : Locale = [en_US], layout = qwerty
+11-28 09:04:13.339  1322  1322 I VoiceInputManagerWrapper: VoiceInputManagerWrapper.cancelShutdown():55 cancelShutdown()
+11-28 09:04:13.340  1322  1322 I VoiceInputManagerWrapper: VoiceInputManagerWrapper.syncLanguagePacks():67 syncLanguagePacks()
+11-28 09:04:13.341  1322  1322 I KeyboardWrapper: KeyboardWrapper.consumeEvent():264 Skip consuming an event as current keyboard is deactivated (state=0, keyboard existence=true)
+11-28 09:04:13.341  1322  5728 I SpeechFactory: SpeechRecognitionFactory.maybeScheduleAutoPackDownloadForFallback():160 maybeScheduleAutoPackDownloadForFallback()
+11-28 09:04:13.341  1322  5728 I FallbackOnDeviceRecognitionProvider: FallbackOnDeviceRecognitionProvider.maybeScheduleAutoPackDownload():197 maybeScheduleAutoPackDownload() for language tag en-US
+11-28 09:04:13.347  1322  1322 W KeyboardModeManager: KeyboardModeManager.setInputView():302 setInputView() : inputView = com.google.android.apps.inputmethod.libs.framework.core.InputView{b7cac1d V.E...... ......ID 0,0-1920,1092}
+11-28 09:04:13.348  1322  1322 I ConversationToQueryExtension: ConversationToQueryExtension.isEnabledForHostApp():252 Conv2Query not enabled due to current app [com.shiftrovia.app] not in whitelist
+11-28 09:04:13.348  1322  1322 I ConversationToQueryExtension: ConversationToQueryExtension.onActivate():162 onActivate() : Disabled by unsupported host app
+11-28 09:04:13.348  1322  1322 I VoiceImeExtension: VoiceImeExtension.shouldStartVoiceInputAutomatically():336 No private IME option set to start voice input.
+11-28 09:04:13.590  1322  1322 W SessionManager: SessionManager.beginSession():53 Try to begin an already begun session [INPUT_SESSION], end it first
+11-28 09:04:13.590  1322  1322 W SessionManager: SessionManager.endSession():96 Child session [INPUT_VIEW_SESSION] is not ended while ending session [{IME_SESSION=1795856653339, INPUT_VIEW_SESSION=1795856653319, INPUT_SESSION=1795856653318, TRAINING_CACHE_SESSION=1795856653339}], ending it now.
+11-28 09:04:13.590  1322  1322 W SessionManager: SessionManager.endSession():96 Child session [IME_SESSION] is not ended while ending session [{IME_SESSION=1795856653339, INPUT_VIEW_SESSION=1795856653319, INPUT_SESSION=1795856653318, TRAINING_CACHE_SESSION=1795856653339}], ending it now.
+11-28 09:04:13.590  1322  1322 W SessionManager: SessionManager.endSession():96 Child session [TRAINING_CACHE_SESSION] is not ended while ending session [{IME_SESSION=1795856653339, INPUT_VIEW_SESSION=1795856653319, INPUT_SESSION=1795856653318, TRAINING_CACHE_SESSION=1795856653339}], ending it now.
+11-28 09:04:13.617  1322  1322 I KeyboardViewUtil: KeyboardViewUtil.getKeyboardHeightRatio():128 systemKeyboardHeightRatio:1.000000; userKeyboardHeightRatio:1.000000.
+11-28 09:04:13.617  1322  1322 W TooltipLifecycleManager: TooltipLifecycleManager.dismissTooltip():130 dismissTooltip(): tooltip with id inline_suggestion_tooltip not found in tooltipManager.
+11-28 09:04:13.617  1322  1322 W TooltipLifecycleManager: TooltipLifecycleManager.dismissTooltip():130 dismissTooltip(): tooltip with id inline_suggestion_tooltip not found in tooltipManager.
+11-28 09:04:13.618  1322  1322 I KeyboardWrapper: KeyboardWrapper.consumeEvent():264 Skip consuming an event as current keyboard is deactivated (state=0, keyboard existence=true)
+11-28 09:04:13.618  1322  1322 I VoiceInputManagerWrapper: VoiceInputManagerWrapper.shutdown():77 shutdown()
+11-28 09:04:13.618  1322  1322 W SessionManager: SessionManager.endSession():88 Try to end a not begun session [TRAINING_CACHE_SESSION].
+11-28 09:04:13.618  1322  1322 I AndroidIME: AbstractIme.onDeactivate():161 LatinIme.onDeactivate()
+11-28 09:04:13.618  1322  1322 W SessionManager: SessionManager.endSession():88 Try to end a not begun session [IME_SESSION].
+11-28 09:04:13.620  1322  1322 I AndroidIME: AbstractIme.onActivate():84 LatinIme.onActivate() : EditorInfo = Package = com.shiftrovia.app : Type = Text : Learning = Enable : Suggestion = Show : AutoCorrection = Enable : Microphone = Show : NoPersonalizedLearning = Disable : AutoStartVoiceInput = Disable, IncognitoMode = false
+11-28 09:04:13.620  1322  1322 I Delight5Facilitator: Delight5Facilitator.initializeForIme():561 initializeForIme() : Locale = [en_US], layout = qwerty
+11-28 09:04:13.620  1322  1322 I VoiceInputManagerWrapper: VoiceInputManagerWrapper.cancelShutdown():55 cancelShutdown()
+11-28 09:04:13.620  1322  1322 I VoiceInputManagerWrapper: VoiceInputManagerWrapper.syncLanguagePacks():67 syncLanguagePacks()
+11-28 09:04:13.621  1322  5728 I SpeechFactory: SpeechRecognitionFactory.maybeScheduleAutoPackDownloadForFallback():160 maybeScheduleAutoPackDownloadForFallback()
+11-28 09:04:13.622  1322  1322 I KeyboardWrapper: KeyboardWrapper.consumeEvent():264 Skip consuming an event as current keyboard is deactivated (state=0, keyboard existence=true)
+11-28 09:04:13.629  1322  5728 I FallbackOnDeviceRecognitionProvider: FallbackOnDeviceRecognitionProvider.maybeScheduleAutoPackDownload():197 maybeScheduleAutoPackDownload() for language tag en-US
+11-28 09:04:13.636  1322  1322 W KeyboardModeManager: KeyboardModeManager.setInputView():302 setInputView() : inputView = com.google.android.apps.inputmethod.libs.framework.core.InputView{b7cac1d V.E...... ......ID 0,0-1920,1092}
+11-28 09:04:13.643  1322  1322 I ConversationToQueryExtension: ConversationToQueryExtension.isEnabledForHostApp():252 Conv2Query not enabled due to current app [com.shiftrovia.app] not in whitelist
+11-28 09:04:13.643  1322  1322 I ConversationToQueryExtension: ConversationToQueryExtension.onActivate():162 onActivate() : Disabled by unsupported host app
+11-28 09:04:13.643  1322  1322 I VoiceImeExtension: VoiceImeExtension.shouldStartVoiceInputAutomatically():336 No private IME option set to start voice input.
+11-28 09:04:13.647  1322  1322 W InputContextProxy: InputContextProxy.applyClientDiffInternal():832 Ignore [FetchSuggestions] diff due to stale request: 49<51, inputStateId=38, lastInputStateId=39
+11-28 09:04:13.847  1322  1322 W SessionManager: SessionManager.beginSession():53 Try to begin an already begun session [INPUT_SESSION], end it first
+11-28 09:04:13.847  1322  1322 W SessionManager: SessionManager.endSession():96 Child session [INPUT_VIEW_SESSION] is not ended while ending session [{IME_SESSION=1795856653620, INPUT_VIEW_SESSION=1795856653592, INPUT_SESSION=1795856653591, TRAINING_CACHE_SESSION=1795856653620}], ending it now.
+11-28 09:04:13.847  1322  1322 W SessionManager: SessionManager.endSession():96 Child session [IME_SESSION] is not ended while ending session [{IME_SESSION=1795856653620, INPUT_VIEW_SESSION=1795856653592, INPUT_SESSION=1795856653591, TRAINING_CACHE_SESSION=1795856653620}], ending it now.
+11-28 09:04:13.847  1322  1322 W SessionManager: SessionManager.endSession():96 Child session [TRAINING_CACHE_SESSION] is not ended while ending session [{IME_SESSION=1795856653620, INPUT_VIEW_SESSION=1795856653592, INPUT_SESSION=1795856653591, TRAINING_CACHE_SESSION=1795856653620}], ending it now.
+11-28 09:04:13.876  1322  1322 I KeyboardViewUtil: KeyboardViewUtil.getKeyboardHeightRatio():128 systemKeyboardHeightRatio:1.000000; userKeyboardHeightRatio:1.000000.
+11-28 09:04:13.876  1322  1322 W TooltipLifecycleManager: TooltipLifecycleManager.dismissTooltip():130 dismissTooltip(): tooltip with id inline_suggestion_tooltip not found in tooltipManager.
+11-28 09:04:13.877  1322  1322 W TooltipLifecycleManager: TooltipLifecycleManager.dismissTooltip():130 dismissTooltip(): tooltip with id inline_suggestion_tooltip not found in tooltipManager.
+11-28 09:04:13.878  1322  1322 I KeyboardWrapper: KeyboardWrapper.consumeEvent():264 Skip consuming an event as current keyboard is deactivated (state=0, keyboard existence=true)
+11-28 09:04:13.878  1322  1322 I VoiceInputManagerWrapper: VoiceInputManagerWrapper.shutdown():77 shutdown()
+11-28 09:04:13.878  1322  1322 W SessionManager: SessionManager.endSession():88 Try to end a not begun session [TRAINING_CACHE_SESSION].
+11-28 09:04:13.878  1322  1322 I AndroidIME: AbstractIme.onDeactivate():161 LatinIme.onDeactivate()
+11-28 09:04:13.878  1322  1322 W SessionManager: SessionManager.endSession():88 Try to end a not begun session [IME_SESSION].
+11-28 09:04:13.879  1322  1322 I AndroidIME: AbstractIme.onActivate():84 LatinIme.onActivate() : EditorInfo = Package = com.shiftrovia.app : Type = Text : Learning = Enable : Suggestion = Show : AutoCorrection = Enable : Microphone = Show : NoPersonalizedLearning = Disable : AutoStartVoiceInput = Disable, IncognitoMode = false
+11-28 09:04:13.879  1322  1322 I Delight5Facilitator: Delight5Facilitator.initializeForIme():561 initializeForIme() : Locale = [en_US], layout = qwerty
+11-28 09:04:13.879  1322  1322 I VoiceInputManagerWrapper: VoiceInputManagerWrapper.cancelShutdown():55 cancelShutdown()
+11-28 09:04:13.879  1322  1322 I VoiceInputManagerWrapper: VoiceInputManagerWrapper.syncLanguagePacks():67 syncLanguagePacks()
+11-28 09:04:13.880  1322  1322 I KeyboardWrapper: KeyboardWrapper.consumeEvent():264 Skip consuming an event as current keyboard is deactivated (state=0, keyboard existence=true)
+11-28 09:04:13.881  1322  5728 I SpeechFactory: SpeechRecognitionFactory.maybeScheduleAutoPackDownloadForFallback():160 maybeScheduleAutoPackDownloadForFallback()
+11-28 09:04:13.881  1322  5728 I FallbackOnDeviceRecognitionProvider: FallbackOnDeviceRecognitionProvider.maybeScheduleAutoPackDownload():197 maybeScheduleAutoPackDownload() for language tag en-US
+11-28 09:04:13.890  1322  1322 W KeyboardModeManager: KeyboardModeManager.setInputView():302 setInputView() : inputView = com.google.android.apps.inputmethod.libs.framework.core.InputView{b7cac1d V.E...... ......ID 0,0-1920,1092}
+11-28 09:04:13.890  1322  1322 I ConversationToQueryExtension: ConversationToQueryExtension.isEnabledForHostApp():252 Conv2Query not enabled due to current app [com.shiftrovia.app] not in whitelist
+11-28 09:04:13.890  1322  1322 I ConversationToQueryExtension: ConversationToQueryExtension.onActivate():162 onActivate() : Disabled by unsupported host app
+11-28 09:04:13.890  1322  1322 I VoiceImeExtension: VoiceImeExtension.shouldStartVoiceInputAutomatically():336 No private IME option set to start voice input.
+11-28 09:04:13.892  1322  1322 W InputContextProxy: InputContextProxy.applyClientDiffInternal():832 Ignore [FetchSuggestions] diff due to stale request: 53<55, inputStateId=42, lastInputStateId=43
+11-28 09:04:14.115  1322  1322 W SessionManager: SessionManager.beginSession():53 Try to begin an already begun session [INPUT_SESSION], end it first
+11-28 09:04:14.115  1322  1322 W SessionManager: SessionManager.endSession():96 Child session [INPUT_VIEW_SESSION] is not ended while ending session [{IME_SESSION=1795856653878, INPUT_VIEW_SESSION=1795856653848, INPUT_SESSION=1795856653848, TRAINING_CACHE_SESSION=1795856653879}], ending it now.
+11-28 09:04:14.115  1322  1322 W SessionManager: SessionManager.endSession():96 Child session [IME_SESSION] is not ended while ending session [{IME_SESSION=1795856653878, INPUT_VIEW_SESSION=1795856653848, INPUT_SESSION=1795856653848, TRAINING_CACHE_SESSION=1795856653879}], ending it now.
+11-28 09:04:14.115  1322  1322 W SessionManager: SessionManager.endSession():96 Child session [TRAINING_CACHE_SESSION] is not ended while ending session [{IME_SESSION=1795856653878, INPUT_VIEW_SESSION=1795856653848, INPUT_SESSION=1795856653848, TRAINING_CACHE_SESSION=1795856653879}], ending it now.
+11-28 09:04:14.137  1322  1322 I KeyboardViewUtil: KeyboardViewUtil.getKeyboardHeightRatio():128 systemKeyboardHeightRatio:1.000000; userKeyboardHeightRatio:1.000000.
+11-28 09:04:14.137  1322  1322 W TooltipLifecycleManager: TooltipLifecycleManager.dismissTooltip():130 dismissTooltip(): tooltip with id inline_suggestion_tooltip not found in tooltipManager.
+11-28 09:04:14.138  1322  1322 W TooltipLifecycleManager: TooltipLifecycleManager.dismissTooltip():130 dismissTooltip(): tooltip with id inline_suggestion_tooltip not found in tooltipManager.
+11-28 09:04:14.144  1322  1322 I KeyboardWrapper: KeyboardWrapper.consumeEvent():264 Skip consuming an event as current keyboard is deactivated (state=0, keyboard existence=true)
+11-28 09:04:14.144  1322  1322 I VoiceInputManagerWrapper: VoiceInputManagerWrapper.shutdown():77 shutdown()
+11-28 09:04:14.144  1322  1322 W SessionManager: SessionManager.endSession():88 Try to end a not begun session [TRAINING_CACHE_SESSION].
+11-28 09:04:14.144  1322  1322 I AndroidIME: AbstractIme.onDeactivate():161 LatinIme.onDeactivate()
+11-28 09:04:14.144  1322  1322 W SessionManager: SessionManager.endSession():88 Try to end a not begun session [IME_SESSION].
+11-28 09:04:14.144  1322  1322 I AndroidIME: AbstractIme.onActivate():84 LatinIme.onActivate() : EditorInfo = Package = com.shiftrovia.app : Type = Text : Learning = Enable : Suggestion = Show : AutoCorrection = Enable : Microphone = Show : NoPersonalizedLearning = Disable : AutoStartVoiceInput = Disable, IncognitoMode = false
+11-28 09:04:14.144  1322  1322 I Delight5Facilitator: Delight5Facilitator.initializeForIme():561 initializeForIme() : Locale = [en_US], layout = qwerty
+11-28 09:04:14.145  1322  1322 I VoiceInputManagerWrapper: VoiceInputManagerWrapper.cancelShutdown():55 cancelShutdown()
+11-28 09:04:14.145  1322  1322 I VoiceInputManagerWrapper: VoiceInputManagerWrapper.syncLanguagePacks():67 syncLanguagePacks()
+11-28 09:04:14.147  1322  1322 I KeyboardWrapper: KeyboardWrapper.consumeEvent():264 Skip consuming an event as current keyboard is deactivated (state=0, keyboard existence=true)
+11-28 09:04:14.147  1322  5728 I SpeechFactory: SpeechRecognitionFactory.maybeScheduleAutoPackDownloadForFallback():160 maybeScheduleAutoPackDownloadForFallback()
+11-28 09:04:14.147  1322  5728 I FallbackOnDeviceRecognitionProvider: FallbackOnDeviceRecognitionProvider.maybeScheduleAutoPackDownload():197 maybeScheduleAutoPackDownload() for language tag en-US
+11-28 09:04:14.174  1322  1322 W KeyboardModeManager: KeyboardModeManager.setInputView():302 setInputView() : inputView = com.google.android.apps.inputmethod.libs.framework.core.InputView{b7cac1d V.E...... ......ID 0,0-1920,1092}
+11-28 09:04:14.174  1322  1322 I ConversationToQueryExtension: ConversationToQueryExtension.isEnabledForHostApp():252 Conv2Query not enabled due to current app [com.shiftrovia.app] not in whitelist
+11-28 09:04:14.174  1322  1322 I ConversationToQueryExtension: ConversationToQueryExtension.onActivate():162 onActivate() : Disabled by unsupported host app
+11-28 09:04:14.174  1322  1322 I VoiceImeExtension: VoiceImeExtension.shouldStartVoiceInputAutomatically():336 No private IME option set to start voice input.
+11-28 09:04:14.177  1322  1322 W InputContextProxy: InputContextProxy.applyClientDiffInternal():832 Ignore [FetchSuggestions] diff due to stale request: 57<59, inputStateId=46, lastInputStateId=47
+11-28 09:04:14.266   415   415 I perfetto: probes_producer.cc:329  Producer stop (id=8)
+11-28 09:04:14.266   416   416 E libc    : The property "ro.build.fingerprint" has a value with length 92 that is too large for __system_property_get()/__system_property_read(); use __system_property_read_callback() instead.
+11-28 09:04:14.266   416   416 I perfetto: ng_service_impl.cc:1948 Tracing session 8 ended, total sessions:1
+11-28 09:04:14.363  1322  1322 W SessionManager: SessionManager.beginSession():53 Try to begin an already begun session [INPUT_SESSION], end it first
+11-28 09:04:14.363  1322  1322 W SessionManager: SessionManager.endSession():96 Child session [INPUT_VIEW_SESSION] is not ended while ending session [{IME_SESSION=1795856654144, INPUT_VIEW_SESSION=1795856654116, INPUT_SESSION=1795856654115, TRAINING_CACHE_SESSION=1795856654144}], ending it now.
+11-28 09:04:14.363  1322  1322 W SessionManager: SessionManager.endSession():96 Child session [IME_SESSION] is not ended while ending session [{IME_SESSION=1795856654144, INPUT_VIEW_SESSION=1795856654116, INPUT_SESSION=1795856654115, TRAINING_CACHE_SESSION=1795856654144}], ending it now.
+11-28 09:04:14.363  1322  1322 W SessionManager: SessionManager.endSession():96 Child session [TRAINING_CACHE_SESSION] is not ended while ending session [{IME_SESSION=1795856654144, INPUT_VIEW_SESSION=1795856654116, INPUT_SESSION=1795856654115, TRAINING_CACHE_SESSION=1795856654144}], ending it now.
+11-28 09:04:14.396  1322  1322 I KeyboardViewUtil: KeyboardViewUtil.getKeyboardHeightRatio():128 systemKeyboardHeightRatio:1.000000; userKeyboardHeightRatio:1.000000.
+11-28 09:04:14.396  1322  1322 W TooltipLifecycleManager: TooltipLifecycleManager.dismissTooltip():130 dismissTooltip(): tooltip with id inline_suggestion_tooltip not found in tooltipManager.
+11-28 09:04:14.396  1322  1322 W TooltipLifecycleManager: TooltipLifecycleManager.dismissTooltip():130 dismissTooltip(): tooltip with id inline_suggestion_tooltip not found in tooltipManager.
+11-28 09:04:14.398  1322  1322 I KeyboardWrapper: KeyboardWrapper.consumeEvent():264 Skip consuming an event as current keyboard is deactivated (state=0, keyboard existence=true)
+11-28 09:04:14.398  1322  1322 I VoiceInputManagerWrapper: VoiceInputManagerWrapper.shutdown():77 shutdown()
+11-28 09:04:14.398  1322  1322 W SessionManager: SessionManager.endSession():88 Try to end a not begun session [TRAINING_CACHE_SESSION].
+11-28 09:04:14.398  1322  1322 I AndroidIME: AbstractIme.onDeactivate():161 LatinIme.onDeactivate()
+11-28 09:04:14.399  1322  1322 W SessionManager: SessionManager.endSession():88 Try to end a not begun session [IME_SESSION].
+11-28 09:04:14.399  1322  1322 I AndroidIME: AbstractIme.onActivate():84 LatinIme.onActivate() : EditorInfo = Package = com.shiftrovia.app : Type = Text : Learning = Enable : Suggestion = Show : AutoCorrection = Enable : Microphone = Show : NoPersonalizedLearning = Disable : AutoStartVoiceInput = Disable, IncognitoMode = false
+11-28 09:04:14.400  1322  1322 I Delight5Facilitator: Delight5Facilitator.initializeForIme():561 initializeForIme() : Locale = [en_US], layout = qwerty
+11-28 09:04:14.400  1322  1322 I VoiceInputManagerWrapper: VoiceInputManagerWrapper.cancelShutdown():55 cancelShutdown()
+11-28 09:04:14.400  1322  1322 I VoiceInputManagerWrapper: VoiceInputManagerWrapper.syncLanguagePacks():67 syncLanguagePacks()
+11-28 09:04:14.401  1322  1322 I KeyboardWrapper: KeyboardWrapper.consumeEvent():264 Skip consuming an event as current keyboard is deactivated (state=0, keyboard existence=true)
+11-28 09:04:14.401  1322  5728 I SpeechFactory: SpeechRecognitionFactory.maybeScheduleAutoPackDownloadForFallback():160 maybeScheduleAutoPackDownloadForFallback()
+11-28 09:04:14.401  1322  5728 I FallbackOnDeviceRecognitionProvider: FallbackOnDeviceRecognitionProvider.maybeScheduleAutoPackDownload():197 maybeScheduleAutoPackDownload() for language tag en-US
+11-28 09:04:14.411  1322  1322 W KeyboardModeManager: KeyboardModeManager.setInputView():302 setInputView() : inputView = com.google.android.apps.inputmethod.libs.framework.core.InputView{b7cac1d V.E...... ......ID 0,0-1920,1092}
+11-28 09:04:14.412  1322  1322 I ConversationToQueryExtension: ConversationToQueryExtension.isEnabledForHostApp():252 Conv2Query not enabled due to current app [com.shiftrovia.app] not in whitelist
+11-28 09:04:14.412  1322  1322 I ConversationToQueryExtension: ConversationToQueryExtension.onActivate():162 onActivate() : Disabled by unsupported host app
+11-28 09:04:14.412  1322  1322 I VoiceImeExtension: VoiceImeExtension.shouldStartVoiceInputAutomatically():336 No private IME option set to start voice input.
+11-28 09:04:14.418  1322  1322 W InputContextProxy: InputContextProxy.applyClientDiffInternal():832 Ignore [FetchSuggestions] diff due to stale request: 61<63, inputStateId=50, lastInputStateId=51
+11-28 09:04:14.480  1322  1383 I PeriodicStatsRunner: PeriodicStatsRunner.call():180 call()
+11-28 09:04:14.480  1322  1383 I PeriodicStatsRunner: PeriodicStatsRunner.call():184 No submit PeriodicStats since input started.
+11-28 09:04:14.645  1322  1322 W SessionManager: SessionManager.beginSession():53 Try to begin an already begun session [INPUT_SESSION], end it first
+11-28 09:04:14.645  1322  1322 W SessionManager: SessionManager.endSession():96 Child session [INPUT_VIEW_SESSION] is not ended while ending session [{IME_SESSION=1795856654399, INPUT_VIEW_SESSION=1795856654364, INPUT_SESSION=1795856654363, TRAINING_CACHE_SESSION=1795856654399}], ending it now.
+11-28 09:04:14.645  1322  1322 W SessionManager: SessionManager.endSession():96 Child session [IME_SESSION] is not ended while ending session [{IME_SESSION=1795856654399, INPUT_VIEW_SESSION=1795856654364, INPUT_SESSION=1795856654363, TRAINING_CACHE_SESSION=1795856654399}], ending it now.
+11-28 09:04:14.645  1322  1322 W SessionManager: SessionManager.endSession():96 Child session [TRAINING_CACHE_SESSION] is not ended while ending session [{IME_SESSION=1795856654399, INPUT_VIEW_SESSION=1795856654364, INPUT_SESSION=1795856654363, TRAINING_CACHE_SESSION=1795856654399}], ending it now.
+11-28 09:04:14.673  1322  1322 I KeyboardViewUtil: KeyboardViewUtil.getKeyboardHeightRatio():128 systemKeyboardHeightRatio:1.000000; userKeyboardHeightRatio:1.000000.
+11-28 09:04:14.673  1322  1322 W TooltipLifecycleManager: TooltipLifecycleManager.dismissTooltip():130 dismissTooltip(): tooltip with id inline_suggestion_tooltip not found in tooltipManager.
+11-28 09:04:14.674  1322  1322 W TooltipLifecycleManager: TooltipLifecycleManager.dismissTooltip():130 dismissTooltip(): tooltip with id inline_suggestion_tooltip not found in tooltipManager.
+11-28 09:04:14.676  1322  1322 I KeyboardWrapper: KeyboardWrapper.consumeEvent():264 Skip consuming an event as current keyboard is deactivated (state=0, keyboard existence=true)
+11-28 09:04:14.676  1322  1322 I VoiceInputManagerWrapper: VoiceInputManagerWrapper.shutdown():77 shutdown()
+11-28 09:04:14.676  1322  1322 W SessionManager: SessionManager.endSession():88 Try to end a not begun session [TRAINING_CACHE_SESSION].
+11-28 09:04:14.676  1322  1322 I AndroidIME: AbstractIme.onDeactivate():161 LatinIme.onDeactivate()
+11-28 09:04:14.676  1322  1322 W SessionManager: SessionManager.endSession():88 Try to end a not begun session [IME_SESSION].
+11-28 09:04:14.677  1322  1322 I AndroidIME: AbstractIme.onActivate():84 LatinIme.onActivate() : EditorInfo = Package = com.shiftrovia.app : Type = Text : Learning = Enable : Suggestion = Show : AutoCorrection = Enable : Microphone = Show : NoPersonalizedLearning = Disable : AutoStartVoiceInput = Disable, IncognitoMode = false
+11-28 09:04:14.677  1322  1322 I Delight5Facilitator: Delight5Facilitator.initializeForIme():561 initializeForIme() : Locale = [en_US], layout = qwerty
+11-28 09:04:14.677  1322  1322 I VoiceInputManagerWrapper: VoiceInputManagerWrapper.cancelShutdown():55 cancelShutdown()
+11-28 09:04:14.677  1322  1322 I VoiceInputManagerWrapper: VoiceInputManagerWrapper.syncLanguagePacks():67 syncLanguagePacks()
+11-28 09:04:14.678  1322  1322 I KeyboardWrapper: KeyboardWrapper.consumeEvent():264 Skip consuming an event as current keyboard is deactivated (state=0, keyboard existence=true)
+11-28 09:04:14.678  1322  5728 I SpeechFactory: SpeechRecognitionFactory.maybeScheduleAutoPackDownloadForFallback():160 maybeScheduleAutoPackDownloadForFallback()
+11-28 09:04:14.678  1322  5728 I FallbackOnDeviceRecognitionProvider: FallbackOnDeviceRecognitionProvider.maybeScheduleAutoPackDownload():197 maybeScheduleAutoPackDownload() for language tag en-US
+11-28 09:04:14.691  1322  1322 W KeyboardModeManager: KeyboardModeManager.setInputView():302 setInputView() : inputView = com.google.android.apps.inputmethod.libs.framework.core.InputView{b7cac1d V.E...... ......ID 0,0-1920,1092}
+11-28 09:04:14.691  1322  1322 I ConversationToQueryExtension: ConversationToQueryExtension.isEnabledForHostApp():252 Conv2Query not enabled due to current app [com.shiftrovia.app] not in whitelist
+11-28 09:04:14.691  1322  1322 I ConversationToQueryExtension: ConversationToQueryExtension.onActivate():162 onActivate() : Disabled by unsupported host app
+11-28 09:04:14.691  1322  1322 I VoiceImeExtension: VoiceImeExtension.shouldStartVoiceInputAutomatically():336 No private IME option set to start voice input.
+11-28 09:04:14.693  1322  1322 W InputContextProxy: InputContextProxy.applyClientDiffInternal():832 Ignore [FetchSuggestions] diff due to stale request: 65<67, inputStateId=54, lastInputStateId=55
+11-28 09:04:14.872  1322  1322 W SessionManager: SessionManager.beginSession():53 Try to begin an already begun session [INPUT_SESSION], end it first
+11-28 09:04:14.872  1322  1322 W SessionManager: SessionManager.endSession():96 Child session [INPUT_VIEW_SESSION] is not ended while ending session [{IME_SESSION=1795856654676, INPUT_VIEW_SESSION=1795856654646, INPUT_SESSION=1795856654645, TRAINING_CACHE_SESSION=1795856654677}], ending it now.
+11-28 09:04:14.872  1322  1322 W SessionManager: SessionManager.endSession():96 Child session [IME_SESSION] is not ended while ending session [{IME_SESSION=1795856654676, INPUT_VIEW_SESSION=1795856654646, INPUT_SESSION=1795856654645, TRAINING_CACHE_SESSION=1795856654677}], ending it now.
+11-28 09:04:14.872  1322  1322 W SessionManager: SessionManager.endSession():96 Child session [TRAINING_CACHE_SESSION] is not ended while ending session [{IME_SESSION=1795856654676, INPUT_VIEW_SESSION=1795856654646, INPUT_SESSION=1795856654645, TRAINING_CACHE_SESSION=1795856654677}], ending it now.
+11-28 09:04:14.894  1322  1322 I KeyboardViewUtil: KeyboardViewUtil.getKeyboardHeightRatio():128 systemKeyboardHeightRatio:1.000000; userKeyboardHeightRatio:1.000000.
+11-28 09:04:14.895  1322  1322 W TooltipLifecycleManager: TooltipLifecycleManager.dismissTooltip():130 dismissTooltip(): tooltip with id inline_suggestion_tooltip not found in tooltipManager.
+11-28 09:04:14.895  1322  1322 W TooltipLifecycleManager: TooltipLifecycleManager.dismissTooltip():130 dismissTooltip(): tooltip with id inline_suggestion_tooltip not found in tooltipManager.
+11-28 09:04:14.896  1322  1322 I KeyboardWrapper: KeyboardWrapper.consumeEvent():264 Skip consuming an event as current keyboard is deactivated (state=0, keyboard existence=true)
+11-28 09:04:14.896  1322  1322 I VoiceInputManagerWrapper: VoiceInputManagerWrapper.shutdown():77 shutdown()
+11-28 09:04:14.898  1322  1322 W SessionManager: SessionManager.endSession():88 Try to end a not begun session [TRAINING_CACHE_SESSION].
+11-28 09:04:14.898  1322  1322 I AndroidIME: AbstractIme.onDeactivate():161 LatinIme.onDeactivate()
+11-28 09:04:14.898  1322  1322 W SessionManager: SessionManager.endSession():88 Try to end a not begun session [IME_SESSION].
+11-28 09:04:14.898  1322  1322 I AndroidIME: AbstractIme.onActivate():84 LatinIme.onActivate() : EditorInfo = Package = com.shiftrovia.app : Type = Text : Learning = Enable : Suggestion = Show : AutoCorrection = Enable : Microphone = Show : NoPersonalizedLearning = Disable : AutoStartVoiceInput = Disable, IncognitoMode = false
+11-28 09:04:14.898  1322  1322 I Delight5Facilitator: Delight5Facilitator.initializeForIme():561 initializeForIme() : Locale = [en_US], layout = qwerty
+11-28 09:04:14.898  1322  1322 I VoiceInputManagerWrapper: VoiceInputManagerWrapper.cancelShutdown():55 cancelShutdown()
+11-28 09:04:14.898  1322  1322 I VoiceInputManagerWrapper: VoiceInputManagerWrapper.syncLanguagePacks():67 syncLanguagePacks()
+11-28 09:04:14.899  1322  1322 I KeyboardWrapper: KeyboardWrapper.consumeEvent():264 Skip consuming an event as current keyboard is deactivated (state=0, keyboard existence=true)
+11-28 09:04:14.900  1322  5728 I SpeechFactory: SpeechRecognitionFactory.maybeScheduleAutoPackDownloadForFallback():160 maybeScheduleAutoPackDownloadForFallback()
+11-28 09:04:14.900  1322  5728 I FallbackOnDeviceRecognitionProvider: FallbackOnDeviceRecognitionProvider.maybeScheduleAutoPackDownload():197 maybeScheduleAutoPackDownload() for language tag en-US
+11-28 09:04:14.914  1322  1322 W KeyboardModeManager: KeyboardModeManager.setInputView():302 setInputView() : inputView = com.google.android.apps.inputmethod.libs.framework.core.InputView{b7cac1d V.E...... ......ID 0,0-1920,1092}
+11-28 09:04:14.915  1322  1322 I ConversationToQueryExtension: ConversationToQueryExtension.isEnabledForHostApp():252 Conv2Query not enabled due to current app [com.shiftrovia.app] not in whitelist
+11-28 09:04:14.915  1322  1322 I ConversationToQueryExtension: ConversationToQueryExtension.onActivate():162 onActivate() : Disabled by unsupported host app
+11-28 09:04:14.915  1322  1322 I VoiceImeExtension: VoiceImeExtension.shouldStartVoiceInputAutomatically():336 No private IME option set to start voice input.
+11-28 09:04:14.919  1322  1322 W InputContextProxy: InputContextProxy.applyClientDiffInternal():832 Ignore [FetchSuggestions] diff due to stale request: 69<71, inputStateId=58, lastInputStateId=59
+11-28 09:04:15.087  1322  1322 W SessionManager: SessionManager.beginSession():53 Try to begin an already begun session [INPUT_SESSION], end it first
+11-28 09:04:15.088  1322  1322 W SessionManager: SessionManager.endSession():96 Child session [INPUT_VIEW_SESSION] is not ended while ending session [{IME_SESSION=1795856654898, INPUT_VIEW_SESSION=1795856654873, INPUT_SESSION=1795856654872, TRAINING_CACHE_SESSION=1795856654898}], ending it now.
+11-28 09:04:15.088  1322  1322 W SessionManager: SessionManager.endSession():96 Child session [IME_SESSION] is not ended while ending session [{IME_SESSION=1795856654898, INPUT_VIEW_SESSION=1795856654873, INPUT_SESSION=1795856654872, TRAINING_CACHE_SESSION=1795856654898}], ending it now.
+11-28 09:04:15.088  1322  1322 W SessionManager: SessionManager.endSession():96 Child session [TRAINING_CACHE_SESSION] is not ended while ending session [{IME_SESSION=1795856654898, INPUT_VIEW_SESSION=1795856654873, INPUT_SESSION=1795856654872, TRAINING_CACHE_SESSION=1795856654898}], ending it now.
+11-28 09:04:15.103  1322  1322 I KeyboardViewUtil: KeyboardViewUtil.getKeyboardHeightRatio():128 systemKeyboardHeightRatio:1.000000; userKeyboardHeightRatio:1.000000.
+11-28 09:04:15.104  1322  1322 W TooltipLifecycleManager: TooltipLifecycleManager.dismissTooltip():130 dismissTooltip(): tooltip with id inline_suggestion_tooltip not found in tooltipManager.
+11-28 09:04:15.104  1322  1322 W TooltipLifecycleManager: TooltipLifecycleManager.dismissTooltip():130 dismissTooltip(): tooltip with id inline_suggestion_tooltip not found in tooltipManager.
+11-28 09:04:15.112  1322  1322 I KeyboardWrapper: KeyboardWrapper.consumeEvent():264 Skip consuming an event as current keyboard is deactivated (state=0, keyboard existence=true)
+11-28 09:04:15.112  1322  1322 I VoiceInputManagerWrapper: VoiceInputManagerWrapper.shutdown():77 shutdown()
+11-28 09:04:15.112  1322  1322 W SessionManager: SessionManager.endSession():88 Try to end a not begun session [TRAINING_CACHE_SESSION].
+11-28 09:04:15.112  1322  1322 I AndroidIME: AbstractIme.onDeactivate():161 LatinIme.onDeactivate()
+11-28 09:04:15.116  1322  1322 W SessionManager: SessionManager.endSession():88 Try to end a not begun session [IME_SESSION].
+11-28 09:04:15.116  1322  1322 I AndroidIME: AbstractIme.onActivate():84 LatinIme.onActivate() : EditorInfo = Package = com.shiftrovia.app : Type = Text : Learning = Enable : Suggestion = Show : AutoCorrection = Enable : Microphone = Show : NoPersonalizedLearning = Disable : AutoStartVoiceInput = Disable, IncognitoMode = false
+11-28 09:04:15.116  1322  1322 I Delight5Facilitator: Delight5Facilitator.initializeForIme():561 initializeForIme() : Locale = [en_US], layout = qwerty
+11-28 09:04:15.116  1322  1322 I VoiceInputManagerWrapper: VoiceInputManagerWrapper.cancelShutdown():55 cancelShutdown()
+11-28 09:04:15.116  1322  1322 I VoiceInputManagerWrapper: VoiceInputManagerWrapper.syncLanguagePacks():67 syncLanguagePacks()
+11-28 09:04:15.116  1322  5728 I SpeechFactory: SpeechRecognitionFactory.maybeScheduleAutoPackDownloadForFallback():160 maybeScheduleAutoPackDownloadForFallback()
+11-28 09:04:15.116  1322  5728 I FallbackOnDeviceRecognitionProvider: FallbackOnDeviceRecognitionProvider.maybeScheduleAutoPackDownload():197 maybeScheduleAutoPackDownload() for language tag en-US
+11-28 09:04:15.117  1322  1322 I KeyboardWrapper: KeyboardWrapper.consumeEvent():264 Skip consuming an event as current keyboard is deactivated (state=0, keyboard existence=true)
+11-28 09:04:15.131  1322  1322 W KeyboardModeManager: KeyboardModeManager.setInputView():302 setInputView() : inputView = com.google.android.apps.inputmethod.libs.framework.core.InputView{b7cac1d V.E...... ......ID 0,0-1920,1092}
+11-28 09:04:15.134  1322  1322 I ConversationToQueryExtension: ConversationToQueryExtension.isEnabledForHostApp():252 Conv2Query not enabled due to current app [com.shiftrovia.app] not in whitelist
+11-28 09:04:15.134  1322  1322 I ConversationToQueryExtension: ConversationToQueryExtension.onActivate():162 onActivate() : Disabled by unsupported host app
+11-28 09:04:15.134  1322  1322 I VoiceImeExtension: VoiceImeExtension.shouldStartVoiceInputAutomatically():336 No private IME option set to start voice input.
+11-28 09:04:15.145  1322  1322 W InputContextProxy: InputContextProxy.applyClientDiffInternal():832 Ignore [FetchSuggestions] diff due to stale request: 73<75, inputStateId=62, lastInputStateId=63
+11-28 09:04:15.320  1322  1322 W SessionManager: SessionManager.beginSession():53 Try to begin an already begun session [INPUT_SESSION], end it first
+11-28 09:04:15.320  1322  1322 W SessionManager: SessionManager.endSession():96 Child session [INPUT_VIEW_SESSION] is not ended while ending session [{IME_SESSION=1795856655116, INPUT_VIEW_SESSION=1795856655088, INPUT_SESSION=1795856655088, TRAINING_CACHE_SESSION=1795856655116}], ending it now.
+11-28 09:04:15.320  1322  1322 W SessionManager: SessionManager.endSession():96 Child session [IME_SESSION] is not ended while ending session [{IME_SESSION=1795856655116, INPUT_VIEW_SESSION=1795856655088, INPUT_SESSION=1795856655088, TRAINING_CACHE_SESSION=1795856655116}], ending it now.
+11-28 09:04:15.320  1322  1322 W SessionManager: SessionManager.endSession():96 Child session [TRAINING_CACHE_SESSION] is not ended while ending session [{IME_SESSION=1795856655116, INPUT_VIEW_SESSION=1795856655088, INPUT_SESSION=1795856655088, TRAINING_CACHE_SESSION=1795856655116}], ending it now.
+11-28 09:04:15.332  1322  1322 I KeyboardViewUtil: KeyboardViewUtil.getKeyboardHeightRatio():128 systemKeyboardHeightRatio:1.000000; userKeyboardHeightRatio:1.000000.
+11-28 09:04:15.332  1322  1322 W TooltipLifecycleManager: TooltipLifecycleManager.dismissTooltip():130 dismissTooltip(): tooltip with id inline_suggestion_tooltip not found in tooltipManager.
+11-28 09:04:15.332  1322  1322 W TooltipLifecycleManager: TooltipLifecycleManager.dismissTooltip():130 dismissTooltip(): tooltip with id inline_suggestion_tooltip not found in tooltipManager.
+11-28 09:04:15.333  1322  1322 I KeyboardWrapper: KeyboardWrapper.consumeEvent():264 Skip consuming an event as current keyboard is deactivated (state=0, keyboard existence=true)
+11-28 09:04:15.333  1322  1322 I VoiceInputManagerWrapper: VoiceInputManagerWrapper.shutdown():77 shutdown()
+11-28 09:04:15.333  1322  1322 W SessionManager: SessionManager.endSession():88 Try to end a not begun session [TRAINING_CACHE_SESSION].
+11-28 09:04:15.333  1322  1322 I AndroidIME: AbstractIme.onDeactivate():161 LatinIme.onDeactivate()
+11-28 09:04:15.336  1322  1322 W SessionManager: SessionManager.endSession():88 Try to end a not begun session [IME_SESSION].
+11-28 09:04:15.336  1322  1322 I AndroidIME: AbstractIme.onActivate():84 LatinIme.onActivate() : EditorInfo = Package = com.shiftrovia.app : Type = Text : Learning = Enable : Suggestion = Show : AutoCorrection = Enable : Microphone = Show : NoPersonalizedLearning = Disable : AutoStartVoiceInput = Disable, IncognitoMode = false
+11-28 09:04:15.336  1322  1322 I Delight5Facilitator: Delight5Facilitator.initializeForIme():561 initializeForIme() : Locale = [en_US], layout = qwerty
+11-28 09:04:15.336  1322  1322 I VoiceInputManagerWrapper: VoiceInputManagerWrapper.cancelShutdown():55 cancelShutdown()
+11-28 09:04:15.336  1322  1322 I VoiceInputManagerWrapper: VoiceInputManagerWrapper.syncLanguagePacks():67 syncLanguagePacks()
+11-28 09:04:15.336  1322  5728 I SpeechFactory: SpeechRecognitionFactory.maybeScheduleAutoPackDownloadForFallback():160 maybeScheduleAutoPackDownloadForFallback()
+11-28 09:04:15.336  1322  5728 I FallbackOnDeviceRecognitionProvider: FallbackOnDeviceRecognitionProvider.maybeScheduleAutoPackDownload():197 maybeScheduleAutoPackDownload() for language tag en-US
+11-28 09:04:15.337  1322  1322 I KeyboardWrapper: KeyboardWrapper.consumeEvent():264 Skip consuming an event as current keyboard is deactivated (state=0, keyboard existence=true)
+11-28 09:04:15.355  1322  1322 W KeyboardModeManager: KeyboardModeManager.setInputView():302 setInputView() : inputView = com.google.android.apps.inputmethod.libs.framework.core.InputView{b7cac1d V.E...... ......ID 0,0-1920,1092}
+11-28 09:04:15.356  1322  1322 I ConversationToQueryExtension: ConversationToQueryExtension.isEnabledForHostApp():252 Conv2Query not enabled due to current app [com.shiftrovia.app] not in whitelist
+11-28 09:04:15.356  1322  1322 I ConversationToQueryExtension: ConversationToQueryExtension.onActivate():162 onActivate() : Disabled by unsupported host app
+11-28 09:04:15.356  1322  1322 I VoiceImeExtension: VoiceImeExtension.shouldStartVoiceInputAutomatically():336 No private IME option set to start voice input.
+11-28 09:04:15.358  1322  1322 W InputContextProxy: InputContextProxy.applyClientDiffInternal():832 Ignore [FetchSuggestions] diff due to stale request: 77<79, inputStateId=66, lastInputStateId=67
+11-28 09:04:15.562  1322  1322 W SessionManager: SessionManager.beginSession():53 Try to begin an already begun session [INPUT_SESSION], end it first
+11-28 09:04:15.562  1322  1322 W SessionManager: SessionManager.endSession():96 Child session [INPUT_VIEW_SESSION] is not ended while ending session [{IME_SESSION=1795856655336, INPUT_VIEW_SESSION=1795856655321, INPUT_SESSION=1795856655320, TRAINING_CACHE_SESSION=1795856655336}], ending it now.
+11-28 09:04:15.562  1322  1322 W SessionManager: SessionManager.endSession():96 Child session [IME_SESSION] is not ended while ending session [{IME_SESSION=1795856655336, INPUT_VIEW_SESSION=1795856655321, INPUT_SESSION=1795856655320, TRAINING_CACHE_SESSION=1795856655336}], ending it now.
+11-28 09:04:15.562  1322  1322 W SessionManager: SessionManager.endSession():96 Child session [TRAINING_CACHE_SESSION] is not ended while ending session [{IME_SESSION=1795856655336, INPUT_VIEW_SESSION=1795856655321, INPUT_SESSION=1795856655320, TRAINING_CACHE_SESSION=1795856655336}], ending it now.
+11-28 09:04:15.584  1322  1322 I KeyboardViewUtil: KeyboardViewUtil.getKeyboardHeightRatio():128 systemKeyboardHeightRatio:1.000000; userKeyboardHeightRatio:1.000000.
+11-28 09:04:15.587  1322  1322 W TooltipLifecycleManager: TooltipLifecycleManager.dismissTooltip():130 dismissTooltip(): tooltip with id inline_suggestion_tooltip not found in tooltipManager.
+11-28 09:04:15.587  1322  1322 W TooltipLifecycleManager: TooltipLifecycleManager.dismissTooltip():130 dismissTooltip(): tooltip with id inline_suggestion_tooltip not found in tooltipManager.
+11-28 09:04:15.589  1322  1322 I KeyboardWrapper: KeyboardWrapper.consumeEvent():264 Skip consuming an event as current keyboard is deactivated (state=0, keyboard existence=true)
+11-28 09:04:15.589  1322  1322 I VoiceInputManagerWrapper: VoiceInputManagerWrapper.shutdown():77 shutdown()
+11-28 09:04:15.589  1322  1322 W SessionManager: SessionManager.endSession():88 Try to end a not begun session [TRAINING_CACHE_SESSION].
+11-28 09:04:15.589  1322  1322 I AndroidIME: AbstractIme.onDeactivate():161 LatinIme.onDeactivate()
+11-28 09:04:15.590  1322  1322 W SessionManager: SessionManager.endSession():88 Try to end a not begun session [IME_SESSION].
+11-28 09:04:15.590  1322  1322 I AndroidIME: AbstractIme.onActivate():84 LatinIme.onActivate() : EditorInfo = Package = com.shiftrovia.app : Type = Text : Learning = Enable : Suggestion = Show : AutoCorrection = Enable : Microphone = Show : NoPersonalizedLearning = Disable : AutoStartVoiceInput = Disable, IncognitoMode = false
+11-28 09:04:15.590  1322  1322 I Delight5Facilitator: Delight5Facilitator.initializeForIme():561 initializeForIme() : Locale = [en_US], layout = qwerty
+11-28 09:04:15.590  1322  1322 I VoiceInputManagerWrapper: VoiceInputManagerWrapper.cancelShutdown():55 cancelShutdown()
+11-28 09:04:15.590  1322  1322 I VoiceInputManagerWrapper: VoiceInputManagerWrapper.syncLanguagePacks():67 syncLanguagePacks()
+11-28 09:04:15.591  1322  1322 I KeyboardWrapper: KeyboardWrapper.consumeEvent():264 Skip consuming an event as current keyboard is deactivated (state=0, keyboard existence=true)
+11-28 09:04:15.600  1322  5728 I SpeechFactory: SpeechRecognitionFactory.maybeScheduleAutoPackDownloadForFallback():160 maybeScheduleAutoPackDownloadForFallback()
+11-28 09:04:15.600  1322  5728 I FallbackOnDeviceRecognitionProvider: FallbackOnDeviceRecognitionProvider.maybeScheduleAutoPackDownload():197 maybeScheduleAutoPackDownload() for language tag en-US
+11-28 09:04:15.600  1322  1322 W KeyboardModeManager: KeyboardModeManager.setInputView():302 setInputView() : inputView = com.google.android.apps.inputmethod.libs.framework.core.InputView{b7cac1d V.E...... ......ID 0,0-1920,1092}
+11-28 09:04:15.601  1322  1322 I ConversationToQueryExtension: ConversationToQueryExtension.isEnabledForHostApp():252 Conv2Query not enabled due to current app [com.shiftrovia.app] not in whitelist
+11-28 09:04:15.601  1322  1322 I ConversationToQueryExtension: ConversationToQueryExtension.onActivate():162 onActivate() : Disabled by unsupported host app
+11-28 09:04:15.601  1322  1322 I VoiceImeExtension: VoiceImeExtension.shouldStartVoiceInputAutomatically():336 No private IME option set to start voice input.
+11-28 09:04:15.609  1322  1322 W InputContextProxy: InputContextProxy.applyClientDiffInternal():832 Ignore [FetchSuggestions] diff due to stale request: 81<83, inputStateId=70, lastInputStateId=71
+11-28 09:04:15.763  1322  1383 I PeriodicStatsRunner: PeriodicStatsRunner.call():180 call()
+11-28 09:04:15.763  1322  1383 I PeriodicStatsRunner: PeriodicStatsRunner.call():184 No submit PeriodicStats since input started.
+11-28 09:04:16.046   415   415 I perfetto: probes_producer.cc:329  Producer stop (id=9)
+11-28 09:04:16.048   416   416 E libc    : The property "ro.build.fingerprint" has a value with length 92 that is too large for __system_property_get()/__system_property_read(); use __system_property_read_callback() instead.
+11-28 09:04:16.048   416   416 I perfetto: ng_service_impl.cc:1948 Tracing session 9 ended, total sessions:0
+11-28 09:04:16.048   415   415 I perfetto: ftrace_procfs.cc:183    disabled ftrace
+11-28 09:04:16.247  1322  1383 I PeriodicStatsRunner: PeriodicStatsRunner.call():180 call()
+11-28 09:04:16.247  1322  1383 I PeriodicStatsRunner: PeriodicStatsRunner.call():184 No submit PeriodicStats since input started.
+11-28 09:04:16.372  1322  1322 W TooltipLifecycleManager: TooltipLifecycleManager.dismissTooltip():130 dismissTooltip(): tooltip with id inline_suggestion_tooltip not found in tooltipManager.
+11-28 09:04:16.372  1322  1322 W TooltipLifecycleManager: TooltipLifecycleManager.dismissTooltip():130 dismissTooltip(): tooltip with id inline_suggestion_tooltip not found in tooltipManager.
+11-28 09:04:16.373  1322  1322 I KeyboardWrapper: KeyboardWrapper.consumeEvent():264 Skip consuming an event as current keyboard is deactivated (state=0, keyboard existence=true)
+11-28 09:04:16.373  1322  1322 I VoiceInputManagerWrapper: VoiceInputManagerWrapper.shutdown():77 shutdown()
+11-28 09:04:16.373  1322  1322 I AndroidIME: AbstractIme.onDeactivate():161 LatinIme.onDeactivate()
+11-28 09:04:16.651  5635  5649 W System  : A resource failed to call release.
+11-28 09:04:16.819  2770  5844 I BugleDataModel: ParticipantRefresh: Start participant refresh. refreshMode: SELF_ONLY
+11-28 09:04:16.825  1405  5850 I Vision  : Requesting optional module download of ocr.
+11-28 09:04:16.826  1405  5850 I Vision  : Checking for download completion for 170232 -- ocr
+11-28 09:04:16.873  2770  5844 W BugleDataModel: SelfParticipantsData: Failed to update self participants' subscription info. updateCount: 0
+11-28 09:04:16.886  2770  5844 W BugleDataModel: SelfParticipantsData: Failed to update self participants' subscription info. updateCount: 0
+11-28 09:04:16.946  5635  5646 I .shiftrovia.ap: Compiler allocated 6115KB to compile void com.shiftrovia.app.ui.UiKt$Shiftrovia$2$1$3$2.invoke(androidx.compose.foundation.layout.PaddingValues, androidx.compose.runtime.Composer, int)
+11-28 09:04:17.002  5635  5647 I .shiftrovia.ap: Background concurrent copying GC freed 820092(22MB) AllocSpace objects, 2(48KB) LOS objects, 49% free, 16MB/33MB, paused 63us total 114.537ms
+11-28 09:04:17.055  2770  5844 I BugleDataModel: ParticipantRefresh: Number of participants refreshed: 0
+11-28 09:04:17.275  1322  1322 W SessionManager: SessionManager.beginSession():53 Try to begin an already begun session [INPUT_SESSION], end it first
+11-28 09:04:17.331  1322  1322 I KeyboardViewUtil: KeyboardViewUtil.getKeyboardHeightRatio():128 systemKeyboardHeightRatio:1.000000; userKeyboardHeightRatio:1.000000.
+11-28 09:04:17.331  1322  1322 I AndroidIME: AbstractIme.onActivate():84 LatinIme.onActivate() : EditorInfo = Package = com.shiftrovia.app : Type = Text : Learning = Enable : Suggestion = Show : AutoCorrection = Enable : Microphone = Show : NoPersonalizedLearning = Disable : AutoStartVoiceInput = Disable, IncognitoMode = false
+11-28 09:04:17.332  1322  1322 I Delight5Facilitator: Delight5Facilitator.initializeForIme():561 initializeForIme() : Locale = [en_US], layout = qwerty
+11-28 09:04:17.332  1322  1322 I VoiceInputManagerWrapper: VoiceInputManagerWrapper.cancelShutdown():55 cancelShutdown()
+11-28 09:04:17.332  1322  1322 I VoiceInputManagerWrapper: VoiceInputManagerWrapper.syncLanguagePacks():67 syncLanguagePacks()
+11-28 09:04:17.332  1322  5728 I SpeechFactory: SpeechRecognitionFactory.maybeScheduleAutoPackDownloadForFallback():160 maybeScheduleAutoPackDownloadForFallback()
+11-28 09:04:17.332  1322  5728 I FallbackOnDeviceRecognitionProvider: FallbackOnDeviceRecognitionProvider.maybeScheduleAutoPackDownload():197 maybeScheduleAutoPackDownload() for language tag en-US
+11-28 09:04:17.333  1322  1322 I KeyboardWrapper: KeyboardWrapper.consumeEvent():264 Skip consuming an event as current keyboard is deactivated (state=0, keyboard existence=true)
+11-28 09:04:17.349  1322  1322 W KeyboardModeManager: KeyboardModeManager.setInputView():302 setInputView() : inputView = com.google.android.apps.inputmethod.libs.framework.core.InputView{b7cac1d V.E...... ......ID 0,0-1920,1092}
+11-28 09:04:17.349  1322  1322 I ConversationToQueryExtension: ConversationToQueryExtension.isEnabledForHostApp():252 Conv2Query not enabled due to current app [com.shiftrovia.app] not in whitelist
+11-28 09:04:17.349  1322  1322 I ConversationToQueryExtension: ConversationToQueryExtension.onActivate():162 onActivate() : Disabled by unsupported host app
+11-28 09:04:17.350  1322  1322 I VoiceImeExtension: VoiceImeExtension.shouldStartVoiceInputAutomatically():336 No private IME option set to start voice input.
+11-28 09:04:17.414  1322  1383 I PeriodicStatsRunner: PeriodicStatsRunner.call():180 call()
+11-28 09:04:17.415  1322  1383 I PeriodicStatsRunner: PeriodicStatsRunner.call():184 No submit PeriodicStats since input started.
+11-28 09:04:17.511  1322  1383 I PeriodicStatsRunner: PeriodicStatsRunner.call():180 call()
+11-28 09:04:17.511  1322  1383 I PeriodicStatsRunner: PeriodicStatsRunner.call():184 No submit PeriodicStats since input started.
+11-28 09:04:17.891  1322  1322 W SessionManager: SessionManager.beginSession():53 Try to begin an already begun session [INPUT_SESSION], end it first
+11-28 09:04:17.891  1322  1322 W SessionManager: SessionManager.endSession():96 Child session [INPUT_VIEW_SESSION] is not ended while ending session [{IME_SESSION=1795856657331, INPUT_VIEW_SESSION=1795856657276, INPUT_SESSION=1795856657276, TRAINING_CACHE_SESSION=1795856657332}], ending it now.
+11-28 09:04:17.891  1322  1322 W SessionManager: SessionManager.endSession():96 Child session [IME_SESSION] is not ended while ending session [{IME_SESSION=1795856657331, INPUT_VIEW_SESSION=1795856657276, INPUT_SESSION=1795856657276, TRAINING_CACHE_SESSION=1795856657332}], ending it now.
+11-28 09:04:17.891  1322  1322 W SessionManager: SessionManager.endSession():96 Child session [TRAINING_CACHE_SESSION] is not ended while ending session [{IME_SESSION=1795856657331, INPUT_VIEW_SESSION=1795856657276, INPUT_SESSION=1795856657276, TRAINING_CACHE_SESSION=1795856657332}], ending it now.
+11-28 09:04:17.954  1322  1322 I KeyboardViewUtil: KeyboardViewUtil.getKeyboardHeightRatio():128 systemKeyboardHeightRatio:1.000000; userKeyboardHeightRatio:1.000000.
+11-28 09:04:17.954  1322  1322 W TooltipLifecycleManager: TooltipLifecycleManager.dismissTooltip():130 dismissTooltip(): tooltip with id inline_suggestion_tooltip not found in tooltipManager.
+11-28 09:04:17.955  1322  1322 W TooltipLifecycleManager: TooltipLifecycleManager.dismissTooltip():130 dismissTooltip(): tooltip with id inline_suggestion_tooltip not found in tooltipManager.
+11-28 09:04:17.962  1322  1322 I KeyboardWrapper: KeyboardWrapper.consumeEvent():264 Skip consuming an event as current keyboard is deactivated (state=0, keyboard existence=true)
+11-28 09:04:17.962  1322  1322 I VoiceInputManagerWrapper: VoiceInputManagerWrapper.shutdown():77 shutdown()
+11-28 09:04:17.962  1322  1322 W SessionManager: SessionManager.endSession():88 Try to end a not begun session [TRAINING_CACHE_SESSION].
+11-28 09:04:17.962  1322  1322 I AndroidIME: AbstractIme.onDeactivate():161 LatinIme.onDeactivate()
+11-28 09:04:17.962  1322  1322 W SessionManager: SessionManager.endSession():88 Try to end a not begun session [IME_SESSION].
+11-28 09:04:17.963  1322  1322 I AndroidIME: AbstractIme.onActivate():84 LatinIme.onActivate() : EditorInfo = Package = com.shiftrovia.app : Type = Text : Learning = Enable : Suggestion = Show : AutoCorrection = Enable : Microphone = Show : NoPersonalizedLearning = Disable : AutoStartVoiceInput = Disable, IncognitoMode = false
+11-28 09:04:17.963  1322  1322 I Delight5Facilitator: Delight5Facilitator.initializeForIme():561 initializeForIme() : Locale = [en_US], layout = qwerty
+11-28 09:04:17.963  1322  1322 I VoiceInputManagerWrapper: VoiceInputManagerWrapper.cancelShutdown():55 cancelShutdown()
+11-28 09:04:17.963  1322  1322 I VoiceInputManagerWrapper: VoiceInputManagerWrapper.syncLanguagePacks():67 syncLanguagePacks()
+11-28 09:04:17.964  1322  5728 I SpeechFactory: SpeechRecognitionFactory.maybeScheduleAutoPackDownloadForFallback():160 maybeScheduleAutoPackDownloadForFallback()
+11-28 09:04:17.965  1322  5728 I FallbackOnDeviceRecognitionProvider: FallbackOnDeviceRecognitionProvider.maybeScheduleAutoPackDownload():197 maybeScheduleAutoPackDownload() for language tag en-US
+11-28 09:04:17.965  1322  1322 I KeyboardWrapper: KeyboardWrapper.consumeEvent():264 Skip consuming an event as current keyboard is deactivated (state=0, keyboard existence=true)
+11-28 09:04:17.976  1322  1322 W KeyboardModeManager: KeyboardModeManager.setInputView():302 setInputView() : inputView = com.google.android.apps.inputmethod.libs.framework.core.InputView{b7cac1d V.E...... ......ID 0,0-1920,1092}
+11-28 09:04:17.977  1322  1322 I ConversationToQueryExtension: ConversationToQueryExtension.isEnabledForHostApp():252 Conv2Query not enabled due to current app [com.shiftrovia.app] not in whitelist
+11-28 09:04:17.977  1322  1322 I ConversationToQueryExtension: ConversationToQueryExtension.onActivate():162 onActivate() : Disabled by unsupported host app
+11-28 09:04:17.977  1322  1322 I VoiceImeExtension: VoiceImeExtension.shouldStartVoiceInputAutomatically():336 No private IME option set to start voice input.
+11-28 09:04:18.044  1610  2099 W OpaSSRequestSender: Failed to get ZeroStateResponse from AssistantClientSyncWorker with error java.util.concurrent.TimeoutException
+11-28 09:04:18.191  1322  1322 W SessionManager: SessionManager.beginSession():53 Try to begin an already begun session [INPUT_SESSION], end it first
+11-28 09:04:18.192  1322  1322 W SessionManager: SessionManager.endSession():96 Child session [INPUT_VIEW_SESSION] is not ended while ending session [{IME_SESSION=1795856657962, INPUT_VIEW_SESSION=1795856657892, INPUT_SESSION=1795856657891, TRAINING_CACHE_SESSION=1795856657963}], ending it now.
+11-28 09:04:18.192  1322  1322 W SessionManager: SessionManager.endSession():96 Child session [IME_SESSION] is not ended while ending session [{IME_SESSION=1795856657962, INPUT_VIEW_SESSION=1795856657892, INPUT_SESSION=1795856657891, TRAINING_CACHE_SESSION=1795856657963}], ending it now.
+11-28 09:04:18.192  1322  1322 W SessionManager: SessionManager.endSession():96 Child session [TRAINING_CACHE_SESSION] is not ended while ending session [{IME_SESSION=1795856657962, INPUT_VIEW_SESSION=1795856657892, INPUT_SESSION=1795856657891, TRAINING_CACHE_SESSION=1795856657963}], ending it now.
+11-28 09:04:18.214  1322  1322 I KeyboardViewUtil: KeyboardViewUtil.getKeyboardHeightRatio():128 systemKeyboardHeightRatio:1.000000; userKeyboardHeightRatio:1.000000.
+11-28 09:04:18.214  1322  1322 W TooltipLifecycleManager: TooltipLifecycleManager.dismissTooltip():130 dismissTooltip(): tooltip with id inline_suggestion_tooltip not found in tooltipManager.
+11-28 09:04:18.215  1322  1322 W TooltipLifecycleManager: TooltipLifecycleManager.dismissTooltip():130 dismissTooltip(): tooltip with id inline_suggestion_tooltip not found in tooltipManager.
+11-28 09:04:18.216  1322  1322 I KeyboardWrapper: KeyboardWrapper.consumeEvent():264 Skip consuming an event as current keyboard is deactivated (state=0, keyboard existence=true)
+11-28 09:04:18.216  1322  1322 I VoiceInputManagerWrapper: VoiceInputManagerWrapper.shutdown():77 shutdown()
+11-28 09:04:18.216  1322  1322 W SessionManager: SessionManager.endSession():88 Try to end a not begun session [TRAINING_CACHE_SESSION].
+11-28 09:04:18.216  1322  1322 I AndroidIME: AbstractIme.onDeactivate():161 LatinIme.onDeactivate()
+11-28 09:04:18.216  1322  1322 W SessionManager: SessionManager.endSession():88 Try to end a not begun session [IME_SESSION].
+11-28 09:04:18.216  1322  1322 I AndroidIME: AbstractIme.onActivate():84 LatinIme.onActivate() : EditorInfo = Package = com.shiftrovia.app : Type = Text : Learning = Enable : Suggestion = Show : AutoCorrection = Enable : Microphone = Show : NoPersonalizedLearning = Disable : AutoStartVoiceInput = Disable, IncognitoMode = false
+11-28 09:04:18.216  1322  1322 I Delight5Facilitator: Delight5Facilitator.initializeForIme():561 initializeForIme() : Locale = [en_US], layout = qwerty
+11-28 09:04:18.217  1322  1322 I VoiceInputManagerWrapper: VoiceInputManagerWrapper.cancelShutdown():55 cancelShutdown()
+11-28 09:04:18.217  1322  1322 I VoiceInputManagerWrapper: VoiceInputManagerWrapper.syncLanguagePacks():67 syncLanguagePacks()
+11-28 09:04:18.217  1322  5728 I SpeechFactory: SpeechRecognitionFactory.maybeScheduleAutoPackDownloadForFallback():160 maybeScheduleAutoPackDownloadForFallback()
+11-28 09:04:18.217  1322  5728 I FallbackOnDeviceRecognitionProvider: FallbackOnDeviceRecognitionProvider.maybeScheduleAutoPackDownload():197 maybeScheduleAutoPackDownload() for language tag en-US
+11-28 09:04:18.219  1322  1322 I KeyboardWrapper: KeyboardWrapper.consumeEvent():264 Skip consuming an event as current keyboard is deactivated (state=0, keyboard existence=true)
+11-28 09:04:18.237  1322  1322 W KeyboardModeManager: KeyboardModeManager.setInputView():302 setInputView() : inputView = com.google.android.apps.inputmethod.libs.framework.core.InputView{b7cac1d V.E...... ......ID 0,0-1920,1092}
+11-28 09:04:18.237  1322  1322 I ConversationToQueryExtension: ConversationToQueryExtension.isEnabledForHostApp():252 Conv2Query not enabled due to current app [com.shiftrovia.app] not in whitelist
+11-28 09:04:18.237  1322  1322 I ConversationToQueryExtension: ConversationToQueryExtension.onActivate():162 onActivate() : Disabled by unsupported host app
+11-28 09:04:18.238  1322  1322 I VoiceImeExtension: VoiceImeExtension.shouldStartVoiceInputAutomatically():336 No private IME option set to start voice input.
+11-28 09:04:18.239  1322  1322 W InputContextProxy: InputContextProxy.applyClientDiffInternal():832 Ignore [FetchSuggestions] diff due to stale request: 93<95, inputStateId=82, lastInputStateId=83
+11-28 09:04:18.407  1322  1322 W SessionManager: SessionManager.beginSession():53 Try to begin an already begun session [INPUT_SESSION], end it first
+11-28 09:04:18.407  1322  1322 W SessionManager: SessionManager.endSession():96 Child session [INPUT_VIEW_SESSION] is not ended while ending session [{IME_SESSION=1795856658216, INPUT_VIEW_SESSION=1795856658193, INPUT_SESSION=1795856658192, TRAINING_CACHE_SESSION=1795856658216}], ending it now.
+11-28 09:04:18.407  1322  1322 W SessionManager: SessionManager.endSession():96 Child session [IME_SESSION] is not ended while ending session [{IME_SESSION=1795856658216, INPUT_VIEW_SESSION=1795856658193, INPUT_SESSION=1795856658192, TRAINING_CACHE_SESSION=1795856658216}], ending it now.
+11-28 09:04:18.407  1322  1322 W SessionManager: SessionManager.endSession():96 Child session [TRAINING_CACHE_SESSION] is not ended while ending session [{IME_SESSION=1795856658216, INPUT_VIEW_SESSION=1795856658193, INPUT_SESSION=1795856658192, TRAINING_CACHE_SESSION=1795856658216}], ending it now.
+11-28 09:04:18.429  1322  1322 I KeyboardViewUtil: KeyboardViewUtil.getKeyboardHeightRatio():128 systemKeyboardHeightRatio:1.000000; userKeyboardHeightRatio:1.000000.
+11-28 09:04:18.430  1322  1322 W TooltipLifecycleManager: TooltipLifecycleManager.dismissTooltip():130 dismissTooltip(): tooltip with id inline_suggestion_tooltip not found in tooltipManager.
+11-28 09:04:18.430  1322  1322 W TooltipLifecycleManager: TooltipLifecycleManager.dismissTooltip():130 dismissTooltip(): tooltip with id inline_suggestion_tooltip not found in tooltipManager.
+11-28 09:04:18.431  1322  1322 I KeyboardWrapper: KeyboardWrapper.consumeEvent():264 Skip consuming an event as current keyboard is deactivated (state=0, keyboard existence=true)
+11-28 09:04:18.431  1322  1322 I VoiceInputManagerWrapper: VoiceInputManagerWrapper.shutdown():77 shutdown()
+11-28 09:04:18.431  1322  1322 W SessionManager: SessionManager.endSession():88 Try to end a not begun session [TRAINING_CACHE_SESSION].
+11-28 09:04:18.431  1322  1322 I AndroidIME: AbstractIme.onDeactivate():161 LatinIme.onDeactivate()
+11-28 09:04:18.432  1322  1322 W SessionManager: SessionManager.endSession():88 Try to end a not begun session [IME_SESSION].
+11-28 09:04:18.432  1322  1322 I AndroidIME: AbstractIme.onActivate():84 LatinIme.onActivate() : EditorInfo = Package = com.shiftrovia.app : Type = Text : Learning = Enable : Suggestion = Show : AutoCorrection = Enable : Microphone = Show : NoPersonalizedLearning = Disable : AutoStartVoiceInput = Disable, IncognitoMode = false
+11-28 09:04:18.432  1322  1322 I Delight5Facilitator: Delight5Facilitator.initializeForIme():561 initializeForIme() : Locale = [en_US], layout = qwerty
+11-28 09:04:18.432  1322  1322 I VoiceInputManagerWrapper: VoiceInputManagerWrapper.cancelShutdown():55 cancelShutdown()
+11-28 09:04:18.432  1322  1322 I VoiceInputManagerWrapper: VoiceInputManagerWrapper.syncLanguagePacks():67 syncLanguagePacks()
+11-28 09:04:18.433  1322  1322 I KeyboardWrapper: KeyboardWrapper.consumeEvent():264 Skip consuming an event as current keyboard is deactivated (state=0, keyboard existence=true)
+11-28 09:04:18.434  1322  5728 I SpeechFactory: SpeechRecognitionFactory.maybeScheduleAutoPackDownloadForFallback():160 maybeScheduleAutoPackDownloadForFallback()
+11-28 09:04:18.434  1322  5728 I FallbackOnDeviceRecognitionProvider: FallbackOnDeviceRecognitionProvider.maybeScheduleAutoPackDownload():197 maybeScheduleAutoPackDownload() for language tag en-US
+11-28 09:04:18.440  1322  1322 W KeyboardModeManager: KeyboardModeManager.setInputView():302 setInputView() : inputView = com.google.android.apps.inputmethod.libs.framework.core.InputView{b7cac1d V.E...... ......ID 0,0-1920,1092}
+11-28 09:04:18.440  1322  1322 I ConversationToQueryExtension: ConversationToQueryExtension.isEnabledForHostApp():252 Conv2Query not enabled due to current app [com.shiftrovia.app] not in whitelist
+11-28 09:04:18.440  1322  1322 I ConversationToQueryExtension: ConversationToQueryExtension.onActivate():162 onActivate() : Disabled by unsupported host app
+11-28 09:04:18.440  1322  1322 I VoiceImeExtension: VoiceImeExtension.shouldStartVoiceInputAutomatically():336 No private IME option set to start voice input.
+11-28 09:04:18.443  1322  1322 W InputContextProxy: InputContextProxy.applyClientDiffInternal():832 Ignore [FetchSuggestions] diff due to stale request: 97<99, inputStateId=86, lastInputStateId=87
+11-28 09:04:18.521  1610  2128 W OpaSSRequestSender: Failed to get ZeroStateResponse from AssistantClientSyncWorker with error java.util.concurrent.TimeoutException
+11-28 09:04:18.728  5635  5635 W IInputConnectionWrapper: beginBatchEdit on inactive InputConnection
+11-28 09:04:18.728  5635  5635 W IInputConnectionWrapper: endBatchEdit on inactive InputConnection
+11-28 09:04:18.737  1322  1322 W TooltipLifecycleManager: TooltipLifecycleManager.dismissTooltip():130 dismissTooltip(): tooltip with id inline_suggestion_tooltip not found in tooltipManager.
+11-28 09:04:18.738  1322  1322 W TooltipLifecycleManager: TooltipLifecycleManager.dismissTooltip():130 dismissTooltip(): tooltip with id inline_suggestion_tooltip not found in tooltipManager.
+11-28 09:04:18.745  1322  1322 I KeyboardWrapper: KeyboardWrapper.consumeEvent():264 Skip consuming an event as current keyboard is deactivated (state=0, keyboard existence=true)
+11-28 09:04:18.745  1322  1322 I VoiceInputManagerWrapper: VoiceInputManagerWrapper.shutdown():77 shutdown()
+11-28 09:04:18.745  1322  1322 I AndroidIME: AbstractIme.onDeactivate():161 LatinIme.onDeactivate()
+11-28 09:04:18.754   496   529 D EventSequenceValidator: Transition from ACTIVITY_FINISHED to INTENT_STARTED
+11-28 09:04:18.759   416   416 I perfetto: ing_service_impl.cc:758 Configured tracing session 10, #sources:1, duration:5000 ms, #buffers:1, total buffer size:4096 KB, total sessions:1, uid:1071 session name: ""
+11-28 09:04:18.759   415   415 I perfetto: probes_producer.cc:230  Ftrace setup (target_buf=10)
+11-28 09:04:18.765   496   529 D EventSequenceValidator: Transition from INTENT_STARTED to ACTIVITY_LAUNCHED
+11-28 09:04:18.766  5635  5635 D LifecycleMonitor: Lifecycle status change: com.shiftrovia.app.MainActivity@6e58857 in: PAUSED
+11-28 09:04:18.766  5635  5635 V ActivityScenario: Update currentActivityStage to PAUSED, currentActivity=com.shiftrovia.app.MainActivity@6e58857
+11-28 09:04:18.789   415   415 I perfetto: ftrace_procfs.cc:176    enabled ftrace
+11-28 09:04:18.833   496   529 D EventSequenceValidator: Transition from ACTIVITY_LAUNCHED to ACTIVITY_CANCELLED
+11-28 09:04:18.968  5635  5635 D LifecycleMonitor: Lifecycle status change: com.shiftrovia.app.MainActivity@6e58857 in: STOPPED
+11-28 09:04:18.968  5635  5635 V ActivityScenario: Update currentActivityStage to STOPPED, currentActivity=com.shiftrovia.app.MainActivity@6e58857
+11-28 09:04:18.987   496  5782 D HostConnection: HostConnection::get() New Host Connection established 0x77f106851e90, tid 5782
+11-28 09:04:18.988  1610  2092 W ThreadPoolDumper: Queue length for executor EventBus is now 11. Perhaps some tasks are too long, or the pool is too small.
+11-28 09:04:18.990   496  5782 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID_EMU_vulkan ANDROID_EMU_deferred_vulkan_commands ANDROID_EMU_vulkan_null_optional_strings ANDROID_EMU_vulkan_create_resources_with_requirements ANDROID_EMU_YUV_Cache ANDROID_EMU_vulkan_ignored_handles ANDROID_EMU_has_shared_slots_host_memory_allocator ANDROID_EMU_vulkan_free_memory_sync ANDROID_EMU_vulkan_shader_float16_int8 ANDROID_EMU_vulkan_async_queue_submit ANDROID_EMU_sync_buffer_data ANDROID_EMU_vulkan_async_qsri ANDROID_EMU_read_color_buffer_dma ANDROID_EMU_hwc_color_transform ANDROID_EMU_hwc_display_power_mode GL_OES_EGL_image_external_essl3 GL_OES_vertex_array_object GL_KHR_texture_compression_astc_ldr ANDROID_EMU_host_side_tracing ANDROID_EMU_gles_max_version_3_0
+11-28 09:04:18.991   496  5782 D EGL_emulation: eglCreateContext: 0x77f0f6929fc0: maj 3 min 0 rcv 3
+11-28 09:04:19.004   350   350 E Layer   : [Surface(name=Task=15)/@0x36643a5 - animation-leash#0] No local sync point found
+11-28 09:04:19.004   350   350 E Layer   : [Surface(name=Task=15)/@0x36643a5 - animation-leash#0] No local sync point found
+11-28 09:04:19.004   350   350 E Layer   : [Surface(name=Task=1)/@0x6108047 - animation-leash#0] No local sync point found
+11-28 09:04:19.004   350   350 E Layer   : [Surface(name=Task=1)/@0x6108047 - animation-leash#0] No local sync point found
+11-28 09:04:19.007   496  5782 D EGL_emulation: eglMakeCurrent: 0x77f0f6929fc0: ver 3 0 (tinfo 0x77f09699ead0) (first time)
+11-28 09:04:19.034  1610  2127 W LocationOracle: No location history returned by ContextManager
+11-28 09:04:19.048  1146  2790 W GCoreFlp: No location to return for getLastLocation()
+11-28 09:04:19.065  1610  1610 I BgTaskExecutorImpl: Starting EXCLUSIVE background task TNG_MINUS_ONE_SYNC.
+11-28 09:04:19.075  1610  2066 I TngMinusOneSync: Syncing TNG:-1
+11-28 09:04:19.084  1610  2099 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.googlequicksearchbox/files/sharedminusonemodule/shared/SharedMinusOneData.pb.tmp
+11-28 09:04:19.096  5635  5635 D LifecycleMonitor: Lifecycle status change: com.shiftrovia.app.MainActivity@6e58857 in: DESTROYED
+11-28 09:04:19.096  5635  5635 V ActivityScenario: Update currentActivityStage to DESTROYED, currentActivity=null
+11-28 09:04:19.099  5635  5655 D IdlingRegistry: Unregistering idling resources: [androidx.compose.ui.test.EspressoLink@505f767]
+11-28 09:04:19.104  5635  5655 I TestRunner: finished: manuallyEnteredPayslipAndCorrectionPreserveBothRevisions(com.shiftrovia.app.PayslipEntryTest)

@@ -1,0 +1,29 @@
+{
+  "method": "AI editorial corrections with deterministic terminology/placeholder checks",
+  "professionalReview": "NOT TESTED",
+  "correctedKeys": {
+    "de": 166,
+    "fr": 166,
+    "es": 166,
+    "it": 166,
+    "nl": 166,
+    "pl": 166,
+    "pt-rBR": 166,
+    "pt-rPT": 166,
+    "sv": 166,
+    "ja": 166
+  },
+  "regionalAliases": {
+    "fr-rCA": "fr",
+    "fr-rFR": "fr",
+    "es-rES": "es",
+    "b+es+419": "es",
+    "es-rMX": "es"
+  },
+  "sourceSha256": "74f098f64249911e429586dcffab482ba84a10450fd33de33bd7abf1774a2afb",
+  "tableSha256": {
+    "amazon-labels.tsv": "0461896051f127ac43b96c5437f54b0368c94be68630feceb6c45359fab8c4e1",
+    "amazon-guidance.tsv": "fb7f7cfcafdcc998de8d3e8c691cabb5de4f6e6b3993a3e3e25c28063614ea70",
+    "amazon-help-fragments.tsv": "962d8db594bc02ab58a45b94157b6d8cdb7ab7218c861d06903d8cfe5a8f9fc1"
+  }
+}

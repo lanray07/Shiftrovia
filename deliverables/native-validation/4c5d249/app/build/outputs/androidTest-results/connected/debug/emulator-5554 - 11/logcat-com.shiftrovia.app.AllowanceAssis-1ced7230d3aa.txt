@@ -1,0 +1,614 @@
+11-28 09:03:46.476  5635  5655 I TestRunner: started: richAssistantDraftIsReviewedAndSavedWithoutInventingEmployerOrCurrency(com.shiftrovia.app.AllowanceAssistantUiTest)
+11-28 09:03:46.503  5635  5655 W FileTestStorage: Output properties is not supported.
+11-28 09:03:46.503  5635  5655 E AndroidXTracer: enableTracing failed. You may need to upgrade your androidx.tracing:tracing version
+11-28 09:03:46.503  5635  5655 E AndroidXTracer: java.lang.NoSuchMethodError: No static method forceEnableAppTracing()V in class Landroidx/tracing/Trace; or its super classes (declaration of 'androidx.tracing.Trace' appears in /data/app/~~Hl8vPhJAc5i8cdp-OdIUGg==/com.shiftrovia.app-skFkhF6CemKPECpIdl3cGQ==/base.apk!classes8.dex)
+11-28 09:03:46.503  5635  5655 E AndroidXTracer: 	at androidx.test.platform.tracing.AndroidXTracer.enableTracing(AndroidXTracer.java:57)
+11-28 09:03:46.503  5635  5655 E AndroidXTracer: 	at androidx.test.platform.tracing.Tracing.<init>(Tracing.java:53)
+11-28 09:03:46.503  5635  5655 E AndroidXTracer: 	at androidx.test.platform.tracing.Tracing.<clinit>(Tracing.java:49)
+11-28 09:03:46.503  5635  5655 E AndroidXTracer: 	at androidx.test.platform.tracing.Tracing.getInstance(Tracing.java:62)
+11-28 09:03:46.503  5635  5655 E AndroidXTracer: 	at androidx.test.espresso.base.BaseLayerModule.providesTracing(BaseLayerModule.java:1)
+11-28 09:03:46.503  5635  5655 E AndroidXTracer: 	at androidx.test.espresso.base.BaseLayerModule_ProvidesTracingFactory.providesTracing(BaseLayerModule_ProvidesTracingFactory.java:1)
+11-28 09:03:46.503  5635  5655 E AndroidXTracer: 	at androidx.test.espresso.base.BaseLayerModule_ProvidesTracingFactory.get(BaseLayerModule_ProvidesTracingFactory.java:1)
+11-28 09:03:46.503  5635  5655 E AndroidXTracer: 	at androidx.test.espresso.base.BaseLayerModule_ProvidesTracingFactory.get(BaseLayerModule_ProvidesTracingFactory.java:2)
+11-28 09:03:46.503  5635  5655 E AndroidXTracer: 	at androidx.test.espresso.core.internal.deps.dagger.internal.DoubleCheck.get(DoubleCheck.java:6)
+11-28 09:03:46.503  5635  5655 E AndroidXTracer: 	at androidx.test.espresso.base.IdlingResourceRegistry_Factory.get(IdlingResourceRegistry_Factory.java:1)
+11-28 09:03:46.503  5635  5655 E AndroidXTracer: 	at androidx.test.espresso.base.IdlingResourceRegistry_Factory.get(IdlingResourceRegistry_Factory.java:2)
+11-28 09:03:46.503  5635  5655 E AndroidXTracer: 	at androidx.test.espresso.core.internal.deps.dagger.internal.DoubleCheck.get(DoubleCheck.java:6)
+11-28 09:03:46.503  5635  5655 E AndroidXTracer: 	at androidx.test.espresso.DaggerBaseLayerComponent$BaseLayerComponentImpl.idlingResourceRegistry(DaggerBaseLayerComponent.java:1)
+11-28 09:03:46.503  5635  5655 E AndroidXTracer: 	at androidx.test.espresso.Espresso.<clinit>(Espresso.java:3)
+11-28 09:03:46.503  5635  5655 E AndroidXTracer: 	at androidx.test.espresso.Espresso.onIdle(Espresso.java:1)
+11-28 09:03:46.503  5635  5655 E AndroidXTracer: 	at androidx.compose.ui.test.EspressoLink_androidKt.runEspressoOnIdle(EspressoLink.android.kt:92)
+11-28 09:03:46.503  5635  5655 E AndroidXTracer: 	at androidx.compose.ui.test.EspressoLink.runUntilIdle(EspressoLink.android.kt:79)
+11-28 09:03:46.503  5635  5655 E AndroidXTracer: 	at androidx.compose.ui.test.AndroidComposeUiTestEnvironment.runTest(ComposeUiTest.android.kt:326)
+11-28 09:03:46.503  5635  5655 E AndroidXTracer: 	at androidx.compose.ui.test.junit4.AndroidComposeTestRule$apply$1.evaluate(AndroidComposeTestRule.android.kt:271)
+11-28 09:03:46.503  5635  5655 E AndroidXTracer: 	at org.junit.runners.ParentRunner$3.evaluate(ParentRunner.java:306)
+11-28 09:03:46.503  5635  5655 E AndroidXTracer: 	at org.junit.runners.BlockJUnit4ClassRunner$1.evaluate(BlockJUnit4ClassRunner.java:100)
+11-28 09:03:46.503  5635  5655 E AndroidXTracer: 	at org.junit.runners.ParentRunner.runLeaf(ParentRunner.java:366)
+11-28 09:03:46.503  5635  5655 E AndroidXTracer: 	at org.junit.runners.BlockJUnit4ClassRunner.runChild(BlockJUnit4ClassRunner.java:103)
+11-28 09:03:46.503  5635  5655 E AndroidXTracer: 	at org.junit.runners.BlockJUnit4ClassRunner.runChild(BlockJUnit4ClassRunner.java:63)
+11-28 09:03:46.503  5635  5655 E AndroidXTracer: 	at org.junit.runners.ParentRunner$4.run(ParentRunner.java:331)
+11-28 09:03:46.503  5635  5655 E AndroidXTracer: 	at org.junit.runners.ParentRunner$1.schedule(ParentRunner.java:79)
+11-28 09:03:46.503  5635  5655 E AndroidXTracer: 	at org.junit.runners.ParentRunner.runChildren(ParentRunner.java:329)
+11-28 09:03:46.503  5635  5655 E AndroidXTracer: 	at org.junit.runners.ParentRunner.access$100(ParentRunner.java:66)
+11-28 09:03:46.503  5635  5655 E AndroidXTracer: 	at org.junit.runners.ParentRunner$2.evaluate(ParentRunner.java:293)
+11-28 09:03:46.503  5635  5655 E AndroidXTracer: 	at org.junit.runners.ParentRunner$3.evaluate(ParentRunner.java:306)
+11-28 09:03:46.503  5635  5655 E AndroidXTracer: 	at org.junit.runners.ParentRunner.run(ParentRunner.java:413)
+11-28 09:03:46.503  5635  5655 E AndroidXTracer: 	at androidx.test.ext.junit.runners.AndroidJUnit4.run(AndroidJUnit4.java:162)
+11-28 09:03:46.503  5635  5655 E AndroidXTracer: 	at org.junit.runners.Suite.runChild(Suite.java:128)
+11-28 09:03:46.503  5635  5655 E AndroidXTracer: 	at org.junit.runners.Suite.runChild(Suite.java:27)
+11-28 09:03:46.503  5635  5655 E AndroidXTracer: 	at org.junit.runners.ParentRunner$4.run(ParentRunner.java:331)
+11-28 09:03:46.503  5635  5655 E AndroidXTracer: 	at org.junit.runners.ParentRunner$1.schedule(ParentRunner.java:79)
+11-28 09:03:46.503  5635  5655 E AndroidXTracer: 	at org.junit.runners.ParentRunner.runChildren(ParentRunner.java:329)
+11-28 09:03:46.503  5635  5655 E AndroidXTracer: 	at org.junit.runners.ParentRunner.access$100(ParentRunner.java:66)
+11-28 09:03:46.503  5635  5655 E AndroidXTracer: 	at org.junit.runners.ParentRunner$2.evaluate(ParentRunner.java:293)
+11-28 09:03:46.503  5635  5655 E AndroidXTracer: 	at org.junit.runners.ParentRunner$3.evaluate(ParentRunner.java:306)
+11-28 09:03:46.503  5635  5655 E AndroidXTracer: 	at org.junit.runners.ParentRunner.run(ParentRunner.java:413)
+11-28 09:03:46.503  5635  5655 E AndroidXTracer: 	at org.junit.runner.JUnitCore.run(JUnitCore.java:137)
+11-28 09:03:46.503  5635  5655 E AndroidXTracer: 	at org.junit.runner.JUnitCore.run(JUnitCore.java:115)
+11-28 09:03:46.503  5635  5655 E AndroidXTracer: 	at androidx.test.internal.runner.TestExecutor.execute(TestExecutor.java:68)
+11-28 09:03:46.503  5635  5655 E AndroidXTracer: 	at androidx.test.internal.runner.TestExecutor.execute(TestExecutor.java:59)
+11-28 09:03:46.503  5635  5655 E AndroidXTracer: 	at androidx.test.runner.AndroidJUnitRunner.onStart(AndroidJUnitRunner.java:463)
+11-28 09:03:46.503  5635  5655 E AndroidXTracer: 	at android.app.Instrumentation$InstrumentationThread.run(Instrumentation.java:2205)
+11-28 09:03:46.503  5635  5655 I Tracing : Tracer added: class androidx.test.platform.tracing.AndroidXTracer
+11-28 09:03:46.507  5635  5635 D EventInjectionStrategy: Creating injection strategy with input manager.
+11-28 09:03:46.507  5635  5635 W .shiftrovia.ap: Accessing hidden method Landroid/hardware/input/InputManager;->getInstance()Landroid/hardware/input/InputManager; (greylist, reflection, allowed)
+11-28 09:03:46.507  5635  5635 W .shiftrovia.ap: Accessing hidden method Landroid/hardware/input/InputManager;->injectInputEvent(Landroid/view/InputEvent;I)Z (greylist, reflection, allowed)
+11-28 09:03:46.507  5635  5635 W .shiftrovia.ap: Accessing hidden field Landroid/hardware/input/InputManager;->INJECT_INPUT_EVENT_MODE_WAIT_FOR_FINISH:I (greylist, reflection, allowed)
+11-28 09:03:46.511  5635  5635 W .shiftrovia.ap: Accessing hidden method Landroid/os/MessageQueue;->next()Landroid/os/Message; (greylist, reflection, allowed)
+11-28 09:03:46.511  5635  5635 W .shiftrovia.ap: Accessing hidden field Landroid/os/MessageQueue;->mMessages:Landroid/os/Message; (greylist, reflection, allowed)
+11-28 09:03:46.511  5635  5635 W .shiftrovia.ap: Accessing hidden method Landroid/os/Message;->recycleUnchecked()V (greylist, reflection, allowed)
+11-28 09:03:46.511  5635  5655 D IdlingRegistry: Registering idling resources: [androidx.compose.ui.test.EspressoLink@5712526]
+11-28 09:03:46.583  5635  5655 W Settings: Setting always_finish_activities has moved from android.provider.Settings.System to android.provider.Settings.Global, returning read-only value.
+11-28 09:03:46.587   496   529 D EventSequenceValidator: Transition from ACTIVITY_FINISHED to INTENT_STARTED
+11-28 09:03:46.599   416   416 I perfetto: ing_service_impl.cc:758 Configured tracing session 5, #sources:1, duration:5000 ms, #buffers:1, total buffer size:4096 KB, total sessions:1, uid:1071 session name: ""
+11-28 09:03:46.600   415   415 I perfetto: probes_producer.cc:230  Ftrace setup (target_buf=5)
+11-28 09:03:46.615   415   415 I perfetto: ftrace_procfs.cc:176    enabled ftrace
+11-28 09:03:46.621   496   529 D EventSequenceValidator: Transition from INTENT_STARTED to ACTIVITY_LAUNCHED
+11-28 09:03:46.669   496  2187 W ImageReader_JNI: Unable to acquire a buffer item, very likely client tried to acquire more than maxImages buffers
+11-28 09:03:46.730  1322  1322 W GoogleInputMethodService: GoogleInputMethodService.onConfigurationChanged():1401 onConfigurationChanged() : NewConfig = {1.0 310mcc260mnc [en_US] ldltr sw800dp w1280dp h728dp 240dpi xlrg land finger qwerty/v/v -nav/h winConfig={ mBounds=Rect(0, 0 - 1920, 1200) mAppBounds=Rect(0, 0 - 1920, 1128) mWindowingMode=fullscreen mDisplayWindowingMode=fullscreen mActivityType=undefined mAlwaysOnTop=undefined mRotation=ROTATION_0} s.141}
+11-28 09:03:46.733  1322  1322 W KeyboardModeManager: KeyboardModeManager.setInputView():302 setInputView() : inputView = null
+11-28 09:03:46.734  1322  1322 I GoogleInputMethodService: GoogleInputMethodService.initializeKeyboardTheme():1171 Apply keyboard theme: theme_border_stylesheet_googleblue_materiallight_assets:theme_package_metadata_google_blue_light.binarypb_land
+11-28 09:03:46.740  1322  1322 I Environment: Environment.getDeviceMode():694 Get device mode by ui mode:1 and smallestScreenWidthDp:800
+11-28 09:03:46.740  1322  1322 I chatty  : uid=10131(com.google.android.inputmethod.latin) identical 4 lines
+11-28 09:03:46.740  1322  1322 I Environment: Environment.getDeviceMode():694 Get device mode by ui mode:1 and smallestScreenWidthDp:800
+11-28 09:03:46.762  1322  1322 I KeyboardViewUtil: KeyboardViewUtil.getKeyboardHeightRatio():128 systemKeyboardHeightRatio:1.000000; userKeyboardHeightRatio:1.000000.
+11-28 09:03:46.765   496   529 W system_server: Long monitor contention with owner ActivityManager (535) at void com.android.server.am.ActivityManagerService.notifyPackageUse(java.lang.String, int)(ActivityManagerService.java:3134) waiters=0 in void com.android.server.am.ActivityManagerService$LocalService.updateBatteryStats(android.content.ComponentName, int, int, boolean) for 139ms
+11-28 09:03:46.774  1322  1322 W SessionManager: SessionManager.beginSession():53 Try to begin an already begun session [INPUT_SESSION], end it first
+11-28 09:03:46.778  1405  5531 I Vision  : Requesting optional module download of ocr.
+11-28 09:03:46.778  1405  5531 I Vision  : Checking for download completion for 140184 -- ocr
+11-28 09:03:46.781   922   980 D DefaultDisplay: Available size changed from [Point(1200, 1092), Point(1920, 1812)] to [Point(1200, 1011), Point(1920, 1731)]
+11-28 09:03:46.783  1322  1322 I Environment: Environment.getDeviceMode():694 Get device mode by ui mode:1 and smallestScreenWidthDp:800
+11-28 09:03:46.783  1322  1322 I Environment: Environment.getDeviceMode():694 Get device mode by ui mode:1 and smallestScreenWidthDp:800
+11-28 09:03:46.799   922   922 D ConfigMonitor: Available size changed from [Point(1200, 1011), Point(1920, 1731)] to [Point(1200, 1092), Point(1920, 1812)]
+11-28 09:03:46.802  5635  5635 D LifecycleMonitor: Lifecycle status change: com.shiftrovia.app.MainActivity@980c0ba in: PRE_ON_CREATE
+11-28 09:03:46.803  5635  5635 V ActivityScenario: Activity lifecycle changed event received but ignored because the reported transition was not ON_CREATE while the last known transition was PRE_ON_CREATE
+11-28 09:03:46.872  5635  5635 D LifecycleMonitor: Lifecycle status change: com.shiftrovia.app.MainActivity@980c0ba in: CREATED
+11-28 09:03:46.872  5635  5635 V ActivityScenario: Update currentActivityStage to CREATED, currentActivity=com.shiftrovia.app.MainActivity@980c0ba
+11-28 09:03:46.874  5635  5635 D LifecycleMonitor: Lifecycle status change: com.shiftrovia.app.MainActivity@980c0ba in: STARTED
+11-28 09:03:46.874  5635  5635 V ActivityScenario: Update currentActivityStage to STARTED, currentActivity=com.shiftrovia.app.MainActivity@980c0ba
+11-28 09:03:46.876  5635  5669 D libEGL  : loaded /vendor/lib64/egl/libEGL_emulation.so
+11-28 09:03:46.877  5635  5669 D libEGL  : loaded /vendor/lib64/egl/libGLESv1_CM_emulation.so
+11-28 09:03:46.878  5635  5669 D libEGL  : loaded /vendor/lib64/egl/libGLESv2_emulation.so
+11-28 09:03:46.888  5635  5635 D LifecycleMonitor: Lifecycle status change: com.shiftrovia.app.MainActivity@980c0ba in: RESUMED
+11-28 09:03:46.888  5635  5635 V ActivityScenario: Update currentActivityStage to RESUMED, currentActivity=com.shiftrovia.app.MainActivity@980c0ba
+11-28 09:03:46.914  1610  2972 I PBSessionCacheImpl: Deleted sessionId[7082650739401633] from persistence.
+11-28 09:03:46.969   705   705 D NavigationModeController: getCurrentInteractionMode: mode=0 contextUser=0
+11-28 09:03:46.970   705   705 D StatusBar: disable<e i a s b h r c s > disable2<q i n >
+11-28 09:03:46.972   922  1960 E FrameEvents: updateAcquireFence: Did not find frame.
+11-28 09:03:46.974   705   705 D NavigationModeController: getCurrentInteractionMode: mode=0 contextUser=0
+11-28 09:03:46.981   705   705 D NavigationModeController: getCurrentUserContext: contextUser=0 currentUser=0
+11-28 09:03:46.982   705   705 D NavigationModeController: getCurrentInteractionMode: mode=0 contextUser=0
+11-28 09:03:47.002   922  1960 E FrameEvents: updateAcquireFence: Did not find frame.
+11-28 09:03:47.008  1610  2066 W SearchServiceCore: Abort, client detached.
+11-28 09:03:47.012   705   705 D NavigationModeController: getCurrentUserContext: contextUser=0 currentUser=0
+11-28 09:03:47.023   922   983 D LoaderTask: loadWorkspace: loading default favorites
+11-28 09:03:47.027   922   983 D LoaderTask: loadWorkspace: loading default favorites
+11-28 09:03:47.047  1610  2066 I MicroDetectionState: Should stop hotword detection immediately - false
+11-28 09:03:47.196  5635  5635 I TextToSpeech: Sucessfully bound to com.google.android.tts
+11-28 09:03:47.202  1610  1610 W PhoneWindow: Previously focused view reported id 2131431831 during save, but can't be found during restore.
+11-28 09:03:47.222   285   285 D Zygote  : Forked child process 5678
+11-28 09:03:47.236  5678  5678 W gle.android.tt: Unexpected CPU variant for X86 using defaults: x86_64
+11-28 09:03:47.266   397   406 I adbd    : jdwp connection from 5678
+11-28 09:03:47.269  5678  5678 D ApplicationLoaders: Returning zygote-cached class loader: /system/framework/android.test.base.jar
+11-28 09:03:47.273  5678  5678 I gle.android.tt: The ClassLoaderContext is a special shared library.
+11-28 09:03:47.273  5678  5678 D nativeloader: classloader namespace configured for unbundled product apk. library_path=/product/app/GoogleTTS/lib/x86_64:/product/app/GoogleTTS/GoogleTTS.apk!/lib/x86_64:/product/lib64:/system/product/lib64
+11-28 09:03:47.278  5678  5678 D NetworkSecurityConfig: No Network Security Config specified, using platform default
+11-28 09:03:47.278  5678  5678 D NetworkSecurityConfig: No Network Security Config specified, using platform default
+11-28 09:03:47.284  5678  5678 I MultiDex: VM with version 2.1.0 has multidex support
+11-28 09:03:47.284  5678  5678 I MultiDex: install
+11-28 09:03:47.284  5678  5678 I MultiDex: VM has multidex support, MultiDex support library is disabled.
+11-28 09:03:47.284  5678  5678 I CarUiInstaller: CarUiInstaller started for com.google.android.tts
+11-28 09:03:47.287   705   889 D EglHelper: createEglContext start
+11-28 09:03:47.293   705   889 D EGL_emulation: eglCreateContext: 0x77f0f692d610: maj 3 min 0 rcv 3
+11-28 09:03:47.293   705   889 D EglHelper: createEglContext done
+11-28 09:03:47.293   705   889 D EglHelper: createEglSurface start
+11-28 09:03:47.296   705   889 D EglHelper: createEglSurface done
+11-28 09:03:47.299  5678  5678 I TetheringManager: registerTetheringEventCallback:com.google.android.tts
+11-28 09:03:47.302  5678  5678 I TTS.PattsJniLoader: Loading library tts_android
+11-28 09:03:47.322   705   705 W View    : requestLayout() improperly called by com.android.keyguard.AlphaOptimizedLinearLayout{576a933 V.E...... ......ID 4,0-27,33 #7f0a050b app:id/wifi_group} during layout: running second layout pass
+11-28 09:03:47.325   705   705 W View    : requestLayout() improperly called by com.android.keyguard.AlphaOptimizedLinearLayout{f0cf4e4 V.E...... ......ID 4,0-27,33 #7f0a050b app:id/wifi_group} during layout: running second layout pass
+11-28 09:03:47.337  5635  5667 D HostConnection: HostConnection::get() New Host Connection established 0x77f10684a690, tid 5667
+11-28 09:03:47.344  5635  5667 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID_EMU_vulkan ANDROID_EMU_deferred_vulkan_commands ANDROID_EMU_vulkan_null_optional_strings ANDROID_EMU_vulkan_create_resources_with_requirements ANDROID_EMU_YUV_Cache ANDROID_EMU_vulkan_ignored_handles ANDROID_EMU_has_shared_slots_host_memory_allocator ANDROID_EMU_vulkan_free_memory_sync ANDROID_EMU_vulkan_shader_float16_int8 ANDROID_EMU_vulkan_async_queue_submit ANDROID_EMU_sync_buffer_data ANDROID_EMU_vulkan_async_qsri ANDROID_EMU_read_color_buffer_dma ANDROID_EMU_hwc_color_transform ANDROID_EMU_hwc_display_power_mode GL_OES_EGL_image_external_essl3 GL_OES_vertex_array_object GL_KHR_texture_compression_astc_ldr ANDROID_EMU_host_side_tracing ANDROID_EMU_gles_max_version_3_0
+11-28 09:03:47.348   162   162 I hwservicemanager: getTransport: Cannot find entry android.hardware.configstore@1.0::ISurfaceFlingerConfigs/default in either framework or device manifest.
+11-28 09:03:47.351  5635  5667 D EGL_emulation: eglCreateContext: 0x77f0f68789c0: maj 3 min 0 rcv 3
+11-28 09:03:47.352  5635  5667 D EGL_emulation: eglMakeCurrent: 0x77f0f68789c0: ver 3 0 (tinfo 0x77f09689bc00) (first time)
+11-28 09:03:47.377   705  1870 D HostConnection: HostConnection::get() New Host Connection established 0x77f1068bc150, tid 1870
+11-28 09:03:47.379   705  1870 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID_EMU_vulkan ANDROID_EMU_deferred_vulkan_commands ANDROID_EMU_vulkan_null_optional_strings ANDROID_EMU_vulkan_create_resources_with_requirements ANDROID_EMU_YUV_Cache ANDROID_EMU_vulkan_ignored_handles ANDROID_EMU_has_shared_slots_host_memory_allocator ANDROID_EMU_vulkan_free_memory_sync ANDROID_EMU_vulkan_shader_float16_int8 ANDROID_EMU_vulkan_async_queue_submit ANDROID_EMU_sync_buffer_data ANDROID_EMU_vulkan_async_qsri ANDROID_EMU_read_color_buffer_dma ANDROID_EMU_hwc_color_transform ANDROID_EMU_hwc_display_power_mode GL_OES_EGL_image_external_essl3 GL_OES_vertex_array_object GL_KHR_texture_compression_astc_ldr ANDROID_EMU_host_side_tracing ANDROID_EMU_gles_max_version_3_0
+11-28 09:03:47.380   705  1870 D EGL_emulation: eglCreateContext: 0x77f0f693d520: maj 3 min 0 rcv 3
+11-28 09:03:47.383   705  1870 D EGL_emulation: eglMakeCurrent: 0x77f0f693d520: ver 3 0 (tinfo 0x77f0968b9c90) (first time)
+11-28 09:03:47.385   162   162 I hwservicemanager: getTransport: Cannot find entry android.hardware.graphics.mapper@4.0::IMapper/default in either framework or device manifest.
+11-28 09:03:47.385  5635  5667 I Gralloc4: mapper 4.x is not supported
+11-28 09:03:47.386  5635  5667 D HostConnection: createUnique: call
+11-28 09:03:47.386  5635  5667 D HostConnection: HostConnection::get() New Host Connection established 0x77f106848b90, tid 5667
+11-28 09:03:47.397  5635  5667 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID_EMU_vulkan ANDROID_EMU_deferred_vulkan_commands ANDROID_EMU_vulkan_null_optional_strings ANDROID_EMU_vulkan_create_resources_with_requirements ANDROID_EMU_YUV_Cache ANDROID_EMU_vulkan_ignored_handles ANDROID_EMU_has_shared_slots_host_memory_allocator ANDROID_EMU_vulkan_free_memory_sync ANDROID_EMU_vulkan_shader_float16_int8 ANDROID_EMU_vulkan_async_queue_submit ANDROID_EMU_sync_buffer_data ANDROID_EMU_vulkan_async_qsri ANDROID_EMU_read_color_buffer_dma ANDROID_EMU_hwc_color_transform ANDROID_EMU_hwc_display_power_mode GL_OES_EGL_image_external_essl3 GL_OES_vertex_array_object GL_KHR_texture_compression_astc_ldr ANDROID_EMU_host_side_tracing ANDROID_EMU_gles_max_version_3_0
+11-28 09:03:47.487  5678  5678 I TTS.Analytics: Running on TYPE_PHONE
+11-28 09:03:47.504  5678  5699 W gle.android.tt: Accessing hidden field Ljava/util/Collections$SynchronizedCollection;->mutex:Ljava/lang/Object; (greylist-max-o, reflection, denied)
+11-28 09:03:47.504  5678  5699 W gle.android.tt: Accessing hidden method Ljava/util/Collections$SynchronizedSet;-><init>(Ljava/util/Set;Ljava/lang/Object;)V (greylist-max-o, reflection, denied)
+11-28 09:03:47.504  5678  5699 W gle.android.tt: Accessing hidden method Ljava/util/Collections$SynchronizedCollection;-><init>(Ljava/util/Collection;Ljava/lang/Object;)V (greylist-max-o, reflection, denied)
+11-28 09:03:47.509  5678  5700 I TTS.PrimesApiImpl: background initialization
+11-28 09:03:47.542  5678  5678 I TTS.VoiceDataDownloader: fetchVoiceInternal en-us
+11-28 09:03:47.547  5678  5678 I TTS.GoogleTTSService: Creating Google TTS service, version 22.10.313224691
+11-28 09:03:47.554  5678  5704 I TTS.VoiceDataDownloader: Not already initialized. Initializing Superpacks.
+11-28 09:03:47.563  5678  5704 I TTS.VoiceDataDownloader: Superpack object built.
+11-28 09:03:47.563  5678  5704 I TTS.VoiceDataDownloader: Superpack slicing strategy registered
+11-28 09:03:47.563  5678  5704 I TTS.VoiceDataDownloader: Superpack quota set for all voices.
+11-28 09:03:47.564  5678  5704 I TTS.VoiceDataDownloader: Got bundled voice en-us-x-sfg-r19
+11-28 09:03:47.578  5678  5678 I TTS.VoiceGenerator: Get absoluteFilePath null
+11-28 09:03:47.579  5678  5678 I chatty  : uid=10130(com.google.android.tts) identical 31 lines
+11-28 09:03:47.579  5678  5678 I TTS.VoiceGenerator: Get absoluteFilePath null
+11-28 09:03:47.580  5678  5678 I TTS.VoiceDataDownloader: voicesToFetch en-us
+11-28 09:03:47.580  5678  5678 I TTS.VoiceDataDownloader: fetchVoiceInternal en-us
+11-28 09:03:47.581  5678  5678 W TTS.Dispatcher: No local or network voice found, failing dispatch
+11-28 09:03:47.597  5678  5678 I TTS.GoogleTTSServiceImp: currentLocale = en-US
+11-28 09:03:47.628  5678  5708 I SP      : Creating database superpacks.db, version 16
+11-28 09:03:47.631  5678  5708 I SP      : Registering ttsvoices.528, url: null, constraints: *:*, flags: *, requested: 528, current: -1
+11-28 09:03:47.821   705   721 I ndroid.systemu: NativeAlloc concurrent copying GC freed 215187(10MB) AllocSpace objects, 57(1460KB) LOS objects, 49% free, 8914KB/17MB, paused 19us total 497.706ms
+11-28 09:03:47.826  5635  5647 I .shiftrovia.ap: Background young concurrent copying GC freed 126719(7496KB) AllocSpace objects, 2(104KB) LOS objects, 83% free, 4854KB/28MB, paused 102us total 101.501ms
+11-28 09:03:47.906  5635  5667 I OpenGLRenderer: Davey! duration=1001ms; Flags=1, IntendedVsync=130310689623, Vsync=130310689623, OldestInputEvent=9223372036854775807, NewestInputEvent=0, HandleInputStart=130311296316, AnimationStart=130311298419, PerformTraversalsStart=130311299440, DrawStart=130808270109, SyncQueued=130830627054, SyncStart=130831520833, IssueDrawCommandsStart=130831597397, SwapBuffers=131231266845, FrameCompleted=131312874397, DequeueBufferDuration=26930, QueueBufferDuration=228649, GpuCompleted=0,
+11-28 09:03:47.907  5635  5635 I Choreographer: Skipped 59 frames!  The application may be doing too much work on its main thread.
+11-28 09:03:47.911   350  1256 W ServiceManager: Permission failure: android.permission.ACCESS_SURFACE_FLINGER from uid=10167 pid=5635
+11-28 09:03:47.912   350  1256 D PermissionCache: checking android.permission.ACCESS_SURFACE_FLINGER for uid=10167 => denied (193 us)
+11-28 09:03:47.912   496   534 D ArtManagerInternalImpl: /data/misc/iorapd/com.shiftrovia.app/5/com.shiftrovia.app.MainActivity/compiled_traces/compiled_trace.pb doesn't exist
+11-28 09:03:47.913   496   529 D EventSequenceValidator: Transition from ACTIVITY_LAUNCHED to ACTIVITY_FINISHED
+11-28 09:03:47.915  5635  5635 I TextToSpeech: Connected to ComponentInfo{com.google.android.tts/com.google.android.tts.service.GoogleTTSService}
+11-28 09:03:47.934  5678  5695 W TTS.Dispatcher: The requested voice is not available for this app identifier
+11-28 09:03:47.934  5678  5695 I TTS.GoogleTTSServiceImp: currentLocale = en-US
+11-28 09:03:47.961  5678  5695 W TTS.Dispatcher: The requested voice is not available for this app identifier
+11-28 09:03:47.962  5678  5695 I TTS.GoogleTTSServiceImp: For default lang en-us is name en-US-language (en-us-x-sfg-server)
+11-28 09:03:47.963  5635  5712 I TextToSpeech: Set up connection to ComponentInfo{com.google.android.tts/com.google.android.tts.service.GoogleTTSService}
+11-28 09:03:47.986   496   534 I ActivityTaskManager: Displayed com.shiftrovia.app/.MainActivity: +1s325ms
+11-28 09:03:48.037  5678  5708 I SP      : Successfully got manifest for ttsvoices-manifest: manifests:ttsvoices-528
+11-28 09:03:48.089  5678  5704 I TTS.VoiceDataDownloader: Initialization success: true
+11-28 09:03:48.089  5678  5704 I TTS.GoogleTTSApplicatio: VoiceDataDownloader initialized success true
+11-28 09:03:48.089  5678  5704 I TTS.VoiceDataDownloader: Superpacks created and default voices checked.
+11-28 09:03:48.095  5678  5704 I TTS.VoiceDataDownloader: Superpacks created and default voices checked.
+11-28 09:03:48.096  5678  5704 I TTS.VoiceDataDownloader: Download of en-us started.
+11-28 09:03:48.096  5678  5704 I TTS.VoiceDataManager: Delete the old data directory successfully.
+11-28 09:03:48.096  5678  5704 I TTS.VoiceDataManager: start to download voice en-us
+11-28 09:03:48.096  5678  5704 I TTS.VoiceDataDownloader: Download of en-us started.
+11-28 09:03:48.096  5678  5704 I TTS.VoiceDataDownloader: Registered slicing strategy for en-us
+11-28 09:03:48.096  5678  5704 I TTS.VoiceDataDownloader: Getting pack name en-us-x-sfg-r19
+11-28 09:03:48.096  5678  5704 I TTS.VoiceDataDownloader: Adding pack en-us-x-sfg-r19 to superpack.
+11-28 09:03:48.096  5678  5704 I TTS.VoiceDataDownloader: Getting pack name en-us-x-hol-r19
+11-28 09:03:48.096  5678  5704 I TTS.VoiceDataDownloader: Adding pack en-us-x-hol-r19 to superpack.
+11-28 09:03:48.096  5678  5704 I TTS.VoiceDataDownloader: Getting pack name en-us-x-hol-wavernn-r19
+11-28 09:03:48.096  5678  5704 I TTS.VoiceDataDownloader: Adding pack en-us-x-hol-wavernn-r19 to superpack.
+11-28 09:03:48.096  5678  5704 I TTS.VoiceDataDownloader: Getting pack name en-us-x-jmp-r19
+11-28 09:03:48.096  5678  5704 I TTS.VoiceDataDownloader: Adding pack en-us-x-jmp-r19 to superpack.
+11-28 09:03:48.096  5678  5704 I TTS.VoiceDataDownloader: Getting pack name en-us-x-jmp-wavernn-r19
+11-28 09:03:48.096  5678  5704 I TTS.VoiceDataDownloader: Adding pack en-us-x-jmp-wavernn-r19 to superpack.
+11-28 09:03:48.096  5678  5704 I TTS.VoiceDataDownloader: Getting pack name en-us-x-iod-r19
+11-28 09:03:48.096  5678  5704 I TTS.VoiceDataDownloader: Adding pack en-us-x-iod-r19 to superpack.
+11-28 09:03:48.096  5678  5704 I TTS.VoiceDataDownloader: Getting pack name en-us-x-iof-r19
+11-28 09:03:48.096  5678  5704 I TTS.VoiceDataDownloader: Adding pack en-us-x-iof-r19 to superpack.
+11-28 09:03:48.096  5678  5704 I TTS.VoiceDataDownloader: Getting pack name en-us-x-ioh-r19
+11-28 09:03:48.096  5678  5704 I TTS.VoiceDataDownloader: Adding pack en-us-x-ioh-r19 to superpack.
+11-28 09:03:48.096  5678  5704 I TTS.VoiceDataDownloader: Getting pack name en-us-x-ioj-r19
+11-28 09:03:48.096  5678  5704 I TTS.VoiceDataDownloader: Adding pack en-us-x-ioj-r19 to superpack.
+11-28 09:03:48.096  5678  5704 I TTS.VoiceDataDownloader: Getting pack name en-us-x-tme-r19
+11-28 09:03:48.096  5678  5704 I TTS.VoiceDataDownloader: Adding pack en-us-x-tme-r19 to superpack.
+11-28 09:03:48.096  5678  5704 I TTS.VoiceDataDownloader: Getting pack name en-us-x-tpd-r19
+11-28 09:03:48.096  5678  5704 I TTS.VoiceDataDownloader: Adding pack en-us-x-tpd-r19 to superpack.
+11-28 09:03:48.096  5678  5704 I TTS.VoiceDataDownloader: Getting pack name en-us-x-afh-r19
+11-28 09:03:48.096  5678  5704 I TTS.VoiceDataDownloader: Adding pack en-us-x-afh-r19 to superpack.
+11-28 09:03:48.097  5678  5704 I TTS.VoiceDataDownloader: Getting pack name en-us-x-fis-r19
+11-28 09:03:48.097  5678  5704 I TTS.VoiceDataDownloader: Adding pack en-us-x-fis-r19 to superpack.
+11-28 09:03:48.097  5678  5704 I TTS.VoiceDataDownloader: Registered slicing strategy for en-us
+11-28 09:03:48.097  5678  5704 I TTS.VoiceDataDownloader: Getting pack name en-us-x-sfg-r19
+11-28 09:03:48.097  5678  5704 I TTS.VoiceDataDownloader: Adding pack en-us-x-sfg-r19 to superpack.
+11-28 09:03:48.097  5678  5704 I TTS.VoiceDataDownloader: Getting pack name en-us-x-hol-r19
+11-28 09:03:48.097  5678  5704 I TTS.VoiceDataDownloader: Adding pack en-us-x-hol-r19 to superpack.
+11-28 09:03:48.097  5678  5704 I TTS.VoiceDataDownloader: Getting pack name en-us-x-hol-wavernn-r19
+11-28 09:03:48.097  5678  5704 I TTS.VoiceDataDownloader: Adding pack en-us-x-hol-wavernn-r19 to superpack.
+11-28 09:03:48.097  5678  5704 I TTS.VoiceDataDownloader: Getting pack name en-us-x-jmp-r19
+11-28 09:03:48.097  5678  5704 I TTS.VoiceDataDownloader: Adding pack en-us-x-jmp-r19 to superpack.
+11-28 09:03:48.097  5678  5704 I TTS.VoiceDataDownloader: Getting pack name en-us-x-jmp-wavernn-r19
+11-28 09:03:48.097  5678  5704 I TTS.VoiceDataDownloader: Adding pack en-us-x-jmp-wavernn-r19 to superpack.
+11-28 09:03:48.097  5678  5704 I TTS.VoiceDataDownloader: Getting pack name en-us-x-iod-r19
+11-28 09:03:48.099  5678  5704 I TTS.VoiceDataDownloader: Adding pack en-us-x-iod-r19 to superpack.
+11-28 09:03:48.099  5678  5704 I TTS.VoiceDataDownloader: Getting pack name en-us-x-iof-r19
+11-28 09:03:48.099  5678  5704 I TTS.VoiceDataDownloader: Adding pack en-us-x-iof-r19 to superpack.
+11-28 09:03:48.099  5678  5704 I TTS.VoiceDataDownloader: Getting pack name en-us-x-ioh-r19
+11-28 09:03:48.099  5678  5704 I TTS.VoiceDataDownloader: Adding pack en-us-x-ioh-r19 to superpack.
+11-28 09:03:48.099  5678  5704 I TTS.VoiceDataDownloader: Getting pack name en-us-x-ioj-r19
+11-28 09:03:48.099  5678  5704 I TTS.VoiceDataDownloader: Adding pack en-us-x-ioj-r19 to superpack.
+11-28 09:03:48.099  5678  5704 I TTS.VoiceDataDownloader: Getting pack name en-us-x-tme-r19
+11-28 09:03:48.099  5678  5704 I TTS.VoiceDataDownloader: Adding pack en-us-x-tme-r19 to superpack.
+11-28 09:03:48.099  5678  5704 I TTS.VoiceDataDownloader: Getting pack name en-us-x-tpd-r19
+11-28 09:03:48.099  5678  5704 I TTS.VoiceDataDownloader: Adding pack en-us-x-tpd-r19 to superpack.
+11-28 09:03:48.099  5678  5704 I TTS.VoiceDataDownloader: Getting pack name en-us-x-afh-r19
+11-28 09:03:48.099  5678  5704 I TTS.VoiceDataDownloader: Adding pack en-us-x-afh-r19 to superpack.
+11-28 09:03:48.099  5678  5704 I TTS.VoiceDataDownloader: Getting pack name en-us-x-fis-r19
+11-28 09:03:48.099  5678  5704 I TTS.VoiceDataDownloader: Adding pack en-us-x-fis-r19 to superpack.
+11-28 09:03:48.099  5678  5704 I TTS.VoiceDataDownloader: Syncing superpack en-us
+11-28 09:03:48.099  5678  5708 I SP      : Registering en-us.19, url: null, constraints: *:*, flags: *, requested: 19, current: -1
+11-28 09:03:48.100  5678  5704 I TTS.VoiceDataDownloader: Syncing superpack en-us
+11-28 09:03:48.103  5678  5708 I SP      : Registering en-us.19, url: null, constraints: *:*, flags: *, requested: 19, current: -1
+11-28 09:03:48.150  5678  5704 E TTS.VoiceDataDownloader: Failed to download default voice
+11-28 09:03:48.150  5678  5704 E TTS.VoiceDataDownloader: java.util.concurrent.CancellationException: Task was cancelled.
+11-28 09:03:48.150  5678  5704 E TTS.VoiceDataDownloader: 	at czy.b(PG:132)
+11-28 09:03:48.150  5678  5704 E TTS.VoiceDataDownloader: 	at czy.get(PG:82)
+11-28 09:03:48.150  5678  5704 E TTS.VoiceDataDownloader: 	at dbr.a(PG:11)
+11-28 09:03:48.150  5678  5704 E TTS.VoiceDataDownloader: 	at dbb.run(PG:5)
+11-28 09:03:48.150  5678  5704 E TTS.VoiceDataDownloader: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1167)
+11-28 09:03:48.150  5678  5704 E TTS.VoiceDataDownloader: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:641)
+11-28 09:03:48.150  5678  5704 E TTS.VoiceDataDownloader: 	at java.lang.Thread.run(Thread.java:923)
+11-28 09:03:48.168   705  1239 I OpenGLRenderer: Davey! duration=1141ms; Flags=1, IntendedVsync=130260665664, Vsync=130693998980, OldestInputEvent=9223372036854775807, NewestInputEvent=0, HandleInputStart=130702398978, AnimationStart=130702399429, PerformTraversalsStart=130702435022, DrawStart=130778920439, SyncQueued=131148495594, SyncStart=131321490680, IssueDrawCommandsStart=131321666501, SwapBuffers=131574845205, FrameCompleted=131575402711, DequeueBufferDuration=24136, QueueBufferDuration=94510, GpuCompleted=0,
+11-28 09:03:48.183   705   705 I OpaEnabledReceiver: Dispatching OPA eligble = false; AGSA = true; OPA enabled = false
+11-28 09:03:48.183   705   705 I OpaLayout: Setting opa enabled to false
+11-28 09:03:48.183   705   705 I OpaLayout: Setting opa enabled to false
+11-28 09:03:48.194   705   705 I Choreographer: Skipped 53 frames!  The application may be doing too much work on its main thread.
+11-28 09:03:48.293   496   530 W ImageReader_JNI: Unable to acquire a buffer item, very likely client tried to acquire more than maxImages buffers
+11-28 09:03:48.337  5678  5708 I SP      : Successfully got manifest for en-us-manifest: manifests:en-us-19
+11-28 09:03:48.346  5678  5708 I SP      : Syncing en-us (19) with slices: [{en-us-x-sfg-r19, m:*}, {en-us-x-hol-r19, m:*}, {en-us-x-jmp-r19, m:*}, {en-us-x-iod-r19, m:*}, {en-us-x-iof-r19, m:*}, {en-us-x-ioh-r19, m:*}, {en-us-x-ioj-r19, m:*}, {en-us-x-tme-r19, m:*}, {en-us-x-tpd-r19, m:*}, {en-us-x-afh-r19, m:*}, {en-us-x-fis-r19, m:*}], metadata: false
+11-28 09:03:48.436   705  1239 I OpenGLRenderer: Davey! duration=1132ms; Flags=1, IntendedVsync=130710825812, Vsync=131594159110, OldestInputEvent=9223372036854775807, NewestInputEvent=0, HandleInputStart=131600959204, AnimationStart=131600959735, PerformTraversalsStart=131601125981, DrawStart=131773353039, SyncQueued=131773488530, SyncStart=131773532525, IssueDrawCommandsStart=131773591242, SwapBuffers=131831173328, FrameCompleted=131843189872, DequeueBufferDuration=22593, QueueBufferDuration=97474, GpuCompleted=0,
+11-28 09:03:48.520   705  1239 I OpenGLRenderer: Davey! duration=1095ms; Flags=1, IntendedVsync=130710825812, Vsync=131594159110, OldestInputEvent=9223372036854775807, NewestInputEvent=0, HandleInputStart=131600959204, AnimationStart=131600959735, PerformTraversalsStart=131601125981, DrawStart=131776370427, SyncQueued=131776508933, SyncStart=131896755901, IssueDrawCommandsStart=131923894211, SwapBuffers=131925257469, FrameCompleted=131926748157, DequeueBufferDuration=851030, QueueBufferDuration=117413, GpuCompleted=0,
+11-28 09:03:48.620  5678  5708 I SP      : Fetching en-us:en-us-x-sfg-r19 from assets with params: {m:*, *, p {absolute:0}}
+11-28 09:03:48.626  5678  5708 I SP      : Requesting download of URL https://redirector.gvt1.com/edgedl/android/tts/v22/en-us/en-us-x-hol-r19.zvoice to en-us-x-hol-r19.zvoice.fetched (constraints: m:b)
+11-28 09:03:48.627  5678  5708 I SP      : Requesting download of URL https://redirector.gvt1.com/edgedl/android/tts/v22/en-us/en-us-x-jmp-r19.zvoice to en-us-x-jmp-r19.zvoice.fetched (constraints: m:b)
+11-28 09:03:48.644  5678  5708 I SP      : Requesting download of URL https://redirector.gvt1.com/edgedl/android/tts/v22/en-us/en-us-x-iod-r19.zvoice to en-us-x-iod-r19.zvoice.fetched (constraints: m:b)
+11-28 09:03:48.644  5678  5708 I SP      : Requesting download of URL https://redirector.gvt1.com/edgedl/android/tts/v22/en-us/en-us-x-iof-r19.zvoice to en-us-x-iof-r19.zvoice.fetched (constraints: m:b)
+11-28 09:03:48.644  5678  5708 I SP      : Requesting download of URL https://redirector.gvt1.com/edgedl/android/tts/v22/en-us/en-us-x-ioh-r19.zvoice to en-us-x-ioh-r19.zvoice.fetched (constraints: m:b)
+11-28 09:03:48.644  5678  5708 I SP      : Requesting download of URL https://redirector.gvt1.com/edgedl/android/tts/v22/en-us/en-us-x-ioj-r19.zvoice to en-us-x-ioj-r19.zvoice.fetched (constraints: m:b)
+11-28 09:03:48.644  5678  5708 I SP      : Requesting download of URL https://redirector.gvt1.com/edgedl/android/tts/v22/en-us/en-us-x-tme-r19.zvoice to en-us-x-tme-r19.zvoice.fetched (constraints: m:b)
+11-28 09:03:48.645  5678  5708 I SP      : Requesting download of URL https://redirector.gvt1.com/edgedl/android/tts/v22/en-us/en-us-x-tpd-r19.zvoice to en-us-x-tpd-r19.zvoice.fetched (constraints: m:b)
+11-28 09:03:48.645  5678  5708 I SP      : Requesting download of URL https://redirector.gvt1.com/edgedl/android/tts/v22/en-us/en-us-x-afh-r19.zvoice to en-us-x-afh-r19.zvoice.fetched (constraints: m:b)
+11-28 09:03:48.645  5678  5708 I SP      : Requesting download of URL https://redirector.gvt1.com/edgedl/android/tts/v22/en-us/en-us-x-fis-r19.zvoice to en-us-x-fis-r19.zvoice.fetched (constraints: m:b)
+11-28 09:03:48.736  5635  5646 I .shiftrovia.ap: Compiler allocated 6214KB to compile void com.shiftrovia.app.ui.UiKt$Shiftrovia$2$1$3$2.invoke(androidx.compose.foundation.layout.PaddingValues, androidx.compose.runtime.Composer, int)
+11-28 09:03:49.190  5635  5635 I TextToSpeech: Sucessfully bound to com.google.android.tts
+11-28 09:03:49.419  5635  5635 I TextToSpeech: Connected to ComponentInfo{com.google.android.tts/com.google.android.tts.service.GoogleTTSService}
+11-28 09:03:49.420  5678  5695 W TTS.Dispatcher: The requested voice is not available for this app identifier
+11-28 09:03:49.421  5678  5695 I TTS.GoogleTTSServiceImp: currentLocale = en-US
+11-28 09:03:49.423  5678  5695 W TTS.Dispatcher: The requested voice is not available for this app identifier
+11-28 09:03:49.424  5678  5695 I TTS.GoogleTTSServiceImp: For default lang en-us is name en-US-language (en-us-x-sfg-server)
+11-28 09:03:49.425  5635  5712 I TextToSpeech: Set up connection to ComponentInfo{com.google.android.tts/com.google.android.tts.service.GoogleTTSService}
+11-28 09:03:49.543  1322  1322 W SessionManager: SessionManager.beginSession():53 Try to begin an already begun session [INPUT_SESSION], end it first
+11-28 09:03:49.657  1322  1322 I KeyboardViewUtil: KeyboardViewUtil.getKeyboardHeightRatio():128 systemKeyboardHeightRatio:1.000000; userKeyboardHeightRatio:1.000000.
+11-28 09:03:49.658  1322  1322 I LatinIme: LatinIme.initialize():396 initialize() : Language = en-US
+11-28 09:03:49.659  1322  1322 I Delight5Facilitator: Delight5Facilitator.initializeForIme():561 initializeForIme() : Locale = [en_US], layout = qwerty
+11-28 09:03:49.659  1322  1322 I Delight5Facilitator: Delight5Facilitator.resetDecoder():670 resetDecoder() : Locale = [en_US]
+11-28 09:03:49.662  1322  1322 I Delight5Decoder: Delight5DecoderWrapper.createOrResetDecoder():293 Decoder reset
+11-28 09:03:49.684  1322  4499 I MainLanguageModelLoader: MainLanguageModelLoader.run():142 Running LM loader for [en_US]
+11-28 09:03:49.684  1322  4499 I SuperDelight: SuperDelightLanguageModelProvider.fetchLanguageModel():57 SuperDelightLanguageModelProvider#fetchLanguageModel(): 1 locales
+11-28 09:03:49.684  1322  1761 I SuperDelight: SuperDelightManager.initializeBundledDelightSuperpacks():362 initializeBundledDelightSuperpacks()
+11-28 09:03:49.684  1322  1740 I SP      : Registering bundled_delight.2020043000, url: null, constraints: *:*, flags: *, requested: 2020043000, current: 2020043000
+11-28 09:03:49.686  1322  1322 I AndroidIME: AbstractIme.onActivate():84 LatinIme.onActivate() : EditorInfo = Package = com.shiftrovia.app : Type = Text : Learning = Enable : Suggestion = Show : AutoCorrection = Enable : Microphone = Show : NoPersonalizedLearning = Disable : AutoStartVoiceInput = Disable, IncognitoMode = false
+11-28 09:03:49.686  1322  1761 I SuperDelight: SuperDelightManager.lambda$syncBundledLanguageModels$14():780 SuperDelightManager#syncBundledLanguageModels(): Syncing for version 2020043000
+11-28 09:03:49.687  1322  1740 I SuperDelight: SuperDelightBundledSlicingStrategy.getSlices():39 BundledSlicing#getSlices() : Locale = [en_US]
+11-28 09:03:49.687  1322  1740 I SuperDelight: SuperDelightBundledSlicingStrategy.getSlices():63 BundledSlicing#getSlices(): result {slices=[bundled_delight:main_en_us_2019120400_2], last batch=true, sync metadata=false}
+11-28 09:03:49.687  1322  1740 I SP      : Syncing bundled_delight (2020043000) with slices: [main_en_us_2019120400_2], metadata: false
+11-28 09:03:49.687  1322  1322 I VoiceInputManagerWrapper: VoiceInputManagerWrapper.cancelShutdown():55 cancelShutdown()
+11-28 09:03:49.687  1322  2670 I JobSchedulerImpl: JobSchedulerImpl.cancel():120 Cancel task: DlamTrainingTask. Not pending.
+11-28 09:03:49.687  1322  1322 I VoiceInputManagerWrapper: VoiceInputManagerWrapper.syncLanguagePacks():67 syncLanguagePacks()
+11-28 09:03:49.691  1322  5728 I SpeechFactory: SpeechRecognitionFactory.maybeScheduleAutoPackDownloadForFallback():160 maybeScheduleAutoPackDownloadForFallback()
+11-28 09:03:49.691  1322  5728 I FallbackOnDeviceRecognitionProvider: FallbackOnDeviceRecognitionProvider.maybeScheduleAutoPackDownload():197 maybeScheduleAutoPackDownload() for language tag en-US
+11-28 09:03:49.693  1322  1322 I KeyboardWrapper: KeyboardWrapper.consumeEvent():264 Skip consuming an event as current keyboard is deactivated (state=0, keyboard existence=false)
+11-28 09:03:49.695  1322  1322 W KeyboardModeManager: KeyboardModeManager.setInputView():302 setInputView() : inputView = com.google.android.apps.inputmethod.libs.framework.core.InputView{b7cac1d V.E...... ......I. 0,0-0,0}
+11-28 09:03:49.695  1322  1322 W AndroidIME: KeyboardViewManager.initializeViews():300 initializeViews() : keyboard full width = -1; root view width = 1920; measured keyboard height = 1164
+11-28 09:03:49.696  1322  1322 I ConversationToQueryExtension: ConversationToQueryExtension.isEnabledForHostApp():252 Conv2Query not enabled due to current app [com.shiftrovia.app] not in whitelist
+11-28 09:03:49.696  1322  1322 I ConversationToQueryExtension: ConversationToQueryExtension.onActivate():162 onActivate() : Disabled by unsupported host app
+11-28 09:03:49.696  1322  1322 I FeaturePermissionsManager: FeaturePermissionsManager.disableFeaturesWithDeniedPermissions():644 disableFeaturesWithDeniedPermissions() : Disable import_user_contacts
+11-28 09:03:49.696  1322  1322 I FeaturePermissionsManager: FeaturePermissionsManager.onSharedPreferenceChanged():498 onSharedPreferenceChanged() : Disable FeatureInfo : Description = 2131954416 : Permissions=[android.permission.READ_CONTACTS] : Listeners=[dum@98440bb, cmp@93b6f39]
+11-28 09:03:49.697  1322  1322 W FDL     : FDL logging failed. Add a dependency for Firebase Analytics to your app to enable logging of Dynamic Link events.
+11-28 09:03:49.697  1322  1322 I VoiceImeExtension: VoiceImeExtension.shouldStartVoiceInputAutomatically():336 No private IME option set to start voice input.
+11-28 09:03:49.702  1322  1740 I SP      : Sync for bundled_delight succeeded in 12 ms: no changes
+11-28 09:03:49.702  1322  1740 I SP      : GC for 'bundled_delight' (10) with ttl of 0 ms took 0 ms (0/0/0)
+11-28 09:03:49.708  1322  1322 D ActivityThread: ViewRootImpl.ConfigChangedCallback for IME, config={1.0 310mcc260mnc [en_US] ldltr sw800dp w1280dp h728dp 240dpi xlrg land finger qwerty/v/v -nav/h winConfig={ mBounds=Rect(0, 0 - 1920, 1200) mAppBounds=Rect(0, 0 - 1920, 1128) mWindowingMode=fullscreen mDisplayWindowingMode=fullscreen mActivityType=undefined mAlwaysOnTop=undefined mRotation=ROTATION_0} s.116}
+11-28 09:03:49.710  1322  1790 D libEGL  : loaded /vendor/lib64/egl/libEGL_emulation.so
+11-28 09:03:49.711  1322  1790 D libEGL  : loaded /vendor/lib64/egl/libGLESv1_CM_emulation.so
+11-28 09:03:49.712  1322  1790 D libEGL  : loaded /vendor/lib64/egl/libGLESv2_emulation.so
+11-28 09:03:49.735  1322  4499 I SuperDelight: SuperDelightManager.initializeDelightSuperpacks():321 initializeDelightSuperpacks()
+11-28 09:03:49.735  1322  4499 I SuperDelight: SuperDelightManager.getDelightMetadataUriAndVersion():1036 getDelightMetadataUriAndVersion(): Phenotype : 2020070800 : https://www.gstatic.com/android/keyboard/dictionarypack/Klaw-normal/metadata.json
+11-28 09:03:49.735  1322  4499 I SuperDelight: SuperDelightAppsSuperpacksManager.initializeDelightAppsSuperpacks():85 initializeDelightAppsSuperpacks()
+11-28 09:03:49.736  1322  4499 I MainLanguageModelLoader: MainLanguageModelLoader.updateLmAvailableState():365 updateLmAvailableState(): locale? en_US prevState? UNKNOWN
+11-28 09:03:49.736  1322  4499 I MainLanguageModelLoader: MainLanguageModelLoader.updateLmAvailableState():401 updateLmAvailableState(): locale? en_US newState? AVAILABLE
+11-28 09:03:49.736  1322  4499 I Delight5Facilitator: BlacklistLoader.run():35 Running blacklist loader
+11-28 09:03:49.736  1322  2436 I Delight5Decoder: Delight5DecoderWrapper.loadLanguageModel():578 loadLanguageModel() : 1, version [2020052800]
+11-28 09:03:49.739  1322  1790 D HostConnection: HostConnection::get() New Host Connection established 0x77f106870250, tid 1790
+11-28 09:03:49.743  1322  1790 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID_EMU_vulkan ANDROID_EMU_deferred_vulkan_commands ANDROID_EMU_vulkan_null_optional_strings ANDROID_EMU_vulkan_create_resources_with_requirements ANDROID_EMU_YUV_Cache ANDROID_EMU_vulkan_ignored_handles ANDROID_EMU_has_shared_slots_host_memory_allocator ANDROID_EMU_vulkan_free_memory_sync ANDROID_EMU_vulkan_shader_float16_int8 ANDROID_EMU_vulkan_async_queue_submit ANDROID_EMU_sync_buffer_data ANDROID_EMU_vulkan_async_qsri ANDROID_EMU_read_color_buffer_dma ANDROID_EMU_hwc_color_transform ANDROID_EMU_hwc_display_power_mode GL_OES_EGL_image_external_essl3 GL_OES_vertex_array_object GL_KHR_texture_compression_astc_ldr ANDROID_EMU_host_side_tracing ANDROID_EMU_gles_max_version_3_0
+11-28 09:03:49.746   162   162 I hwservicemanager: getTransport: Cannot find entry android.hardware.configstore@1.0::ISurfaceFlingerConfigs/default in either framework or device manifest.
+11-28 09:03:49.747  1322  1790 D EGL_emulation: eglCreateContext: 0x77f0f693bc60: maj 3 min 0 rcv 3
+11-28 09:03:49.761  1322  4499 I Delight5Facilitator: ContactsLanguageModelLoader.run():33 Running contacts language model loader
+11-28 09:03:49.761  1322  4499 I Delight5Facilitator: PersonalLanguageModelLoader.run():40 Running personal language model loader
+11-28 09:03:49.762  1322  4499 I Delight5Facilitator: UserHistoryLanguageModelLoader.run():71 Running user history language model loader
+11-28 09:03:49.762  1322  4499 I EmojiShortcutsLoader: EmojiShortcutsLoader.getEmojiShortcuts():98 Reading en_US emoji shortcuts
+11-28 09:03:49.793  1322  2164 I SuperDelight: SuperDelightManager.lambda$registerAndUpgradeSuperpacks$4():473 SuperDelightManager#registerAndUpgradeSuperpacks(delight): current 2020070800, required 2020070800
+11-28 09:03:49.818  1322  2164 I SuperDelight: SuperDelightManager.lambda$syncDownloadableLanguageModels$6():569 SuperDelightManager#syncDownloadableLanguageModels(delight): [OnDevice] Syncing for version 2020070800
+11-28 09:03:49.834  1322  1740 I SuperDelight: SuperDelightDownloadSlicingStrategy.getSlices():82 DownloadSlicing#getSlices() : Locale = [en_US]
+11-28 09:03:49.842  1322  1790 D EGL_emulation: eglMakeCurrent: 0x77f0f693bc60: ver 3 0 (tinfo 0x77f096a065a0) (first time)
+11-28 09:03:49.867   162   162 I hwservicemanager: getTransport: Cannot find entry android.hardware.graphics.mapper@4.0::IMapper/default in either framework or device manifest.
+11-28 09:03:49.867  1322  1790 I Gralloc4: mapper 4.x is not supported
+11-28 09:03:49.868  1322  1790 D HostConnection: createUnique: call
+11-28 09:03:49.868  1322  1790 D HostConnection: HostConnection::get() New Host Connection established 0x77f1068712d0, tid 1790
+11-28 09:03:49.878  1322  1790 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID_EMU_vulkan ANDROID_EMU_deferred_vulkan_commands ANDROID_EMU_vulkan_null_optional_strings ANDROID_EMU_vulkan_create_resources_with_requirements ANDROID_EMU_YUV_Cache ANDROID_EMU_vulkan_ignored_handles ANDROID_EMU_has_shared_slots_host_memory_allocator ANDROID_EMU_vulkan_free_memory_sync ANDROID_EMU_vulkan_shader_float16_int8 ANDROID_EMU_vulkan_async_queue_submit ANDROID_EMU_sync_buffer_data ANDROID_EMU_vulkan_async_qsri ANDROID_EMU_read_color_buffer_dma ANDROID_EMU_hwc_color_transform ANDROID_EMU_hwc_display_power_mode GL_OES_EGL_image_external_essl3 GL_OES_vertex_array_object GL_KHR_texture_compression_astc_ldr ANDROID_EMU_host_side_tracing ANDROID_EMU_gles_max_version_3_0
+11-28 09:03:49.999  1322  4499 I EmojiShortcutsLoader: EmojiShortcutsLoader.getEmojiShortcuts():114 Read en_US emoji shortcuts successfully.
+11-28 09:03:49.999  1322  4499 I EmojiShortcutsLoader: EmojiShortcutsLoader.run():59 1 emoji shortcut maps loaded.
+11-28 09:03:49.999  1322  4499 I EmojiShortcutsLoader: EmojiShortcutsLoader.run():67 Finished loading emoji shortcuts
+11-28 09:03:49.999  1322  4499 I Delight5Facilitator: EmailLanguageModelLoader.run():29 Running email language model loader
+11-28 09:03:50.012  1322  1740 I SuperDelight: SuperDelightDownloadSlicingStrategy.getSlices():231 DownloadSlicing#getSlices(): result {slices=[delight:main_en_us_2020052800_1], last batch=true, sync metadata=false}
+11-28 09:03:50.012  1322  1740 I SP      : Syncing delight (2020070800) with slices: [main_en_us_2020052800_1], metadata: false
+11-28 09:03:50.039  5536  5566 I ackageinstalle: Waiting for a blocking GC ProfileSaver
+11-28 09:03:50.101  1322  4499 I CrankEngineLocales: CrankEngineLocales.getLocaleToUseForCrankEngine():67 Using locale en_US for emoji prediction
+11-28 09:03:50.110  1322  1740 I SuperDelight: SuperDelightMergingStrategy.merge():57 SuperDelightMergingStrategy#merge(): selected[[main_en_us_2020052800_1]] synced[[main_en_us_2020052800_1]]
+11-28 09:03:50.110  1322  1740 I SP      : Registering next-word-predictor.20190717, url: https://www.gstatic.com/android/keyboard/next_word_predictor/prod/superpacks-manifest-20190717.json, constraints: *:*, flags: *, requested: 20190717, current: -1
+11-28 09:03:50.111  1322  1740 I SP      : Sync for delight succeeded in 277 ms: no changes
+11-28 09:03:50.111  1322  4499 I Delight5Facilitator: ContactsLanguageModelLoader.run():33 Running contacts language model loader
+11-28 09:03:50.117  1322  1740 I SP      : GC for 'delight' (10) with ttl of 0 ms took 0 ms (0/0/0)
+11-28 09:03:50.117  1322  1740 I SP      : Requesting download of URL https://www.gstatic.com/android/keyboard/next_word_predictor/prod/superpacks-manifest-20190717.json to next-word-predictor-20190717.fetched (constraints: m:b)
+11-28 09:03:50.117  1322  1740 I SP      : Registering emoji-predictor.20200212, url: https://www.gstatic.com/android/keyboard/emoji_predictor/superpacks-manifest-20200212.json, constraints: *:*, flags: *, requested: 20200212, current: -1
+11-28 09:03:50.122  1322  1740 I SP      : Requesting download of URL https://www.gstatic.com/android/keyboard/emoji_predictor/superpacks-manifest-20200212.json to emoji-predictor-20200212.fetched (constraints: m:b)
+11-28 09:03:50.165  5635  5635 W IInputConnectionWrapper: getTextBeforeCursor on inactive InputConnection
+11-28 09:03:50.172  5635  5635 W IInputConnectionWrapper: getSelectedText on inactive InputConnection
+11-28 09:03:50.185  5635  5635 W IInputConnectionWrapper: getTextAfterCursor on inactive InputConnection
+11-28 09:03:50.187  1322  1740 I SP      : Successfully got manifest for next-word-predictor-manifest: manifests:next-word-predictor-20190717
+11-28 09:03:50.208  1322  2436 I native  : proto-store.cc:45 File not found: '/data/user/0/com.google.android.inputmethod.latin/files/personal/adapt_state.en.dat'.
+11-28 09:03:50.208  1322  2436 I native  : (This might be OK for example when a language is being loaded for the first time.)
+11-28 09:03:50.208  1322  2436 I Delight5Decoder: Delight5DecoderWrapper.loadLanguageModel():598 Loaded main LM 1.en
+11-28 09:03:50.208  1322  2436 I Delight5Decoder: Delight5DecoderWrapper.loadLanguageModel():578 loadLanguageModel() : 7, version [n/a]
+11-28 09:03:50.208  1322  2436 I native  : blacklist-assembly.cc:116 LoadBlacklist en
+11-28 09:03:50.209  1322  2436 I native  : blacklist.cc:217 No blacklist file for a language. (This is OK if the language is loaded for the first time.) /data/user/0/com.google.android.inputmethod.latin/files/personal/blacklist.en_us.list
+11-28 09:03:50.209  1322  2436 E native  : android-decoder-jni.cc:521 Failed to load dynamic LM from /data/user/0/com.google.android.inputmethod.latin/files/personal/blacklist.en_us.list
+11-28 09:03:50.209  1322  2436 W Delight5Decoder: Delight5DecoderWrapper.loadLanguageModel():619 Failed to load dynamic LM 7.en
+11-28 09:03:50.209  1322  2436 I Delight5Decoder: Delight5DecoderWrapper.loadLanguageModel():578 loadLanguageModel() : 4, version [n/a]
+11-28 09:03:50.210  1322  1322 I KeyboardWrapper: KeyboardWrapper.consumeEvent():264 Skip consuming an event as current keyboard is deactivated (state=1, keyboard existence=false)
+11-28 09:03:50.213  1322  1322 I InlineSuggestionCandidateViewController: InlineSuggestionCandidateViewController.initializeAppToRightBoundaryRatio():343 Phenotype Inline app to ratio list is empty. Use default list.
+11-28 09:03:50.219  1322  1740 I SP      : Syncing next-word-predictor (20190717) with slices: [tflite-nwp-45c6579035e9df4ffe5c1246f8d5615d], metadata: false
+11-28 09:03:50.250  1322  2436 I Delight5Decoder: Delight5DecoderWrapper.loadLanguageModel():616 Loaded dynamic LM 4.en
+11-28 09:03:50.250  1322  2436 I Delight5Decoder: Delight5DecoderWrapper.loadLanguageModel():578 loadLanguageModel() : 3, version [n/a]
+11-28 09:03:50.251  1322  2436 E native  : dynamic-lm.cc:754 Cannot load dynamic lm from /data/user/0/com.google.android.inputmethod.latin/files/personal/userhistory/UserHistory.en_US.dict, openBuffer failed.
+11-28 09:03:50.251  1322  2436 I Delight5Decoder: Delight5DecoderWrapper.loadLanguageModel():616 Loaded dynamic LM 3.en
+11-28 09:03:50.286  1322  1322 I KeyboardViewHelper: KeyboardViewHelper.getView():164 Get view with height ratio:1.000000; experiment height ratio:1.000000.
+11-28 09:03:50.303  1322  1322 I KeyboardViewHelper: KeyboardViewHelper.getView():164 Get view with height ratio:1.000000; experiment height ratio:1.000000.
+11-28 09:03:50.355  1322  1740 I SP      : Scheduling job with delay of 0s for {m:b, bg}, 1 candidates
+11-28 09:03:50.360  1322  1740 I SP      : Scheduling: download registered, 0 started, 0 paused, 1 scheduled, 1 pending: next-word-predictor:tflite-nwp-45c6579035e9df4ffe5c1246f8d5615d * {m:b, bg}
+11-28 09:03:50.420  1322  1322 I Choreographer: Skipped 41 frames!  The application may be doing too much work on its main thread.
+11-28 09:03:50.437  1322  1740 I SP      : Successfully got manifest for emoji-predictor-manifest: manifests:emoji-predictor-20200212
+11-28 09:03:50.454  1322  1740 I SP      : Syncing emoji-predictor (20200212) with slices: [tflite-emoji-pred-20200212], metadata: false
+11-28 09:03:50.472  1322  1740 I SP      : Scheduling job with delay of 0s for {m:b, bg}, 2 candidates
+11-28 09:03:50.481  1322  1322 I AndroidIME: KeyboardViewManager.saveKeyboardBottomGap():224 realScreenHeight: 1200 screenHeightInInches: 4.571429
+11-28 09:03:50.481  1322  1322 I AndroidIME: keyboardHolderHeight: 567 inputViewBottomGapFromScreen: 72
+11-28 09:03:50.481  1322  1322 I AndroidIME: getKeyboardBodyViewHolderPaddingBottom(): 0 getKeyboardBottomGapFromScreen(): 0
+11-28 09:03:50.481  1322  1322 I AndroidIME: keyboardBottomGap: 72 bodyViewHolderBottomPadding: 0
+11-28 09:03:50.481  1322  1322 I AndroidIME:
+11-28 09:03:50.482  1322  1740 I SP      : Scheduling: download registered, 0 started, 0 paused, 2 scheduled, 2 pending: next-word-predictor:tflite-nwp-45c6579035e9df4ffe5c1246f8d5615d * {m:b, bg}, emoji-predictor:tflite-emoji-pred-20200212 * {m:b, bg}
+11-28 09:03:50.489   496   529 I system_server: Explicit concurrent copying GC freed 156829(7847KB) AllocSpace objects, 23(1536KB) LOS objects, 49% free, 14MB/28MB, paused 27us total 124.382ms
+11-28 09:03:50.829  1322  1337 I putmethod.lati: Background young concurrent copying GC freed 111426(4770KB) AllocSpace objects, 15(808KB) LOS objects, 22% free, 13MB/16MB, paused 20us total 409.891ms
+11-28 09:03:51.357  1322  1790 I OpenGLRenderer: Davey! duration=1635ms; Flags=1, IntendedVsync=133127593351, Vsync=133810926657, OldestInputEvent=9223372036854775807, NewestInputEvent=0, HandleInputStart=133827618948, AnimationStart=133827619909, PerformTraversalsStart=133827620049, DrawStart=133911644855, SyncQueued=133917842763, SyncStart=133918800411, IssueDrawCommandsStart=133921281885, SwapBuffers=134685388231, FrameCompleted=134764120966, DequeueBufferDuration=6370793, QueueBufferDuration=4187691, GpuCompleted=0,
+11-28 09:03:51.358  1322  1322 W SessionManager: SessionManager.beginSession():53 Try to begin an already begun session [INPUT_SESSION], end it first
+11-28 09:03:51.358  1322  1322 W SessionManager: SessionManager.endSession():96 Child session [INPUT_VIEW_SESSION] is not ended while ending session [{IME_SESSION=1795856629657, INPUT_VIEW_SESSION=1795856629560, INPUT_SESSION=1795856629543, TRAINING_CACHE_SESSION=1795856629687}], ending it now.
+11-28 09:03:51.358  1322  1322 W SessionManager: SessionManager.endSession():96 Child session [IME_SESSION] is not ended while ending session [{IME_SESSION=1795856629657, INPUT_VIEW_SESSION=1795856629560, INPUT_SESSION=1795856629543, TRAINING_CACHE_SESSION=1795856629687}], ending it now.
+11-28 09:03:51.358  1322  1322 W SessionManager: SessionManager.endSession():96 Child session [TRAINING_CACHE_SESSION] is not ended while ending session [{IME_SESSION=1795856629657, INPUT_VIEW_SESSION=1795856629560, INPUT_SESSION=1795856629543, TRAINING_CACHE_SESSION=1795856629687}], ending it now.
+11-28 09:03:51.359  1322  1322 W TooltipLifecycleManager: TooltipLifecycleManager.dismissTooltip():130 dismissTooltip(): tooltip with id inline_suggestion_tooltip not found in tooltipManager.
+11-28 09:03:51.360  1322  1322 W TooltipLifecycleManager: TooltipLifecycleManager.dismissTooltip():130 dismissTooltip(): tooltip with id inline_suggestion_tooltip not found in tooltipManager.
+11-28 09:03:51.400  1322  1322 I KeyboardWrapper: KeyboardWrapper.consumeEvent():264 Skip consuming an event as current keyboard is deactivated (state=0, keyboard existence=true)
+11-28 09:03:51.400  1322  1322 I VoiceInputManagerWrapper: VoiceInputManagerWrapper.shutdown():77 shutdown()
+11-28 09:03:51.400  1322  1322 W SessionManager: SessionManager.endSession():88 Try to end a not begun session [TRAINING_CACHE_SESSION].
+11-28 09:03:51.400  1322  1322 I AndroidIME: AbstractIme.onDeactivate():161 LatinIme.onDeactivate()
+11-28 09:03:51.401  1322  1322 W SessionManager: SessionManager.endSession():88 Try to end a not begun session [IME_SESSION].
+11-28 09:03:51.401  1322  1322 E SessionManager: SessionManager.beginSession():60 Try to begin a session [IME_SESSION] whose parent [INPUT_VIEW_SESSION] hasn't begun.
+11-28 09:03:51.401  1322  1322 I AndroidIME: AbstractIme.onActivate():84 PasswordIme.onActivate() : EditorInfo = Package = com.shiftrovia.app : Type = Text : Learning = Disable : Suggestion = Show : AutoCorrection = Disable : Microphone = Show : NoPersonalizedLearning = Disable : AutoStartVoiceInput = Disable, IncognitoMode = false
+11-28 09:03:51.434  1322  1322 I KeyboardViewUtil: KeyboardViewUtil.getKeyboardHeightRatio():128 systemKeyboardHeightRatio:1.000000; userKeyboardHeightRatio:1.000000.
+11-28 09:03:51.434  1322  1322 I AndroidIME: AbstractIme.onDeactivate():161 PasswordIme.onDeactivate()
+11-28 09:03:51.435  1322  1322 I AndroidIME: AbstractIme.onActivate():84 PasswordIme.onActivate() : EditorInfo = Package = com.shiftrovia.app : Type = Text : Learning = Disable : Suggestion = Show : AutoCorrection = Disable : Microphone = Show : NoPersonalizedLearning = Disable : AutoStartVoiceInput = Disable, IncognitoMode = false
+11-28 09:03:51.435  1322  1322 W KeyboardModeManager: KeyboardModeManager.setInputView():302 setInputView() : inputView = com.google.android.apps.inputmethod.libs.framework.core.InputView{b7cac1d V.E...... ......I. 0,0-1920,1092}
+11-28 09:03:51.435  1322  1322 I ConversationToQueryExtension: ConversationToQueryExtension.isEnabledForHostApp():252 Conv2Query not enabled due to current app [com.shiftrovia.app] not in whitelist
+11-28 09:03:51.435  1322  1322 I ConversationToQueryExtension: ConversationToQueryExtension.onActivate():162 onActivate() : Disabled by unsupported host app
+11-28 09:03:51.436  1322  1322 I VoiceImeExtension: VoiceImeExtension.shouldStartVoiceInputAutomatically():336 No private IME option set to start voice input.
+11-28 09:03:51.445  1322  1322 W InputContextProxy: InputContextProxy.applyClientDiffInternal():832 Ignore [FetchSuggestions] diff due to stale request: 3<5, inputStateId=2, lastInputStateId=3
+11-28 09:03:51.451  1322  1322 I AndroidIME: AbstractIme.onDeactivate():161 PasswordIme.onDeactivate()
+11-28 09:03:51.524  1322  1322 I SpBackgroundTask: SuperpacksBackgroundJobService.onStartJob():23 onStartJob: android.app.job.JobParameters@edb4615
+11-28 09:03:51.525  1322  1322 I SP      : ====> Starting job {m:b, bg}
+11-28 09:03:51.594  1322  1740 I SP      : Scheduling: job start ({m:b, bg}), 2 started, 0 paused, 0 scheduled, 2 pending: next-word-predictor:tflite-nwp-45c6579035e9df4ffe5c1246f8d5615d @ * {m:b, bg}, emoji-predictor:tflite-emoji-pred-20200212 @ * {m:b, bg}
+11-28 09:03:51.594  1322  1740 I SP      : Requesting download of URL https://www.gstatic.com/android/keyboard/next_word_predictor/prod/tflite-nwp-45c6579035e9df4ffe5c1246f8d5615d.zip to tflite-nwp-45c6579035e9df4ffe5c1246f8d5615d.zip.fetched (constraints: m:b)
+11-28 09:03:51.594  1322  1740 I SP      : Requesting download of URL https://www.gstatic.com/android/keyboard/emoji_predictor/tflite-emoji-pred-7691e22dc0594ff81e5f017e9d407c5b.zip to tflite-emoji-pred-20200212.zip.fetched (constraints: m:b)
+11-28 09:03:51.599   415   415 I perfetto: probes_producer.cc:329  Producer stop (id=5)
+11-28 09:03:51.600   415   415 I perfetto: ftrace_procfs.cc:183    disabled ftrace
+11-28 09:03:51.601   416   416 E libc    : The property "ro.build.fingerprint" has a value with length 92 that is too large for __system_property_get()/__system_property_read(); use __system_property_read_callback() instead.
+11-28 09:03:51.602   416   416 I perfetto: ng_service_impl.cc:1948 Tracing session 5 ended, total sessions:0
+11-28 09:03:51.632  5635  5646 I .shiftrovia.ap: Compiler allocated 4843KB to compile com.shiftrovia.core.Estimate com.shiftrovia.core.EarningsEngine.calculate(com.shiftrovia.core.PayPeriod, java.util.List, boolean, com.shiftrovia.core.SalaryPayment)
+11-28 09:03:51.677  5635  5646 I .shiftrovia.ap: JIT allocated 61KB for compiled code of com.shiftrovia.core.Estimate com.shiftrovia.core.EarningsEngine.calculate(com.shiftrovia.core.PayPeriod, java.util.List, boolean, com.shiftrovia.core.SalaryPayment)
+11-28 09:03:51.677  5635  5646 I .shiftrovia.ap: Compiler allocated 5388KB to compile com.shiftrovia.core.Estimate com.shiftrovia.core.EarningsEngine.calculate(com.shiftrovia.core.PayPeriod, java.util.List, boolean, com.shiftrovia.core.SalaryPayment)
+11-28 09:03:51.912  1322  1740 I SP      : Download stopped: next-word-predictor:tflite-nwp-45c6579035e9df4ffe5c1246f8d5615d, succeeded, size: 1854149
+11-28 09:03:51.937  1322  1740 I SP      : Scheduling: download stopped, 0 started, 0 paused, 0 scheduled, 1 pending: emoji-predictor:tflite-emoji-pred-20200212 @ {m:b, bg}
+11-28 09:03:52.064  1322  1322 W SessionManager: SessionManager.beginSession():53 Try to begin an already begun session [INPUT_SESSION], end it first
+11-28 09:03:52.081  1322  1740 I SP      : <==== Finishing job {m:b, bg}, 556 ms. elapsed since start
+11-28 09:03:52.081  1322  1740 I SP      : Download stopped: emoji-predictor:tflite-emoji-pred-20200212, succeeded, size: 1023405
+11-28 09:03:52.159  1322  1322 I KeyboardViewUtil: KeyboardViewUtil.getKeyboardHeightRatio():128 systemKeyboardHeightRatio:1.000000; userKeyboardHeightRatio:1.000000.
+11-28 09:03:52.159  1322  1322 I AndroidIME: AbstractIme.onActivate():84 LatinIme.onActivate() : EditorInfo = Package = com.shiftrovia.app : Type = Text : Learning = Enable : Suggestion = Show : AutoCorrection = Enable : Microphone = Show : NoPersonalizedLearning = Disable : AutoStartVoiceInput = Disable, IncognitoMode = false
+11-28 09:03:52.159  1322  1322 I Delight5Facilitator: Delight5Facilitator.initializeForIme():561 initializeForIme() : Locale = [en_US], layout = qwerty
+11-28 09:03:52.159  1322  1322 I VoiceInputManagerWrapper: VoiceInputManagerWrapper.cancelShutdown():55 cancelShutdown()
+11-28 09:03:52.159  1322  1322 I VoiceInputManagerWrapper: VoiceInputManagerWrapper.syncLanguagePacks():67 syncLanguagePacks()
+11-28 09:03:52.161  1322  1322 I KeyboardWrapper: KeyboardWrapper.consumeEvent():264 Skip consuming an event as current keyboard is deactivated (state=0, keyboard existence=true)
+11-28 09:03:52.162  1322  5728 I SpeechFactory: SpeechRecognitionFactory.maybeScheduleAutoPackDownloadForFallback():160 maybeScheduleAutoPackDownloadForFallback()
+11-28 09:03:52.162  1322  5728 I FallbackOnDeviceRecognitionProvider: FallbackOnDeviceRecognitionProvider.maybeScheduleAutoPackDownload():197 maybeScheduleAutoPackDownload() for language tag en-US
+11-28 09:03:52.174  1322  1322 W KeyboardModeManager: KeyboardModeManager.setInputView():302 setInputView() : inputView = com.google.android.apps.inputmethod.libs.framework.core.InputView{b7cac1d V.E...... ......ID 0,0-1920,1092}
+11-28 09:03:52.175  1322  1322 I ConversationToQueryExtension: ConversationToQueryExtension.isEnabledForHostApp():252 Conv2Query not enabled due to current app [com.shiftrovia.app] not in whitelist
+11-28 09:03:52.175  1322  1322 I ConversationToQueryExtension: ConversationToQueryExtension.onActivate():162 onActivate() : Disabled by unsupported host app
+11-28 09:03:52.175  1322  1322 I VoiceImeExtension: VoiceImeExtension.shouldStartVoiceInputAutomatically():336 No private IME option set to start voice input.
+11-28 09:03:52.258  5635  5751 D ProfileInstaller: Installing profile for com.shiftrovia.app
+11-28 09:03:52.261  1322  1322 I SP      : <<<<< Stopping job {m:b, bg}, 736 ms. elapsed since start
+11-28 09:03:52.364  1322  1740 I SP      : Sync for next-word-predictor succeeded in 2146 ms: {added: [tflite-nwp-45c6579035e9df4ffe5c1246f8d5615d], metadata: false
+11-28 09:03:52.368  1322  1740 I SP      : Sync for emoji-predictor succeeded in 1915 ms: {added: [tflite-emoji-pred-20200212], metadata: false
+11-28 09:03:52.373  5635  5635 W IInputConnectionWrapper: getTextBeforeCursor on inactive InputConnection
+11-28 09:03:52.377  1322  1740 I SP      : GC for 'next-word-predictor' (10) with ttl of 0 ms took 0 ms (0/0/0)
+11-28 09:03:52.377  1322  1740 I SP      : GC for 'emoji-predictor' (10) with ttl of 0 ms took 0 ms (0/0/0)
+11-28 09:03:52.381  5635  5635 W IInputConnectionWrapper: getSelectedText on inactive InputConnection
+11-28 09:03:52.388  5635  5635 W IInputConnectionWrapper: getTextAfterCursor on inactive InputConnection
+11-28 09:03:52.397  1322  1322 W SessionManager: SessionManager.beginSession():53 Try to begin an already begun session [INPUT_SESSION], end it first
+11-28 09:03:52.398  1322  1322 W SessionManager: SessionManager.endSession():96 Child session [INPUT_VIEW_SESSION] is not ended while ending session [{IME_SESSION=1795856632159, INPUT_VIEW_SESSION=1795856632070, INPUT_SESSION=1795856632064, TRAINING_CACHE_SESSION=1795856632159}], ending it now.
+11-28 09:03:52.398  1322  1322 W SessionManager: SessionManager.endSession():96 Child session [IME_SESSION] is not ended while ending session [{IME_SESSION=1795856632159, INPUT_VIEW_SESSION=1795856632070, INPUT_SESSION=1795856632064, TRAINING_CACHE_SESSION=1795856632159}], ending it now.
+11-28 09:03:52.398  1322  1322 W SessionManager: SessionManager.endSession():96 Child session [TRAINING_CACHE_SESSION] is not ended while ending session [{IME_SESSION=1795856632159, INPUT_VIEW_SESSION=1795856632070, INPUT_SESSION=1795856632064, TRAINING_CACHE_SESSION=1795856632159}], ending it now.
+11-28 09:03:52.399  1322  1322 W TooltipLifecycleManager: TooltipLifecycleManager.dismissTooltip():130 dismissTooltip(): tooltip with id inline_suggestion_tooltip not found in tooltipManager.
+11-28 09:03:52.399  1322  1322 W TooltipLifecycleManager: TooltipLifecycleManager.dismissTooltip():130 dismissTooltip(): tooltip with id inline_suggestion_tooltip not found in tooltipManager.
+11-28 09:03:52.402  1322  1322 I KeyboardWrapper: KeyboardWrapper.consumeEvent():264 Skip consuming an event as current keyboard is deactivated (state=0, keyboard existence=true)
+11-28 09:03:52.402  1322  1322 I VoiceInputManagerWrapper: VoiceInputManagerWrapper.shutdown():77 shutdown()
+11-28 09:03:52.402  1322  1322 W SessionManager: SessionManager.endSession():88 Try to end a not begun session [TRAINING_CACHE_SESSION].
+11-28 09:03:52.402  1322  1322 I AndroidIME: AbstractIme.onDeactivate():161 LatinIme.onDeactivate()
+11-28 09:03:52.403  1322  1322 W SessionManager: SessionManager.endSession():88 Try to end a not begun session [IME_SESSION].
+11-28 09:03:52.403  1322  1322 E SessionManager: SessionManager.beginSession():60 Try to begin a session [IME_SESSION] whose parent [INPUT_VIEW_SESSION] hasn't begun.
+11-28 09:03:52.403  1322  1322 I AndroidIME: AbstractIme.onActivate():84 PasswordIme.onActivate() : EditorInfo = Package = com.shiftrovia.app : Type = Text : Learning = Disable : Suggestion = Show : AutoCorrection = Disable : Microphone = Show : NoPersonalizedLearning = Disable : AutoStartVoiceInput = Disable, IncognitoMode = false
+11-28 09:03:52.420  1322  1322 I KeyboardViewHelper: KeyboardViewHelper.getView():164 Get view with height ratio:1.000000; experiment height ratio:1.000000.
+11-28 09:03:52.436  1322  1322 W TooltipLifecycleManager: TooltipLifecycleManager.dismissTooltip():130 dismissTooltip(): tooltip with id inline_suggestion_tooltip not found in tooltipManager.
+11-28 09:03:52.510  1322  1322 I KeyboardViewUtil: KeyboardViewUtil.getKeyboardHeightRatio():128 systemKeyboardHeightRatio:1.000000; userKeyboardHeightRatio:1.000000.
+11-28 09:03:52.510  1322  1322 I AndroidIME: AbstractIme.onDeactivate():161 PasswordIme.onDeactivate()
+11-28 09:03:52.512  1322  1322 I AndroidIME: AbstractIme.onActivate():84 PasswordIme.onActivate() : EditorInfo = Package = com.shiftrovia.app : Type = Text : Learning = Disable : Suggestion = Show : AutoCorrection = Disable : Microphone = Show : NoPersonalizedLearning = Disable : AutoStartVoiceInput = Disable, IncognitoMode = false
+11-28 09:03:52.515  1322  1322 W KeyboardModeManager: KeyboardModeManager.setInputView():302 setInputView() : inputView = com.google.android.apps.inputmethod.libs.framework.core.InputView{b7cac1d V.E...... ......ID 0,0-1920,1092}
+11-28 09:03:52.515  1322  1322 I ConversationToQueryExtension: ConversationToQueryExtension.isEnabledForHostApp():252 Conv2Query not enabled due to current app [com.shiftrovia.app] not in whitelist
+11-28 09:03:52.515  1322  1322 I ConversationToQueryExtension: ConversationToQueryExtension.onActivate():162 onActivate() : Disabled by unsupported host app
+11-28 09:03:52.515  1322  1322 I VoiceImeExtension: VoiceImeExtension.shouldStartVoiceInputAutomatically():336 No private IME option set to start voice input.
+11-28 09:03:52.530  1322  1322 I AndroidIME: AbstractIme.onDeactivate():161 PasswordIme.onDeactivate()
+11-28 09:03:52.607  1322  1322 W SessionManager: SessionManager.beginSession():53 Try to begin an already begun session [INPUT_SESSION], end it first
+11-28 09:03:52.658  1322  1322 I KeyboardViewUtil: KeyboardViewUtil.getKeyboardHeightRatio():128 systemKeyboardHeightRatio:1.000000; userKeyboardHeightRatio:1.000000.
+11-28 09:03:52.658  1322  1322 I AndroidIME: AbstractIme.onActivate():84 LatinIme.onActivate() : EditorInfo = Package = com.shiftrovia.app : Type = Text : Learning = Enable : Suggestion = Show : AutoCorrection = Enable : Microphone = Show : NoPersonalizedLearning = Disable : AutoStartVoiceInput = Disable, IncognitoMode = false
+11-28 09:03:52.658  1322  1322 I Delight5Facilitator: Delight5Facilitator.initializeForIme():561 initializeForIme() : Locale = [en_US], layout = qwerty
+11-28 09:03:52.658  1322  1322 I Delight5Facilitator: Delight5Facilitator.resetDecoder():670 resetDecoder() : Locale = [en_US]
+11-28 09:03:52.659  1322  1322 I Delight5Decoder: Delight5DecoderWrapper.createOrResetDecoder():293 Decoder reset
+11-28 09:03:52.668  1322  4499 I MainLanguageModelLoader: MainLanguageModelLoader.run():142 Running LM loader for [en_US]
+11-28 09:03:52.668  1322  4499 I SuperDelight: SuperDelightLanguageModelProvider.fetchLanguageModel():57 SuperDelightLanguageModelProvider#fetchLanguageModel(): 1 locales
+11-28 09:03:52.668  1322  1761 I SuperDelight: SuperDelightManager.initializeBundledDelightSuperpacks():362 initializeBundledDelightSuperpacks()
+11-28 09:03:52.668  1322  1740 I SP      : Registering bundled_delight.2020043000, url: null, constraints: *:*, flags: *, requested: 2020043000, current: 2020043000
+11-28 09:03:52.669  1322  1761 I SuperDelight: SuperDelightManager.lambda$syncBundledLanguageModels$14():780 SuperDelightManager#syncBundledLanguageModels(): Syncing for version 2020043000
+11-28 09:03:52.669  1322  1740 I SuperDelight: SuperDelightBundledSlicingStrategy.getSlices():39 BundledSlicing#getSlices() : Locale = [en_US]
+11-28 09:03:52.671  1322  1322 I VoiceInputManagerWrapper: VoiceInputManagerWrapper.cancelShutdown():55 cancelShutdown()
+11-28 09:03:52.671  1322  1322 I VoiceInputManagerWrapper: VoiceInputManagerWrapper.syncLanguagePacks():67 syncLanguagePacks()
+11-28 09:03:52.671  1322  5728 I SpeechFactory: SpeechRecognitionFactory.maybeScheduleAutoPackDownloadForFallback():160 maybeScheduleAutoPackDownloadForFallback()
+11-28 09:03:52.671  1322  5728 I FallbackOnDeviceRecognitionProvider: FallbackOnDeviceRecognitionProvider.maybeScheduleAutoPackDownload():197 maybeScheduleAutoPackDownload() for language tag en-US
+11-28 09:03:52.672  1322  1740 I SuperDelight: SuperDelightBundledSlicingStrategy.getSlices():63 BundledSlicing#getSlices(): result {slices=[bundled_delight:main_en_us_2019120400_2], last batch=true, sync metadata=false}
+11-28 09:03:52.672  1322  1740 I SP      : Syncing bundled_delight (2020043000) with slices: [main_en_us_2019120400_2], metadata: false
+11-28 09:03:52.681  1322  1322 I KeyboardWrapper: KeyboardWrapper.consumeEvent():264 Skip consuming an event as current keyboard is deactivated (state=0, keyboard existence=true)
+11-28 09:03:52.738  5635  5635 W IInputConnectionWrapper: beginBatchEdit on inactive InputConnection
+11-28 09:03:52.739  5635  5635 W IInputConnectionWrapper: endBatchEdit on inactive InputConnection
+11-28 09:03:52.739  1322  1322 I KeyboardViewHelper: KeyboardViewHelper.getView():164 Get view with height ratio:1.000000; experiment height ratio:1.000000.
+11-28 09:03:52.751  1322  1322 W KeyboardModeManager: KeyboardModeManager.setInputView():302 setInputView() : inputView = com.google.android.apps.inputmethod.libs.framework.core.InputView{b7cac1d V.E...... ......ID 0,0-1920,1092}
+11-28 09:03:52.752  1322  1322 I ConversationToQueryExtension: ConversationToQueryExtension.isEnabledForHostApp():252 Conv2Query not enabled due to current app [com.shiftrovia.app] not in whitelist
+11-28 09:03:52.752  1322  1322 I ConversationToQueryExtension: ConversationToQueryExtension.onActivate():162 onActivate() : Disabled by unsupported host app
+11-28 09:03:52.752  1322  1322 I VoiceImeExtension: VoiceImeExtension.shouldStartVoiceInputAutomatically():336 No private IME option set to start voice input.
+11-28 09:03:52.783  1322  1322 W TooltipLifecycleManager: TooltipLifecycleManager.dismissTooltip():130 dismissTooltip(): tooltip with id inline_suggestion_tooltip not found in tooltipManager.
+11-28 09:03:52.783  1322  1322 W TooltipLifecycleManager: TooltipLifecycleManager.dismissTooltip():130 dismissTooltip(): tooltip with id inline_suggestion_tooltip not found in tooltipManager.
+11-28 09:03:52.784  1322  1322 I KeyboardWrapper: KeyboardWrapper.consumeEvent():264 Skip consuming an event as current keyboard is deactivated (state=0, keyboard existence=true)
+11-28 09:03:52.784  1322  1322 I VoiceInputManagerWrapper: VoiceInputManagerWrapper.shutdown():77 shutdown()
+11-28 09:03:52.784  1322  1322 I AndroidIME: AbstractIme.onDeactivate():161 LatinIme.onDeactivate()
+11-28 09:03:52.863  1322  1322 W SessionManager: SessionManager.beginSession():53 Try to begin an already begun session [INPUT_SESSION], end it first
+11-28 09:03:52.866  1322  1740 I SP      : Sync for bundled_delight succeeded in 198 ms: no changes
+11-28 09:03:52.866  1322  1740 I SP      : GC for 'bundled_delight' (10) with ttl of 0 ms took 0 ms (0/0/0)
+11-28 09:03:52.869   496   529 D EventSequenceValidator: Transition from ACTIVITY_FINISHED to INTENT_STARTED
+11-28 09:03:52.874  1322  4499 I SuperDelight: SuperDelightManager.initializeDelightSuperpacks():321 initializeDelightSuperpacks()
+11-28 09:03:52.874  1322  4499 I SuperDelight: SuperDelightManager.getDelightMetadataUriAndVersion():1036 getDelightMetadataUriAndVersion(): Phenotype : 2020070800 : https://www.gstatic.com/android/keyboard/dictionarypack/Klaw-normal/metadata.json
+11-28 09:03:52.874  1322  4499 I SuperDelight: SuperDelightAppsSuperpacksManager.initializeDelightAppsSuperpacks():85 initializeDelightAppsSuperpacks()
+11-28 09:03:52.881  1322  2164 I SuperDelight: SuperDelightManager.lambda$registerAndUpgradeSuperpacks$4():473 SuperDelightManager#registerAndUpgradeSuperpacks(delight): current 2020070800, required 2020070800
+11-28 09:03:52.881  1322  2436 I Delight5Decoder: Delight5DecoderWrapper.loadLanguageModel():578 loadLanguageModel() : 1, version [2020052800]
+11-28 09:03:52.881   496   529 D EventSequenceValidator: Transition from INTENT_STARTED to ACTIVITY_LAUNCHED
+11-28 09:03:52.882   285   285 D Zygote  : Forked child process 5756
+11-28 09:03:52.886  5635  5635 D LifecycleMonitor: Lifecycle status change: com.shiftrovia.app.MainActivity@980c0ba in: PAUSED
+11-28 09:03:52.886  5635  5635 V ActivityScenario: Update currentActivityStage to PAUSED, currentActivity=com.shiftrovia.app.MainActivity@980c0ba
+11-28 09:03:52.893  1322  2164 I SuperDelight: SuperDelightManager.lambda$syncDownloadableLanguageModels$6():569 SuperDelightManager#syncDownloadableLanguageModels(delight): [OnDevice] Syncing for version 2020070800
+11-28 09:03:52.895  1322  1740 I SuperDelight: SuperDelightDownloadSlicingStrategy.getSlices():82 DownloadSlicing#getSlices() : Locale = [en_US]
+11-28 09:03:52.896  1322  2436 I native  : proto-store.cc:45 File not found: '/data/user/0/com.google.android.inputmethod.latin/files/personal/adapt_state.en.dat'.
+11-28 09:03:52.896  1322  2436 I native  : (This might be OK for example when a language is being loaded for the first time.)
+11-28 09:03:52.896  1322  2436 I Delight5Decoder: Delight5DecoderWrapper.loadLanguageModel():598 Loaded main LM 1.en
+11-28 09:03:52.896  1322  4499 I MainLanguageModelLoader: MainLanguageModelLoader.updateLmAvailableState():365 updateLmAvailableState(): locale? en_US prevState? AVAILABLE
+11-28 09:03:52.896  1322  4499 I MainLanguageModelLoader: MainLanguageModelLoader.updateLmAvailableState():401 updateLmAvailableState(): locale? en_US newState? AVAILABLE
+11-28 09:03:52.896  1322  4499 I Delight5Facilitator: BlacklistLoader.run():35 Running blacklist loader
+11-28 09:03:52.896  1322  4499 I Delight5Facilitator: ContactsLanguageModelLoader.run():33 Running contacts language model loader
+11-28 09:03:52.896  1322  4499 I Delight5Facilitator: PersonalLanguageModelLoader.run():40 Running personal language model loader
+11-28 09:03:52.896  1322  4499 I Delight5Facilitator: UserHistoryLanguageModelLoader.run():71 Running user history language model loader
+11-28 09:03:52.897  1322  4499 I EmojiShortcutsLoader: EmojiShortcutsLoader.getEmojiShortcuts():98 Reading en_US emoji shortcuts
+11-28 09:03:52.897  1322  2436 I Delight5Decoder: Delight5DecoderWrapper.loadLanguageModel():578 loadLanguageModel() : 7, version [n/a]
+11-28 09:03:52.898  1322  2436 I native  : blacklist-assembly.cc:116 LoadBlacklist en
+11-28 09:03:52.898  1322  2436 I Delight5Decoder: Delight5DecoderWrapper.loadLanguageModel():616 Loaded dynamic LM 7.en
+11-28 09:03:52.898  1322  2436 I Delight5Decoder: Delight5DecoderWrapper.loadLanguageModel():578 loadLanguageModel() : 4, version [n/a]
+11-28 09:03:52.898  1322  2436 I Delight5Decoder: Delight5DecoderWrapper.loadLanguageModel():616 Loaded dynamic LM 4.en
+11-28 09:03:52.898  1322  2436 I Delight5Decoder: Delight5DecoderWrapper.loadLanguageModel():578 loadLanguageModel() : 3, version [n/a]
+11-28 09:03:52.898  1322  2436 I Delight5Decoder: Delight5DecoderWrapper.loadLanguageModel():616 Loaded dynamic LM 3.en
+11-28 09:03:52.900  1322  4499 I EmojiShortcutsLoader: EmojiShortcutsLoader.getEmojiShortcuts():114 Read en_US emoji shortcuts successfully.
+11-28 09:03:52.900  1322  4499 I EmojiShortcutsLoader: EmojiShortcutsLoader.run():59 1 emoji shortcut maps loaded.
+11-28 09:03:52.902  1322  4499 I EmojiShortcutsLoader: EmojiShortcutsLoader.run():67 Finished loading emoji shortcuts
+11-28 09:03:52.902  1322  4499 I Delight5Facilitator: EmailLanguageModelLoader.run():29 Running email language model loader
+11-28 09:03:52.902  1322  1740 I SuperDelight: SuperDelightDownloadSlicingStrategy.getSlices():231 DownloadSlicing#getSlices(): result {slices=[delight:main_en_us_2020052800_1], last batch=true, sync metadata=false}
+11-28 09:03:52.903  1322  1740 I SP      : Syncing delight (2020070800) with slices: [main_en_us_2020052800_1], metadata: false
+11-28 09:03:52.911  5756  5756 I trovia.app.tes: Late-enabling -Xcheck:jni
+11-28 09:03:52.926   416   416 I perfetto: ing_service_impl.cc:758 Configured tracing session 6, #sources:1, duration:5000 ms, #buffers:1, total buffer size:4096 KB, total sessions:1, uid:1071 session name: ""
+11-28 09:03:52.927  5756  5756 I trovia.app.tes: Unquickening 12 vdex files!
+11-28 09:03:52.928  5756  5756 W trovia.app.tes: Unexpected CPU variant for X86 using defaults: x86_64
+11-28 09:03:52.930   415   415 I perfetto: probes_producer.cc:230  Ftrace setup (target_buf=6)
+11-28 09:03:52.947   415   415 I perfetto: ftrace_procfs.cc:176    enabled ftrace
+11-28 09:03:52.977   397   406 I adbd    : jdwp connection from 5756
+11-28 09:03:52.992  5756  5756 D ApplicationLoaders: Returning zygote-cached class loader: /system/framework/android.test.base.jar
+11-28 09:03:52.992  5756  5756 D ApplicationLoaders: Returning zygote-cached class loader: /system/framework/android.test.base.jar
+11-28 09:03:52.993  5756  5756 I trovia.app.tes: The ClassLoaderContext is a special shared library.
+11-28 09:03:52.993  5756  5756 D ApplicationLoaders: Returning zygote-cached class loader: /system/framework/android.test.base.jar
+11-28 09:03:52.993  5756  5756 D ApplicationLoaders: Returning zygote-cached class loader: /system/framework/android.test.base.jar
+11-28 09:03:52.994  5756  5756 I trovia.app.tes: The ClassLoaderContext is a special shared library.
+11-28 09:03:53.048  1322  4499 I CrankEngineLocales: CrankEngineLocales.getLocaleToUseForCrankEngine():67 Using locale en_US for emoji prediction
+11-28 09:03:53.050  1322  2436 I tflite  : Initialized TensorFlow Lite runtime.
+11-28 09:03:53.052  1322  1740 I SuperDelight: SuperDelightMergingStrategy.merge():57 SuperDelightMergingStrategy#merge(): selected[[main_en_us_2020052800_1]] synced[[main_en_us_2020052800_1]]
+11-28 09:03:53.052  1322  1740 I SP      : Sync for delight succeeded in 158 ms: no changes
+11-28 09:03:53.052  1322  1740 I SP      : GC for 'delight' (10) with ttl of 0 ms took 0 ms (0/0/0)
+11-28 09:03:53.063  1322  2436 W native  : neural_spatial_model.cc:390 Output symbol table doesn't contain symbol: @
+11-28 09:03:53.063  1322  2436 W native  : neural_spatial_model.cc:390 Output symbol table doesn't contain symbol: !
+11-28 09:03:53.063  1322  2436 W native  : neural_spatial_model.cc:390 Output symbol table doesn't contain symbol: #
+11-28 09:03:53.063  1322  2436 W native  : neural_spatial_model.cc:390 Output symbol table doesn't contain symbol: %
+11-28 09:03:53.063  1322  2436 W native  : neural_spatial_model.cc:390 Output symbol table doesn't contain symbol: &
+11-28 09:03:53.063  1322  2436 W native  : neural_spatial_model.cc:390 Output symbol table doesn't contain symbol: *
+11-28 09:03:53.063  1322  2436 W native  : neural_spatial_model.cc:390 Output symbol table doesn't contain symbol: +
+11-28 09:03:53.064  1322  2436 W native  : neural_spatial_model.cc:390 Output symbol table doesn't contain symbol: /
+11-28 09:03:53.064  1322  2436 W native  : neural_spatial_model.cc:390 Output symbol table doesn't contain symbol: =
+11-28 09:03:53.064  1322  2436 W native  : neural_spatial_model.cc:390 Output symbol table doesn't contain symbol: ?
+11-28 09:03:53.064  1322  2436 W native  : neural_spatial_model.cc:390 Output symbol table doesn't contain symbol: ^
+11-28 09:03:53.064  1322  2436 W native  : neural_spatial_model.cc:390 Output symbol table doesn't contain symbol: _
+11-28 09:03:53.064  1322  2436 W native  : neural_spatial_model.cc:390 Output symbol table doesn't contain symbol: `
+11-28 09:03:53.064  1322  2436 W native  : neural_spatial_model.cc:390 Output symbol table doesn't contain symbol: {
+11-28 09:03:53.064  1322  2436 W native  : neural_spatial_model.cc:390 Output symbol table doesn't contain symbol: |
+11-28 09:03:53.064  1322  2436 W native  : neural_spatial_model.cc:390 Output symbol table doesn't contain symbol: }
+11-28 09:03:53.064  1322  2436 W native  : neural_spatial_model.cc:390 Output symbol table doesn't contain symbol: ~
+11-28 09:03:53.066  5756  5756 D NetworkSecurityConfig: No Network Security Config specified, using platform default
+11-28 09:03:53.066  5756  5756 D NetworkSecurityConfig: No Network Security Config specified, using platform default
+11-28 09:03:53.074  1322  2436 I native  : crank.cc:66 Overriding decoder candidates by Crank
+11-28 09:03:53.082   496  5782 D HostConnection: HostConnection::get() New Host Connection established 0x77f10684f610, tid 5782
+11-28 09:03:53.085   496  5782 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID_EMU_vulkan ANDROID_EMU_deferred_vulkan_commands ANDROID_EMU_vulkan_null_optional_strings ANDROID_EMU_vulkan_create_resources_with_requirements ANDROID_EMU_YUV_Cache ANDROID_EMU_vulkan_ignored_handles ANDROID_EMU_has_shared_slots_host_memory_allocator ANDROID_EMU_vulkan_free_memory_sync ANDROID_EMU_vulkan_shader_float16_int8 ANDROID_EMU_vulkan_async_queue_submit ANDROID_EMU_sync_buffer_data ANDROID_EMU_vulkan_async_qsri ANDROID_EMU_read_color_buffer_dma ANDROID_EMU_hwc_color_transform ANDROID_EMU_hwc_display_power_mode GL_OES_EGL_image_external_essl3 GL_OES_vertex_array_object GL_KHR_texture_compression_astc_ldr ANDROID_EMU_host_side_tracing ANDROID_EMU_gles_max_version_3_0
+11-28 09:03:53.088   496  5782 D EGL_emulation: eglCreateContext: 0x77f0f68e9040: maj 3 min 0 rcv 3
+11-28 09:03:53.088   496  5782 D EGL_emulation: eglMakeCurrent: 0x77f0f68e9040: ver 3 0 (tinfo 0x77f09699ead0) (first time)
+11-28 09:03:53.094  5635  5635 D LifecycleMonitor: Lifecycle status change: com.shiftrovia.app.MainActivity@980c0ba in: STOPPED
+11-28 09:03:53.094  5635  5635 V ActivityScenario: Update currentActivityStage to STOPPED, currentActivity=com.shiftrovia.app.MainActivity@980c0ba
+11-28 09:03:53.101  5756  5785 D libEGL  : loaded /vendor/lib64/egl/libEGL_emulation.so
+11-28 09:03:53.109  5756  5785 D libEGL  : loaded /vendor/lib64/egl/libGLESv1_CM_emulation.so
+11-28 09:03:53.112  5756  5785 D libEGL  : loaded /vendor/lib64/egl/libGLESv2_emulation.so
+11-28 09:03:53.120   496   529 D EventSequenceValidator: Transition from ACTIVITY_LAUNCHED to ACTIVITY_CANCELLED
+11-28 09:03:53.141  5756  5783 D HostConnection: HostConnection::get() New Host Connection established 0x77f106845ad0, tid 5783
+11-28 09:03:53.145  5756  5783 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID_EMU_vulkan ANDROID_EMU_deferred_vulkan_commands ANDROID_EMU_vulkan_null_optional_strings ANDROID_EMU_vulkan_create_resources_with_requirements ANDROID_EMU_YUV_Cache ANDROID_EMU_vulkan_ignored_handles ANDROID_EMU_has_shared_slots_host_memory_allocator ANDROID_EMU_vulkan_free_memory_sync ANDROID_EMU_vulkan_shader_float16_int8 ANDROID_EMU_vulkan_async_queue_submit ANDROID_EMU_sync_buffer_data ANDROID_EMU_vulkan_async_qsri ANDROID_EMU_read_color_buffer_dma ANDROID_EMU_hwc_color_transform ANDROID_EMU_hwc_display_power_mode GL_OES_EGL_image_external_essl3 GL_OES_vertex_array_object GL_KHR_texture_compression_astc_ldr ANDROID_EMU_host_side_tracing ANDROID_EMU_gles_max_version_3_0
+11-28 09:03:53.146   162   162 I hwservicemanager: getTransport: Cannot find entry android.hardware.configstore@1.0::ISurfaceFlingerConfigs/default in either framework or device manifest.
+11-28 09:03:53.147  5756  5783 D EGL_emulation: eglCreateContext: 0x77f0f6884e60: maj 3 min 0 rcv 3
+11-28 09:03:53.149  5756  5783 D EGL_emulation: eglMakeCurrent: 0x77f0f6884e60: ver 3 0 (tinfo 0x77f096894c40) (first time)
+11-28 09:03:53.181   705   721 I ndroid.systemu: NativeAlloc concurrent copying GC freed 38832(1613KB) AllocSpace objects, 0(0B) LOS objects, 49% free, 7990KB/15MB, paused 21us total 147.253ms
+11-28 09:03:53.244   162   162 I hwservicemanager: getTransport: Cannot find entry android.hardware.graphics.mapper@4.0::IMapper/default in either framework or device manifest.
+11-28 09:03:53.244  5756  5783 I Gralloc4: mapper 4.x is not supported
+11-28 09:03:53.245  5756  5783 D HostConnection: createUnique: call
+11-28 09:03:53.245  5756  5783 D HostConnection: HostConnection::get() New Host Connection established 0x77f106847f90, tid 5783
+11-28 09:03:53.254   496   540 E libprocessgroup: AddTidToCgroup failed to write '5786'; fd=67: Invalid argument
+11-28 09:03:53.254   496   540 E libprocessgroup: Failed to add task into cgroup
+11-28 09:03:53.254   496   540 W libprocessgroup: ExecuteForTask failed for aggregate profile: Invalid argument
+11-28 09:03:53.262  5635  5635 D LifecycleMonitor: Lifecycle status change: com.shiftrovia.app.MainActivity@980c0ba in: DESTROYED
+11-28 09:03:53.262  5635  5635 V ActivityScenario: Update currentActivityStage to DESTROYED, currentActivity=null
+11-28 09:03:53.263  5756  5783 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID_EMU_vulkan ANDROID_EMU_deferred_vulkan_commands ANDROID_EMU_vulkan_null_optional_strings ANDROID_EMU_vulkan_create_resources_with_requirements ANDROID_EMU_YUV_Cache ANDROID_EMU_vulkan_ignored_handles ANDROID_EMU_has_shared_slots_host_memory_allocator ANDROID_EMU_vulkan_free_memory_sync ANDROID_EMU_vulkan_shader_float16_int8 ANDROID_EMU_vulkan_async_queue_submit ANDROID_EMU_sync_buffer_data ANDROID_EMU_vulkan_async_qsri ANDROID_EMU_read_color_buffer_dma ANDROID_EMU_hwc_color_transform ANDROID_EMU_hwc_display_power_mode GL_OES_EGL_image_external_essl3 GL_OES_vertex_array_object GL_KHR_texture_compression_astc_ldr ANDROID_EMU_host_side_tracing ANDROID_EMU_gles_max_version_3_0
+11-28 09:03:53.282  5635  5655 D IdlingRegistry: Unregistering idling resources: [androidx.compose.ui.test.EspressoLink@5712526]
+11-28 09:03:53.282  5635  5655 I TestRunner: finished: richAssistantDraftIsReviewedAndSavedWithoutInventingEmployerOrCurrency(com.shiftrovia.app.AllowanceAssistantUiTest)

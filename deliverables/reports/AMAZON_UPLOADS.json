@@ -1,0 +1,73 @@
+{
+  "checkedAtUtc": "2026-11-28T09:15:21.603Z",
+  "sourceCommit": "4c5d249b8f37674f7be4ea50340137d159f82704",
+  "workflowRun": 46128401791,
+  "descriptionLocalesComplete": 15,
+  "mediaLocales": [
+    {
+      "locale": "en-US",
+      "images": 8,
+      "status": "Complete"
+    },
+    {
+      "locale": "en-AU",
+      "images": 8,
+      "status": "Complete"
+    },
+    {
+      "locale": "en-GB",
+      "images": 8,
+      "status": "Complete"
+    },
+    {
+      "locale": "en-IN",
+      "images": 8,
+      "status": "Complete"
+    },
+    {
+      "locale": "de-DE",
+      "images": 8,
+      "status": "Complete"
+    },
+    {
+      "locale": "es-ES",
+      "images": 8,
+      "status": "Complete"
+    },
+    {
+      "locale": "es-MX",
+      "images": 8,
+      "status": "Complete"
+    },
+    {
+      "locale": "fr-FR",
+      "images": 8,
+      "status": "Complete"
+    },
+    {
+      "locale": "it-IT",
+      "images": 8,
+      "status": "Complete"
+    },
+    {
+      "locale": "ja-JP",
+      "images": 8,
+      "status": "Complete"
+    },
+    {
+      "locale": "pt-BR",
+      "images": 8,
+      "status": "Complete"
+    }
+  ],
+  "totalUploadedImages": 88,
+  "mediaLocalesNotOffered": [
+    "nl-NL",
+    "pl-PL",
+    "pt-PT",
+    "sv-SE"
+  ],
+  "binaryUploaded": false,
+  "submitted": false,
+  "published": false
+}

@@ -78,6 +78,19 @@
     "device_layout_review": "NOT TESTED"
   },
   {
+    "resources": "values-en-rIN",
+    "strings": 428,
+    "expected": 428,
+    "missing": [],
+    "duplicates": [],
+    "placeholder_errors": [],
+    "blank": [],
+    "command_errors": false,
+    "structure": "PASS",
+    "professional_language_review": "NOT TESTED",
+    "device_layout_review": "NOT TESTED"
+  },
+  {
     "resources": "values-en-rUS",
     "strings": 428,
     "expected": 428,
@@ -105,6 +118,19 @@
   },
   {
     "resources": "values-es-rES",
+    "strings": 428,
+    "expected": 428,
+    "missing": [],
+    "duplicates": [],
+    "placeholder_errors": [],
+    "blank": [],
+    "command_errors": false,
+    "structure": "PASS",
+    "professional_language_review": "NOT TESTED",
+    "device_layout_review": "NOT TESTED"
+  },
+  {
+    "resources": "values-es-rMX",
     "strings": 428,
     "expected": 428,
     "missing": [],

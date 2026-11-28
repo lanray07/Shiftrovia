@@ -1,0 +1,22 @@
+{
+  "sourceCommit": "4c5d249b8f37674f7be4ea50340137d159f82704",
+  "workflowRun": 46128401791,
+  "tests": 23,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0,
+  "artifactSha256": "f154d62d032656b5d4be20db02f160bde26d8dba74f92da2dac27661ecfe04f6",
+  "windowsShortenedPaths": {
+    "app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 11/logcat-com.shiftrovia.app.AllowanceAssistantUiTest-allAllowanceEntriesAreEditableAndHistoricalCurrencyAndSnapshotsSurvive.txt": "app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 11/logcat-com.shiftrovia.app.AllowanceAssis-f8564a02b410.txt",
+    "app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 11/logcat-com.shiftrovia.app.AllowanceAssistantUiTest-richAssistantDraftIsReviewedAndSavedWithoutInventingEmployerOrCurrency.txt": "app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 11/logcat-com.shiftrovia.app.AllowanceAssis-1ced7230d3aa.txt",
+    "app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 11/logcat-com.shiftrovia.app.BackupTest-encryptedRestorePreservesFinancialSnapshotsAndRekeysDocuments.txt": "app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 11/logcat-com.shiftrovia.app.BackupTest-enc-a64b7c715a33.txt",
+    "app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 11/logcat-com.shiftrovia.app.ComparisonUiTest-savedComparisonShowsSeventyPoundReviewAndExportsScreenshot.txt": "app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 11/logcat-com.shiftrovia.app.ComparisonUiTe-5d81a5486ebc.txt",
+    "app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 11/logcat-com.shiftrovia.app.MigrationTest-migrationPreservesExistingEmployerAndCreatesPlanningTables.txt": "app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 11/logcat-com.shiftrovia.app.MigrationTest--e57207b14e2f.txt",
+    "app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 11/logcat-com.shiftrovia.app.PayslipEntryTest-manuallyEnteredPayslipAndCorrectionPreserveBothRevisions.txt": "app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 11/logcat-com.shiftrovia.app.PayslipEntryTe-dbd980b63fa4.txt",
+    "app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 11/logcat-com.shiftrovia.app.SalaryAssistantUiTest-salaryPreparationComparisonAndLocalDraftAreRealPersistentFlows.txt": "app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 11/logcat-com.shiftrovia.app.SalaryAssistan-bc81f1c2f335.txt",
+    "app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 11/logcat-com.shiftrovia.app.WorkloadNotificationTest-receiverPostsGenericAlertAndDisablingCancelsIt.txt": "app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 11/logcat-com.shiftrovia.app.WorkloadNotifi-5e37f108ce44.txt",
+    "app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 11/logcat-com.shiftrovia.app.WorkloadSetupUiTest-optionalSetupCreatesRealRecordsAndHelpSearchesLocalGuidance.txt": "app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 11/logcat-com.shiftrovia.app.WorkloadSetupU-ab46016f4d11.txt",
+    "app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 11/logcat-com.shiftrovia.app.WorkloadSetupUiTest-freshInstallCanSkipWithoutCreatingRecordsAndRepeatSetup.txt": "app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 11/logcat-com.shiftrovia.app.WorkloadSetupU-9b1bfe3acde1.txt"
+  },
+  "platform": "API 30 x86_64 KVM; 1920x1200 density240; not physical Fire"
+}

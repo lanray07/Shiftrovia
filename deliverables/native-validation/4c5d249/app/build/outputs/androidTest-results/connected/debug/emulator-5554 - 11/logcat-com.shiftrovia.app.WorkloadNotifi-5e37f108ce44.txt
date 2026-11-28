@@ -1,0 +1,4 @@
+11-28 09:06:16.952  5635  5655 I TestRunner: started: receiverPostsGenericAlertAndDisablingCancelsIt(com.shiftrovia.app.WorkloadNotificationTest)
+11-28 09:06:17.203   705   705 D InterruptionStateProvider: No bubble up: not allowed to bubble: 0|com.shiftrovia.app|9071|null|10167
+11-28 09:06:17.203   705   705 D InterruptionStateProvider: No heads up: unimportant notification: 0|com.shiftrovia.app|9071|null|10167
+11-28 09:06:17.250  5635  5655 I TestRunner: finished: receiverPostsGenericAlertAndDisablingCancelsIt(com.shiftrovia.app.WorkloadNotificationTest)

@@ -1,0 +1,50 @@
+11-28 09:04:05.006  5635  5655 I TestRunner: started: versionThreeBackupUpgradesWithoutInventingSalary(com.shiftrovia.app.BackupTest)
+11-28 09:04:05.221  1322  1383 I PeriodicStatsRunner: PeriodicStatsRunner.call():180 call()
+11-28 09:04:05.221  1322  1383 I PeriodicStatsRunner: PeriodicStatsRunner.call():184 No submit PeriodicStats since input started.
+11-28 09:04:05.332   415   415 I perfetto: probes_producer.cc:329  Producer stop (id=7)
+11-28 09:04:05.333   415   415 I perfetto: ftrace_procfs.cc:183    disabled ftrace
+11-28 09:04:05.334   416   416 E libc    : The property "ro.build.fingerprint" has a value with length 92 that is too large for __system_property_get()/__system_property_read(); use __system_property_read_callback() instead.
+11-28 09:04:05.334   416   416 I perfetto: ng_service_impl.cc:1948 Tracing session 7 ended, total sessions:0
+11-28 09:04:05.791  1322  1383 I PeriodicStatsRunner: PeriodicStatsRunner.call():180 call()
+11-28 09:04:05.792  1322  1383 I PeriodicStatsRunner: PeriodicStatsRunner.call():184 No submit PeriodicStats since input started.
+11-28 09:04:05.950  3103  3122 E libc    : Access denied finding property "persist.adb.tls_server.enable"
+11-28 09:04:05.950  3103  3122 E libc    : Access denied finding property "service.adb.tls.port"
+11-28 09:04:05.948  3103  3103 W Binder:3103_1: type=1400 audit(0.0:88): avc: denied { read } for name="u:object_r:system_adbd_prop:s0" dev="tmpfs" ino=595 scontext=u:r:gmscore_app:s0:c512,c768 tcontext=u:object_r:system_adbd_prop:s0 tclass=file permissive=0 app=com.google.android.gms
+11-28 09:04:06.053  1146  2367 W GLSUser : [AppCertManager] Failed to get security token.
+11-28 09:04:06.053  1146  2367 W GLSUser : java.io.IOException: Invalid scope
+11-28 09:04:06.053  1146  2367 W GLSUser : 	at adac.b(:com.google.android.gms@201817023@20.18.17 (040800-311416286):23)
+11-28 09:04:06.053  1146  2367 W GLSUser : 	at adac.a(:com.google.android.gms@201817023@20.18.17 (040800-311416286):18)
+11-28 09:04:06.053  1146  2367 W GLSUser : 	at adac.a(:com.google.android.gms@201817023@20.18.17 (040800-311416286):11)
+11-28 09:04:06.053  1146  2367 W GLSUser : 	at huk.a(:com.google.android.gms@201817023@20.18.17 (040800-311416286):16)
+11-28 09:04:06.053  1146  2367 W GLSUser : 	at hui.a(:com.google.android.gms@201817023@20.18.17 (040800-311416286):41)
+11-28 09:04:06.053  1146  2367 W GLSUser : 	at hud.a(:com.google.android.gms@201817023@20.18.17 (040800-311416286):0)
+11-28 09:04:06.053  1146  2367 W GLSUser : 	at hug.a(:com.google.android.gms@201817023@20.18.17 (040800-311416286):10)
+11-28 09:04:06.053  1146  2367 W GLSUser : 	at fzn.call(:com.google.android.gms@201817023@20.18.17 (040800-311416286):5)
+11-28 09:04:06.053  1146  2367 W GLSUser : 	at java.util.concurrent.FutureTask.run(FutureTask.java:266)
+11-28 09:04:06.053  1146  2367 W GLSUser : 	at sji.b(:com.google.android.gms@201817023@20.18.17 (040800-311416286):12)
+11-28 09:04:06.053  1146  2367 W GLSUser : 	at sji.run(:com.google.android.gms@201817023@20.18.17 (040800-311416286):7)
+11-28 09:04:06.053  1146  2367 W GLSUser : 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1167)
+11-28 09:04:06.053  1146  2367 W GLSUser : 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:641)
+11-28 09:04:06.053  1146  2367 W GLSUser : 	at spj.run(:com.google.android.gms@201817023@20.18.17 (040800-311416286):0)
+11-28 09:04:06.053  1146  2367 W GLSUser : 	at java.lang.Thread.run(Thread.java:923)
+11-28 09:04:06.086  1146  2367 W GLSUser : [AppCertManager] IOException while requesting key:
+11-28 09:04:06.086  1146  2367 W GLSUser : java.io.IOException: Invalid device key response.
+11-28 09:04:06.086  1146  2367 W GLSUser : 	at huk.a(:com.google.android.gms@201817023@20.18.17 (040800-311416286):46)
+11-28 09:04:06.086  1146  2367 W GLSUser : 	at hui.a(:com.google.android.gms@201817023@20.18.17 (040800-311416286):41)
+11-28 09:04:06.086  1146  2367 W GLSUser : 	at hud.a(:com.google.android.gms@201817023@20.18.17 (040800-311416286):0)
+11-28 09:04:06.086  1146  2367 W GLSUser : 	at hug.a(:com.google.android.gms@201817023@20.18.17 (040800-311416286):10)
+11-28 09:04:06.086  1146  2367 W GLSUser : 	at fzn.call(:com.google.android.gms@201817023@20.18.17 (040800-311416286):5)
+11-28 09:04:06.086  1146  2367 W GLSUser : 	at java.util.concurrent.FutureTask.run(FutureTask.java:266)
+11-28 09:04:06.086  1146  2367 W GLSUser : 	at sji.b(:com.google.android.gms@201817023@20.18.17 (040800-311416286):12)
+11-28 09:04:06.086  1146  2367 W GLSUser : 	at sji.run(:com.google.android.gms@201817023@20.18.17 (040800-311416286):7)
+11-28 09:04:06.086  1146  2367 W GLSUser : 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1167)
+11-28 09:04:06.086  1146  2367 W GLSUser : 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:641)
+11-28 09:04:06.086  1146  2367 W GLSUser : 	at spj.run(:com.google.android.gms@201817023@20.18.17 (040800-311416286):0)
+11-28 09:04:06.086  1146  2367 W GLSUser : 	at java.lang.Thread.run(Thread.java:923)
+11-28 09:04:06.114  1405  5319 I ChmraDebugLogger: [52] null
+11-28 09:04:06.119  1405  5319 I ChimeraConfigService: Scheduling checkin for one-off execution between [3300,43200] seconds from now (1795856646119)
+11-28 09:04:06.124  1405  5319 I ChimeraConfigService: Scheduling checkin every 43200 seconds, with flex of 1800 seconds
+11-28 09:04:06.141  1405  2443 I TelephonySpam: TelephonySpamChimeraService - Running Telephony Spam Chimera Service
+11-28 09:04:06.793  1405  5821 I Vision  : Requesting optional module download of ocr.
+11-28 09:04:06.794  1405  5821 I Vision  : Checking for download completion for 160200 -- ocr
+11-28 09:04:08.851  5635  5655 I TestRunner: finished: versionThreeBackupUpgradesWithoutInventingSalary(com.shiftrovia.app.BackupTest)

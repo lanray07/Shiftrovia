@@ -1,0 +1,4 @@
+11-28 09:04:10.969  5635  5655 I TestRunner: started: jobMigrationPreservesExistingPlanningRecords(com.shiftrovia.app.MigrationTest)
+11-28 09:04:10.979   285   285 I Zygote  : Process 4919 exited due to signal 9 (Killed)
+11-28 09:04:10.993   496   537 I libprocessgroup: Successfully killed process cgroup uid 10139 pid 4919 in 38ms
+11-28 09:04:11.009  5635  5655 I TestRunner: finished: jobMigrationPreservesExistingPlanningRecords(com.shiftrovia.app.MigrationTest)
