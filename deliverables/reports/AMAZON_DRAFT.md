@@ -84,3 +84,10 @@ The existing unpublished test entitlement description now covers purchase, resto
 ## Empty-list and held-verification draft update
 
 The unpublished entitlement description now explicitly includes empty-receipt restore and cancellation during held verification, alongside purchase/restore/SDK failure testing. No real payment/public sale and production-disabled statements remain. Reload confirmed the exact saved text and Ready to Submit. Submit IAP was not clicked; no app binary/release upload or publication occurred. Eight scoped native invocations passed; see AMAZON_EMPTY_INFLIGHT.md for the late-response fix, same-user empty-list race and cancellation race. Consumer language/media/privacy declarations were retained conservatively.
+
+
+## Pagination and callback-order draft update
+
+The unpublished free test entitlement description now includes purchase-update pagination and reordered SDK callbacks. Exact saved text and Ready to Submit were verified after reload. Main Release Tracks still says No releases created; audience 18+, content rating Complete, privacy Saved for review, collection/transfer Yes, account creation No and data deletion Yes remain saved with GitHub URLs. No privacy answers were changed. See AMAZON_PAGINATION_ORDERING.md and native-billing-pagination/20261128/.
+
+The latest instruction authorizes submission only if all jobs are complete. Production billing/verifier/signing, paid/live-store/DevTest/DRM, approved translations, final publisher/privacy/accessibility and broader device QA remain open. That condition is unmet; no IAP/app submission, binary upload or publication occurred. The billing changes add no screenshot text or layout changes; existing consumer assets are retained.

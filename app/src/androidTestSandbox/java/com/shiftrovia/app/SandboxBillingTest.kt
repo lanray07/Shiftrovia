@@ -99,6 +99,116 @@ class SandboxBillingTest {
         })
     }
 
+    @Test fun outOfOrderUpdatesScenario() {
+        assertEquals("com.shiftrovia.app.sandbox",BuildConfig.APPLICATION_ID)
+        assertTrue(BuildConfig.RECEIPT_SANDBOX)
+        val directory=File(instrumentation.targetContext.getExternalFilesDir(null),"billing-evidence").apply { mkdirs() }
+        lateinit var model:AppModel
+        compose.runOnUiThread { model=ViewModelProvider(compose.activity)[AppModel::class.java] }
+        val billing=model.billing
+        compose.setContent { ShiftroviaTheme { PremiumPanel(model) } }
+        val held=CopyOnWriteArrayList<PurchaseUpdatesResponse>()
+        try {
+            await("product") { billing.state.value.price!=null }
+            compose.runOnUiThread {
+                PurchasingService.registerListener(instrumentation.targetContext,object:PurchasingListener {
+                    override fun onUserDataResponse(r:UserDataResponse){billing.onUserDataResponse(r)}
+                    override fun onProductDataResponse(r:ProductDataResponse){billing.onProductDataResponse(r)}
+                    override fun onPurchaseResponse(r:PurchaseResponse){billing.onPurchaseResponse(r)}
+                    override fun onPurchaseUpdatesResponse(r:PurchaseUpdatesResponse){held+=r;events+="held:${r.requestStatus}:count:${r.receipts.size}:more:${r.hasMore()}"}
+                })
+                billing.restore()
+            }
+            await("first actual active response") { held.size==1 }
+            assertEquals(PurchaseUpdatesResponse.RequestStatus.SUCCESSFUL,held[0].requestStatus)
+            assertTrue(held[0].receipts.any{it.sku==BuildConfig.AMAZON_SKU&&!it.isCanceled}); assertFalse(held[0].hasMore())
+            File(directory,"race-state.txt").writeText("old-active-held")
+            await("host selected original fictional user",90000) { File(directory,"race-command.txt").let{it.exists()&&it.readText().trim()=="changed"} }
+            compose.runOnUiThread { billing.restore() }
+            await("new actual receipt response") { held.size==2 }
+            assertEquals(PurchaseUpdatesResponse.RequestStatus.SUCCESSFUL,held[1].requestStatus)
+            assertTrue(held[1].receipts.isEmpty())
+            assertNotEquals(held[0].requestId,held[1].requestId)
+            compose.runOnUiThread { billing.onPurchaseUpdatesResponse(held[1]) }
+            assertFalse(billing.state.value.active)
+            stages+="newer-real-empty-response-applied"
+            compose.runOnUiThread { billing.onPurchaseUpdatesResponse(held[0]) }
+            val pending=AmazonBilling::class.java.getDeclaredField("pending").apply{isAccessible=true}
+            await("verification queue drained") { (pending.get(billing) as Set<*>).isEmpty() }
+            compose.runOnIdle { }
+            assertFalse("Older active SDK callback must not undo the newer empty restore",billing.state.value.active)
+            assertFalse(instrumentation.targetContext.getSharedPreferences("verified_entitlements",0).contains("receipt"))
+            stages+="older-real-active-response-ignored"
+        } finally { record() }
+    }
+
+    @Test fun realPaginationScenario() {
+        assertEquals("com.shiftrovia.app.sandbox",BuildConfig.APPLICATION_ID)
+        assertTrue(BuildConfig.RECEIPT_SANDBOX)
+        lateinit var model:AppModel
+        compose.runOnUiThread { model=ViewModelProvider(compose.activity)[AppModel::class.java] }
+        val billing=model.billing
+        compose.setContent { ShiftroviaTheme { PremiumPanel(model) } }
+        await("baseline loaded") { billing.state.value.price!=null&&!billing.state.value.busy }
+        val purchases=CopyOnWriteArrayList<PurchaseResponse>()
+        val pages=CopyOnWriteArrayList<PurchaseUpdatesResponse>()
+        try {
+            compose.runOnUiThread {
+                PurchasingService.registerListener(instrumentation.targetContext,object:PurchasingListener{
+                    override fun onUserDataResponse(r:UserDataResponse){events+="user:${r.requestStatus}";billing.onUserDataResponse(r)}
+                    override fun onProductDataResponse(r:ProductDataResponse){events+="products:${r.requestStatus}";billing.onProductDataResponse(r)}
+                    override fun onPurchaseResponse(r:PurchaseResponse){
+                        purchases+=r
+                        if(r.requestStatus==PurchaseResponse.RequestStatus.SUCCESSFUL)PurchasingService.notifyFulfillment(r.receipt.receiptId,FulfillmentResult.FULFILLED)
+                    }
+                    override fun onPurchaseUpdatesResponse(r:PurchaseUpdatesResponse){pages+=r}
+                })
+            }
+            repeat(21){i->
+                val count=purchases.size
+                compose.runOnUiThread { PurchasingService.purchase("com.shiftrovia.pagination.probe.%02d".format(java.util.Locale.ROOT,i)) }
+                testerClick("Get Item");closeTesterConfirmation()
+                await("fixture purchase $i") { purchases.size>count }
+                assertTrue(purchases.last().requestStatus in listOf(PurchaseResponse.RequestStatus.SUCCESSFUL,PurchaseResponse.RequestStatus.ALREADY_PURCHASED))
+            }
+            stages+="21-real-free-entitlement-fixtures"
+            compose.runOnUiThread { billing.restore() }
+            await("real first page") { pages.isNotEmpty() }
+            assertTrue("Provider must actually paginate; never construct page responses",pages[0].hasMore())
+            val observedSkus=mutableSetOf<String>()
+            var index=0
+            while(true){
+                await("real page $index") { pages.size>index }
+                val page=pages[index]
+                assertEquals(PurchaseUpdatesResponse.RequestStatus.SUCCESSFUL,page.requestStatus)
+                observedSkus+=page.receipts.map{it.sku}
+                events+="genuine-page:$index:count:${page.receipts.size}:more:${page.hasMore()}:premium:${page.receipts.count{it.sku==BuildConfig.AMAZON_SKU}}"
+                compose.runOnUiThread { billing.onPurchaseUpdatesResponse(page) }
+                if(!page.hasMore())break
+                val pending=AmazonBilling::class.java.getDeclaredField("pending").apply{isAccessible=true}
+                await("page verification drained while next SDK page held") { (pending.get(billing) as Set<*>).isEmpty() }
+                compose.runOnIdle { }
+                assertTrue("Restore must remain busy between real pages",billing.state.value.busy)
+                if(index==0){
+                    val before=events.count{it.startsWith("products:")}
+                    compose.runOnUiThread { billing.load() }
+                    await("interleaved real product response") { events.count{it.startsWith("products:")}>before }
+                    compose.runOnIdle { }
+                    assertTrue("Product callback cannot finish a paginated restore",billing.state.value.busy)
+                }
+                index++;check(index<20)
+            }
+            await("final page and signed verification complete") { !billing.state.value.busy&&billing.state.value.active }
+            assertEquals(21,observedSkus.count{it.startsWith("com.shiftrovia.pagination.probe.")})
+            compose.runOnUiThread { billing.onPurchaseUpdatesResponse(pages[0]) }
+            compose.runOnIdle { }
+            assertFalse(billing.state.value.busy)
+            val expected=AmazonBilling::class.java.getDeclaredField("updatesRequest").apply{isAccessible=true}
+            assertNull("Duplicate page cannot start another continuation",expected.get(billing))
+            stages+="real-pagination-and-duplicate-replay-passed"
+        } finally { record() }
+    }
+
     @Test fun emptyAndInFlightScenario() {
         assertEquals("com.shiftrovia.app.sandbox", BuildConfig.APPLICATION_ID)
         assertTrue(BuildConfig.RECEIPT_SANDBOX)

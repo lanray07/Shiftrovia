@@ -171,3 +171,20 @@ Eight qualified native invocations passed on the Fire: six race-profile invocati
 - [ ] Production paid refunds/live store/DevTest/DRM, continuous reconciliation, broad pagination/history stress and existing release gates.
 
 See AMAZON_EMPTY_INFLIGHT.md and native-billing-races/20261128/EVIDENCE.json. The earlier empty-list and deliberately in-flight test gaps are closed for this scoped Fire run. Previous reports retain their historical observations. Test-only response gates and extended sandbox timeout do not change the default production eight-second timeout or enable production billing.
+
+
+## Purchase-update pagination and callback-order supplement
+
+Scoped status PASS; overall commercial release BLOCKED. Actual SDK pages contained 10/10/2 receipts (22 total, including 21 local free fixture entitlements). Restore remains busy between pages and through interleaved product callbacks; duplicate consumed pages cannot advance the cursor twice. Reverse delivery of unchanged actual SDK responses reproduced an older active response undoing a newer empty restore. The request-ID/operation-generation correction closes that regression.
+
+- [x] Genuine hasMore=true history and continuation via getPurchaseUpdates(false), repeated on Fire.
+- [x] All 21 unique fixture SKUs recovered; final signed Premium proof active.
+- [x] Controlled out-of-order actual SDK responses; stale active callback ignored after newer empty history.
+- [x] Six empty/in-flight profile invocations, original positive checkout/cache/tamper workflow and forced user-failure regression passed against final production code.
+- [x] Default debug/unsigned release/instrumentation and explicit sandbox builds pass; 180 JVM results, 24 Python and 11 Node checks pass; lint zero errors/144 warnings/one informational finding.
+- [x] Production billing remains disabled; packaging isolation verified, device routing/fixture/reverse maps restored, isolated packages removed, primary APK unchanged.
+- [x] Amazon free test draft saved/reread; main audience/rating/privacy status and no releases verified. Consumer screenshots require no change for this billing-only patch.
+- [ ] Arbitrary history sizes/orderings, page failure/retry and lifecycle/background reconciliation stress.
+- [ ] Production SKU/pricing/verifier infrastructure, publisher signing, paid live-store/DevTest/DRM, reviewed translations, final privacy/accessibility listening and broader device approval.
+
+See AMAZON_PAGINATION_ORDERING.md and native-billing-pagination/20261128/EVIDENCE.json. The user's latest conditional submission instruction is recorded: submit only when all required jobs are complete. Open gates prevent submission; no IAP/app submission or publication occurred.

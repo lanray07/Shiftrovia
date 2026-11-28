@@ -1,0 +1,44 @@
+INSTRUMENTATION_STATUS: class=com.shiftrovia.app.SandboxBillingTest
+INSTRUMENTATION_STATUS: current=1
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=1
+INSTRUMENTATION_STATUS: stream=
+com.shiftrovia.app.SandboxBillingTest:
+INSTRUMENTATION_STATUS: test=outOfOrderUpdatesScenario
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.shiftrovia.app.SandboxBillingTest
+INSTRUMENTATION_STATUS: current=1
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=1
+INSTRUMENTATION_STATUS: stack=java.lang.AssertionError: Older active SDK callback must not undo the newer empty restore
+	at org.junit.Assert.fail(Assert.java:89)
+	at org.junit.Assert.assertTrue(Assert.java:42)
+	at org.junit.Assert.assertFalse(Assert.java:65)
+	at com.shiftrovia.app.SandboxBillingTest.outOfOrderUpdatesScenario(SandboxBillingTest.kt:139)
+
+INSTRUMENTATION_STATUS: stream=
+Error in outOfOrderUpdatesScenario(com.shiftrovia.app.SandboxBillingTest):
+java.lang.AssertionError: Older active SDK callback must not undo the newer empty restore
+	at org.junit.Assert.fail(Assert.java:89)
+	at org.junit.Assert.assertTrue(Assert.java:42)
+	at org.junit.Assert.assertFalse(Assert.java:65)
+	at com.shiftrovia.app.SandboxBillingTest.outOfOrderUpdatesScenario(SandboxBillingTest.kt:139)
+
+INSTRUMENTATION_STATUS: test=outOfOrderUpdatesScenario
+INSTRUMENTATION_STATUS_CODE: -2
+INSTRUMENTATION_RESULT: stream=
+
+Time: 9.331
+There was 1 failure:
+1) outOfOrderUpdatesScenario(com.shiftrovia.app.SandboxBillingTest)
+java.lang.AssertionError: Older active SDK callback must not undo the newer empty restore
+	at org.junit.Assert.fail(Assert.java:89)
+	at org.junit.Assert.assertTrue(Assert.java:42)
+	at org.junit.Assert.assertFalse(Assert.java:65)
+	at com.shiftrovia.app.SandboxBillingTest.outOfOrderUpdatesScenario(SandboxBillingTest.kt:139)
+
+FAILURES!!!
+Tests run: 1,  Failures: 1
+
+
+INSTRUMENTATION_CODE: -1

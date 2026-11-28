@@ -22,6 +22,8 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--failure-flows", action="store_true")
     parser.add_argument("--race-flows", action="store_true")
+    parser.add_argument("--ordering-flows", action="store_true")
+    parser.add_argument("--pagination-flows", action="store_true")
     parser.add_argument("--failure-phase", choices=["product-failed", "user-failed", "updates-failed", "purchase-failed", "invalid-sku", "revocation", "revoked-repeat"])
     args = parser.parse_args()
     LOCAL.mkdir(parents=True, exist_ok=True)
@@ -38,6 +40,8 @@ def main():
         adb("pull", "/sdcard/amazon.sdktester.json", str(original))
     fixture = json.loads(original.read_text(encoding="utf-8-sig")) if existed else {}
     fixture.update(json.loads((LOCAL / "generated/amazon.sdktester.json").read_text()))
+    if args.pagination_flows:
+        fixture.update({f"com.shiftrovia.pagination.probe.{i:02d}":{"itemType":"ENTITLED","price":0.0,"title":f"Pagination fixture {i}","description":"Local test only; no real payment."} for i in range(21)})
     merged = LOCAL / "run-merged.json"
     merged.write_text(json.dumps(fixture), encoding="utf8")
     server = None
@@ -56,6 +60,9 @@ def main():
             installed = True
             adb("install", str(ROOT / "app/build/outputs/apk/androidTest/sandbox/app-sandbox-androidTest.apk"))
             test_installed = True
+            if args.ordering_flows or args.pagination_flows:
+                from billing_ordering_scenarios import run
+                return 0 if run(adb, LOCAL, PACKAGE, args.pagination_flows) else 1
             if args.race_flows:
                 from billing_race_scenarios import run
                 return 0 if run(adb, LOCAL, PACKAGE) else 1

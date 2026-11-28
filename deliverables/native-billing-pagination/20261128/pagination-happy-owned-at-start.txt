@@ -1,0 +1,44 @@
+INSTRUMENTATION_STATUS: class=com.shiftrovia.app.SandboxBillingTest
+INSTRUMENTATION_STATUS: current=1
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=1
+INSTRUMENTATION_STATUS: stream=
+com.shiftrovia.app.SandboxBillingTest:
+INSTRUMENTATION_STATUS: test=sdkPurchaseCancelDuplicateRestoreAndSignedCacheAreRealSandboxFlows
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.shiftrovia.app.SandboxBillingTest
+INSTRUMENTATION_STATUS: current=1
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=1
+INSTRUMENTATION_STATUS: stack=java.lang.AssertionError
+	at org.junit.Assert.fail(Assert.java:87)
+	at org.junit.Assert.assertTrue(Assert.java:42)
+	at org.junit.Assert.assertTrue(Assert.java:53)
+	at com.shiftrovia.app.SandboxBillingTest.sdkPurchaseCancelDuplicateRestoreAndSignedCacheAreRealSandboxFlows(SandboxBillingTest.kt:374)
+
+INSTRUMENTATION_STATUS: stream=
+Error in sdkPurchaseCancelDuplicateRestoreAndSignedCacheAreRealSandboxFlows(com.shiftrovia.app.SandboxBillingTest):
+java.lang.AssertionError
+	at org.junit.Assert.fail(Assert.java:87)
+	at org.junit.Assert.assertTrue(Assert.java:42)
+	at org.junit.Assert.assertTrue(Assert.java:53)
+	at com.shiftrovia.app.SandboxBillingTest.sdkPurchaseCancelDuplicateRestoreAndSignedCacheAreRealSandboxFlows(SandboxBillingTest.kt:374)
+
+INSTRUMENTATION_STATUS: test=sdkPurchaseCancelDuplicateRestoreAndSignedCacheAreRealSandboxFlows
+INSTRUMENTATION_STATUS_CODE: -2
+INSTRUMENTATION_RESULT: stream=
+
+Time: 3.55
+There was 1 failure:
+1) sdkPurchaseCancelDuplicateRestoreAndSignedCacheAreRealSandboxFlows(com.shiftrovia.app.SandboxBillingTest)
+java.lang.AssertionError
+	at org.junit.Assert.fail(Assert.java:87)
+	at org.junit.Assert.assertTrue(Assert.java:42)
+	at org.junit.Assert.assertTrue(Assert.java:53)
+	at com.shiftrovia.app.SandboxBillingTest.sdkPurchaseCancelDuplicateRestoreAndSignedCacheAreRealSandboxFlows(SandboxBillingTest.kt:374)
+
+FAILURES!!!
+Tests run: 1,  Failures: 1
+
+
+INSTRUMENTATION_CODE: -1

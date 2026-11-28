@@ -20,7 +20,8 @@ class AmazonBilling(private val context:Context,private val scope:CoroutineScope
     private val publicPem=runCatching{context.assets.open("receipt-verifier-public.pem").bufferedReader().use{it.readText()}}.getOrDefault("")
     private val configured=sku.isNotBlank()&&runCatching{URI(endpoint).scheme=="https"&&URI(endpoint).host!=null}.getOrDefault(false)&&publicPem.isNotBlank()&&runCatching{context.assets.open("AppstoreAuthenticationKey.pem").close()}.isSuccess
     val state=MutableStateFlow(StoreState(configured=configured))
-    private val pending=ConcurrentHashMap.newKeySet<String>()
+    private data class VerificationWork(val receipt:String,val generation:Long)
+    private val pending=ConcurrentHashMap.newKeySet<VerificationWork>()
     private val cancelledReceipts=ConcurrentHashMap.newKeySet<String>()
     private var registered=false
     private var restoreFound=false
@@ -28,51 +29,92 @@ class AmazonBilling(private val context:Context,private val scope:CoroutineScope
     private var productDataFailed=false
     private var proofGeneration=0L
     private var currentUser:String?=null
+    private var userRequest:String?=null
+    private var productRequest:String?=null
+    private var purchaseRequest:String?=null
+    private var purchaseGeneration=0L
+    private var updatesRequest:String?=null
+    private var restoreOpen=false
+    private var restoreUser:String?=null
+    private var operationError=false
+    private var sequence=0L
+    private var userSequence=0L
+    private var purchaseSequence=0L
+    private var updatesSequence=0L
+    private var identitySequence=0L
+    private fun refreshState(){state.value=state.value.copy(busy=userRequest!=null||productRequest!=null||purchaseRequest!=null||restoreOpen||pending.any{it.generation==proofGeneration},error=userDataFailed||productDataFailed||operationError)}
+    private fun storeUser(user:String,authority:Long):Boolean{
+        if(currentUser!=null&&currentUser!=user&&authority<identitySequence)return false
+        if(currentUser!=null&&currentUser!=user){
+            clearLocalProof()
+            if(userSequence<authority)userRequest=null
+            if(purchaseSequence<authority)purchaseRequest=null
+            if(updatesSequence<authority){updatesRequest=null;restoreOpen=false}
+        }
+        currentUser=user;identitySequence=maxOf(identitySequence,authority);return true
+    }
     fun clearLocalProof(){proofGeneration++;preferences.edit().clear().apply();state.value=state.value.copy(active=false)}
     private fun clearCancelledProof(receipt:String){if(preferences.getString("receipt",null)==receipt)clearLocalProof()}
     private fun register():Boolean {
         if(!configured)return false
         return runCatching{if(!registered){PurchasingService.registerListener(context.applicationContext,this);registered=true};true}.getOrElse{state.value=state.value.copy(error=true,busy=false);false}
     }
-    fun load(){if(register()){state.value=state.value.copy(busy=true,error=false);PurchasingService.getProductData(setOf(sku));PurchasingService.getUserData()}}
-    fun purchase(){if(!configured||state.value.price==null||!register())return;state.value=state.value.copy(busy=true,error=false);PurchasingService.purchase(sku)}
-    fun restore(){if(!register())return;restoreFound=false;state.value=state.value.copy(busy=true,error=false);PurchasingService.getPurchaseUpdates(true)}
+    fun load(){if(register()){operationError=false;productRequest=PurchasingService.getProductData(setOf(sku)).toString();userSequence=++sequence;userRequest=PurchasingService.getUserData().toString();refreshState()}}
+    fun purchase(){if(!configured||state.value.price==null||!register())return;proofGeneration++;restoreOpen=false;updatesRequest=null;operationError=false;purchaseGeneration=proofGeneration;purchaseSequence=++sequence;purchaseRequest=PurchasingService.purchase(sku).toString();refreshState()}
+    fun restore(){if(!register())return;proofGeneration++;updatesSequence=++sequence;restoreFound=false;restoreUser=null;restoreOpen=true;operationError=false;updatesRequest=PurchasingService.getPurchaseUpdates(true).toString();refreshState()}
     override fun onUserDataResponse(response:UserDataResponse){
+        if(response.requestId.toString()!=userRequest)return
+        userRequest=null
+        if(userSequence<identitySequence){refreshState();return}
         userDataFailed=response.requestStatus!=UserDataResponse.RequestStatus.SUCCESSFUL
-        if(userDataFailed){proofGeneration++;state.value=state.value.copy(active=false,busy=false,error=true);return}
+        if(userDataFailed){proofGeneration++;state.value=state.value.copy(active=false);refreshState();return}
         val user=response.userData.userId
-        if(currentUser!=null&&currentUser!=user)clearLocalProof()
-        currentUser=user
+        if(!storeUser(user,userSequence)){refreshState();return}
         val receipt=preferences.getString("receipt",null)
         val payload=preferences.getString("payload",null);val signature=preferences.getString("signature",null)
         val verified=if(receipt!=null&&payload!=null&&signature!=null)ReceiptToken.verify(payload,signature,publicPem,sku,user,receipt,allowSandbox=BuildConfig.RECEIPT_SANDBOX)else null
-        state.value=state.value.copy(active=verified?.active==true,error=productDataFailed)
+        state.value=state.value.copy(active=verified?.active==true);refreshState()
     }
     override fun onProductDataResponse(response:ProductDataResponse){
+        if(response.requestId.toString()!=productRequest)return
+        productRequest=null
         val product=(if(response.requestStatus==ProductDataResponse.RequestStatus.SUCCESSFUL)response.productData[sku]else null)?.takeIf{it.productType==ProductType.ENTITLED}
         productDataFailed=product==null
-        state.value=state.value.copy(price=product?.price,title=product?.title,busy=pending.isNotEmpty(),error=productDataFailed||userDataFailed)
+        state.value=state.value.copy(price=product?.price,title=product?.title);refreshState()
     }
     override fun onPurchaseResponse(response:PurchaseResponse){
+        if(response.requestId.toString()!=purchaseRequest)return
+        purchaseRequest=null
+        if(purchaseGeneration!=proofGeneration){refreshState();return}
         when(response.requestStatus){
-            PurchaseResponse.RequestStatus.SUCCESSFUL->verify(response.userData.userId,response.receipt,true)
+            PurchaseResponse.RequestStatus.SUCCESSFUL->{if(storeUser(response.userData.userId,purchaseSequence))verify(response.userData.userId,response.receipt,true)else refreshState()}
             PurchaseResponse.RequestStatus.ALREADY_PURCHASED->restore()
-            else->state.value=state.value.copy(busy=false,error=true)
+            else->{operationError=true;refreshState()}
         }
     }
     override fun onPurchaseUpdatesResponse(response:PurchaseUpdatesResponse){
-        if(response.requestStatus!=PurchaseUpdatesResponse.RequestStatus.SUCCESSFUL){state.value=state.value.copy(busy=false,error=true);return}
+        if(response.requestId.toString()!=updatesRequest)return
+        updatesRequest=null
+        if(response.requestStatus!=PurchaseUpdatesResponse.RequestStatus.SUCCESSFUL){proofGeneration++;restoreOpen=false;operationError=true;refreshState();return}
+        val user=response.userData.userId
+        if(restoreUser!=null&&restoreUser!=user){clearLocalProof();restoreOpen=false;operationError=true;refreshState();return}
+        restoreUser=user
+        if(!storeUser(user,updatesSequence)){restoreOpen=false;refreshState();return}
         val receipts=response.receipts.filter{it.sku==sku}
         if(receipts.isNotEmpty())restoreFound=true
-        receipts.forEach{verify(response.userData.userId,it,false)}
-        if(response.hasMore())PurchasingService.getPurchaseUpdates(false)
-        else if(!restoreFound){clearLocalProof();state.value=state.value.copy(busy=false)}
+        receipts.filter{it.isCanceled}.forEach{cancelledReceipts.add(it.receiptId);clearCancelledProof(it.receiptId)}
+        receipts.forEach{verify(user,it,false)}
+        if(response.hasMore())updatesRequest=PurchasingService.getPurchaseUpdates(false).toString()
+        else {restoreOpen=false;if(!restoreFound)clearLocalProof()}
+        refreshState()
     }
     private fun verify(user:String,receipt:Receipt,fulfill:Boolean){
-        if(receipt.sku!=sku||receipt.productType!=ProductType.ENTITLED){state.value=state.value.copy(busy=false,error=true);return}
+        if(receipt.sku!=sku||receipt.productType!=ProductType.ENTITLED){operationError=true;refreshState();return}
         if(receipt.isCanceled){cancelledReceipts.add(receipt.receiptId);clearCancelledProof(receipt.receiptId)}
-        if(!pending.add(receipt.receiptId))return
         val generation=proofGeneration
+        val work=VerificationWork(receipt.receiptId,generation)
+        if(!pending.add(work))return
+        refreshState()
         scope.launch{
             try{
                 val result=withContext(Dispatchers.IO){
@@ -84,12 +126,12 @@ class AmazonBilling(private val context:Context,private val scope:CoroutineScope
                 // An empty store response, explicit deletion, or changed user invalidates older work.
                 if(generation!=proofGeneration)return@launch
                 // SDK cancellation wins over an older active RVS claim, including a verification already in flight.
-                if(receipt.receiptId in cancelledReceipts){clearCancelledProof(receipt.receiptId);state.value=state.value.copy(error=false);return@launch}
+                if(receipt.receiptId in cancelledReceipts){clearCancelledProof(receipt.receiptId);return@launch}
                 preferences.edit().putString("receipt",receipt.receiptId).putString("payload",payload).putString("signature",signature).apply()
-                state.value=state.value.copy(active=entitlement.active,busy=pending.size>1,error=false)
+                state.value=state.value.copy(active=entitlement.active)
                 val fulfilled=preferences.getStringSet("fulfilled",emptySet())!!.toMutableSet()
                 if(fulfill&&entitlement.active&&fulfilled.add(entitlement.receiptHash)){PurchasingService.notifyFulfillment(receipt.receiptId,FulfillmentResult.FULFILLED);preferences.edit().putStringSet("fulfilled",fulfilled).apply()}
-            }catch(_:Exception){if(generation==proofGeneration)state.value=state.value.copy(error=true)}finally{pending.remove(receipt.receiptId);if(pending.isEmpty()||generation==proofGeneration)state.value=state.value.copy(busy=pending.isNotEmpty())}
+            }catch(_:Exception){if(generation==proofGeneration)operationError=true}finally{pending.remove(work);refreshState()}
         }
     }
 }

@@ -128,3 +128,6 @@ Fire cancellation/failure review found and fixed callback-error masking and canc
 
 
 Empty-list and in-flight Fire checks now pass. Superseded verification results cannot restore a cleared entitlement after an empty store response or changed user. The same-user empty-list race and SDK cancellation race use real SDK callbacks and held real Amazon Cloud Sandbox responses. See [execution, restoration and remaining gates](deliverables/reports/AMAZON_EMPTY_INFLIGHT.md). Production billing stays disabled; nothing submitted or published to Amazon.
+
+
+Purchase-update pagination and callback-order checks passed on the Fire. Three real SDK pages (10/10/2 receipts), held continuation pages and a duplicate-page replay are verified. An older active SDK callback reinstating access after a newer empty response was reproduced and fixed using request-ID correlation and operation generations. See [the executed report](deliverables/reports/AMAZON_PAGINATION_ORDERING.md) for regressions, artifacts and remaining gates. Amazon draft updated and verified; conditional submission remains blocked by unfinished commercial release requirements.
