@@ -1,0 +1,524 @@
+--------- beginning of main
+11-28 08:29:16.944  6061  6081 D IdlingRegistry: Unregistering idling resources: [androidx.compose.ui.test.EspressoLink@50a03bb]
+11-28 08:29:16.955  6061  6081 I TestRunner: finished: optionalSetupCreatesRealRecordsAndHelpSearchesLocalGuidance(com.shiftrovia.app.WorkloadSetupUiTest)
+11-28 08:29:16.957  6061  6081 I TestRunner: run finished: 23 tests, 0 failed, 0 ignored
+--------- beginning of system
+11-28 08:29:16.961   499  1183 I ActivityManager: Force stopping com.shiftrovia.app appid=10167 user=0: finished inst
+11-28 08:29:16.963  6049  6049 I app_process: System.exit called, status: 0
+11-28 08:29:16.963  6049  6049 I AndroidRuntime: VM exiting with result code 0.
+11-28 08:29:16.967   499  1183 I ActivityManager: Killing 6061:com.shiftrovia.app/u0a167 (adj 0): stop com.shiftrovia.app due to finished inst
+11-28 08:29:17.043   286   286 I Zygote  : Process 6061 exited due to signal 9 (Killed)
+--------- beginning of kernel
+11-28 08:29:17.262     0     0 I binder  : undelivered TRANSACTION_COMPLETE
+11-28 08:29:17.264     0     0 I binder  : undelivered transaction 643801, process died.
+11-28 08:29:17.047   499   534 W ActivityManager: setHasOverlayUi called on unknown pid: 6061
+11-28 08:29:17.053   499   542 I libprocessgroup: Successfully killed process cgroup uid 10167 pid 6061 in 84ms
+11-28 08:29:17.079  1569  1614 I PeriodicStatsRunner: PeriodicStatsRunner.call():180 call()
+11-28 08:29:17.079  1569  1614 I PeriodicStatsRunner: PeriodicStatsRunner.call():184 No submit PeriodicStats since input started.
+11-28 08:29:17.199  6660  6662 I cmd     : oneway function results will be dropped but finished with status OK and parcel size 4
+11-28 08:29:17.282  1569  1614 I PeriodicStatsRunner: PeriodicStatsRunner.call():180 call()
+11-28 08:29:17.282  1569  1614 I PeriodicStatsRunner: PeriodicStatsRunner.call():184 No submit PeriodicStats since input started.
+11-28 08:29:17.426   499   540 I ActivityManager: Force stopping com.shiftrovia.app appid=10167 user=-1: deletePackageX
+11-28 08:29:17.433   499   557 I PackageManager: Removing permission com.shiftrovia.app.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION that used to be declared by com.shiftrovia.app
+11-28 08:29:17.433   499   557 W PackageManager: Removing dangling permission: com.shiftrovia.app.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION from package com.shiftrovia.app
+11-28 08:29:17.433   499   557 I PackageManager: Permission ownership changed. Updating all permissions.
+11-28 08:29:17.453   429   429 I keystore: clear_uid 10167
+11-28 08:29:17.454   499   557 D PackageManager: Instant App installer not found with android.intent.action.INSTALL_INSTANT_APP_PACKAGE
+11-28 08:29:17.454   499   557 D PackageManager: Clear ephemeral installer activity
+11-28 08:29:17.454   499   557 E PermissionMonitor: unknown permission type: -1for uid: 10167
+11-28 08:29:17.491   499   557 I system_server: Explicit concurrent copying GC freed 206332(8349KB) AllocSpace objects, 75(2844KB) LOS objects, 49% free, 13MB/27MB, paused 82us total 36.552ms
+11-28 08:29:17.492   499   510 W JavaBinder: BinderProxy is being destroyed but the application did not call unlinkToDeath to unlink all of its death recipients beforehand.  Releasing leaked death recipient: com.android.server.AlarmManagerService$2
+11-28 08:29:17.492   499   510 I BpBinder: onLastStrongRef automatically unlinking death recipients: <uncached descriptor>
+11-28 08:29:17.492   499   510 W JavaBinder: BinderProxy is being destroyed but the application did not call unlinkToDeath to unlink all of its death recipients beforehand.  Releasing leaked death recipient: com.android.server.AlarmManagerService$2
+11-28 08:29:17.492   499   510 I BpBinder: onLastStrongRef automatically unlinking death recipients: <uncached descriptor>
+11-28 08:29:17.498   499   557 I ActivityManager: Force stopping com.shiftrovia.app appid=10167 user=0: pkg removed
+11-28 08:29:17.510   499   540 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_REMOVED dat=package:com.shiftrovia.app flg=0x4000010 (has extras) } to com.android.musicfx/.Compatibility$Receiver
+11-28 08:29:17.516  1947  1947 I MediaProvider: Invalidating LocalCallingIdentity cache for package com.shiftrovia.app. Reason: package android.intent.action.PACKAGE_REMOVED
+11-28 08:29:17.519  1679  1679 I GsaVoiceInteractionSrv: O received Intent { act=android.intent.action.PACKAGE_REMOVED dat=package:com.shiftrovia.app flg=0x4000010 (has extras) }
+11-28 08:29:17.520   694   694 V AvrcpMediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_REMOVED
+11-28 08:29:17.521   499   603 V StorageManagerService: Package com.shiftrovia.app does not have legacy storage
+11-28 08:29:17.523   499   585 I RollbackManager: broadcast=ACTION_PACKAGE_FULLY_REMOVED pkg=com.shiftrovia.app
+11-28 08:29:17.526  1569  1614 I PeriodicStatsRunner: PeriodicStatsRunner.call():180 call()
+11-28 08:29:17.526  1569  1614 I PeriodicStatsRunner: PeriodicStatsRunner.call():184 No submit PeriodicStats since input started.
+11-28 08:29:17.527  3214  3214 E CarrierServices: [2] ecr.a: Invalid signature found for com.android.contacts: E39B7BFBE0A67D78292F6CC62E06CA27A2EBF255
+11-28 08:29:17.527   499   540 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_REMOVED dat=package:com.shiftrovia.app flg=0x4000010 (has extras) } to com.google.android.apps.maps/com.google.android.libraries.social.peoplekit.thirdparty.viewcontrollers.ThirdPartyReceiver
+11-28 08:29:17.538   499   540 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_REMOVED dat=package:com.shiftrovia.app flg=0x4000010 (has extras) } to com.google.android.apps.photos/com.google.android.libraries.social.peoplekit.thirdparty.viewcontrollers.ThirdPartyReceiver
+11-28 08:29:17.539   499   540 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_REMOVED dat=package:com.shiftrovia.app flg=0x4000010 (has extras) } to com.google.android.gms/.games.chimera.GamesSystemBroadcastReceiverProxy
+11-28 08:29:17.532  3214  3214 E CarrierServices: [2] ecr.a: Invalid signature found for com.android.contacts: E39B7BFBE0A67D78292F6CC62E06CA27A2EBF255
+11-28 08:29:17.539   499   592 I InputReader: Reconfiguring input devices, changes=KEYBOARD_LAYOUTS | 
+11-28 08:29:17.539   499   540 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_REMOVED dat=package:com.shiftrovia.app flg=0x4000010 (has extras) } to com.google.android.gms/.chimera.GmsIntentOperationService$PersistentTrustedReceiver
+11-28 08:29:17.539   499   540 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_REMOVED dat=package:com.shiftrovia.app flg=0x4000010 (has extras) } to com.google.android.googlequicksearchbox/com.google.android.apps.gsa.googlequicksearchbox.GelStubAppWatcher
+11-28 08:29:17.540   499   540 D CompatibilityChangeReporter: Compat change id reported: 135634846; UID 10131; state: DISABLED
+11-28 08:29:17.540   499   541 D CompatibilityChangeReporter: Compat change id reported: 143937733; UID 10131; state: ENABLED
+11-28 08:29:17.542  1161  1161 I GeofencerStateMachine: removeGeofences: removeRequest=RemoveGeofencingRequest[REMOVE_ALL packageName=com.shiftrovia.app]
+11-28 08:29:17.543  1054  1054 D CarrierSvcBindHelper: No carrier app for: 0
+11-28 08:29:17.545   499   499 D CompatibilityChangeReporter: Compat change id reported: 135634846; UID 1000; state: DISABLED
+11-28 08:29:17.566   287   287 D Zygote  : Forked child process 6678
+11-28 08:29:17.575   499   499 W WifiService: Couldn't get PackageInfo for package:com.shiftrovia.app
+11-28 08:29:17.575   499   499 D WifiService: Remove settings for package:com.shiftrovia.app
+11-28 08:29:17.575   499   644 D WifiConfigManager: Remove all networks for app ApplicationInfo{ab2b78 com.shiftrovia.app}
+11-28 08:29:17.581   499   644 D WifiConfigStore: Writing to stores completed in 4 ms.
+11-28 08:29:17.581   499   644 I PasspointManager: No app ops listener found for com.shiftrovia.app
+11-28 08:29:17.587   499   531 I RoleManagerService: Granting default roles...
+11-28 08:29:17.601  6678  6678 W .android.chrom: Unexpected CPU variant for X86 using defaults: x86_64
+11-28 08:29:17.604   499   541 W ActivityManager: Slow operation: 65ms so far, now at startProcess: done updating battery stats
+11-28 08:29:17.604   499   541 W ActivityManager: Slow operation: 65ms so far, now at startProcess: building log message
+11-28 08:29:17.604   499   541 I ActivityManager: Start proc 6678:com.android.chrome/u0a131 for broadcast {com.android.chrome/org.chromium.chrome.browser.browserservices.ClientAppBroadcastReceiver}
+11-28 08:29:17.604   499   541 W ActivityManager: Slow operation: 65ms so far, now at startProcess: starting to update pids map
+11-28 08:29:17.604   499   541 W ActivityManager: Slow operation: 65ms so far, now at startProcess: done updating pids map
+11-28 08:29:17.604   499   541 W ActivityManager: Slow operation: 60ms so far, now at startProcess: asking zygote to start proc
+11-28 08:29:17.608  1161  6604 I Fitness : FitCleanupIntentOperation received Intent android.intent.action.PACKAGE_REMOVED [CONTEXT service_id=17 ]
+11-28 08:29:17.609   499   540 I ActivityManager: Force stopping com.shiftrovia.app.test appid=10168 user=-1: deletePackageX
+11-28 08:29:17.610   499   540 I ActivityManager: Killing 6187:com.shiftrovia.app.test/u0a168 (adj 900): stop com.shiftrovia.app.test due to deletePackageX
+11-28 08:29:17.619   286   286 D Zygote  : Forked child process 6703
+11-28 08:29:17.620   499   541 W ActivityManager: Slow operation: 76ms so far, now at startProcess: returned from zygote!
+11-28 08:29:17.631  6703  6703 W ndroid.keychai: Unexpected CPU variant for X86 using defaults: x86_64
+11-28 08:29:17.633   399   411 I adbd    : jdwp connection from 6678
+11-28 08:29:17.639   399   411 I adbd    : jdwp connection from 6703
+11-28 08:29:17.647   286   286 I Zygote  : Process 6187 exited due to signal 9 (Killed)
+11-28 08:29:17.654   499   542 I libprocessgroup: Successfully killed process cgroup uid 10168 pid 6187 in 43ms
+11-28 08:29:17.658   499   499 W WifiService: Couldn't get PackageInfo for package:com.shiftrovia.app
+11-28 08:29:17.658   499   499 D WifiService: Remove settings for package:com.shiftrovia.app
+11-28 08:29:17.658   499   644 D WifiConfigManager: Remove all networks for app ApplicationInfo{d7719dd com.shiftrovia.app}
+11-28 08:29:17.661   499   644 D WifiConfigStore: Writing to stores completed in 2 ms.
+11-28 08:29:17.661   499   644 I PasspointManager: No app ops listener found for com.shiftrovia.app
+11-28 08:29:17.662  1369  6681 W SQLiteLog: (28) double-quoted string literal: "com.shiftrovia.app"
+11-28 08:29:17.674   429   429 I keystore: clear_uid 10168
+11-28 08:29:17.674   499   557 D PackageManager: Instant App installer not found with android.intent.action.INSTALL_INSTANT_APP_PACKAGE
+11-28 08:29:17.674   499   557 D PackageManager: Clear ephemeral installer activity
+11-28 08:29:17.674   499   557 E PermissionMonitor: unknown permission type: -1for uid: 10168
+11-28 08:29:17.677  1369  5991 I Icing   : doRemovePackageData com.shiftrovia.app [CONTEXT service_id=21 ]
+11-28 08:29:17.687   499  1100 W ActivityManager: Slow operation: 143ms so far, now at startProcess: done updating battery stats
+11-28 08:29:17.687   499  1100 W ActivityManager: Slow operation: 143ms so far, now at startProcess: building log message
+11-28 08:29:17.687   499  1100 I ActivityManager: Start proc 6703:com.android.keychain/1000 for service {com.android.keychain/com.android.keychain.KeyChainService}
+11-28 08:29:17.687   499  1100 W ActivityManager: Slow operation: 143ms so far, now at startProcess: starting to update pids map
+11-28 08:29:17.688   499  1100 W ActivityManager: Slow operation: 144ms so far, now at startProcess: done updating pids map
+11-28 08:29:17.689   499   534 W ActivityManager: setHasOverlayUi called on unknown pid: 6187
+11-28 08:29:17.692   499   499 I ConditionProviders: Disallowing condition provider com.shiftrovia.app
+11-28 08:29:17.711  6703  6703 I ndroid.keychai: The ClassLoaderContext is a special shared library.
+11-28 08:29:17.715  6678  6678 I .android.chrom: The ClassLoaderContext is a special shared library.
+11-28 08:29:17.717  6678  6678 D nativeloader: classloader namespace configured for unbundled product apk. library_path=/product/app/Chrome/lib/x86:/product/app/Chrome/Chrome.apk!/lib/x86:/product/app/TrichromeLibrary/TrichromeLibrary.apk!/lib/x86:/product/lib:/system/product/lib
+11-28 08:29:17.720   499   648 D ConnectivityService: NetReassign [no changes]
+11-28 08:29:17.721  6678  6678 I .android.chrom: The ClassLoaderContext is a special shared library.
+11-28 08:29:17.722  6678  6678 D nativeloader: classloader namespace configured for unbundled product apk. library_path=/product/app/Chrome/lib/x86:/product/app/Chrome/Chrome.apk!/lib/x86:/product/app/TrichromeLibrary/TrichromeLibrary.apk!/lib/x86:/product/lib:/system/product/lib
+11-28 08:29:17.725  6703  6703 D NetworkSecurityConfig: No Network Security Config specified, using platform default
+11-28 08:29:17.725  6703  6703 D NetworkSecurityConfig: No Network Security Config specified, using platform default
+11-28 08:29:17.730  6678  6678 I LoadedApk: No resource references to update in package com.android.chrome.autofill_assistant
+11-28 08:29:17.730  6678  6678 I LoadedApk: No resource references to update in package com.android.chrome.chime
+11-28 08:29:17.730  6678  6678 I LoadedApk: No resource references to update in package com.android.chrome.test_dummy
+11-28 08:29:17.733  6678  6678 D NetworkSecurityConfig: Using Network Security Config from resource network_security_config debugBuild: false
+11-28 08:29:17.736  1369  3727 I Icing   : IndexChimeraService.getServiceInterface callingPackage=com.google.android.gms componentName=AppsCorpus serviceId=36 [CONTEXT service_id=21 ]
+11-28 08:29:17.736  6678  6678 D NetworkSecurityConfig: Using Network Security Config from resource network_security_config debugBuild: false
+11-28 08:29:17.748   910   910 D Launcher.Model: package removed received com.shiftrovia.app
+11-28 08:29:17.748   910   984 D PackageUpdatedTask: Removing app iconcom.shiftrovia.app
+11-28 08:29:17.753  1369  6677 W DriveInitializer: Awaiting to be initialized
+11-28 08:29:17.753   910   984 D ModelWriter: removing items from db 
+11-28 08:29:17.753   910   984 D ModelWriter: java.lang.Exception
+11-28 08:29:17.753   910   984 D ModelWriter: 	at com.android.launcher3.model.ModelWriter.deleteItemsFromDatabase(SourceFile:4)
+11-28 08:29:17.753   910   984 D ModelWriter: 	at com.android.launcher3.model.BaseModelUpdateTask.deleteAndBindComponentsRemoved(SourceFile:2)
+11-28 08:29:17.753   910   984 D ModelWriter: 	at com.android.launcher3.model.PackageUpdatedTask.execute(SourceFile:158)
+11-28 08:29:17.753   910   984 D ModelWriter: 	at com.android.launcher3.model.BaseModelUpdateTask.run(SourceFile:2)
+11-28 08:29:17.753   910   984 D ModelWriter: 	at android.os.Handler.handleCallback(Handler.java:938)
+11-28 08:29:17.753   910   984 D ModelWriter: 	at android.os.Handler.dispatchMessage(Handler.java:99)
+11-28 08:29:17.753   910   984 D ModelWriter: 	at android.os.Looper.loop(Looper.java:223)
+11-28 08:29:17.753   910   984 D ModelWriter: 	at android.os.HandlerThread.run(HandlerThread.java:67)
+11-28 08:29:17.754  6703  6740 W KeyChain: Creating new DB.
+11-28 08:29:17.758  1369  6709 W Icing   : No valid account for uploading user actions [CONTEXT service_id=21 ]
+11-28 08:29:17.780  1369  6709 I Icing   : Usage reports ok 0, Failed Usage reports 0, indexed 0, rejected 0 [CONTEXT service_id=21 ]
+11-28 08:29:17.794  1369  5991 I ContentMaintenance: Internal cache bytes used: 0; limit: 100000000; download size: 0
+11-28 08:29:17.821  1369  6709 I PinnedContentDownloader: Finished downloading pinned content.
+11-28 08:29:17.833  1369  5991 I RealtimeCacheCleanup: Beginning Realtime garbage collection.
+11-28 08:29:17.833  1369  5991 I RealtimeCacheCleanup: Finished Realtime garbage collection.
+11-28 08:29:17.853   499   499 D CompatibilityChangeReporter: Compat change id reported: 135634846; UID 10134; state: DISABLED
+11-28 08:29:17.854   499   541 D CompatibilityChangeReporter: Compat change id reported: 143937733; UID 10134; state: ENABLED
+11-28 08:29:17.859   286   286 D Zygote  : Forked child process 6755
+11-28 08:29:17.859   499   541 I ActivityManager: Start proc 6755:com.google.android.apps.maps/u0a134 for broadcast {com.google.android.apps.maps/com.google.android.libraries.social.peoplekit.thirdparty.viewcontrollers.ThirdPartyReceiver}
+11-28 08:29:17.862   499   557 I system_server: Explicit concurrent copying GC freed 72186(3751KB) AllocSpace objects, 32(2216KB) LOS objects, 49% free, 14MB/29MB, paused 25us total 187.223ms
+11-28 08:29:17.864  6755  6755 W droid.apps.map: Unexpected CPU variant for X86 using defaults: x86_64
+11-28 08:29:17.867   399   411 I adbd    : jdwp connection from 6755
+11-28 08:29:17.870  6693  6695 I cmd     : oneway function results will be dropped but finished with status OK and parcel size 4
+11-28 08:29:17.874   499   557 I ActivityManager: Force stopping com.shiftrovia.app.test appid=10168 user=0: pkg removed
+11-28 08:29:17.876  6755  6755 I droid.apps.map: The ClassLoaderContext is a special shared library.
+11-28 08:29:17.881  6755  6755 I droid.apps.map: The ClassLoaderContext is a special shared library.
+11-28 08:29:17.881  6755  6755 D nativeloader: classloader namespace configured for unbundled product apk. library_path=/product/app/Maps/lib/x86_64:/product/app/Maps/Maps.apk!/lib/x86_64:/product/lib64:/system/product/lib64
+11-28 08:29:17.882  1947  1947 I MediaProvider: Invalidating LocalCallingIdentity cache for package com.shiftrovia.app.test. Reason: package android.intent.action.PACKAGE_REMOVED
+11-28 08:29:17.884   499   603 V StorageManagerService: Package com.shiftrovia.app.test does not have legacy storage
+11-28 08:29:17.885  1679  1679 I GsaVoiceInteractionSrv: O received Intent { act=android.intent.action.PACKAGE_REMOVED dat=package:com.shiftrovia.app.test flg=0x4000010 (has extras) }
+11-28 08:29:17.885   694   694 V AvrcpMediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_REMOVED
+11-28 08:29:17.887  6755  6755 D NetworkSecurityConfig: No Network Security Config specified, using platform default
+11-28 08:29:17.887  6755  6755 D NetworkSecurityConfig: No Network Security Config specified, using platform default
+11-28 08:29:17.889   499   592 I InputReader: Reconfiguring input devices, changes=KEYBOARD_LAYOUTS | 
+11-28 08:29:17.891  1161  1161 I GeofencerStateMachine: removeGeofences: removeRequest=RemoveGeofencingRequest[REMOVE_ALL packageName=com.shiftrovia.app.test]
+11-28 08:29:17.892   499   499 W WifiService: Couldn't get PackageInfo for package:com.shiftrovia.app.test
+11-28 08:29:17.892   499   499 D WifiService: Remove settings for package:com.shiftrovia.app.test
+11-28 08:29:17.892   499   644 D WifiConfigManager: Remove all networks for app ApplicationInfo{834393a com.shiftrovia.app.test}
+11-28 08:29:17.905   499   585 I RollbackManager: broadcast=ACTION_PACKAGE_FULLY_REMOVED pkg=com.shiftrovia.app.test
+11-28 08:29:17.922   499   644 D WifiConfigStore: Writing to stores completed in 29 ms.
+11-28 08:29:17.922   499   644 I PasspointManager: No app ops listener found for com.shiftrovia.app.test
+11-28 08:29:17.924  1054  1054 D CarrierSvcBindHelper: No carrier app for: 0
+11-28 08:29:17.924   499   499 I ConditionProviders: Disallowing condition provider com.shiftrovia.app.test
+11-28 08:29:17.925   499   499 W WifiService: Couldn't get PackageInfo for package:com.shiftrovia.app.test
+11-28 08:29:17.925   499   499 D WifiService: Remove settings for package:com.shiftrovia.app.test
+11-28 08:29:17.925   499   644 D WifiConfigManager: Remove all networks for app ApplicationInfo{6f99ffd com.shiftrovia.app.test}
+11-28 08:29:17.931  3214  3214 E CarrierServices: [2] ecr.a: Invalid signature found for com.android.contacts: E39B7BFBE0A67D78292F6CC62E06CA27A2EBF255
+11-28 08:29:17.936  3214  3214 E CarrierServices: [2] ecr.a: Invalid signature found for com.android.contacts: E39B7BFBE0A67D78292F6CC62E06CA27A2EBF255
+11-28 08:29:17.938   499   644 D WifiConfigStore: Writing to stores completed in 12 ms.
+11-28 08:29:17.938   499   644 I PasspointManager: No app ops listener found for com.shiftrovia.app.test
+11-28 08:29:17.941  1161  6675 I Fitness : FitCleanupIntentOperation received Intent android.intent.action.PACKAGE_REMOVED [CONTEXT service_id=17 ]
+11-28 08:29:17.961  1369  6736 W SQLiteLog: (28) double-quoted string literal: "com.shiftrovia.app.test"
+11-28 08:29:17.968  1369  6778 I Icing   : doRemovePackageData com.shiftrovia.app.test [CONTEXT service_id=21 ]
+11-28 08:29:17.975   910   910 D Launcher.Model: package removed received com.shiftrovia.app.test
+11-28 08:29:17.975   910   984 D PackageUpdatedTask: Removing app iconcom.shiftrovia.app.test
+11-28 08:29:17.976   910   984 D ModelWriter: removing items from db 
+11-28 08:29:17.976   910   984 D ModelWriter: java.lang.Exception
+11-28 08:29:17.976   910   984 D ModelWriter: 	at com.android.launcher3.model.ModelWriter.deleteItemsFromDatabase(SourceFile:4)
+11-28 08:29:17.976   910   984 D ModelWriter: 	at com.android.launcher3.model.BaseModelUpdateTask.deleteAndBindComponentsRemoved(SourceFile:2)
+11-28 08:29:17.976   910   984 D ModelWriter: 	at com.android.launcher3.model.PackageUpdatedTask.execute(SourceFile:158)
+11-28 08:29:17.976   910   984 D ModelWriter: 	at com.android.launcher3.model.BaseModelUpdateTask.run(SourceFile:2)
+11-28 08:29:17.976   910   984 D ModelWriter: 	at android.os.Handler.handleCallback(Handler.java:938)
+11-28 08:29:17.976   910   984 D ModelWriter: 	at android.os.Handler.dispatchMessage(Handler.java:99)
+11-28 08:29:17.976   910   984 D ModelWriter: 	at android.os.Looper.loop(Looper.java:223)
+11-28 08:29:17.976   910   984 D ModelWriter: 	at android.os.HandlerThread.run(HandlerThread.java:67)
+11-28 08:29:18.078  6755  6788 I droid.apps.map: Waiting for a blocking GC ClassLinker
+11-28 08:29:18.082  6755  6786 D libEGL  : loaded /vendor/lib64/egl/libEGL_emulation.so
+11-28 08:29:18.089  6755  6786 D libEGL  : loaded /vendor/lib64/egl/libGLESv1_CM_emulation.so
+11-28 08:29:18.096  6755  6786 D libEGL  : loaded /vendor/lib64/egl/libGLESv2_emulation.so
+11-28 08:29:18.131  6755  6786 D HostConnection: HostConnection::get() New Host Connection established 0x7ba1b5507ed0, tid 6786
+11-28 08:29:18.138  6755  6786 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID_EMU_vulkan ANDROID_EMU_deferred_vulkan_commands ANDROID_EMU_vulkan_null_optional_strings ANDROID_EMU_vulkan_create_resources_with_requirements ANDROID_EMU_YUV_Cache ANDROID_EMU_vulkan_ignored_handles ANDROID_EMU_has_shared_slots_host_memory_allocator ANDROID_EMU_vulkan_free_memory_sync ANDROID_EMU_vulkan_shader_float16_int8 ANDROID_EMU_vulkan_async_queue_submit ANDROID_EMU_sync_buffer_data ANDROID_EMU_vulkan_async_qsri ANDROID_EMU_read_color_buffer_dma ANDROID_EMU_hwc_color_transform ANDROID_EMU_hwc_display_power_mode GL_OES_EGL_image_external_essl3 GL_OES_vertex_array_object GL_KHR_texture_compression_astc_ldr ANDROID_EMU_host_side_tracing ANDROID_EMU_gles_max_version_3_0 
+11-28 08:29:18.139   163   163 I hwservicemanager: getTransport: Cannot find entry android.hardware.configstore@1.0::ISurfaceFlingerConfigs/default in either framework or device manifest.
+11-28 08:29:18.140  6755  6786 D EGL_emulation: eglCreateContext: 0x7ba1a5538d30: maj 3 min 0 rcv 3
+11-28 08:29:18.141  6755  6786 D EGL_emulation: eglMakeCurrent: 0x7ba1a5538d30: ver 3 0 (tinfo 0x7ba14555c9a0) (first time)
+11-28 08:29:18.150  6755  6781 I TetheringManager: registerTetheringEventCallback:com.google.android.apps.maps
+11-28 08:29:18.217  6755  6807 I DynamiteLoaderV2: [71] Measurementdynamite
+11-28 08:29:18.217  6755  6807 W droid.apps.map: Unsupported class loader
+11-28 08:29:18.222  6755  6807 W droid.apps.map: Unsupported class loader
+11-28 08:29:18.222   499  1324 E system_server: Invalid class loader spec: =UnsupportedClassLoaderContext=
+11-28 08:29:18.222   499  1324 E PackageDexUsage: Unsupported context?
+11-28 08:29:18.230  1161  2015 I GeofencerStateMachine: removeGeofences: removeRequest=RemoveGeofencingRequest[REMOVE_BY_IDS Ids=[atn_geofence_request_id], packageName=com.google.android.apps.maps]
+11-28 08:29:18.259   499  1324 D CompatibilityChangeReporter: Compat change id reported: 135634846; UID 10092; state: DISABLED
+11-28 08:29:18.259   499   541 D CompatibilityChangeReporter: Compat change id reported: 143937733; UID 10092; state: ENABLED
+11-28 08:29:18.266   286   286 D Zygote  : Forked child process 6813
+11-28 08:29:18.266   399   399 W adbd    : timeout expired while flushing socket, closing
+11-28 08:29:18.267   499   541 I ActivityManager: Start proc 6813:com.google.android.documentsui/u0a92 for broadcast {com.google.android.documentsui/com.android.documentsui.PackageReceiver}
+11-28 08:29:18.272  6813  6813 W oid.documentsu: Unexpected CPU variant for X86 using defaults: x86_64
+11-28 08:29:18.275   399   411 I adbd    : jdwp connection from 6813
+11-28 08:29:18.284  6813  6813 I oid.documentsu: The ClassLoaderContext is a special shared library.
+11-28 08:29:18.294  6813  6813 D NetworkSecurityConfig: No Network Security Config specified, using platform default
+11-28 08:29:18.322   499  1994 D CompatibilityChangeReporter: Compat change id reported: 135634846; UID 10139; state: DISABLED
+11-28 08:29:18.322   499   541 D CompatibilityChangeReporter: Compat change id reported: 143937733; UID 10139; state: DISABLED
+11-28 08:29:18.294  6813  6813 D NetworkSecurityConfig: No Network Security Config specified, using platform default
+11-28 08:29:18.325  6813  6813 D DocumentsApplication: OverlayManager.setEnabled() result: true
+11-28 08:29:18.329   286   286 D Zygote  : Forked child process 6836
+11-28 08:29:18.331   499   541 I ActivityManager: Start proc 6836:com.google.android.apps.docs/u0a139 for content provider {com.google.android.apps.docs/com.google.android.apps.docs.storagebackend.StorageBackendContentProvider}
+11-28 08:29:18.339  6836  6836 W droid.apps.doc: Unexpected CPU variant for X86 using defaults: x86_64
+11-28 08:29:18.345   399   411 I adbd    : jdwp connection from 6836
+11-28 08:29:18.345  1947  2729 I MediaProvider: Begin Intent { act=android.intent.action.PACKAGE_FULLY_REMOVED dat=package:com.shiftrovia.app flg=0x5000010 cmp=com.google.android.providers.media.module/com.android.providers.media.MediaService (has extras) }
+11-28 08:29:18.346  1947  2729 I MediaProvider: Invalidating LocalCallingIdentity cache for package com.shiftrovia.app. Reason: owner_package_changed:/storage/emulated/0/Pictures/Shiftrovia-QA/en-GB/comparison-native.png
+11-28 08:29:18.346  1947  2729 I MediaProvider: Invalidating LocalCallingIdentity cache for package com.shiftrovia.app. Reason: owner_package_changed:/storage/emulated/0/Pictures/Shiftrovia-QA/en-GB/09-salary-comparison.png
+11-28 08:29:18.346  1947  2729 I MediaProvider: Invalidating LocalCallingIdentity cache for package com.shiftrovia.app. Reason: owner_package_changed:/storage/emulated/0/Pictures/Shiftrovia-QA/en-GB/10-assistant-draft.png
+11-28 08:29:18.346  1947  2729 I MediaProvider: Invalidating LocalCallingIdentity cache for package com.shiftrovia.app. Reason: owner_package_changed:/storage/emulated/0/Pictures/Shiftrovia-QA/en-GB/11-missing-salary.png
+11-28 08:29:18.346  1947  2729 I MediaProvider: Invalidating LocalCallingIdentity cache for package com.shiftrovia.app. Reason: owner_package_changed:/storage/emulated/0/Pictures/Shiftrovia-QA/en-GB/01-dashboard.png
+11-28 08:29:18.346  1947  2729 I MediaProvider: Invalidating LocalCallingIdentity cache for package com.shiftrovia.app. Reason: owner_package_changed:/storage/emulated/0/Pictures/Shiftrovia-QA/en-GB/02-calendar.png
+11-28 08:29:18.346  1947  2729 I MediaProvider: Invalidating LocalCallingIdentity cache for package com.shiftrovia.app. Reason: owner_package_changed:/storage/emulated/0/Pictures/Shiftrovia-QA/en-GB/03-earnings.png
+11-28 08:29:18.346  1947  2729 I MediaProvider: Invalidating LocalCallingIdentity cache for package com.shiftrovia.app. Reason: owner_package_changed:/storage/emulated/0/Pictures/Shiftrovia-QA/en-GB/04-payslips.png
+11-28 08:29:18.346  1947  2729 I MediaProvider: Invalidating LocalCallingIdentity cache for package com.shiftrovia.app. Reason: owner_package_changed:/storage/emulated/0/Pictures/Shiftrovia-QA/en-GB/05-comparison.png
+11-28 08:29:18.347  1947  2729 I MediaProvider: Invalidating LocalCallingIdentity cache for package com.shiftrovia.app. Reason: owner_package_changed:/storage/emulated/0/Pictures/Shiftrovia-QA/en-GB/06-breakdown.png
+11-28 08:29:18.347  1947  2729 I MediaProvider: Invalidating LocalCallingIdentity cache for package com.shiftrovia.app. Reason: owner_package_changed:/storage/emulated/0/Pictures/Shiftrovia-QA/en-GB/07-ledger.png
+11-28 08:29:18.347  1947  2729 I MediaProvider: Invalidating LocalCallingIdentity cache for package com.shiftrovia.app. Reason: owner_package_changed:/storage/emulated/0/Pictures/Shiftrovia-QA/en-GB/08-planning.png
+11-28 08:29:18.347  1947  2729 I MediaProvider: Invalidating LocalCallingIdentity cache for package com.shiftrovia.app. Reason: owner_package_changed:/storage/emulated/0/Pictures/Shiftrovia-QA/en-US/01-dashboard.png
+11-28 08:29:18.347  1947  2729 I MediaProvider: Invalidating LocalCallingIdentity cache for package com.shiftrovia.app. Reason: owner_package_changed:/storage/emulated/0/Pictures/Shiftrovia-QA/en-US/02-calendar.png
+11-28 08:29:18.347  1947  2729 I MediaProvider: Invalidating LocalCallingIdentity cache for package com.shiftrovia.app. Reason: owner_package_changed:/storage/emulated/0/Pictures/Shiftrovia-QA/en-US/03-earnings.png
+11-28 08:29:18.347  1947  2729 I MediaProvider: Invalidating LocalCallingIdentity cache for package com.shiftrovia.app. Reason: owner_package_changed:/storage/emulated/0/Pictures/Shiftrovia-QA/en-US/04-payslips.png
+11-28 08:29:18.347  1947  2729 I MediaProvider: Invalidating LocalCallingIdentity cache for package com.shiftrovia.app. Reason: owner_package_changed:/storage/emulated/0/Pictures/Shiftrovia-QA/en-US/05-comparison.png
+11-28 08:29:18.347  1947  2729 I MediaProvider: Invalidating LocalCallingIdentity cache for package com.shiftrovia.app. Reason: owner_package_changed:/storage/emulated/0/Pictures/Shiftrovia-QA/en-US/06-breakdown.png
+11-28 08:29:18.347  1947  2729 I MediaProvider: Invalidating LocalCallingIdentity cache for package com.shiftrovia.app. Reason: owner_package_changed:/storage/emulated/0/Pictures/Shiftrovia-QA/en-US/07-ledger.png
+11-28 08:29:18.347  1947  2729 I MediaProvider: Invalidating LocalCallingIdentity cache for package com.shiftrovia.app. Reason: owner_package_changed:/storage/emulated/0/Pictures/Shiftrovia-QA/en-US/08-planning.png
+11-28 08:29:18.347  1947  2729 I MediaProvider: Invalidating LocalCallingIdentity cache for package com.shiftrovia.app. Reason: owner_package_changed:/storage/emulated/0/Pictures/Shiftrovia-QA/en-AU/01-dashboard.png
+11-28 08:29:18.347  1947  2729 I MediaProvider: Invalidating LocalCallingIdentity cache for package com.shiftrovia.app. Reason: owner_package_changed:/storage/emulated/0/Pictures/Shiftrovia-QA/en-AU/02-calendar.png
+11-28 08:29:18.348  1947  2729 I MediaProvider: Invalidating LocalCallingIdentity cache for package com.shiftrovia.app. Reason: owner_package_changed:/storage/emulated/0/Pictures/Shiftrovia-QA/en-AU/03-earnings.png
+11-28 08:29:18.348  1947  2729 I MediaProvider: Invalidating LocalCallingIdentity cache for package com.shiftrovia.app. Reason: owner_package_changed:/storage/emulated/0/Pictures/Shiftrovia-QA/en-AU/04-payslips.png
+11-28 08:29:18.348  1947  2729 I MediaProvider: Invalidating LocalCallingIdentity cache for package com.shiftrovia.app. Reason: owner_package_changed:/storage/emulated/0/Pictures/Shiftrovia-QA/en-AU/05-comparison.png
+11-28 08:29:18.348  1947  2729 I MediaProvider: Invalidating LocalCallingIdentity cache for package com.shiftrovia.app. Reason: owner_package_changed:/storage/emulated/0/Pictures/Shiftrovia-QA/en-AU/06-breakdown.png
+11-28 08:29:18.348  1947  2729 I MediaProvider: Invalidating LocalCallingIdentity cache for package com.shiftrovia.app. Reason: owner_package_changed:/storage/emulated/0/Pictures/Shiftrovia-QA/en-AU/07-ledger.png
+11-28 08:29:18.348  1947  2729 I MediaProvider: Invalidating LocalCallingIdentity cache for package com.shiftrovia.app. Reason: owner_package_changed:/storage/emulated/0/Pictures/Shiftrovia-QA/en-AU/08-planning.png
+11-28 08:29:18.351  1947  2729 I MediaProvider: Invalidating LocalCallingIdentity cache for package com.shiftrovia.app. Reason: owner_package_changed:/storage/emulated/0/Pictures/Shiftrovia-QA/en-IN/01-dashboard.png
+11-28 08:29:18.351  1947  2729 I MediaProvider: Invalidating LocalCallingIdentity cache for package com.shiftrovia.app. Reason: owner_package_changed:/storage/emulated/0/Pictures/Shiftrovia-QA/en-IN/02-calendar.png
+11-28 08:29:18.351  1947  2729 I MediaProvider: Invalidating LocalCallingIdentity cache for package com.shiftrovia.app. Reason: owner_package_changed:/storage/emulated/0/Pictures/Shiftrovia-QA/en-IN/03-earnings.png
+11-28 08:29:18.352  1947  2729 I MediaProvider: Invalidating LocalCallingIdentity cache for package com.shiftrovia.app. Reason: owner_package_changed:/storage/emulated/0/Pictures/Shiftrovia-QA/en-IN/04-payslips.png
+11-28 08:29:18.352  1947  2729 I MediaProvider: Invalidating LocalCallingIdentity cache for package com.shiftrovia.app. Reason: owner_package_changed:/storage/emulated/0/Pictures/Shiftrovia-QA/en-IN/05-comparison.png
+11-28 08:29:18.353  1947  2729 I MediaProvider: Invalidating LocalCallingIdentity cache for package com.shiftrovia.app. Reason: owner_package_changed:/storage/emulated/0/Pictures/Shiftrovia-QA/en-IN/06-breakdown.png
+11-28 08:29:18.354  6836  6836 D ApplicationLoaders: Returning zygote-cached class loader: /system/framework/android.test.base.jar
+11-28 08:29:18.354  1947  2729 I MediaProvider: Invalidating LocalCallingIdentity cache for package com.shiftrovia.app. Reason: owner_package_changed:/storage/emulated/0/Pictures/Shiftrovia-QA/en-IN/07-ledger.png
+11-28 08:29:18.354  1947  2729 I MediaProvider: Invalidating LocalCallingIdentity cache for package com.shiftrovia.app. Reason: owner_package_changed:/storage/emulated/0/Pictures/Shiftrovia-QA/en-IN/08-planning.png
+11-28 08:29:18.354  6836  6836 I droid.apps.doc: The ClassLoaderContext is a special shared library.
+11-28 08:29:18.354  1947  2729 I MediaProvider: Invalidating LocalCallingIdentity cache for package com.shiftrovia.app. Reason: owner_package_changed:/storage/emulated/0/Pictures/Shiftrovia-QA/fr-FR/01-dashboard.png
+11-28 08:29:18.355  1947  2729 I MediaProvider: Invalidating LocalCallingIdentity cache for package com.shiftrovia.app. Reason: owner_package_changed:/storage/emulated/0/Pictures/Shiftrovia-QA/fr-FR/02-calendar.png
+11-28 08:29:18.355  1947  2729 I MediaProvider: Invalidating LocalCallingIdentity cache for package com.shiftrovia.app. Reason: owner_package_changed:/storage/emulated/0/Pictures/Shiftrovia-QA/fr-FR/03-earnings.png
+11-28 08:29:18.355  1947  2729 I MediaProvider: Invalidating LocalCallingIdentity cache for package com.shiftrovia.app. Reason: owner_package_changed:/storage/emulated/0/Pictures/Shiftrovia-QA/fr-FR/04-payslips.png
+11-28 08:29:18.356  1947  2729 I MediaProvider: Invalidating LocalCallingIdentity cache for package com.shiftrovia.app. Reason: owner_package_changed:/storage/emulated/0/Pictures/Shiftrovia-QA/fr-FR/05-comparison.png
+11-28 08:29:18.356  6836  6836 I droid.apps.doc: The ClassLoaderContext is a special shared library.
+11-28 08:29:18.357  6836  6836 D nativeloader: classloader namespace configured for unbundled product apk. library_path=/product/app/Drive/lib/x86_64:/product/app/Drive/Drive.apk!/lib/x86_64:/product/lib64:/system/product/lib64
+11-28 08:29:18.357  1947  2729 I MediaProvider: Invalidating LocalCallingIdentity cache for package com.shiftrovia.app. Reason: owner_package_changed:/storage/emulated/0/Pictures/Shiftrovia-QA/fr-FR/06-breakdown.png
+11-28 08:29:18.357  1947  2729 I MediaProvider: Invalidating LocalCallingIdentity cache for package com.shiftrovia.app. Reason: owner_package_changed:/storage/emulated/0/Pictures/Shiftrovia-QA/fr-FR/07-ledger.png
+11-28 08:29:18.357  1947  2729 I MediaProvider: Invalidating LocalCallingIdentity cache for package com.shiftrovia.app. Reason: owner_package_changed:/storage/emulated/0/Pictures/Shiftrovia-QA/fr-FR/08-planning.png
+11-28 08:29:18.358  1947  2729 I MediaProvider: Invalidating LocalCallingIdentity cache for package com.shiftrovia.app. Reason: owner_package_changed:/storage/emulated/0/Pictures/Shiftrovia-QA/fr-CA/01-dashboard.png
+11-28 08:29:18.358  1947  2729 I MediaProvider: Invalidating LocalCallingIdentity cache for package com.shiftrovia.app. Reason: owner_package_changed:/storage/emulated/0/Pictures/Shiftrovia-QA/fr-CA/02-calendar.png
+11-28 08:29:18.358   499  1989 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_REMOVED dat=package:com.shiftrovia.app.test flg=0x4000010 (has extras) } to com.android.musicfx/.Compatibility$Receiver
+11-28 08:29:18.359   499  1989 I ActivityManager: Killing 4107:com.google.android.configupdater/u0a119 (adj 985): empty #17
+11-28 08:29:18.359  1947  2729 I MediaProvider: Invalidating LocalCallingIdentity cache for package com.shiftrovia.app. Reason: owner_package_changed:/storage/emulated/0/Pictures/Shiftrovia-QA/fr-CA/03-earnings.png
+11-28 08:29:18.359   499   540 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_REMOVED dat=package:com.shiftrovia.app.test flg=0x4000010 (has extras) } to com.google.android.apps.maps/com.google.android.libraries.social.peoplekit.thirdparty.viewcontrollers.ThirdPartyReceiver
+11-28 08:29:18.359   499   540 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_REMOVED dat=package:com.shiftrovia.app.test flg=0x4000010 (has extras) } to com.google.android.apps.photos/com.google.android.libraries.social.peoplekit.thirdparty.viewcontrollers.ThirdPartyReceiver
+11-28 08:29:18.359  1947  2729 I MediaProvider: Invalidating LocalCallingIdentity cache for package com.shiftrovia.app. Reason: owner_package_changed:/storage/emulated/0/Pictures/Shiftrovia-QA/fr-CA/04-payslips.png
+11-28 08:29:18.359   499   540 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_REMOVED dat=package:com.shiftrovia.app.test flg=0x4000010 (has extras) } to com.google.android.gms/.games.chimera.GamesSystemBroadcastReceiverProxy
+11-28 08:29:18.359   499   540 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_REMOVED dat=package:com.shiftrovia.app.test flg=0x4000010 (has extras) } to com.google.android.gms/.chimera.GmsIntentOperationService$PersistentTrustedReceiver
+11-28 08:29:18.359   499   540 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_REMOVED dat=package:com.shiftrovia.app.test flg=0x4000010 (has extras) } to com.google.android.googlequicksearchbox/com.google.android.apps.gsa.googlequicksearchbox.GelStubAppWatcher
+11-28 08:29:18.360  1947  2729 I MediaProvider: Invalidating LocalCallingIdentity cache for package com.shiftrovia.app. Reason: owner_package_changed:/storage/emulated/0/Pictures/Shiftrovia-QA/fr-CA/05-comparison.png
+11-28 08:29:18.360  1947  2729 I MediaProvider: Invalidating LocalCallingIdentity cache for package com.shiftrovia.app. Reason: owner_package_changed:/storage/emulated/0/Pictures/Shiftrovia-QA/fr-CA/06-breakdown.png
+11-28 08:29:18.365  6836  6836 D NetworkSecurityConfig: Using Network Security Config from resource network_security_config debugBuild: false
+11-28 08:29:18.368  6836  6836 D NetworkSecurityConfig: Using Network Security Config from resource network_security_config debugBuild: false
+11-28 08:29:18.368  1947  2729 I MediaProvider: Invalidating LocalCallingIdentity cache for package com.shiftrovia.app. Reason: owner_package_changed:/storage/emulated/0/Pictures/Shiftrovia-QA/fr-CA/07-ledger.png
+11-28 08:29:18.369  1947  2729 I MediaProvider: Invalidating LocalCallingIdentity cache for package com.shiftrovia.app. Reason: owner_package_changed:/storage/emulated/0/Pictures/Shiftrovia-QA/fr-CA/08-planning.png
+11-28 08:29:18.370  1947  2729 I MediaProvider: Invalidating LocalCallingIdentity cache for package com.shiftrovia.app. Reason: owner_package_changed:/storage/emulated/0/Pictures/Shiftrovia-QA/es-ES/01-dashboard.png
+11-28 08:29:18.371  1947  2729 I MediaProvider: Invalidating LocalCallingIdentity cache for package com.shiftrovia.app. Reason: owner_package_changed:/storage/emulated/0/Pictures/Shiftrovia-QA/es-ES/02-calendar.png
+11-28 08:29:18.371  1947  2729 I MediaProvider: Invalidating LocalCallingIdentity cache for package com.shiftrovia.app. Reason: owner_package_changed:/storage/emulated/0/Pictures/Shiftrovia-QA/es-ES/03-earnings.png
+11-28 08:29:18.372  1947  2729 I MediaProvider: Invalidating LocalCallingIdentity cache for package com.shiftrovia.app. Reason: owner_package_changed:/storage/emulated/0/Pictures/Shiftrovia-QA/es-ES/04-payslips.png
+11-28 08:29:18.373  1947  2729 I MediaProvider: Invalidating LocalCallingIdentity cache for package com.shiftrovia.app. Reason: owner_package_changed:/storage/emulated/0/Pictures/Shiftrovia-QA/es-ES/05-comparison.png
+11-28 08:29:18.374  1947  2729 I MediaProvider: Invalidating LocalCallingIdentity cache for package com.shiftrovia.app. Reason: owner_package_changed:/storage/emulated/0/Pictures/Shiftrovia-QA/es-ES/06-breakdown.png
+11-28 08:29:18.375  1947  2729 I MediaProvider: Invalidating LocalCallingIdentity cache for package com.shiftrovia.app. Reason: owner_package_changed:/storage/emulated/0/Pictures/Shiftrovia-QA/es-ES/07-ledger.png
+11-28 08:29:18.376  1947  2729 I MediaProvider: Invalidating LocalCallingIdentity cache for package com.shiftrovia.app. Reason: owner_package_changed:/storage/emulated/0/Pictures/Shiftrovia-QA/es-ES/08-planning.png
+11-28 08:29:18.377  1947  2729 I MediaProvider: Invalidating LocalCallingIdentity cache for package com.shiftrovia.app. Reason: owner_package_changed:/storage/emulated/0/Pictures/Shiftrovia-QA/es-419/01-dashboard.png
+11-28 08:29:18.378  1947  2729 I MediaProvider: Invalidating LocalCallingIdentity cache for package com.shiftrovia.app. Reason: owner_package_changed:/storage/emulated/0/Pictures/Shiftrovia-QA/es-419/02-calendar.png
+11-28 08:29:18.379  1947  2729 I MediaProvider: Invalidating LocalCallingIdentity cache for package com.shiftrovia.app. Reason: owner_package_changed:/storage/emulated/0/Pictures/Shiftrovia-QA/es-419/03-earnings.png
+11-28 08:29:18.381   286   286 I Zygote  : Process 4107 exited due to signal 9 (Killed)
+11-28 08:29:18.381  1947  2729 I MediaProvider: Invalidating LocalCallingIdentity cache for package com.shiftrovia.app. Reason: owner_package_changed:/storage/emulated/0/Pictures/Shiftrovia-QA/es-419/04-payslips.png
+11-28 08:29:18.383  1947  2729 I MediaProvider: Invalidating LocalCallingIdentity cache for package com.shiftrovia.app. Reason: owner_package_changed:/storage/emulated/0/Pictures/Shiftrovia-QA/es-419/05-comparison.png
+11-28 08:29:18.387  1947  2729 I MediaProvider: Invalidating LocalCallingIdentity cache for package com.shiftrovia.app. Reason: owner_package_changed:/storage/emulated/0/Pictures/Shiftrovia-QA/es-419/06-breakdown.png
+11-28 08:29:18.388  1947  2729 I MediaProvider: Invalidating LocalCallingIdentity cache for package com.shiftrovia.app. Reason: owner_package_changed:/storage/emulated/0/Pictures/Shiftrovia-QA/es-419/07-ledger.png
+11-28 08:29:18.388  1947  2729 I MediaProvider: Invalidating LocalCallingIdentity cache for package com.shiftrovia.app. Reason: owner_package_changed:/storage/emulated/0/Pictures/Shiftrovia-QA/es-419/08-planning.png
+11-28 08:29:18.392  1947  2729 I MediaProvider: Invalidating LocalCallingIdentity cache for package com.shiftrovia.app. Reason: owner_package_changed:/storage/emulated/0/Pictures/Shiftrovia-QA/es-MX/01-dashboard.png
+11-28 08:29:18.393  1947  2729 I MediaProvider: Invalidating LocalCallingIdentity cache for package com.shiftrovia.app. Reason: owner_package_changed:/storage/emulated/0/Pictures/Shiftrovia-QA/es-MX/02-calendar.png
+11-28 08:29:18.393  1947  2729 I MediaProvider: Invalidating LocalCallingIdentity cache for package com.shiftrovia.app. Reason: owner_package_changed:/storage/emulated/0/Pictures/Shiftrovia-QA/es-MX/03-earnings.png
+11-28 08:29:18.394  1947  2729 I MediaProvider: Invalidating LocalCallingIdentity cache for package com.shiftrovia.app. Reason: owner_package_changed:/storage/emulated/0/Pictures/Shiftrovia-QA/es-MX/04-payslips.png
+11-28 08:29:18.395  1947  2729 I MediaProvider: Invalidating LocalCallingIdentity cache for package com.shiftrovia.app. Reason: owner_package_changed:/storage/emulated/0/Pictures/Shiftrovia-QA/es-MX/05-comparison.png
+11-28 08:29:18.396  1947  2729 I MediaProvider: Invalidating LocalCallingIdentity cache for package com.shiftrovia.app. Reason: owner_package_changed:/storage/emulated/0/Pictures/Shiftrovia-QA/es-MX/06-breakdown.png
+11-28 08:29:18.400  1947  2729 I MediaProvider: Invalidating LocalCallingIdentity cache for package com.shiftrovia.app. Reason: owner_package_changed:/storage/emulated/0/Pictures/Shiftrovia-QA/es-MX/07-ledger.png
+11-28 08:29:18.401  1947  2729 I MediaProvider: Invalidating LocalCallingIdentity cache for package com.shiftrovia.app. Reason: owner_package_changed:/storage/emulated/0/Pictures/Shiftrovia-QA/es-MX/08-planning.png
+11-28 08:29:18.402  1947  2729 I MediaProvider: Invalidating LocalCallingIdentity cache for package com.shiftrovia.app. Reason: owner_package_changed:/storage/emulated/0/Pictures/Shiftrovia-QA/de-DE/01-dashboard.png
+11-28 08:29:18.402   499   542 I libprocessgroup: Successfully killed process cgroup uid 10119 pid 4107 in 42ms
+11-28 08:29:18.409  6836  6860 W droid.apps.doc: Accessing hidden field Ljava/util/Collections$SynchronizedCollection;->mutex:Ljava/lang/Object; (greylist-max-o, reflection, denied)
+11-28 08:29:18.410  6836  6860 W droid.apps.doc: Accessing hidden method Ljava/util/Collections$SynchronizedSet;-><init>(Ljava/util/Set;Ljava/lang/Object;)V (greylist-max-o, reflection, denied)
+11-28 08:29:18.410  6836  6860 W droid.apps.doc: Accessing hidden method Ljava/util/Collections$SynchronizedCollection;-><init>(Ljava/util/Collection;Ljava/lang/Object;)V (greylist-max-o, reflection, denied)
+11-28 08:29:18.405  1947  2729 I MediaProvider: Invalidating LocalCallingIdentity cache for package com.shiftrovia.app. Reason: owner_package_changed:/storage/emulated/0/Pictures/Shiftrovia-QA/de-DE/02-calendar.png
+11-28 08:29:18.421  1947  2729 I MediaProvider: Invalidating LocalCallingIdentity cache for package com.shiftrovia.app. Reason: owner_package_changed:/storage/emulated/0/Pictures/Shiftrovia-QA/de-DE/03-earnings.png
+11-28 08:29:18.422  1947  2729 I MediaProvider: Invalidating LocalCallingIdentity cache for package com.shiftrovia.app. Reason: owner_package_changed:/storage/emulated/0/Pictures/Shiftrovia-QA/de-DE/04-payslips.png
+11-28 08:29:18.422  1947  2729 I MediaProvider: Invalidating LocalCallingIdentity cache for package com.shiftrovia.app. Reason: owner_package_changed:/storage/emulated/0/Pictures/Shiftrovia-QA/de-DE/05-comparison.png
+11-28 08:29:18.423  1947  2729 I MediaProvider: Invalidating LocalCallingIdentity cache for package com.shiftrovia.app. Reason: owner_package_changed:/storage/emulated/0/Pictures/Shiftrovia-QA/de-DE/06-breakdown.png
+11-28 08:29:18.424  1947  2729 I MediaProvider: Invalidating LocalCallingIdentity cache for package com.shiftrovia.app. Reason: owner_package_changed:/storage/emulated/0/Pictures/Shiftrovia-QA/de-DE/07-ledger.png
+11-28 08:29:18.424  1947  2729 I MediaProvider: Invalidating LocalCallingIdentity cache for package com.shiftrovia.app. Reason: owner_package_changed:/storage/emulated/0/Pictures/Shiftrovia-QA/de-DE/08-planning.png
+11-28 08:29:18.425  1947  2729 I MediaProvider: Invalidating LocalCallingIdentity cache for package com.shiftrovia.app. Reason: owner_package_changed:/storage/emulated/0/Pictures/Shiftrovia-QA/it-IT/01-dashboard.png
+11-28 08:29:18.425  1947  2729 I MediaProvider: Invalidating LocalCallingIdentity cache for package com.shiftrovia.app. Reason: owner_package_changed:/storage/emulated/0/Pictures/Shiftrovia-QA/it-IT/02-calendar.png
+11-28 08:29:18.426  1947  2729 I MediaProvider: Invalidating LocalCallingIdentity cache for package com.shiftrovia.app. Reason: owner_package_changed:/storage/emulated/0/Pictures/Shiftrovia-QA/it-IT/03-earnings.png
+11-28 08:29:18.427  1947  2729 I MediaProvider: Invalidating LocalCallingIdentity cache for package com.shiftrovia.app. Reason: owner_package_changed:/storage/emulated/0/Pictures/Shiftrovia-QA/it-IT/04-payslips.png
+11-28 08:29:18.427  1947  2729 I MediaProvider: Invalidating LocalCallingIdentity cache for package com.shiftrovia.app. Reason: owner_package_changed:/storage/emulated/0/Pictures/Shiftrovia-QA/it-IT/05-comparison.png
+11-28 08:29:18.428  1947  2729 I MediaProvider: Invalidating LocalCallingIdentity cache for package com.shiftrovia.app. Reason: owner_package_changed:/storage/emulated/0/Pictures/Shiftrovia-QA/it-IT/06-breakdown.png
+11-28 08:29:18.429  1947  2729 I MediaProvider: Invalidating LocalCallingIdentity cache for package com.shiftrovia.app. Reason: owner_package_changed:/storage/emulated/0/Pictures/Shiftrovia-QA/it-IT/07-ledger.png
+11-28 08:29:18.430  1947  2729 I MediaProvider: Invalidating LocalCallingIdentity cache for package com.shiftrovia.app. Reason: owner_package_changed:/storage/emulated/0/Pictures/Shiftrovia-QA/it-IT/08-planning.png
+11-28 08:29:18.430  1947  2729 I MediaProvider: Invalidating LocalCallingIdentity cache for package com.shiftrovia.app. Reason: owner_package_changed:/storage/emulated/0/Pictures/Shiftrovia-QA/pt-BR/01-dashboard.png
+11-28 08:29:18.430  1947  2729 I MediaProvider: Invalidating LocalCallingIdentity cache for package com.shiftrovia.app. Reason: owner_package_changed:/storage/emulated/0/Pictures/Shiftrovia-QA/pt-BR/02-calendar.png
+11-28 08:29:18.430  1947  2729 I MediaProvider: Invalidating LocalCallingIdentity cache for package com.shiftrovia.app. Reason: owner_package_changed:/storage/emulated/0/Pictures/Shiftrovia-QA/pt-BR/03-earnings.png
+11-28 08:29:18.431  1947  2729 I MediaProvider: Invalidating LocalCallingIdentity cache for package com.shiftrovia.app. Reason: owner_package_changed:/storage/emulated/0/Pictures/Shiftrovia-QA/pt-BR/04-payslips.png
+11-28 08:29:18.431  1947  2729 I MediaProvider: Invalidating LocalCallingIdentity cache for package com.shiftrovia.app. Reason: owner_package_changed:/storage/emulated/0/Pictures/Shiftrovia-QA/pt-BR/05-comparison.png
+11-28 08:29:18.441  1947  2729 I MediaProvider: Invalidating LocalCallingIdentity cache for package com.shiftrovia.app. Reason: owner_package_changed:/storage/emulated/0/Pictures/Shiftrovia-QA/pt-BR/06-breakdown.png
+11-28 08:29:18.442  1161  6598 W NetworkScheduler: The Firebase Job Dispatcher and GmsTaskScheduler are deprecated for apps targeting API 30 or newer. Application com.google.android.apps.maps has targetSdkVersion 30. Please migrate to the WorkManager or JobScheduler.
+11-28 08:29:18.442  1161  6598 W NetworkScheduler: Running in whitelist mode. Ignoring task: com.google.android.apps.maps/com.google.android.apps.gmm.shared.cache.glide.GlideDiskCacheExpirationService{u=0 tag="glide.cache.periodic" trigger=window{period=86400s,flex=900s,earliest=82079s,latest=86399s} requirements=[NET_CONNECTED] attributes=[PERSISTED,RECURRING] scheduled=0s last_run=N/A jid=N/A status=UNKNOWN retries=0 client_lib=MANCHEGO_GCM-202210000}
+11-28 08:29:18.451  1947  2729 I MediaProvider: Invalidating LocalCallingIdentity cache for package com.shiftrovia.app. Reason: owner_package_changed:/storage/emulated/0/Pictures/Shiftrovia-QA/pt-BR/07-ledger.png
+11-28 08:29:18.453  1947  2729 I MediaProvider: Invalidating LocalCallingIdentity cache for package com.shiftrovia.app. Reason: owner_package_changed:/storage/emulated/0/Pictures/Shiftrovia-QA/pt-BR/08-planning.png
+11-28 08:29:18.453  1947  2729 I MediaProvider: Invalidating LocalCallingIdentity cache for package com.shiftrovia.app. Reason: owner_package_changed:/storage/emulated/0/Pictures/Shiftrovia-QA/pt-PT/01-dashboard.png
+11-28 08:29:18.454  1947  2729 I MediaProvider: Invalidating LocalCallingIdentity cache for package com.shiftrovia.app. Reason: owner_package_changed:/storage/emulated/0/Pictures/Shiftrovia-QA/pt-PT/02-calendar.png
+11-28 08:29:18.454  1947  2729 I MediaProvider: Invalidating LocalCallingIdentity cache for package com.shiftrovia.app. Reason: owner_package_changed:/storage/emulated/0/Pictures/Shiftrovia-QA/pt-PT/03-earnings.png
+11-28 08:29:18.455  1947  2729 I MediaProvider: Invalidating LocalCallingIdentity cache for package com.shiftrovia.app. Reason: owner_package_changed:/storage/emulated/0/Pictures/Shiftrovia-QA/pt-PT/04-payslips.png
+11-28 08:29:18.455  1947  2729 I MediaProvider: Invalidating LocalCallingIdentity cache for package com.shiftrovia.app. Reason: owner_package_changed:/storage/emulated/0/Pictures/Shiftrovia-QA/pt-PT/05-comparison.png
+11-28 08:29:18.456  1947  2729 I MediaProvider: Invalidating LocalCallingIdentity cache for package com.shiftrovia.app. Reason: owner_package_changed:/storage/emulated/0/Pictures/Shiftrovia-QA/pt-PT/06-breakdown.png
+11-28 08:29:18.456  1947  2729 I MediaProvider: Invalidating LocalCallingIdentity cache for package com.shiftrovia.app. Reason: owner_package_changed:/storage/emulated/0/Pictures/Shiftrovia-QA/pt-PT/07-ledger.png
+11-28 08:29:18.456  1947  2729 I MediaProvider: Invalidating LocalCallingIdentity cache for package com.shiftrovia.app. Reason: owner_package_changed:/storage/emulated/0/Pictures/Shiftrovia-QA/pt-PT/08-planning.png
+11-28 08:29:18.456  1947  2729 I MediaProvider: Invalidating LocalCallingIdentity cache for package com.shiftrovia.app. Reason: owner_package_changed:/storage/emulated/0/Pictures/Shiftrovia-QA/nl-NL/01-dashboard.png
+11-28 08:29:18.457  1947  2729 I MediaProvider: Invalidating LocalCallingIdentity cache for package com.shiftrovia.app. Reason: owner_package_changed:/storage/emulated/0/Pictures/Shiftrovia-QA/nl-NL/02-calendar.png
+11-28 08:29:18.457  1947  2729 I MediaProvider: Invalidating LocalCallingIdentity cache for package com.shiftrovia.app. Reason: owner_package_changed:/storage/emulated/0/Pictures/Shiftrovia-QA/nl-NL/03-earnings.png
+11-28 08:29:18.457  1947  2729 I MediaProvider: Invalidating LocalCallingIdentity cache for package com.shiftrovia.app. Reason: owner_package_changed:/storage/emulated/0/Pictures/Shiftrovia-QA/nl-NL/04-payslips.png
+11-28 08:29:18.457  1947  2729 I MediaProvider: Invalidating LocalCallingIdentity cache for package com.shiftrovia.app. Reason: owner_package_changed:/storage/emulated/0/Pictures/Shiftrovia-QA/nl-NL/05-comparison.png
+11-28 08:29:18.458  1947  2729 I MediaProvider: Invalidating LocalCallingIdentity cache for package com.shiftrovia.app. Reason: owner_package_changed:/storage/emulated/0/Pictures/Shiftrovia-QA/nl-NL/06-breakdown.png
+11-28 08:29:18.462  1947  2729 I MediaProvider: Invalidating LocalCallingIdentity cache for package com.shiftrovia.app. Reason: owner_package_changed:/storage/emulated/0/Pictures/Shiftrovia-QA/nl-NL/07-ledger.png
+11-28 08:29:18.462  1947  2729 I MediaProvider: Invalidating LocalCallingIdentity cache for package com.shiftrovia.app. Reason: owner_package_changed:/storage/emulated/0/Pictures/Shiftrovia-QA/nl-NL/08-planning.png
+11-28 08:29:18.462  1947  2729 I MediaProvider: Invalidating LocalCallingIdentity cache for package com.shiftrovia.app. Reason: owner_package_changed:/storage/emulated/0/Pictures/Shiftrovia-QA/pl-PL/01-dashboard.png
+11-28 08:29:18.463  1947  2729 I MediaProvider: Invalidating LocalCallingIdentity cache for package com.shiftrovia.app. Reason: owner_package_changed:/storage/emulated/0/Pictures/Shiftrovia-QA/pl-PL/02-calendar.png
+11-28 08:29:18.463  1947  2729 I MediaProvider: Invalidating LocalCallingIdentity cache for package com.shiftrovia.app. Reason: owner_package_changed:/storage/emulated/0/Pictures/Shiftrovia-QA/pl-PL/03-earnings.png
+11-28 08:29:18.464  1947  2729 I MediaProvider: Invalidating LocalCallingIdentity cache for package com.shiftrovia.app. Reason: owner_package_changed:/storage/emulated/0/Pictures/Shiftrovia-QA/pl-PL/04-payslips.png
+11-28 08:29:18.464  1947  2729 I MediaProvider: Invalidating LocalCallingIdentity cache for package com.shiftrovia.app. Reason: owner_package_changed:/storage/emulated/0/Pictures/Shiftrovia-QA/pl-PL/05-comparison.png
+11-28 08:29:18.464  1947  2729 I MediaProvider: Invalidating LocalCallingIdentity cache for package com.shiftrovia.app. Reason: owner_package_changed:/storage/emulated/0/Pictures/Shiftrovia-QA/pl-PL/06-breakdown.png
+11-28 08:29:18.464  1947  2729 I MediaProvider: Invalidating LocalCallingIdentity cache for package com.shiftrovia.app. Reason: owner_package_changed:/storage/emulated/0/Pictures/Shiftrovia-QA/pl-PL/07-ledger.png
+11-28 08:29:18.464  1947  2729 I MediaProvider: Invalidating LocalCallingIdentity cache for package com.shiftrovia.app. Reason: owner_package_changed:/storage/emulated/0/Pictures/Shiftrovia-QA/pl-PL/08-planning.png
+11-28 08:29:18.464  1947  2729 I MediaProvider: Invalidating LocalCallingIdentity cache for package com.shiftrovia.app. Reason: owner_package_changed:/storage/emulated/0/Pictures/Shiftrovia-QA/sv-SE/01-dashboard.png
+11-28 08:29:18.464  1947  2729 I MediaProvider: Invalidating LocalCallingIdentity cache for package com.shiftrovia.app. Reason: owner_package_changed:/storage/emulated/0/Pictures/Shiftrovia-QA/sv-SE/02-calendar.png
+11-28 08:29:18.464  1947  2729 I MediaProvider: Invalidating LocalCallingIdentity cache for package com.shiftrovia.app. Reason: owner_package_changed:/storage/emulated/0/Pictures/Shiftrovia-QA/sv-SE/03-earnings.png
+11-28 08:29:18.465  1947  2729 I MediaProvider: Invalidating LocalCallingIdentity cache for package com.shiftrovia.app. Reason: owner_package_changed:/storage/emulated/0/Pictures/Shiftrovia-QA/sv-SE/04-payslips.png
+11-28 08:29:18.465  1947  2729 I MediaProvider: Invalidating LocalCallingIdentity cache for package com.shiftrovia.app. Reason: owner_package_changed:/storage/emulated/0/Pictures/Shiftrovia-QA/sv-SE/05-comparison.png
+11-28 08:29:18.465  1947  2729 I MediaProvider: Invalidating LocalCallingIdentity cache for package com.shiftrovia.app. Reason: owner_package_changed:/storage/emulated/0/Pictures/Shiftrovia-QA/sv-SE/06-breakdown.png
+11-28 08:29:18.465  1947  2729 I MediaProvider: Invalidating LocalCallingIdentity cache for package com.shiftrovia.app. Reason: owner_package_changed:/storage/emulated/0/Pictures/Shiftrovia-QA/sv-SE/07-ledger.png
+11-28 08:29:18.465  1947  2729 I MediaProvider: Invalidating LocalCallingIdentity cache for package com.shiftrovia.app. Reason: owner_package_changed:/storage/emulated/0/Pictures/Shiftrovia-QA/sv-SE/08-planning.png
+11-28 08:29:18.465  1947  2729 I MediaProvider: Invalidating LocalCallingIdentity cache for package com.shiftrovia.app. Reason: owner_package_changed:/storage/emulated/0/Pictures/Shiftrovia-QA/ar/01-dashboard.png
+11-28 08:29:18.465  1947  2729 I MediaProvider: Invalidating LocalCallingIdentity cache for package com.shiftrovia.app. Reason: owner_package_changed:/storage/emulated/0/Pictures/Shiftrovia-QA/ar/02-calendar.png
+11-28 08:29:18.465  1947  2729 I MediaProvider: Invalidating LocalCallingIdentity cache for package com.shiftrovia.app. Reason: owner_package_changed:/storage/emulated/0/Pictures/Shiftrovia-QA/ar/03-earnings.png
+11-28 08:29:18.466  1947  2729 I MediaProvider: Invalidating LocalCallingIdentity cache for package com.shiftrovia.app. Reason: owner_package_changed:/storage/emulated/0/Pictures/Shiftrovia-QA/ar/04-payslips.png
+11-28 08:29:18.466  1947  2729 I MediaProvider: Invalidating LocalCallingIdentity cache for package com.shiftrovia.app. Reason: owner_package_changed:/storage/emulated/0/Pictures/Shiftrovia-QA/ar/05-comparison.png
+11-28 08:29:18.466  1947  2729 I MediaProvider: Invalidating LocalCallingIdentity cache for package com.shiftrovia.app. Reason: owner_package_changed:/storage/emulated/0/Pictures/Shiftrovia-QA/ar/06-breakdown.png
+11-28 08:29:18.466  1947  2729 I MediaProvider: Invalidating LocalCallingIdentity cache for package com.shiftrovia.app. Reason: owner_package_changed:/storage/emulated/0/Pictures/Shiftrovia-QA/ar/07-ledger.png
+11-28 08:29:18.466  1947  2729 I MediaProvider: Invalidating LocalCallingIdentity cache for package com.shiftrovia.app. Reason: owner_package_changed:/storage/emulated/0/Pictures/Shiftrovia-QA/ar/08-planning.png
+11-28 08:29:18.466  1947  2729 I MediaProvider: Invalidating LocalCallingIdentity cache for package com.shiftrovia.app. Reason: owner_package_changed:/storage/emulated/0/Pictures/Shiftrovia-QA/hi-IN/01-dashboard.png
+11-28 08:29:18.466  1947  2729 I MediaProvider: Invalidating LocalCallingIdentity cache for package com.shiftrovia.app. Reason: owner_package_changed:/storage/emulated/0/Pictures/Shiftrovia-QA/hi-IN/02-calendar.png
+11-28 08:29:18.467  1947  2729 I MediaProvider: Invalidating LocalCallingIdentity cache for package com.shiftrovia.app. Reason: owner_package_changed:/storage/emulated/0/Pictures/Shiftrovia-QA/hi-IN/03-earnings.png
+11-28 08:29:18.467  1947  2729 I MediaProvider: Invalidating LocalCallingIdentity cache for package com.shiftrovia.app. Reason: owner_package_changed:/storage/emulated/0/Pictures/Shiftrovia-QA/hi-IN/04-payslips.png
+11-28 08:29:18.467  1947  2729 I MediaProvider: Invalidating LocalCallingIdentity cache for package com.shiftrovia.app. Reason: owner_package_changed:/storage/emulated/0/Pictures/Shiftrovia-QA/hi-IN/05-comparison.png
+11-28 08:29:18.467  1947  2729 I MediaProvider: Invalidating LocalCallingIdentity cache for package com.shiftrovia.app. Reason: owner_package_changed:/storage/emulated/0/Pictures/Shiftrovia-QA/hi-IN/06-breakdown.png
+11-28 08:29:18.467  1947  2729 I MediaProvider: Invalidating LocalCallingIdentity cache for package com.shiftrovia.app. Reason: owner_package_changed:/storage/emulated/0/Pictures/Shiftrovia-QA/hi-IN/07-ledger.png
+11-28 08:29:18.467  1947  2729 I MediaProvider: Invalidating LocalCallingIdentity cache for package com.shiftrovia.app. Reason: owner_package_changed:/storage/emulated/0/Pictures/Shiftrovia-QA/hi-IN/08-planning.png
+11-28 08:29:18.467  1947  2729 I MediaProvider: Invalidating LocalCallingIdentity cache for package com.shiftrovia.app. Reason: owner_package_changed:/storage/emulated/0/Pictures/Shiftrovia-QA/ja-JP/01-dashboard.png
+11-28 08:29:18.468  1947  2729 I MediaProvider: Invalidating LocalCallingIdentity cache for package com.shiftrovia.app. Reason: owner_package_changed:/storage/emulated/0/Pictures/Shiftrovia-QA/ja-JP/02-calendar.png
+11-28 08:29:18.468  1947  2729 I MediaProvider: Invalidating LocalCallingIdentity cache for package com.shiftrovia.app. Reason: owner_package_changed:/storage/emulated/0/Pictures/Shiftrovia-QA/ja-JP/03-earnings.png
+11-28 08:29:18.468  1947  2729 I MediaProvider: Invalidating LocalCallingIdentity cache for package com.shiftrovia.app. Reason: owner_package_changed:/storage/emulated/0/Pictures/Shiftrovia-QA/ja-JP/04-payslips.png
+11-28 08:29:18.469  1947  2729 I MediaProvider: Invalidating LocalCallingIdentity cache for package com.shiftrovia.app. Reason: owner_package_changed:/storage/emulated/0/Pictures/Shiftrovia-QA/ja-JP/05-comparison.png
+11-28 08:29:18.479  1947  2729 I MediaProvider: Invalidating LocalCallingIdentity cache for package com.shiftrovia.app. Reason: owner_package_changed:/storage/emulated/0/Pictures/Shiftrovia-QA/ja-JP/06-breakdown.png
+11-28 08:29:18.480  1947  2729 I MediaProvider: Invalidating LocalCallingIdentity cache for package com.shiftrovia.app. Reason: owner_package_changed:/storage/emulated/0/Pictures/Shiftrovia-QA/ja-JP/07-ledger.png
+11-28 08:29:18.481  6836  6865 I GAv4    : Google Analytics 202.3.00 is starting up. To enable debug logging on a device run:
+11-28 08:29:18.481  6836  6865 I GAv4    :   adb shell setprop log.tag.GAv4 DEBUG
+11-28 08:29:18.481  6836  6865 I GAv4    :   adb logcat -s GAv4
+11-28 08:29:18.487  1947  2729 I MediaProvider: Invalidating LocalCallingIdentity cache for package com.shiftrovia.app. Reason: owner_package_changed:/storage/emulated/0/Pictures/Shiftrovia-QA/ja-JP/08-planning.png
+11-28 08:29:18.488  1947  2729 I MediaProvider: Invalidating LocalCallingIdentity cache for package com.shiftrovia.app. Reason: owner_package_changed:/storage/emulated/0/Pictures/Shiftrovia-QA/ko-KR/01-dashboard.png
+11-28 08:29:18.488  6755  6812 I FA      : App measurement initialized, version: 26016
+11-28 08:29:18.489  6755  6812 I FA      : To enable debug logging run: adb shell setprop log.tag.FA VERBOSE
+11-28 08:29:18.489  6755  6812 I FA      : To enable faster debug mode event logging run:
+11-28 08:29:18.489  6755  6812 I FA      :   adb shell setprop debug.firebase.analytics.app com.google.android.apps.maps
+11-28 08:29:18.492  1947  2729 I MediaProvider: Invalidating LocalCallingIdentity cache for package com.shiftrovia.app. Reason: owner_package_changed:/storage/emulated/0/Pictures/Shiftrovia-QA/ko-KR/02-calendar.png
+11-28 08:29:18.492  1947  2729 I MediaProvider: Invalidating LocalCallingIdentity cache for package com.shiftrovia.app. Reason: owner_package_changed:/storage/emulated/0/Pictures/Shiftrovia-QA/ko-KR/03-earnings.png
+11-28 08:29:18.493  1947  2729 I MediaProvider: Invalidating LocalCallingIdentity cache for package com.shiftrovia.app. Reason: owner_package_changed:/storage/emulated/0/Pictures/Shiftrovia-QA/ko-KR/04-payslips.png
+11-28 08:29:18.493  1947  2729 I MediaProvider: Invalidating LocalCallingIdentity cache for package com.shiftrovia.app. Reason: owner_package_changed:/storage/emulated/0/Pictures/Shiftrovia-QA/ko-KR/05-comparison.png
+11-28 08:29:18.493  1947  2729 I MediaProvider: Invalidating LocalCallingIdentity cache for package com.shiftrovia.app. Reason: owner_package_changed:/storage/emulated/0/Pictures/Shiftrovia-QA/ko-KR/06-breakdown.png
+11-28 08:29:18.493  1947  2729 I MediaProvider: Invalidating LocalCallingIdentity cache for package com.shiftrovia.app. Reason: owner_package_changed:/storage/emulated/0/Pictures/Shiftrovia-QA/ko-KR/07-ledger.png
+11-28 08:29:18.493  1947  2729 I MediaProvider: Invalidating LocalCallingIdentity cache for package com.shiftrovia.app. Reason: owner_package_changed:/storage/emulated/0/Pictures/Shiftrovia-QA/ko-KR/08-planning.png
+11-28 08:29:18.493  1947  2729 I MediaProvider: Invalidating LocalCallingIdentity cache for package com.shiftrovia.app. Reason: owner_package_changed:/storage/emulated/0/Pictures/Shiftrovia-QA/tr-TR/01-dashboard.png
+11-28 08:29:18.493  1947  2729 I MediaProvider: Invalidating LocalCallingIdentity cache for package com.shiftrovia.app. Reason: owner_package_changed:/storage/emulated/0/Pictures/Shiftrovia-QA/tr-TR/02-calendar.png
+11-28 08:29:18.494  1947  2729 I MediaProvider: Invalidating LocalCallingIdentity cache for package com.shiftrovia.app. Reason: owner_package_changed:/storage/emulated/0/Pictures/Shiftrovia-QA/tr-TR/03-earnings.png
+11-28 08:29:18.495  1947  2729 I MediaProvider: Invalidating LocalCallingIdentity cache for package com.shiftrovia.app. Reason: owner_package_changed:/storage/emulated/0/Pictures/Shiftrovia-QA/tr-TR/04-payslips.png
+11-28 08:29:18.495  1947  2729 I MediaProvider: Invalidating LocalCallingIdentity cache for package com.shiftrovia.app. Reason: owner_package_changed:/storage/emulated/0/Pictures/Shiftrovia-QA/tr-TR/05-comparison.png
+11-28 08:29:18.496  1947  2729 I MediaProvider: Invalidating LocalCallingIdentity cache for package com.shiftrovia.app. Reason: owner_package_changed:/storage/emulated/0/Pictures/Shiftrovia-QA/tr-TR/06-breakdown.png
+11-28 08:29:18.496  1947  2729 I MediaProvider: Invalidating LocalCallingIdentity cache for package com.shiftrovia.app. Reason: owner_package_changed:/storage/emulated/0/Pictures/Shiftrovia-QA/tr-TR/07-ledger.png
+11-28 08:29:18.496  1947  2729 I MediaProvider: Invalidating LocalCallingIdentity cache for package com.shiftrovia.app. Reason: owner_package_changed:/storage/emulated/0/Pictures/Shiftrovia-QA/tr-TR/08-planning.png
+11-28 08:29:18.496  1947  2729 I MediaProvider: Invalidating LocalCallingIdentity cache for package com.shiftrovia.app. Reason: owner_package_changed:/storage/emulated/0/Pictures/Shiftrovia-QA/id-ID/01-dashboard.png
+11-28 08:29:18.496  1947  2729 I MediaProvider: Invalidating LocalCallingIdentity cache for package com.shiftrovia.app. Reason: owner_package_changed:/storage/emulated/0/Pictures/Shiftrovia-QA/id-ID/02-calendar.png
+11-28 08:29:18.497  1947  2729 I MediaProvider: Invalidating LocalCallingIdentity cache for package com.shiftrovia.app. Reason: owner_package_changed:/storage/emulated/0/Pictures/Shiftrovia-QA/id-ID/03-earnings.png
+11-28 08:29:18.497  1947  2729 I MediaProvider: Invalidating LocalCallingIdentity cache for package com.shiftrovia.app. Reason: owner_package_changed:/storage/emulated/0/Pictures/Shiftrovia-QA/id-ID/04-payslips.png
+11-28 08:29:18.497  1947  2729 I MediaProvider: Invalidating LocalCallingIdentity cache for package com.shiftrovia.app. Reason: owner_package_changed:/storage/emulated/0/Pictures/Shiftrovia-QA/id-ID/05-comparison.png
+11-28 08:29:18.497  1947  2729 I MediaProvider: Invalidating LocalCallingIdentity cache for package com.shiftrovia.app. Reason: owner_package_changed:/storage/emulated/0/Pictures/Shiftrovia-QA/id-ID/06-breakdown.png
+11-28 08:29:18.498  1947  2729 I MediaProvider: Invalidating LocalCallingIdentity cache for package com.shiftrovia.app. Reason: owner_package_changed:/storage/emulated/0/Pictures/Shiftrovia-QA/id-ID/07-ledger.png
+11-28 08:29:18.498  1947  2729 I MediaProvider: Invalidating LocalCallingIdentity cache for package com.shiftrovia.app. Reason: owner_package_changed:/storage/emulated/0/Pictures/Shiftrovia-QA/id-ID/08-planning.png
+11-28 08:29:18.501  1947  2729 I MediaProvider: Invalidating LocalCallingIdentity cache for package com.shiftrovia.app. Reason: owner_package_changed:/storage/emulated/0/Pictures/Shiftrovia-QA/zh-CN/01-dashboard.png
+11-28 08:29:18.501  1947  2729 I MediaProvider: Invalidating LocalCallingIdentity cache for package com.shiftrovia.app. Reason: owner_package_changed:/storage/emulated/0/Pictures/Shiftrovia-QA/zh-CN/02-calendar.png
+11-28 08:29:18.501  1947  2729 I MediaProvider: Invalidating LocalCallingIdentity cache for package com.shiftrovia.app. Reason: owner_package_changed:/storage/emulated/0/Pictures/Shiftrovia-QA/zh-CN/03-earnings.png
+11-28 08:29:18.501  1947  2729 I MediaProvider: Invalidating LocalCallingIdentity cache for package com.shiftrovia.app. Reason: owner_package_changed:/storage/emulated/0/Pictures/Shiftrovia-QA/zh-CN/04-payslips.png
+11-28 08:29:18.502  6836  6873 W FieldDefinition: [RxCachedThreadScheduler-7] Ignoring isIndexed constraint as field also has uniqueness constraint (on just this field, and therefore SQLite will have to create an index on that. For field: bok$a@3916593
+11-28 08:29:18.504  1947  2729 I MediaProvider: Invalidating LocalCallingIdentity cache for package com.shiftrovia.app. Reason: owner_package_changed:/storage/emulated/0/Pictures/Shiftrovia-QA/zh-CN/05-comparison.png
+11-28 08:29:18.504  1947  2729 I MediaProvider: Invalidating LocalCallingIdentity cache for package com.shiftrovia.app. Reason: owner_package_changed:/storage/emulated/0/Pictures/Shiftrovia-QA/zh-CN/06-breakdown.png
+11-28 08:29:18.504  1947  2729 I MediaProvider: Invalidating LocalCallingIdentity cache for package com.shiftrovia.app. Reason: owner_package_changed:/storage/emulated/0/Pictures/Shiftrovia-QA/zh-CN/07-ledger.png
+11-28 08:29:18.504  1947  2729 I MediaProvider: Invalidating LocalCallingIdentity cache for package com.shiftrovia.app. Reason: owner_package_changed:/storage/emulated/0/Pictures/Shiftrovia-QA/zh-CN/08-planning.png
+11-28 08:29:18.504  1947  2729 I MediaProvider: Invalidating LocalCallingIdentity cache for package com.shiftrovia.app. Reason: owner_package_changed:/storage/emulated/0/Pictures/Shiftrovia-QA/zh-TW/01-dashboard.png
+11-28 08:29:18.504  1947  2729 I MediaProvider: Invalidating LocalCallingIdentity cache for package com.shiftrovia.app. Reason: owner_package_changed:/storage/emulated/0/Pictures/Shiftrovia-QA/zh-TW/02-calendar.png
+11-28 08:29:18.504  1947  2729 I MediaProvider: Invalidating LocalCallingIdentity cache for package com.shiftrovia.app. Reason: owner_package_changed:/storage/emulated/0/Pictures/Shiftrovia-QA/zh-TW/03-earnings.png
+11-28 08:29:18.504  1947  2729 I MediaProvider: Invalidating LocalCallingIdentity cache for package com.shiftrovia.app. Reason: owner_package_changed:/storage/emulated/0/Pictures/Shiftrovia-QA/zh-TW/04-payslips.png
+11-28 08:29:18.505  1947  2729 I MediaProvider: Invalidating LocalCallingIdentity cache for package com.shiftrovia.app. Reason: owner_package_changed:/storage/emulated/0/Pictures/Shiftrovia-QA/zh-TW/05-comparison.png
+11-28 08:29:18.505  1947  2729 I MediaProvider: Invalidating LocalCallingIdentity cache for package com.shiftrovia.app. Reason: owner_package_changed:/storage/emulated/0/Pictures/Shiftrovia-QA/zh-TW/06-breakdown.png
+11-28 08:29:18.505  1947  2729 I MediaProvider: Invalidating LocalCallingIdentity cache for package com.shiftrovia.app. Reason: owner_package_changed:/storage/emulated/0/Pictures/Shiftrovia-QA/zh-TW/07-ledger.png
+11-28 08:29:18.505  1947  2729 I MediaProvider: Invalidating LocalCallingIdentity cache for package com.shiftrovia.app. Reason: owner_package_changed:/storage/emulated/0/Pictures/Shiftrovia-QA/zh-TW/08-planning.png
+11-28 08:29:18.505  1947  2729 I MediaProvider: Invalidating LocalCallingIdentity cache for package com.shiftrovia.app. Reason: owner_package_changed:/storage/emulated/0/Pictures/Shiftrovia-QA/en-GB/12-setup-preferences.png
+11-28 08:29:18.505  1947  2729 I MediaProvider: Invalidating LocalCallingIdentity cache for package com.shiftrovia.app. Reason: owner_package_changed:/storage/emulated/0/Pictures/Shiftrovia-QA/en-GB/14-workload-alerts.png
+11-28 08:29:18.505  1947  2729 I MediaProvider: Invalidating LocalCallingIdentity cache for package com.shiftrovia.app. Reason: owner_package_changed:/storage/emulated/0/Pictures/Shiftrovia-QA/en-GB/13-help-search.png
+11-28 08:29:18.505  1947  2729 I MediaProvider: Invalidating LocalCallingIdentity cache for package com.shiftrovia.app. Reason: owner_package_changed:/storage/emulated/0/Pictures/Shiftrovia-QA/ar/16-help-rtl.png
+11-28 08:29:18.506  1947  2729 D MediaProvider: Orphaned 200 items belonging to com.shiftrovia.app on /data/user/0/com.google.android.providers.media.module/databases/external.db
+11-28 08:29:18.506  1947  2729 I MediaProvider: End Intent { act=android.intent.action.PACKAGE_FULLY_REMOVED dat=package:com.shiftrovia.app flg=0x5000010 cmp=com.google.android.providers.media.module/com.android.providers.media.MediaService (has extras) }
+11-28 08:29:18.507  1947  2729 I MediaProvider: Begin Intent { act=android.intent.action.PACKAGE_FULLY_REMOVED dat=package:com.shiftrovia.app.test flg=0x5000010 cmp=com.google.android.providers.media.module/com.android.providers.media.MediaService (has extras) }
+11-28 08:29:18.514  6836  6875 W GAv4    : CampaignTrackingReceiver is not registered, not exported or is disabled. Installation campaign tracking is not possible. See http://goo.gl/8Rd3yj for instructions.
+11-28 08:29:18.519  6836  6867 I TetheringManager: registerTetheringEventCallback:com.google.android.apps.docs
+11-28 08:29:18.532  1947  2729 I MediaProvider: End Intent { act=android.intent.action.PACKAGE_FULLY_REMOVED dat=package:com.shiftrovia.app.test flg=0x5000010 cmp=com.google.android.providers.media.module/com.android.providers.media.MediaService (has extras) }
+11-28 08:29:18.543   499   531 I RoleManagerService: Granting default roles...
+11-28 08:29:18.592   499   953 W UriGrantsManagerService: No permission grants found for com.google.android.apps.photos
+11-28 08:29:18.606  6813  6833 I ProvidersCache: Provider returned no roots. Possibly naughty: com.google.android.apps.docs.storage
+11-28 08:29:18.614  1161  1161 W SystemServiceRegistry: No service published for: persistent_data_block
+11-28 08:29:18.662  1369  1387 I PeopleChimeraService: onService. callbacks = zup@b6e5e8a, request = com.google.android.gms.common.internal.GetServiceRequest@7887cfb
+11-28 08:29:18.592   499   953 W UriGrantsManagerService: No permission grants found for com.google.android.apps.photos
+11-28 08:29:18.673   499  1183 W UriGrantsManagerService: No permission grants found for com.google.android.apps.photos
+11-28 08:29:18.673   499   953 W UriGrantsManagerService: No permission grants found for com.google.android.apps.photos
+11-28 08:29:18.701  6836  6836 D CompatibilityChangeReporter: Compat change id reported: 119147584; UID 10139; state: DISABLED
+11-28 08:29:18.774   499  1759 W UriGrantsManagerService: No permission grants found for com.google.android.apps.photos
+11-28 08:29:18.788  1369  5991 I Icing   : Indexing com.google.android.gms-apps from com.google.android.gms [CONTEXT service_id=21 ]
+11-28 08:29:18.792  1947  6408 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/en-GB/13-help-search.png
+11-28 08:29:18.798  1947  1971 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/en-GB/13-help-search.png
+11-28 08:29:18.800  1369  5991 I Icing   : Indexing done com.google.android.gms-apps [CONTEXT service_id=21 ]
+11-28 08:29:18.800  1369  5991 I Icing   : Indexing com.google.android.gms-internal.3p:MobileApplication from com.google.android.gms [CONTEXT service_id=21 ]
+11-28 08:29:18.803  1947  6408 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/ar/16-help-rtl.png
+11-28 08:29:18.809  1947  6442 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/ar/16-help-rtl.png
+11-28 08:29:18.813  2592  6455 I XmpUtil : XMP parse: only JPEG file is supported
+11-28 08:29:18.816  1369  5991 I Icing   : Indexing done com.google.android.gms-internal.3p:MobileApplication [CONTEXT service_id=21 ]
+11-28 08:29:18.823  1947  1971 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/en-GB/13-help-search.png
+11-28 08:29:18.828  2592  6459 I XmpUtil : XMP parse: only JPEG file is supported
+11-28 08:29:18.833  1947  6281 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/ar/16-help-rtl.png
+11-28 08:29:18.836  1947  6442 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/en-GB/14-workload-alerts.png
+11-28 08:29:18.842  1947  6442 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/en-GB/14-workload-alerts.png
+11-28 08:29:18.852  2592  6394 I XmpUtil : XMP parse: only JPEG file is supported
+11-28 08:29:18.855  1947  6281 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/en-GB/12-setup-preferences.png
+11-28 08:29:18.865  1947  6408 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/en-GB/12-setup-preferences.png
+11-28 08:29:18.874  1947  6281 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/en-GB/14-workload-alerts.png
+11-28 08:29:18.880  2592  6455 I XmpUtil : XMP parse: only JPEG file is supported
+11-28 08:29:18.889  1947  6408 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/zh-TW/08-planning.png
+11-28 08:29:18.895  1947  6281 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/en-GB/12-setup-preferences.png
+11-28 08:29:18.898  1947  6442 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/zh-TW/08-planning.png
+11-28 08:29:18.911  2592  6459 I XmpUtil : XMP parse: only JPEG file is supported
+11-28 08:29:18.913  1947  6281 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/zh-TW/07-ledger.png
+11-28 08:29:18.919  1947  6281 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/zh-TW/08-planning.png
+11-28 08:29:18.919  1947  6408 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/zh-TW/07-ledger.png
+11-28 08:29:18.937  2592  6394 I XmpUtil : XMP parse: only JPEG file is supported
+11-28 08:29:18.952  1947  6281 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/zh-TW/06-breakdown.png
+11-28 08:29:18.968  1947  6442 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/zh-TW/06-breakdown.png
+11-28 08:29:18.980  1369  5991 I Icing   : Indexing com.google.android.gms-apps from com.google.android.gms [CONTEXT service_id=21 ]
+11-28 08:29:18.983  1947  6408 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/zh-TW/07-ledger.png
+11-28 08:29:18.986  1369  5991 I Icing   : Indexing done com.google.android.gms-apps [CONTEXT service_id=21 ]
+11-28 08:29:18.991  1369  5991 I Icing   : Indexing com.google.android.gms-internal.3p:MobileApplication from com.google.android.gms [CONTEXT service_id=21 ]
+11-28 08:29:18.992  1369  5991 I Icing   : Indexing done com.google.android.gms-internal.3p:MobileApplication [CONTEXT service_id=21 ]
+11-28 08:29:18.996  2592  6455 I XmpUtil : XMP parse: only JPEG file is supported
+11-28 08:29:19.004  1947  6442 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/zh-TW/06-breakdown.png
+11-28 08:29:19.006  1947  6408 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/zh-TW/05-comparison.png
+11-28 08:29:19.012  1947  6408 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/zh-TW/05-comparison.png
+11-28 08:29:19.049  2592  6459 I XmpUtil : XMP parse: only JPEG file is supported
+11-28 08:29:19.055  1947  6442 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/zh-TW/05-comparison.png
+11-28 08:29:18.775   499  1759 I chatty  : uid=1000(system) Binder:499_14 identical 1 line
+11-28 08:29:19.091   499  1759 W UriGrantsManagerService: No permission grants found for com.google.android.apps.photos
+11-28 08:29:19.092   499  1772 W UriGrantsManagerService: No permission grants found for com.google.android.apps.photos
+11-28 08:29:19.174  1569  1614 I PeriodicStatsRunner: PeriodicStatsRunner.call():180 call()
+11-28 08:29:19.174  1569  1614 I PeriodicStatsRunner: PeriodicStatsRunner.call():184 No submit PeriodicStats since input started.
+11-28 08:29:19.489     0     0 I init    : Untracked pid 6028 received signal 1
+11-28 08:29:19.335  1569  1614 I PeriodicStatsRunner: PeriodicStatsRunner.call():180 call()
+11-28 08:29:19.335  1569  1614 I PeriodicStatsRunner: PeriodicStatsRunner.call():184 No submit PeriodicStats since input started.
+11-28 08:29:20.002  1569  1614 I PeriodicStatsRunner: PeriodicStatsRunner.call():180 call()
+11-28 08:29:20.002  1569  1614 I PeriodicStatsRunner: PeriodicStatsRunner.call():184 No submit PeriodicStats since input started.
+11-28 08:29:21.511  6836  6864 W DynamiteModule: Local module descriptor class for providerinstaller not found.
+11-28 08:29:21.511  1161  1186 W ProviderHelper: Unknown dynamite feature providerinstaller
+11-28 08:29:21.512  6836  6864 W ProviderInstaller: Failed to load providerinstaller module: No acceptable module found. Local version is 0 and remote version is 0.
+11-28 08:29:21.515  6836  6864 I droid.apps.doc: The ClassLoaderContext is a special shared library.
+11-28 08:29:21.519  6836  6864 I droid.apps.doc: The ClassLoaderContext is a special shared library.
+11-28 08:29:21.519  6836  6864 D nativeloader: classloader namespace configured for unbundled product apk. library_path=/product/priv-app/PrebuiltGmsCore/lib/x86_64:/product/priv-app/PrebuiltGmsCore/PrebuiltGmsCore.apk!/lib/x86_64:/product/lib64:/system/product/lib64
+11-28 08:29:21.522  6836  6864 V NativeCrypto: Registering com/google/android/gms/org/conscrypt/NativeCrypto's 286 native methods...
+11-28 08:29:21.530  6836  6864 I ProviderInstaller: Installed default security provider GmsCore_OpenSSL
+11-28 08:29:21.600   420   420 I perfetto: probes_producer.cc:329  Producer stop (id=20)
+11-28 08:29:21.602   420   420 I perfetto: ftrace_procfs.cc:183    disabled ftrace
+11-28 08:29:21.602   422   422 E libc    : The property "ro.build.fingerprint" has a value with length 92 that is too large for __system_property_get()/__system_property_read(); use __system_property_read_callback() instead.
+11-28 08:29:21.604   422   422 I perfetto: ng_service_impl.cc:1948 Tracing session 20 ended, total sessions:0
+11-28 08:29:21.822     0     0 W perfetto: disabled ftrace
+11-28 08:29:21.618  1569  1614 I PeriodicStatsRunner: PeriodicStatsRunner.call():180 call()
+11-28 08:29:21.618  1569  1614 I PeriodicStatsRunner: PeriodicStatsRunner.call():184 No submit PeriodicStats since input started.

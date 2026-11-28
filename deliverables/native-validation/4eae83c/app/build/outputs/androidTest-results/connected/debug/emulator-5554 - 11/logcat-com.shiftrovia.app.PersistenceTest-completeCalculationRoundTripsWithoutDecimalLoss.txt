@@ -1,0 +1,12 @@
+11-28 08:25:45.799  6061  6081 I TestRunner: started: completeCalculationRoundTripsWithoutDecimalLoss(com.shiftrovia.app.PersistenceTest)
+11-28 08:25:45.854   715   738 I ndroid.systemu: NativeAlloc concurrent copying GC freed 7233(365KB) AllocSpace objects, 0(0B) LOS objects, 49% free, 7708KB/15MB, paused 24us total 246.906ms
+11-28 08:25:45.856   910   934 I s.nexuslaunche: NativeAlloc concurrent copying GC freed 16142(796KB) AllocSpace objects, 2(104KB) LOS objects, 49% free, 4072KB/8144KB, paused 36us total 273.944ms
+11-28 08:25:45.858   910   936 W System  : A resource failed to call release.
+11-28 08:25:45.858   910   936 I chatty  : uid=10153(com.google.android.apps.nexuslauncher) FinalizerDaemon identical 10 lines
+11-28 08:25:45.858   910   936 W System  : A resource failed to call release.
+11-28 08:25:45.895   499   509 I system_server: NativeAlloc concurrent copying GC freed 249180(9758KB) AllocSpace objects, 95(2688KB) LOS objects, 49% free, 14MB/29MB, paused 31us total 169.524ms
+11-28 08:25:45.898   499   510 W JavaBinder: BinderProxy is being destroyed but the application did not call unlinkToDeath to unlink all of its death recipients beforehand.  Releasing leaked death recipient: com.android.server.AlarmManagerService$2
+11-28 08:25:45.898   499   510 I BpBinder: onLastStrongRef automatically unlinking death recipients: <uncached descriptor>
+11-28 08:25:45.898   499   510 W JavaBinder: BinderProxy is being destroyed but the application did not call unlinkToDeath to unlink all of its death recipients beforehand.  Releasing leaked death recipient: com.android.server.AlarmManagerService$2
+11-28 08:25:45.898   499   510 I BpBinder: onLastStrongRef automatically unlinking death recipients: <uncached descriptor>
+11-28 08:25:45.954  6061  6081 I TestRunner: finished: completeCalculationRoundTripsWithoutDecimalLoss(com.shiftrovia.app.PersistenceTest)

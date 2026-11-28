@@ -177,9 +177,9 @@ document.getElementById(id).style.display = 'none';
 <div class="mdl-layout mdl-js-layout mdl-layout--fixed-header">
   <header class="mdl-layout__header">
     <div class="mdl-layout__header-row">
-      <span class="mdl-layout-title">Lint Report: 384 warnings</span>
+      <span class="mdl-layout-title">Lint Report: 387 warnings</span>
       <div class="mdl-layout-spacer"></div>
-      <nav class="mdl-navigation mdl-layout--large-screen-only">Check performed at Sat Nov 28 07:10:26 GMT 2026 by AGP (8.9.2)</nav>
+      <nav class="mdl-navigation mdl-layout--large-screen-only">Check performed at Sat Nov 28 08:10:39 GMT 2026 by AGP (8.9.2)</nav>
     </div>
   </header>
   <div class="mdl-layout__drawer">
@@ -192,7 +192,7 @@ document.getElementById(id).style.display = 'none';
       <a class="mdl-navigation__link" href="#PluralsCandidate"><i class="material-icons warning-icon">warning</i>Potential Plurals (32)</a>
       <a class="mdl-navigation__link" href="#ObsoleteSdkInt"><i class="material-icons warning-icon">warning</i>Obsolete SDK_INT Version Check (1)</a>
       <a class="mdl-navigation__link" href="#AutoboxingStateCreation"><i class="material-icons warning-icon">warning</i><code>State&lt;T></code> will autobox values assigned to this state. Use a specialized state type instead. (1)</a>
-      <a class="mdl-navigation__link" href="#UnusedResources"><i class="material-icons warning-icon">warning</i>Unused resources (13)</a>
+      <a class="mdl-navigation__link" href="#UnusedResources"><i class="material-icons warning-icon">warning</i>Unused resources (16)</a>
       <a class="mdl-navigation__link" href="#TypographyDashes"><i class="material-icons warning-icon">warning</i>Hyphen can be replaced with dash (72)</a>
       <a class="mdl-navigation__link" href="#TypographyEllipsis"><i class="material-icons warning-icon">warning</i>Ellipsis string can be replaced with ellipsis character (21)</a>
       <a class="mdl-navigation__link" href="#MonochromeLauncherIcon"><i class="material-icons warning-icon">warning</i>Monochrome icon is not defined (1)</a>
@@ -234,7 +234,7 @@ document.getElementById(id).style.display = 'none';
 <td class="countColumn">1</td><td class="issueColumn"><i class="material-icons warning-icon">warning</i>
 <a href="#AutoboxingStateCreation">AutoboxingStateCreation</a>: <code>State&lt;T></code> will autobox values assigned to this state. Use a specialized state type instead.</td></tr>
 <tr>
-<td class="countColumn">13</td><td class="issueColumn"><i class="material-icons warning-icon">warning</i>
+<td class="countColumn">16</td><td class="issueColumn"><i class="material-icons warning-icon">warning</i>
 <a href="#UnusedResources">UnusedResources</a>: Unused resources</td></tr>
 <tr><td class="countColumn"></td><td class="categoryColumn"><a href="#Usability:Typography">Usability:Typography</a>
 </td></tr>
@@ -1543,7 +1543,7 @@ Dismiss</button>            </div>
 <span class="lineno"> 116 </span>  <span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"period_start"</span>>Pay period start · YYYY-MM-DD<span class="tag">&lt;/string></span>
 </pre>
 
-<button class="mdl-button mdl-js-button mdl-button--primary" id="UnusedResourcesDivLink" onclick="reveal('UnusedResourcesDiv');" />+ 8 More Occurrences...</button>
+<button class="mdl-button mdl-js-button mdl-button--primary" id="UnusedResourcesDivLink" onclick="reveal('UnusedResourcesDiv');" />+ 11 More Occurrences...</button>
 <div id="UnusedResourcesDiv" style="display: none">
 <span class="location"><a href="../../src/main/res/values/strings.xml">../../src/main/res/values/strings.xml</a>:161</span>: <span class="message">The resource <code>R.string.language</code> appears to be unused</span><br /><pre class="errorlines">
 <span class="lineno"> 158 </span>  <span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"export_notice_title"</span>>Export private financial information?<span class="tag">&lt;/string></span>
@@ -1560,7 +1560,7 @@ Dismiss</button>            </div>
 <span class="lineno"> 168 </span>  <span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"delete_all_note"</span>>This permanently deletes employers, shifts, payslip revisions, timer records and encrypted attachments. Exported files and clipboard copies will remain outside this app.<span class="tag">&lt;/string></span>
 <span class="lineno"> 169 </span>  <span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"premium"</span>>Premium<span class="tag">&lt;/string></span>
 <span class="caretline"><span class="lineno"> 170 </span>  <span class="tag">&lt;string</span><span class="attribute"> </span><span class="warning"><span class="attribute">name</span>=<span class="value">"billing_unavailable"</span></span>>Purchasing is unavailable in this development build. There is no charge and no simulated entitlement. Pricing and feature limits are not final.<span class="tag">&lt;/string></span></span>
-<span class="lineno"> 171 </span>  <span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"version"</span>>Development build 0.3.0 · release validation pending<span class="tag">&lt;/string></span>
+<span class="lineno"> 171 </span>  <span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"version"</span>>Development build 0.4.0 · release validation pending<span class="tag">&lt;/string></span>
 <span class="lineno"> 172 </span>  <span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"voice"</span>>Voice navigation<span class="tag">&lt;/string></span>
 <span class="lineno"> 173 </span>  <span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"voice_privacy"</span>>Voice uses an installed speech provider, which may send your speech to its own service. Only start it if you agree to that provider’s handling. Shift and payslip records are not supplied. Touch controls remain available.<span class="tag">&lt;/string></span>
 </pre>
@@ -1623,6 +1623,36 @@ Dismiss</button>            </div>
 <span class="lineno"> 269 </span>  <span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"night_window_start"</span>>Enhancement window start · optional HH:MM<span class="tag">&lt;/string></span>
 <span class="lineno"> 270 </span>  <span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"night_window_end"</span>>Enhancement window end · optional HH:MM<span class="tag">&lt;/string></span>
 <span class="lineno"> 271 </span>  <span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"hourly_allowance"</span>>Allowance per paid hour<span class="tag">&lt;/string></span>
+</pre>
+
+<span class="location"><a href="../../src/main/res/values/strings.xml">../../src/main/res/values/strings.xml</a>:346</span>: <span class="message">The resource <code>R.string.assistant_draft_help</code> appears to be unused</span><br /><pre class="errorlines">
+<span class="lineno"> 343 </span>  <span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"read_summary"</span>>Read summary with an offline voice<span class="tag">&lt;/string></span>
+<span class="lineno"> 344 </span>  <span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"assistant_speech_note"</span>>Spoken summaries require an installed offline-capable voice. The voice provider has its own settings and privacy terms. No remote AI service receives your records.<span class="tag">&lt;/string></span>
+<span class="lineno"> 345 </span>  <span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"assistant_request"</span>>Shift draft request<span class="tag">&lt;/string></span>
+<span class="caretline"><span class="lineno"> 346 </span>  <span class="tag">&lt;string</span><span class="attribute"> </span><span class="warning"><span class="attribute">name</span>=<span class="value">"assistant_draft_help"</span></span>>Use one ISO date (YYYY-MM-DD) or an unambiguous local yesterday/today/tomorrow word, plus two 24-hour times: 2026-11-27 09:00–17:00. This local extractor does not understand arbitrary instructions, breaks, pay or employer choices.<span class="tag">&lt;/string></span></span>
+<span class="lineno"> 347 </span>  <span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"preview_shift_draft"</span>>Preview shift draft<span class="tag">&lt;/string></span>
+<span class="lineno"> 348 </span>  <span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"dictate_request"</span>>Dictate a draft request<span class="tag">&lt;/string></span>
+<span class="lineno"> 349 </span>  <span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"assistant_clarify"</span>>Clarify the date and two 24-hour times. Multiple dates, equal times and ambiguous daylight-saving offsets need manual entry. Nothing was saved.<span class="tag">&lt;/string></span>
+</pre>
+
+<span class="location"><a href="../../src/main/res/values/strings.xml">../../src/main/res/values/strings.xml</a>:347</span>: <span class="message">The resource <code>R.string.preview_shift_draft</code> appears to be unused</span><br /><pre class="errorlines">
+<span class="lineno"> 344 </span>  <span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"assistant_speech_note"</span>>Spoken summaries require an installed offline-capable voice. The voice provider has its own settings and privacy terms. No remote AI service receives your records.<span class="tag">&lt;/string></span>
+<span class="lineno"> 345 </span>  <span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"assistant_request"</span>>Shift draft request<span class="tag">&lt;/string></span>
+<span class="lineno"> 346 </span>  <span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"assistant_draft_help"</span>>Use one ISO date (YYYY-MM-DD) or an unambiguous local yesterday/today/tomorrow word, plus two 24-hour times: 2026-11-27 09:00–17:00. This local extractor does not understand arbitrary instructions, breaks, pay or employer choices.<span class="tag">&lt;/string></span>
+<span class="caretline"><span class="lineno"> 347 </span>  <span class="tag">&lt;string</span><span class="attribute"> </span><span class="warning"><span class="attribute">name</span>=<span class="value">"preview_shift_draft"</span></span>>Preview shift draft<span class="tag">&lt;/string></span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>
+<span class="lineno"> 348 </span>  <span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"dictate_request"</span>>Dictate a draft request<span class="tag">&lt;/string></span>
+<span class="lineno"> 349 </span>  <span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"assistant_clarify"</span>>Clarify the date and two 24-hour times. Multiple dates, equal times and ambiguous daylight-saving offsets need manual entry. Nothing was saved.<span class="tag">&lt;/string></span>
+<span class="lineno"> 350 </span>  <span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"assistant_overnight"</span>>The end time is on the next day. Check this overnight interpretation.<span class="tag">&lt;/string></span>
+</pre>
+
+<span class="location"><a href="../../src/main/res/values/strings.xml">../../src/main/res/values/strings.xml</a>:349</span>: <span class="message">The resource <code>R.string.assistant_clarify</code> appears to be unused</span><br /><pre class="errorlines">
+<span class="lineno"> 346 </span>  <span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"assistant_draft_help"</span>>Use one ISO date (YYYY-MM-DD) or an unambiguous local yesterday/today/tomorrow word, plus two 24-hour times: 2026-11-27 09:00–17:00. This local extractor does not understand arbitrary instructions, breaks, pay or employer choices.<span class="tag">&lt;/string></span>
+<span class="lineno"> 347 </span>  <span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"preview_shift_draft"</span>>Preview shift draft<span class="tag">&lt;/string></span>
+<span class="lineno"> 348 </span>  <span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"dictate_request"</span>>Dictate a draft request<span class="tag">&lt;/string></span>
+<span class="caretline"><span class="lineno"> 349 </span>  <span class="tag">&lt;string</span><span class="attribute"> </span><span class="warning"><span class="attribute">name</span>=<span class="value">"assistant_clarify"</span></span>>Clarify the date and two 24-hour times. Multiple dates, equal times and ambiguous daylight-saving offsets need manual entry. Nothing was saved.<span class="tag">&lt;/string></span></span>
+<span class="lineno"> 350 </span>  <span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"assistant_overnight"</span>>The end time is on the next day. Check this overnight interpretation.<span class="tag">&lt;/string></span>
+<span class="lineno"> 351 </span>  <span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"assistant_review_note"</span>>Nothing is saved yet. Review employer, time zone, breaks, rates and completion status in the shift form. Other details in your request have not been interpreted.<span class="tag">&lt;/string></span>
+<span class="lineno"> 352 </span>  <span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"review_draft"</span>>Review shift details<span class="tag">&lt;/string></span>
 </pre>
 
 </div>
@@ -2627,14 +2657,14 @@ Dismiss</button>            </div>
 <span class="lineno"> 107 </span>  LaunchedEffect(tab,detail?.id,planning,tag,setup,help){pageScroll.scrollTo(<span class="number">0</span>)}
 </pre>
 
-<span class="location"><a href="../../src/main/java/com/shiftrovia/app/ui/Ui.kt">../../src/main/java/com/shiftrovia/app/ui/Ui.kt</a>:389</span>: <span class="message">Use the KTX function <code>createBitmap</code> instead?</span><br /><pre class="errorlines">
-<span class="lineno"> 386 </span>  <span class="keyword">val</span> (info, bytes) = model.attachment(revision.attachmentId)
-<span class="lineno"> 387 </span>  image = <span class="keyword">if</span> (info.mimeType == <span class="string">"application/pdf"</span>) {
-<span class="lineno"> 388 </span>      <span class="keyword">val</span> temp = java.io.File(context.cacheDir, <span class="string">"document-preview.pdf"</span>)
-<span class="caretline"><span class="lineno"> 389 </span>      <span class="keyword">try</span> { temp.writeBytes(bytes); ParcelFileDescriptor.open(temp, ParcelFileDescriptor.MODE_READ_ONLY).use { fd -> PdfRenderer(fd).use { renderer -> renderer.openPage(<span class="number">0</span>).use { page -> <span class="keyword">val</span> scale = minOf(<span class="number">2f</span>, <span class="number">1400f</span> / page.width, <span class="number">1800f</span> / page.height); <span class="warning">Bitmap.createBitmap((page.width * scale).toInt().coerceAtLeast(<span class="number">1</span>), (page.height * scale).toInt().coerceAtLeast(<span class="number">1</span>), Bitmap.Config.ARGB_8888)</span>.also { bitmap -> bitmap.eraseColor(android.graphics.Color.WHITE); page.render(bitmap, <span class="keyword">null</span>, <span class="keyword">null</span>, PdfRenderer.Page.RENDER_MODE_FOR_DISPLAY) } } } } } finally { temp.delete() }</span>
-<span class="lineno"> 390 </span>  } <span class="keyword">else</span> {
-<span class="lineno"> 391 </span>      <span class="keyword">val</span> options = android.graphics.BitmapFactory.Options().apply { inJustDecodeBounds = <span class="keyword">true</span> }
-<span class="lineno"> 392 </span>      android.graphics.BitmapFactory.decodeByteArray(bytes, <span class="number">0</span>, bytes.size, options)
+<span class="location"><a href="../../src/main/java/com/shiftrovia/app/ui/Ui.kt">../../src/main/java/com/shiftrovia/app/ui/Ui.kt</a>:375</span>: <span class="message">Use the KTX function <code>createBitmap</code> instead?</span><br /><pre class="errorlines">
+<span class="lineno"> 372 </span>  <span class="keyword">val</span> (info, bytes) = model.attachment(revision.attachmentId)
+<span class="lineno"> 373 </span>  image = <span class="keyword">if</span> (info.mimeType == <span class="string">"application/pdf"</span>) {
+<span class="lineno"> 374 </span>      <span class="keyword">val</span> temp = java.io.File(context.cacheDir, <span class="string">"document-preview.pdf"</span>)
+<span class="caretline"><span class="lineno"> 375 </span>      <span class="keyword">try</span> { temp.writeBytes(bytes); ParcelFileDescriptor.open(temp, ParcelFileDescriptor.MODE_READ_ONLY).use { fd -> PdfRenderer(fd).use { renderer -> renderer.openPage(<span class="number">0</span>).use { page -> <span class="keyword">val</span> scale = minOf(<span class="number">2f</span>, <span class="number">1400f</span> / page.width, <span class="number">1800f</span> / page.height); <span class="warning">Bitmap.createBitmap((page.width * scale).toInt().coerceAtLeast(<span class="number">1</span>), (page.height * scale).toInt().coerceAtLeast(<span class="number">1</span>), Bitmap.Config.ARGB_8888)</span>.also { bitmap -> bitmap.eraseColor(android.graphics.Color.WHITE); page.render(bitmap, <span class="keyword">null</span>, <span class="keyword">null</span>, PdfRenderer.Page.RENDER_MODE_FOR_DISPLAY) } } } } } finally { temp.delete() }</span>
+<span class="lineno"> 376 </span>  } <span class="keyword">else</span> {
+<span class="lineno"> 377 </span>      <span class="keyword">val</span> options = android.graphics.BitmapFactory.Options().apply { inJustDecodeBounds = <span class="keyword">true</span> }
+<span class="lineno"> 378 </span>      android.graphics.BitmapFactory.decodeByteArray(bytes, <span class="number">0</span>, bytes.size, options)
 </pre>
 
 <span class="location"><a href="../../src/main/java/com/shiftrovia/app/WorkloadReminders.kt">../../src/main/java/com/shiftrovia/app/WorkloadReminders.kt</a>:19</span>: <span class="message">Use the KTX extension function <code>SharedPreferences.edit</code> instead?</span><br /><pre class="errorlines">

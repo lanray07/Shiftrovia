@@ -1,0 +1,43 @@
+11-28 08:25:25.255  6061  6081 I TestRunner: started: versionThreeBackupUpgradesWithoutInventingSalary(com.shiftrovia.app.BackupTest)
+11-28 08:25:28.027  1369  6247 I Vision  : Requesting optional module download of ocr.
+11-28 08:25:28.027  1369  6247 I Vision  : Checking for download completion for 181449 -- ocr
+11-28 08:25:28.757  3370  3370 W BugleDataModel: ActionExecutorImpl: Action started execution, but we can't guarantee it will complete, the app may be killed. Action: class com.google.android.apps.messaging.shared.datamodel.action.CountryCodeDetectorAction-CountryCodeDetectorAction:51337003
+11-28 08:25:28.757  3370  3370 W BugleDataModel: java.lang.IllegalStateException: Not allowed to start service Intent { cmp=com.google.android.apps.messaging/.shared.datamodel.action.execution.ActionExecutorImpl$EmptyService (has extras) }: app is in background uid UidRecord{5f833c4 u0a146 CEM  bg:+2m9s372ms idle procs:1 seq(0,0,0)}
+11-28 08:25:28.757  3370  3370 W BugleDataModel: 	at android.app.ContextImpl.startServiceCommon(ContextImpl.java:1715)
+11-28 08:25:28.757  3370  3370 W BugleDataModel: 	at android.app.ContextImpl.startService(ContextImpl.java:1670)
+11-28 08:25:28.757  3370  3370 W BugleDataModel: 	at android.content.ContextWrapper.startService(ContextWrapper.java:720)
+11-28 08:25:28.757  3370  3370 W BugleDataModel: 	at com.google.android.apps.messaging.shared.datamodel.action.execution.ActionExecutorImpl.a(PG:98)
+11-28 08:25:28.757  3370  3370 W BugleDataModel: 	at com.google.android.apps.messaging.shared.datamodel.action.execution.ActionExecutorImpl.a(PG:93)
+11-28 08:25:28.757  3370  3370 W BugleDataModel: 	at gjl.c(PG:119)
+11-28 08:25:28.757  3370  3370 W BugleDataModel: 	at gji.run(Unknown Source:1)
+11-28 08:25:28.757  3370  3370 W BugleDataModel: 	at afou.run(PG:3)
+11-28 08:25:28.757  3370  3370 W BugleDataModel: 	at android.os.Handler.handleCallback(Handler.java:938)
+11-28 08:25:28.757  3370  3370 W BugleDataModel: 	at android.os.Handler.dispatchMessage(Handler.java:99)
+11-28 08:25:28.757  3370  3370 W BugleDataModel: 	at android.os.Looper.loop(Looper.java:223)
+11-28 08:25:28.757  3370  3370 W BugleDataModel: 	at android.app.ActivityThread.main(ActivityThread.java:7656)
+11-28 08:25:28.757  3370  3370 W BugleDataModel: 	at java.lang.reflect.Method.invoke(Native Method)
+11-28 08:25:28.757  3370  3370 W BugleDataModel: 	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:592)
+11-28 08:25:28.757  3370  3370 W BugleDataModel: 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:947)
+11-28 08:25:28.761  3370  3370 W BugleDataModel: ActionExecutorImpl: Action started execution, but we can't guarantee it will complete, the app may be killed. Action: class com.google.android.apps.messaging.shared.datamodel.action.SelfParticipantsRefreshAction-SelfParticipantsRefreshAction:51337004
+11-28 08:25:28.761  3370  3370 W BugleDataModel: java.lang.IllegalStateException: Not allowed to start service Intent { cmp=com.google.android.apps.messaging/.shared.datamodel.action.execution.ActionExecutorImpl$EmptyService (has extras) }: app is in background uid UidRecord{5f833c4 u0a146 CEM  bg:+2m9s378ms idle procs:1 seq(0,0,0)}
+11-28 08:25:28.761  3370  3370 W BugleDataModel: 	at android.app.ContextImpl.startServiceCommon(ContextImpl.java:1715)
+11-28 08:25:28.761  3370  3370 W BugleDataModel: 	at android.app.ContextImpl.startService(ContextImpl.java:1670)
+11-28 08:25:28.761  3370  3370 W BugleDataModel: 	at android.content.ContextWrapper.startService(ContextWrapper.java:720)
+11-28 08:25:28.761  3370  3370 W BugleDataModel: 	at com.google.android.apps.messaging.shared.datamodel.action.execution.ActionExecutorImpl.a(PG:98)
+11-28 08:25:28.761  3370  3370 W BugleDataModel: 	at com.google.android.apps.messaging.shared.datamodel.action.execution.ActionExecutorImpl.a(PG:93)
+11-28 08:25:28.761  3370  3370 W BugleDataModel: 	at gjl.c(PG:119)
+11-28 08:25:28.761  3370  3370 W BugleDataModel: 	at gji.run(Unknown Source:1)
+11-28 08:25:28.761  3370  3370 W BugleDataModel: 	at afou.run(PG:3)
+11-28 08:25:28.761  3370  3370 W BugleDataModel: 	at android.os.Handler.handleCallback(Handler.java:938)
+11-28 08:25:28.761  3370  3370 W BugleDataModel: 	at android.os.Handler.dispatchMessage(Handler.java:99)
+11-28 08:25:28.761  3370  3370 W BugleDataModel: 	at android.os.Looper.loop(Looper.java:223)
+11-28 08:25:28.761  3370  3370 W BugleDataModel: 	at android.app.ActivityThread.main(ActivityThread.java:7656)
+11-28 08:25:28.761  3370  3370 W BugleDataModel: 	at java.lang.reflect.Method.invoke(Native Method)
+11-28 08:25:28.761  3370  3370 W BugleDataModel: 	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:592)
+11-28 08:25:28.761  3370  3370 W BugleDataModel: 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:947)
+11-28 08:25:28.766  3370  6250 I Bugle   : CountryCodeDetector: updateMainDeviceCountry from default subscription network country. detected country: us
+11-28 08:25:28.769  3370  6250 I BugleDataModel: ParticipantRefresh: ContactContentObserver created
+11-28 08:25:28.770  3370  6250 I BugleDataModel: ParticipantRefresh: Start participant refresh. refreshMode: SELF_ONLY
+11-28 08:25:28.777  3370  6250 I BugleDataModel: SelfParticipantsData: insertSelfParticipant. participantId: 2, selfParticipantId: 2, subId: 1
+11-28 08:25:28.892  3370  6250 I BugleDataModel: ParticipantRefresh: Number of participants refreshed: 2
+11-28 08:25:30.075  6061  6081 I TestRunner: finished: versionThreeBackupUpgradesWithoutInventingSalary(com.shiftrovia.app.BackupTest)

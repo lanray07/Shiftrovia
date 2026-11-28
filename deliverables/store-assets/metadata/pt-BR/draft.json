@@ -2,9 +2,9 @@
   "locale": "pt-BR",
   "reviewStatus": "NOT TESTED",
   "publication": "Do not publish. Financial terminology, regional wording, trademark and physical Fire compatibility require approval.",
-  "displayTitle": "Shiftrovia · Calendário · Recibos de pagamento",
+  "displayTitle": "Shiftrovia - Calendário - Recibos de pagamento",
   "shortDescription": "Registre horas trabalhadas, horas extras e adicionais. Compare seus ganhos brutos estimados com os valores do seu contracheque.",
-  "longDescription": "Registre horas trabalhadas, horas extras e adicionais. Compare seus ganhos brutos estimados com os valores do seu contracheque.\n\nPlaneje cada turno com clareza\nHoras, horas extras e adicionais\nEntenda as diferenças no pagamento\nConfira cada cálculo do pagamento\nOrganize turnos recorrentes e férias\n\nUma diferença é uma razão para revisar seus registros, não prova de subpagamento ou de erro.\n\nA voz usa um provedor de fala instalado, que pode enviar a sua fala para o seu próprio serviço. só comece se você concorda com a manipulação desse provedor. os registros de transferência e pagamentos não são fornecidos. controles de toque permanecem disponíveis.\n\nOs rendimentos da tabela de tempo só usam registros completos e permanecem estimativas. exportação de calendário inclui mudanças futuras registadas. exportações podem conter informações de trabalho privadas.",
+  "longDescription": "Registre horas trabalhadas, horas extras e adicionais. Compare seus ganhos brutos estimados com os valores do seu contracheque.\n\nPlaneje cada turno com clareza\nHoras, horas extras e adicionais\nEntenda as diferenças no pagamento\nConfira cada cálculo do pagamento\nOrganize turnos recorrentes e férias\n\nAs estimativas dependem dos seus registros. Insira manualmente os dados do contracheque. Uma diferença é motivo para conferir os registros e não comprova pagamento a menor. O aplicativo não calcula impostos nem determina direitos legais.",
   "featureBullets": [
     "Planeje cada turno com clareza",
     "Horas, horas extras e adicionais",
@@ -24,7 +24,7 @@
   "screenshots": "../../screenshots/pt-BR/ — eight actual native compositions; editorial approval pending.",
   "limitsChecked": {
     "shortDescriptionBytes": 127,
-    "longDescriptionCharacters": 865,
+    "longDescriptionCharacters": 537,
     "featureBullets": 5
   },
   "requirementsSource": "https://developer.amazon.com/docs/app-submission/add-store-listing-information"

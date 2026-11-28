@@ -1,0 +1,71 @@
+11-28 08:29:05.993  6061  6081 I TestRunner: started: receiverPostsGenericAlertAndDisablingCancelsIt(com.shiftrovia.app.WorkloadNotificationTest)
+11-28 08:29:06.024  1830  2289 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.googlequicksearchbox/files/sharedminusonemodule/shared/SharedMinusOneData.pb.tmp
+11-28 08:29:06.025  1830  2238 I TngMinusOneSync: Syncing TNG:-1
+11-28 08:29:06.035  1161  2868 W GCoreFlp: No location to return for getLastLocation()
+11-28 08:29:06.045  1369  3727 I Icing   : IndexChimeraService.getServiceInterface callingPackage=com.google.android.gms componentName=null serviceId=30 [CONTEXT service_id=21 ]
+11-28 08:29:06.075  1369  5991 I Icing   : Usage reports ok 2, Failed Usage reports 0, indexed 0, rejected 0 [CONTEXT service_id=21 ]
+11-28 08:29:06.078  1369  5991 W Icing   : No valid account for uploading user actions [CONTEXT service_id=21 ]
+11-28 08:29:06.084  1369  5991 I Icing   : Usage reports ok 0, Failed Usage reports 0, indexed 0, rejected 0 [CONTEXT service_id=21 ]
+11-28 08:29:06.084  1369  5991 W Icing   : No valid account for uploading user actions [CONTEXT service_id=21 ]
+11-28 08:29:06.087  1369  5991 I Icing   : Usage reports ok 0, Failed Usage reports 0, indexed 0, rejected 0 [CONTEXT service_id=21 ]
+11-28 08:29:06.102  1830  6564 I BgTaskExecutorImpl: Starting EXCLUSIVE background task FETCH_CONFIGS_FROM_PHENOTYPE.
+11-28 08:29:06.143  1830  2247 W PhenotypeToGsaConfigs: Can't format flag AndroidGsaVelourJars__velour_birthdaydoodle_jar__name to integer.
+11-28 08:29:06.143  1830  2247 W PhenotypeToGsaConfigs: Can't format flag AndroidGsaVelourJars__velour_call_jar__name to integer.
+11-28 08:29:06.144  1830  2247 W PhenotypeToGsaConfigs: Can't format flag AndroidGsaVelourJars__velour_canvas_jar__name to integer.
+11-28 08:29:06.144  1830  2247 W PhenotypeToGsaConfigs: Can't format flag AndroidGsaVelourJars__velour_chkpkg_jar__name to integer.
+11-28 08:29:06.144  1830  2247 W PhenotypeToGsaConfigs: Can't format flag AndroidGsaVelourJars__velour_crashtest_jar__name to integer.
+11-28 08:29:06.144  1830  2247 W PhenotypeToGsaConfigs: Can't format flag AndroidGsaVelourJars__velour_dining_jar__name to integer.
+11-28 08:29:06.144  1830  2247 W PhenotypeToGsaConfigs: Can't format flag AndroidGsaVelourJars__velour_doodle_notifications_jar__name to integer.
+11-28 08:29:06.144  1830  2247 W PhenotypeToGsaConfigs: Can't format flag AndroidGsaVelourJars__velour_imageviewer_jar__name to integer.
+11-28 08:29:06.144  1830  2247 W PhenotypeToGsaConfigs: Can't format flag AndroidGsaVelourJars__velour_ipa_jar__name to integer.
+11-28 08:29:06.144  1830  2247 W PhenotypeToGsaConfigs: Can't format flag AndroidGsaVelourJars__velour_jslocation_jar__name to integer.
+11-28 08:29:06.144  1830  2247 W PhenotypeToGsaConfigs: Can't format flag AndroidGsaVelourJars__velour_localintent_jar__name to integer.
+11-28 08:29:06.144  1830  2247 W PhenotypeToGsaConfigs: Can't format flag AndroidGsaVelourJars__velour_messaging_jar__name to integer.
+11-28 08:29:06.144  1830  2247 W PhenotypeToGsaConfigs: Can't format flag AndroidGsaVelourJars__velour_nativesrp_activity_jar__name to integer.
+11-28 08:29:06.144  1830  2247 W PhenotypeToGsaConfigs: Can't format flag AndroidGsaVelourJars__velour_nativesrp_presenter_jar__name to integer.
+11-28 08:29:06.144  1830  2247 W PhenotypeToGsaConfigs: Can't format flag AndroidGsaVelourJars__velour_nowcontent_jar__name to integer.
+11-28 08:29:06.144  1830  2247 W PhenotypeToGsaConfigs: Can't format flag AndroidGsaVelourJars__velour_recents_activity_jar__name to integer.
+11-28 08:29:06.145  1830  2247 W PhenotypeToGsaConfigs: Can't format flag AndroidGsaVelourJars__velour_save_jar__name to integer.
+11-28 08:29:06.145  1830  2247 W PhenotypeToGsaConfigs: Can't format flag AndroidGsaVelourJars__velour_searchresults_activity_jar__name to integer.
+11-28 08:29:06.145  1830  2247 W PhenotypeToGsaConfigs: Can't format flag AndroidGsaVelourJars__velour_test_jar__name to integer.
+11-28 08:29:06.145  1830  2247 W PhenotypeToGsaConfigs: Can't format flag AndroidGsaVelourJars__velour_weather_jar__name to integer.
+11-28 08:29:06.145  1830  2247 W PhenotypeToGsaConfigs: Can't format flag bindle_flags__bloblobber_blob to integer.
+11-28 08:29:06.145  1830  2247 W PhenotypeToGsaConfigs: Can't format flag bindle_flags__velour_jar to integer.
+11-28 08:29:06.163  1830  2289 I EngineIdGenerator: Refusing EXCLUSIVE task 24, it is already pending. Try again in 358 seconds.
+11-28 08:29:06.165  1830  2289 I ModelDownloadListener: Schdedule model download
+11-28 08:29:06.165  1830  2241 I FedAssExpListener: Fed-ass not supported for signed out users.
+11-28 08:29:06.165  1830  2241 I FedAssExpListener: Successfully processed experiments changed.
+11-28 08:29:06.168  1830  1830 I BgTaskExecutorImpl: Starting EXCLUSIVE background task UPDATE_HOTWORD_MODELS.
+11-28 08:29:06.168  1830  2289 I OpaEligibilityChecker: send OpaEligibilityChange broadcast to CommonBroadcastReceiver
+11-28 08:29:06.169  1830  6562 I ModelDownloadController: requestHotwordModelUpdate modelType-2 modelLocale-en-US
+11-28 08:29:06.173  1830  6562 I ModelDownloadController: shouldDownloadModel: modelLocale is en-US
+11-28 08:29:06.173  1830  6562 I ModelDownloadController: We already downloaded model from given location.
+11-28 08:29:06.173  1830  6562 I ModelDownloadController: Model download not requested.
+11-28 08:29:06.177  1830  2289 W CorpusConfigHelper: Invalid input from icing corpus JSON flag.
+11-28 08:29:06.177  1830  2289 W CorpusConfigHelper: android.util.MalformedJsonException: Use JsonReader.setLenient(true) to accept malformed JSON at line 123 column 2
+11-28 08:29:06.177  1830  2289 W CorpusConfigHelper: 	at android.util.JsonReader.syntaxError(JsonReader.java:1162)
+11-28 08:29:06.177  1830  2289 W CorpusConfigHelper: 	at android.util.JsonReader.checkLenient(JsonReader.java:840)
+11-28 08:29:06.177  1830  2289 W CorpusConfigHelper: 	at android.util.JsonReader.nextInArray(JsonReader.java:615)
+11-28 08:29:06.177  1830  2289 W CorpusConfigHelper: 	at android.util.JsonReader.peek(JsonReader.java:345)
+11-28 08:29:06.177  1830  2289 W CorpusConfigHelper: 	at android.util.JsonReader.hasNext(JsonReader.java:321)
+11-28 08:29:06.177  1830  2289 W CorpusConfigHelper: 	at com.google.android.apps.gsa.searchbox.c.b.b.k.a(SourceFile:25)
+11-28 08:29:06.177  1830  2289 W CorpusConfigHelper: 	at com.google.android.apps.gsa.searchbox.c.b.b.j.a(SourceFile:1)
+11-28 08:29:06.177  1830  2289 W CorpusConfigHelper: 	at com.google.android.apps.gsa.search.core.i.i.run(Unknown Source:2)
+11-28 08:29:06.177  1830  2289 W CorpusConfigHelper: 	at com.google.android.libraries.gsa.l.a.l.call(Unknown Source:2)
+11-28 08:29:06.177  1830  2289 W CorpusConfigHelper: 	at java.util.concurrent.FutureTask.run(FutureTask.java:266)
+11-28 08:29:06.177  1830  2289 W CorpusConfigHelper: 	at com.google.apps.tiktok.concurrent.aq.run(SourceFile:1)
+11-28 08:29:06.177  1830  2289 W CorpusConfigHelper: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1167)
+11-28 08:29:06.177  1830  2289 W CorpusConfigHelper: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:641)
+11-28 08:29:06.177  1830  2289 W CorpusConfigHelper: 	at com.google.apps.tiktok.concurrent.f.run(Unknown Source:3)
+11-28 08:29:06.177  1830  2289 W CorpusConfigHelper: 	at java.lang.Thread.run(Thread.java:923)
+11-28 08:29:06.184  1369  3727 I Icing   : IndexChimeraService.getServiceInterface callingPackage=com.google.android.googlequicksearchbox componentName=agsa_icing_connection serviceId=32 [CONTEXT service_id=21 ]
+11-28 08:29:06.186  1369  2405 I Icing   : IndexChimeraService.getServiceInterface callingPackage=com.google.android.googlequicksearchbox componentName=agsa_icing_connection serviceId=33 [CONTEXT service_id=21 ]
+11-28 08:29:06.189  1369  5882 W Icing   : No valid account for uploading user actions [CONTEXT service_id=21 ]
+11-28 08:29:06.195  1369  5882 I Icing   : Usage reports ok 0, Failed Usage reports 0, indexed 0, rejected 0 [CONTEXT service_id=21 ]
+11-28 08:29:06.198  1369  5882 W Icing   : No valid account for uploading user actions [CONTEXT service_id=21 ]
+11-28 08:29:06.206  1369  5882 I Icing   : Usage reports ok 0, Failed Usage reports 0, indexed 0, rejected 0 [CONTEXT service_id=21 ]
+11-28 08:29:06.255   499  6210 D HostConnection: HostConnection::get() New Host Connection established 0x7ba1b550f910, tid 6210
+11-28 08:29:06.259   499  6210 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID_EMU_vulkan ANDROID_EMU_deferred_vulkan_commands ANDROID_EMU_vulkan_null_optional_strings ANDROID_EMU_vulkan_create_resources_with_requirements ANDROID_EMU_YUV_Cache ANDROID_EMU_vulkan_ignored_handles ANDROID_EMU_has_shared_slots_host_memory_allocator ANDROID_EMU_vulkan_free_memory_sync ANDROID_EMU_vulkan_shader_float16_int8 ANDROID_EMU_vulkan_async_queue_submit ANDROID_EMU_sync_buffer_data ANDROID_EMU_vulkan_async_qsri ANDROID_EMU_read_color_buffer_dma ANDROID_EMU_hwc_color_transform ANDROID_EMU_hwc_display_power_mode GL_OES_EGL_image_external_essl3 GL_OES_vertex_array_object GL_KHR_texture_compression_astc_ldr ANDROID_EMU_host_side_tracing ANDROID_EMU_gles_max_version_3_0
+11-28 08:29:06.261   499  6210 D EGL_emulation: eglCreateContext: 0x7ba1a55f53e0: maj 3 min 0 rcv 3
+11-28 08:29:06.262   499  6210 D EGL_emulation: eglMakeCurrent: 0x7ba1a55f53e0: ver 3 0 (tinfo 0x7ba1455b6730) (first time)
+11-28 08:29:06.278  6061  6081 I TestRunner: finished: receiverPostsGenericAlertAndDisablingCancelsIt(com.shiftrovia.app.WorkloadNotificationTest)

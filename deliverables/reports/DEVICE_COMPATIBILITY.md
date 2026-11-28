@@ -6,7 +6,7 @@ Date: 28 November 2026. No physical Fire model is certified.
 
 |---|---|---|
 
-| Native API 30 Android emulator | PASS | GitHub Actions run 46121751920, commit 2189c19; all 21 instrumented tests passed. KVM, x86_64 google_apis image, tablet window 1920×1200, density 240. Native Compose captures exclude system chrome. |
+| Native API 30 Android emulator | PASS | GitHub Actions run 46125421927, commit 4eae83c; all 23 instrumented tests passed. KVM, x86_64 google_apis image, tablet window 1920×1200, density 240. Native Compose captures exclude system chrome. |
 
 | Payslip entry and correction | PASS | Actual manual form entry, £70 review, corrected match, immutable prior revision. |
 
@@ -38,3 +38,5 @@ Salary/assistant extension: the exact-period salary comparison, edited enquiry c
 
 
 Workload/setup extension: configured policy and display choices, real employer/pay-period/time-zone/shift creation, empty-install skip, repeated setup, local help search, Arabic RTL help, cross-employer in-app alerts, explicit notification receiver delivery and cancellation are exercised by the hosted native suite. These checks do not establish API 33+ permission-denial, force-stop/Doze, reboot delivery or physical Fire behavior. Workload scheduling is restored on launch/boot/clock/time-zone changes in source; OEM delivery remains unverified.
+
+Allowance/command extension: full independent allowance editing, duplication/removal, cancelling unsaved edits, historical currency preservation and richer reviewed command saving are covered by the hosted native suite. Store captures now include English India and Mexican Spanish locale sessions; these remain preview assets, not local tax or physical-device certification.

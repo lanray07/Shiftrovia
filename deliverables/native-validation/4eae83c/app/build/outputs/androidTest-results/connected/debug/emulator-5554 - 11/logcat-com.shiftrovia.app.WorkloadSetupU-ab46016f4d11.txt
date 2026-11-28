@@ -1,0 +1,718 @@
+11-28 08:29:07.701  6061  6081 I TestRunner: started: optionalSetupCreatesRealRecordsAndHelpSearchesLocalGuidance(com.shiftrovia.app.WorkloadSetupUiTest)
+11-28 08:29:07.703  6061  6081 D IdlingRegistry: Registering idling resources: [androidx.compose.ui.test.EspressoLink@50a03bb]
+11-28 08:29:07.718   499   509 I system_server: Background concurrent copying GC freed 255976(15MB) AllocSpace objects, 2(104KB) LOS objects, 49% free, 14MB/28MB, paused 45us total 473.187ms
+11-28 08:29:07.732  6061  6081 W Settings: Setting always_finish_activities has moved from android.provider.Settings.System to android.provider.Settings.Global, returning read-only value.
+11-28 08:29:07.734   499   534 D EventSequenceValidator: Transition from ACTIVITY_CANCELLED to INTENT_STARTED
+11-28 08:29:07.736   422   422 I perfetto: ing_service_impl.cc:758 Configured tracing session 19, #sources:1, duration:5000 ms, #buffers:1, total buffer size:4096 KB, total sessions:3, uid:1071 session name: ""
+11-28 08:29:07.736   420   420 I perfetto: probes_producer.cc:230  Ftrace setup (target_buf=19)
+11-28 08:29:07.745   499   510 W JavaBinder: BinderProxy is being destroyed but the application did not call unlinkToDeath to unlink all of its death recipients beforehand.  Releasing leaked death recipient: com.android.server.AlarmManagerService$2
+11-28 08:29:07.745   499   510 I BpBinder: onLastStrongRef automatically unlinking death recipients: <uncached descriptor>
+11-28 08:29:07.746   499   510 W JavaBinder: BinderProxy is being destroyed but the application did not call unlinkToDeath to unlink all of its death recipients beforehand.  Releasing leaked death recipient: com.android.server.AlarmManagerService$2
+11-28 08:29:07.748   499   534 D EventSequenceValidator: Transition from INTENT_STARTED to ACTIVITY_LAUNCHED
+11-28 08:29:07.752   499   510 I BpBinder: onLastStrongRef automatically unlinking death recipients: <uncached descriptor>
+11-28 08:29:07.753  6061  6061 D LifecycleMonitor: Lifecycle status change: com.shiftrovia.app.MainActivity@83f51ab in: PRE_ON_CREATE
+11-28 08:29:07.753  6061  6061 V ActivityScenario: Activity lifecycle changed event received but ignored because the reported transition was not ON_CREATE while the last known transition was PRE_ON_CREATE
+11-28 08:29:07.754   499   510 W JavaBinder: BinderProxy is being destroyed but the application did not call unlinkToDeath to unlink all of its death recipients beforehand.  Releasing leaked death recipient: com.android.server.AlarmManagerService$2
+11-28 08:29:07.754   499   510 I BpBinder: onLastStrongRef automatically unlinking death recipients: <uncached descriptor>
+11-28 08:29:07.755  1161  6276 W Conscrypt: Could not set socket write timeout: java.net.SocketException: Socket closed
+11-28 08:29:07.755  1161  6276 W Conscrypt: 	at com.google.android.gms.org.conscrypt.Platform.setSocketWriteTimeout(:com.google.android.gms@201817023@20.18.17 (040800-311416286):2)
+11-28 08:29:07.755  1161  6276 W Conscrypt: 	at com.google.android.gms.org.conscrypt.ConscryptFileDescriptorSocket.setSoWriteTimeout(:com.google.android.gms@201817023@20.18.17 (040800-311416286):0)
+11-28 08:29:07.762   499   510 W JavaBinder: BinderProxy is being destroyed but the application did not call unlinkToDeath to unlink all of its death recipients beforehand.  Releasing leaked death recipient: com.android.server.AlarmManagerService$2
+11-28 08:29:07.762   499   510 I BpBinder: onLastStrongRef automatically unlinking death recipients: <uncached descriptor>
+11-28 08:29:07.762   499   510 W JavaBinder: BinderProxy is being destroyed but the application did not call unlinkToDeath to unlink all of its death recipients beforehand.  Releasing leaked death recipient: com.android.server.AlarmManagerService$2
+11-28 08:29:07.762   499   510 I BpBinder: onLastStrongRef automatically unlinking death recipients: <uncached descriptor>
+11-28 08:29:07.766  6061  6061 D LifecycleMonitor: Lifecycle status change: com.shiftrovia.app.MainActivity@83f51ab in: CREATED
+11-28 08:29:07.766  6061  6061 V ActivityScenario: Update currentActivityStage to CREATED, currentActivity=com.shiftrovia.app.MainActivity@83f51ab
+11-28 08:29:07.769  6061  6061 D LifecycleMonitor: Lifecycle status change: com.shiftrovia.app.MainActivity@83f51ab in: STARTED
+11-28 08:29:07.769  6061  6061 V ActivityScenario: Update currentActivityStage to STARTED, currentActivity=com.shiftrovia.app.MainActivity@83f51ab
+11-28 08:29:07.775  6061  6061 D LifecycleMonitor: Lifecycle status change: com.shiftrovia.app.MainActivity@83f51ab in: RESUMED
+11-28 08:29:07.775  6061  6061 V ActivityScenario: Update currentActivityStage to RESUMED, currentActivity=com.shiftrovia.app.MainActivity@83f51ab
+11-28 08:29:07.845  6105  6105 I TTS.GoogleTTSService: Creating Google TTS service, version 22.10.313224691
+11-28 08:29:07.846  6061  6061 I TextToSpeech: Sucessfully bound to com.google.android.tts
+11-28 08:29:07.872  6105  6105 W TTS.Dispatcher: No network voice found, will fall back to local immediately
+11-28 08:29:07.945   499   539 D ArtManagerInternalImpl: /data/misc/iorapd/com.shiftrovia.app/4/com.shiftrovia.app.MainActivity/compiled_traces/compiled_trace.pb doesn't exist
+11-28 08:29:07.945   499   539 I ActivityTaskManager: Displayed com.shiftrovia.app/.MainActivity: +210ms
+11-28 08:29:07.946   499   534 D EventSequenceValidator: Transition from ACTIVITY_LAUNCHED to ACTIVITY_FINISHED
+11-28 08:29:07.947  6061  6061 I TextToSpeech: Connected to ComponentInfo{com.google.android.tts/com.google.android.tts.service.GoogleTTSService}
+11-28 08:29:07.956  6105  6578 W TTS.Dispatcher: The requested voice is not available for this app identifier
+11-28 08:29:07.957  6105  6578 I TTS.GoogleTTSServiceImp: currentLocale = en-US
+11-28 08:29:07.958  6105  6578 W TTS.Dispatcher: The requested voice is not available for this app identifier
+11-28 08:29:07.958  6105  6578 I TTS.GoogleTTSServiceImp: For default lang en-us is name en-US-language (en-us-x-sfg-server)
+11-28 08:29:07.958  6061  6574 I TextToSpeech: Set up connection to ComponentInfo{com.google.android.tts/com.google.android.tts.service.GoogleTTSService}
+11-28 08:29:07.986  1830  2695 I PBSessionCacheImpl: Deleted sessionId[8050220969512413] from persistence.
+11-28 08:29:08.020  1830  2238 W SearchServiceCore: Abort, client detached.
+11-28 08:29:08.155  1569  1569 W SessionManager: SessionManager.beginSession():53 Try to begin an already begun session [INPUT_SESSION], end it first
+11-28 08:29:08.220  1569  1569 I KeyboardViewUtil: KeyboardViewUtil.getKeyboardHeightRatio():128 systemKeyboardHeightRatio:1.000000; userKeyboardHeightRatio:1.000000.
+11-28 08:29:08.220  1569  1569 I AndroidIME: AbstractIme.onActivate():84 LatinIme.onActivate() : EditorInfo = Package = com.shiftrovia.app : Type = Text : Learning = Enable : Suggestion = Show : AutoCorrection = Enable : Microphone = Show : NoPersonalizedLearning = Disable : AutoStartVoiceInput = Disable, IncognitoMode = false
+11-28 08:29:08.220  1569  1569 I Delight5Facilitator: Delight5Facilitator.initializeForIme():561 initializeForIme() : Locale = [en_US], layout = qwerty
+11-28 08:29:08.220  1569  1569 I VoiceInputManagerWrapper: VoiceInputManagerWrapper.cancelShutdown():55 cancelShutdown()
+11-28 08:29:08.220  1569  1569 I VoiceInputManagerWrapper: VoiceInputManagerWrapper.syncLanguagePacks():67 syncLanguagePacks()
+11-28 08:29:08.226  1569  1569 I KeyboardWrapper: KeyboardWrapper.consumeEvent():264 Skip consuming an event as current keyboard is deactivated (state=0, keyboard existence=true)
+11-28 08:29:08.227  1569  6155 I SpeechFactory: SpeechRecognitionFactory.maybeScheduleAutoPackDownloadForFallback():160 maybeScheduleAutoPackDownloadForFallback()
+11-28 08:29:08.227  1569  6155 I FallbackOnDeviceRecognitionProvider: FallbackOnDeviceRecognitionProvider.maybeScheduleAutoPackDownload():197 maybeScheduleAutoPackDownload() for language tag en-US
+11-28 08:29:08.243  1569  1569 W KeyboardModeManager: KeyboardModeManager.setInputView():302 setInputView() : inputView = com.google.android.apps.inputmethod.libs.framework.core.InputView{c74bb6 V.E...... ......ID 0,0-1920,1092}
+11-28 08:29:08.244  1569  1569 I ConversationToQueryExtension: ConversationToQueryExtension.isEnabledForHostApp():252 Conv2Query not enabled due to current app [com.shiftrovia.app] not in whitelist
+11-28 08:29:08.244  1569  1569 I ConversationToQueryExtension: ConversationToQueryExtension.onActivate():162 onActivate() : Disabled by unsupported host app
+11-28 08:29:08.247  1569  1569 I VoiceImeExtension: VoiceImeExtension.shouldStartVoiceInputAutomatically():336 No private IME option set to start voice input.
+11-28 08:29:08.271  1161  6276 W Conscrypt: Could not set socket write timeout: java.net.SocketException: Socket closed
+11-28 08:29:08.271  1161  6276 W Conscrypt: 	at com.google.android.gms.org.conscrypt.Platform.setSocketWriteTimeout(:com.google.android.gms@201817023@20.18.17 (040800-311416286):2)
+11-28 08:29:08.271  1161  6276 W Conscrypt: 	at com.google.android.gms.org.conscrypt.ConscryptFileDescriptorSocket.setSoWriteTimeout(:com.google.android.gms@201817023@20.18.17 (040800-311416286):0)
+11-28 08:29:08.661  1569  1569 E InputContextLock: InputContextLock.maybeTrackAcquireLockTime():29 Acquire InputContextLock takes 4 ms, mainThreadForSure=true.
+11-28 08:29:08.691  1569  1569 W SessionManager: SessionManager.beginSession():53 Try to begin an already begun session [INPUT_SESSION], end it first
+11-28 08:29:08.691  1569  1569 W SessionManager: SessionManager.endSession():96 Child session [INPUT_VIEW_SESSION] is not ended while ending session [{IME_SESSION=1795854548220, TRAINING_CACHE_SESSION=1795854548220, INPUT_VIEW_SESSION=1795854548156, INPUT_SESSION=1795854548156}], ending it now.
+11-28 08:29:08.691  1569  1569 W SessionManager: SessionManager.endSession():96 Child session [IME_SESSION] is not ended while ending session [{IME_SESSION=1795854548220, TRAINING_CACHE_SESSION=1795854548220, INPUT_VIEW_SESSION=1795854548156, INPUT_SESSION=1795854548156}], ending it now.
+11-28 08:29:08.691  1569  1569 W SessionManager: SessionManager.endSession():96 Child session [TRAINING_CACHE_SESSION] is not ended while ending session [{IME_SESSION=1795854548220, TRAINING_CACHE_SESSION=1795854548220, INPUT_VIEW_SESSION=1795854548156, INPUT_SESSION=1795854548156}], ending it now.
+11-28 08:29:08.707  6061  6061 W IInputConnectionWrapper: beginBatchEdit on inactive InputConnection
+11-28 08:29:08.707  6061  6061 W IInputConnectionWrapper: endBatchEdit on inactive InputConnection
+11-28 08:29:08.707  6061  6061 W IInputConnectionWrapper: setComposingRegion on inactive InputConnection
+11-28 08:29:08.790   499  1022 D WifiNl80211Manager: Scan result ready event
+11-28 08:29:08.790   499  1022 D WifiNative: Scan result ready event
+11-28 08:29:08.815  1569  1569 I KeyboardViewUtil: KeyboardViewUtil.getKeyboardHeightRatio():128 systemKeyboardHeightRatio:1.000000; userKeyboardHeightRatio:1.000000.
+11-28 08:29:08.816  1569  1569 W TooltipLifecycleManager: TooltipLifecycleManager.dismissTooltip():130 dismissTooltip(): tooltip with id inline_suggestion_tooltip not found in tooltipManager.
+11-28 08:29:08.816  1569  1569 W TooltipLifecycleManager: TooltipLifecycleManager.dismissTooltip():130 dismissTooltip(): tooltip with id inline_suggestion_tooltip not found in tooltipManager.
+11-28 08:29:08.820  1569  1569 I KeyboardWrapper: KeyboardWrapper.consumeEvent():264 Skip consuming an event as current keyboard is deactivated (state=0, keyboard existence=true)
+11-28 08:29:08.820  1569  1569 I VoiceInputManagerWrapper: VoiceInputManagerWrapper.shutdown():77 shutdown()
+11-28 08:29:08.820  1569  1569 W SessionManager: SessionManager.endSession():88 Try to end a not begun session [TRAINING_CACHE_SESSION].
+11-28 08:29:08.820  1569  1569 I AndroidIME: AbstractIme.onDeactivate():161 LatinIme.onDeactivate()
+11-28 08:29:08.820  1569  1569 W SessionManager: SessionManager.endSession():88 Try to end a not begun session [IME_SESSION].
+11-28 08:29:08.821  1569  1569 I AndroidIME: AbstractIme.onActivate():84 LatinIme.onActivate() : EditorInfo = Package = com.shiftrovia.app : Type = Text : Learning = Enable : Suggestion = Show : AutoCorrection = Enable : Microphone = Show : NoPersonalizedLearning = Disable : AutoStartVoiceInput = Disable, IncognitoMode = false
+11-28 08:29:08.821  1569  1569 I Delight5Facilitator: Delight5Facilitator.initializeForIme():561 initializeForIme() : Locale = [en_US], layout = qwerty
+11-28 08:29:08.821  1569  1569 I VoiceInputManagerWrapper: VoiceInputManagerWrapper.cancelShutdown():55 cancelShutdown()
+11-28 08:29:08.821  1569  1569 I VoiceInputManagerWrapper: VoiceInputManagerWrapper.syncLanguagePacks():67 syncLanguagePacks()
+11-28 08:29:08.821  1569  6155 I SpeechFactory: SpeechRecognitionFactory.maybeScheduleAutoPackDownloadForFallback():160 maybeScheduleAutoPackDownloadForFallback()
+11-28 08:29:08.822  1569  6155 I FallbackOnDeviceRecognitionProvider: FallbackOnDeviceRecognitionProvider.maybeScheduleAutoPackDownload():197 maybeScheduleAutoPackDownload() for language tag en-US
+11-28 08:29:08.823  1569  1569 I KeyboardWrapper: KeyboardWrapper.consumeEvent():264 Skip consuming an event as current keyboard is deactivated (state=0, keyboard existence=true)
+11-28 08:29:08.835  1569  1569 W KeyboardModeManager: KeyboardModeManager.setInputView():302 setInputView() : inputView = com.google.android.apps.inputmethod.libs.framework.core.InputView{c74bb6 V.E...... ......ID 0,0-1920,1092}
+11-28 08:29:08.835  1569  1569 I ConversationToQueryExtension: ConversationToQueryExtension.isEnabledForHostApp():252 Conv2Query not enabled due to current app [com.shiftrovia.app] not in whitelist
+11-28 08:29:08.835  1569  1569 I ConversationToQueryExtension: ConversationToQueryExtension.onActivate():162 onActivate() : Disabled by unsupported host app
+11-28 08:29:08.835  1569  1569 I VoiceImeExtension: VoiceImeExtension.shouldStartVoiceInputAutomatically():336 No private IME option set to start voice input.
+11-28 08:29:09.471  1947  1971 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/en-GB/.pending-1796459349-12-setup-preferences.png
+11-28 08:29:09.555  1947  1971 D MediaProvider: Moving /storage/emulated/0/Pictures/Shiftrovia-QA/en-GB/.pending-1796459349-12-setup-preferences.png to /storage/emulated/0/Pictures/Shiftrovia-QA/en-GB/12-setup-preferences.png
+11-28 08:29:09.639  1569  1569 W TooltipLifecycleManager: TooltipLifecycleManager.dismissTooltip():130 dismissTooltip(): tooltip with id inline_suggestion_tooltip not found in tooltipManager.
+11-28 08:29:09.639  1569  1569 W TooltipLifecycleManager: TooltipLifecycleManager.dismissTooltip():130 dismissTooltip(): tooltip with id inline_suggestion_tooltip not found in tooltipManager.
+11-28 08:29:09.641  1569  1569 I KeyboardWrapper: KeyboardWrapper.consumeEvent():264 Skip consuming an event as current keyboard is deactivated (state=0, keyboard existence=true)
+11-28 08:29:09.641  1569  1569 I VoiceInputManagerWrapper: VoiceInputManagerWrapper.shutdown():77 shutdown()
+11-28 08:29:09.641  1569  1569 I AndroidIME: AbstractIme.onDeactivate():161 LatinIme.onDeactivate()
+11-28 08:29:09.645  1569  1569 W SessionManager: SessionManager.beginSession():53 Try to begin an already begun session [INPUT_SESSION], end it first
+11-28 08:29:09.956  1161  6276 I anhw    : Scheduling adaptive one off task with window [14400, 604800] in seconds [CONTEXT service_id=51 ]
+11-28 08:29:09.974  1830  1830 I BgTaskExecutorImpl: Starting EXCLUSIVE background task FETCH_CONFIGS_FROM_PHENOTYPE.
+11-28 08:29:09.977  1830  1830 W n       : Received update for unknown package com.google.android.googlequicksearchbox
+11-28 08:29:09.993  1161  6536 I Auth    : [AuthManaged,PasswordComplexityHelperImpl] Updating password complexity components state.
+11-28 08:29:09.993  1161  6536 I Auth    : [AuthManaged,PasswordComplexityHelperImpl] Disabling com.google.android.gms.auth.managed.admin.DeviceAdminReceiver
+11-28 08:29:09.994  1161  6536 I Auth    : [AuthManaged,PasswordComplexityHelperImpl] Disabling com.google.android.gms.auth.managed.ui.SetNewPasswordActivity
+11-28 08:29:10.000  1161  6536 I Auth    : [AuthManaged,PasswordComplexityHelperImpl] Updating password complexity components state.
+11-28 08:29:10.000  1161  6536 I Auth    : [AuthManaged,PasswordComplexityHelperImpl] Disabling com.google.android.gms.auth.managed.admin.DeviceAdminReceiver
+11-28 08:29:10.001  1161  6536 I Auth    : [AuthManaged,PasswordComplexityHelperImpl] Disabling com.google.android.gms.auth.managed.ui.SetNewPasswordActivity
+11-28 08:29:10.029  3370  3457 I BuglePhenotype: onReceive for bugle package [CONTEXT package_name="com.google.android.apps.messaging" ]
+11-28 08:29:10.042  1161  6501 I anjv    : updateFromConfigurations using legacy put method [CONTEXT service_id=204 ]
+11-28 08:29:10.082  3370  3370 W ConfigurationUpdatedRec: Received update for unknown package com.google.android.apps.messaging
+11-28 08:29:10.084  3370  3457 I BuglePhenotype: onReceive for cslib package [CONTEXT package_name="com.google.android.ims.library" ]
+11-28 08:29:10.117  3370  3370 W ConfigurationUpdatedRec: Received update for unknown package com.google.android.ims.library
+11-28 08:29:10.176  1569  1569 W SessionManager: SessionManager.beginSession():53 Try to begin an already begun session [INPUT_SESSION], end it first
+11-28 08:29:10.248  1569  1569 I KeyboardViewUtil: KeyboardViewUtil.getKeyboardHeightRatio():128 systemKeyboardHeightRatio:1.000000; userKeyboardHeightRatio:1.000000.
+11-28 08:29:10.248  1569  1569 I AndroidIME: AbstractIme.onActivate():84 LatinIme.onActivate() : EditorInfo = Package = com.shiftrovia.app : Type = Text : Learning = Enable : Suggestion = Show : AutoCorrection = Enable : Microphone = Show : NoPersonalizedLearning = Disable : AutoStartVoiceInput = Disable, IncognitoMode = false
+11-28 08:29:10.248  1161  1178 I .gms.persisten: Background young concurrent copying GC freed 153446(7615KB) AllocSpace objects, 20(1072KB) LOS objects, 0% free, 18MB/18MB, paused 57us total 178.823ms
+11-28 08:29:10.248  1569  1569 I Delight5Facilitator: Delight5Facilitator.initializeForIme():561 initializeForIme() : Locale = [en_US], layout = qwerty
+11-28 08:29:10.248  1569  1569 I VoiceInputManagerWrapper: VoiceInputManagerWrapper.cancelShutdown():55 cancelShutdown()
+11-28 08:29:10.248  1569  1569 I VoiceInputManagerWrapper: VoiceInputManagerWrapper.syncLanguagePacks():67 syncLanguagePacks()
+11-28 08:29:10.249  1569  1569 I KeyboardWrapper: KeyboardWrapper.consumeEvent():264 Skip consuming an event as current keyboard is deactivated (state=0, keyboard existence=true)
+11-28 08:29:10.252  1569  6155 I SpeechFactory: SpeechRecognitionFactory.maybeScheduleAutoPackDownloadForFallback():160 maybeScheduleAutoPackDownloadForFallback()
+11-28 08:29:10.252  1569  6155 I FallbackOnDeviceRecognitionProvider: FallbackOnDeviceRecognitionProvider.maybeScheduleAutoPackDownload():197 maybeScheduleAutoPackDownload() for language tag en-US
+11-28 08:29:10.278  1569  1569 W KeyboardModeManager: KeyboardModeManager.setInputView():302 setInputView() : inputView = com.google.android.apps.inputmethod.libs.framework.core.InputView{c74bb6 V.E...... ......ID 0,0-1920,1092}
+11-28 08:29:10.279  1569  1569 I ConversationToQueryExtension: ConversationToQueryExtension.isEnabledForHostApp():252 Conv2Query not enabled due to current app [com.shiftrovia.app] not in whitelist
+11-28 08:29:10.279  1569  1569 I ConversationToQueryExtension: ConversationToQueryExtension.onActivate():162 onActivate() : Disabled by unsupported host app
+11-28 08:29:10.279  1569  1569 I VoiceImeExtension: VoiceImeExtension.shouldStartVoiceInputAutomatically():336 No private IME option set to start voice input.
+11-28 08:29:10.358  1830  1855 W earchbox:searc: Suspending all threads took: 25.273ms
+11-28 08:29:10.368  6061  6061 W IInputConnectionWrapper: getTextBeforeCursor on inactive InputConnection
+11-28 08:29:10.383  1161  1178 I .gms.persisten: Background concurrent copying GC freed 178577(8234KB) AllocSpace objects, 65(3752KB) LOS objects, 49% free, 8208KB/16MB, paused 27us total 130.865ms
+11-28 08:29:10.384  1830  2247 W PhenotypeToGsaConfigs: Can't format flag AndroidGsaVelourJars__velour_birthdaydoodle_jar__name to integer.
+11-28 08:29:10.384  1830  2247 W PhenotypeToGsaConfigs: Can't format flag AndroidGsaVelourJars__velour_call_jar__name to integer.
+11-28 08:29:10.384  1830  2247 W PhenotypeToGsaConfigs: Can't format flag AndroidGsaVelourJars__velour_canvas_jar__name to integer.
+11-28 08:29:10.384  1830  2247 W PhenotypeToGsaConfigs: Can't format flag AndroidGsaVelourJars__velour_chkpkg_jar__name to integer.
+11-28 08:29:10.384  1830  2247 W PhenotypeToGsaConfigs: Can't format flag AndroidGsaVelourJars__velour_crashtest_jar__name to integer.
+11-28 08:29:10.384  1830  2247 W PhenotypeToGsaConfigs: Can't format flag AndroidGsaVelourJars__velour_dining_jar__name to integer.
+11-28 08:29:10.384  1830  2247 W PhenotypeToGsaConfigs: Can't format flag AndroidGsaVelourJars__velour_doodle_notifications_jar__name to integer.
+11-28 08:29:10.384  1830  2247 W PhenotypeToGsaConfigs: Can't format flag AndroidGsaVelourJars__velour_imageviewer_jar__name to integer.
+11-28 08:29:10.384  1830  2247 W PhenotypeToGsaConfigs: Can't format flag AndroidGsaVelourJars__velour_ipa_jar__name to integer.
+11-28 08:29:10.384  1830  2247 W PhenotypeToGsaConfigs: Can't format flag AndroidGsaVelourJars__velour_jslocation_jar__name to integer.
+11-28 08:29:10.384  1830  2247 W PhenotypeToGsaConfigs: Can't format flag AndroidGsaVelourJars__velour_localintent_jar__name to integer.
+11-28 08:29:10.384  1830  2247 W PhenotypeToGsaConfigs: Can't format flag AndroidGsaVelourJars__velour_messaging_jar__name to integer.
+11-28 08:29:10.384  1830  2247 W PhenotypeToGsaConfigs: Can't format flag AndroidGsaVelourJars__velour_nativesrp_activity_jar__name to integer.
+11-28 08:29:10.384  1830  2247 W PhenotypeToGsaConfigs: Can't format flag AndroidGsaVelourJars__velour_nativesrp_presenter_jar__name to integer.
+11-28 08:29:10.384  1830  2247 W PhenotypeToGsaConfigs: Can't format flag AndroidGsaVelourJars__velour_nowcontent_jar__name to integer.
+11-28 08:29:10.384  1830  2247 W PhenotypeToGsaConfigs: Can't format flag AndroidGsaVelourJars__velour_recents_activity_jar__name to integer.
+11-28 08:29:10.384  1830  2247 W PhenotypeToGsaConfigs: Can't format flag AndroidGsaVelourJars__velour_save_jar__name to integer.
+11-28 08:29:10.384  1830  2247 W PhenotypeToGsaConfigs: Can't format flag AndroidGsaVelourJars__velour_searchresults_activity_jar__name to integer.
+11-28 08:29:10.384  1830  2247 W PhenotypeToGsaConfigs: Can't format flag AndroidGsaVelourJars__velour_test_jar__name to integer.
+11-28 08:29:10.384  1830  2247 W PhenotypeToGsaConfigs: Can't format flag AndroidGsaVelourJars__velour_weather_jar__name to integer.
+11-28 08:29:10.384  1830  2247 W PhenotypeToGsaConfigs: Can't format flag bindle_flags__bloblobber_blob to integer.
+11-28 08:29:10.384  1830  2247 W PhenotypeToGsaConfigs: Can't format flag bindle_flags__velour_jar to integer.
+11-28 08:29:10.418  3214  5705 I CarrierServices: [108] eav.a: Received Provisioning Event: [Bugle information (100)]
+11-28 08:29:10.418  3214  5705 I CarrierServices: [108] eav.a: JibeService is running, passing event to provisioning engine.
+11-28 08:29:10.418  3214  5705 I CarrierServices: [108] dqc.a: Handling Provisioning Event: [Bugle information (100)]
+11-28 08:29:10.418  3214  5705 I CarrierServices: [108] dsd.a: RcsAvailabilityManager: Calculating Rcs Availability
+11-28 08:29:10.427  3214  5705 I CarrierServices: [108] dtf.b: Bugle has minimum required RCS permissions: true
+11-28 08:29:10.431   420   420 I perfetto: probes_producer.cc:329  Producer stop (id=17)
+11-28 08:29:10.431   422   422 E libc    : The property "ro.build.fingerprint" has a value with length 92 that is too large for __system_property_get()/__system_property_read(); use __system_property_read_callback() instead.
+11-28 08:29:10.432   422   422 I perfetto: ng_service_impl.cc:1948 Tracing session 17 ended, total sessions:2
+11-28 08:29:10.454  3214  5705 I CarrierServices: [108] dtf.a: Rcs is enabled from user settings: true
+11-28 08:29:10.475  1830  2241 I EngineIdGenerator: Refusing EXCLUSIVE task 24, it is already pending. Try again in 354 seconds.
+11-28 08:29:10.475  1830  2241 I ModelDownloadListener: Schdedule model download
+11-28 08:29:10.477  3214  5705 I CarrierServices: [108] dtf.c: Bugle is default SMS app: true
+11-28 08:29:10.478  1830  2246 I FedAssExpListener: Fed-ass not supported for signed out users.
+11-28 08:29:10.478  3214  5705 W CarrierServices: [108] dvk.a: No config URL. RCS will be disabled!
+11-28 08:29:10.478  1830  2246 I FedAssExpListener: Successfully processed experiments changed.
+11-28 08:29:10.478  3214  5705 I CarrierServices: [108] ekb.b: Checking if using CarrierServices.apk is possible. Enabled: true, isAtLeastM: true, runningInsideBugle: false
+11-28 08:29:10.479  3214  5705 I CarrierServices: [108] chn.h: BindingManager: binding and reset P/H Flag stay same
+11-28 08:29:10.479  3214  5705 I CarrierServices: [108] dsd.a: RcsAvailabilityManager: Rcs Availability still DISABLED_VIA_GSERVICES (RCS is disabled for this carrier by Google)
+11-28 08:29:10.482  3370  3457 I BuglePhenotype: Notify about updates in current package [CONTEXT current_package_name="com.google.android.ims.library" ]
+11-28 08:29:10.485  3214  5705 I CarrierServices: [108] czm.b: Reinitialize CSLib Flags: com.google.android.ims.library
+11-28 08:29:10.486  3214  5705 W CarrierServices: [108] dvk.a: No config URL. RCS will be disabled!
+11-28 08:29:10.491  6061  6061 W IInputConnectionWrapper: getSelectedText on inactive InputConnection
+11-28 08:29:10.499  3214  5705 I CarrierServices: [108] dsd.a: RcsAvailabilityManager: Calculating Rcs Availability
+11-28 08:29:10.503  1830  1830 I BgTaskExecutorImpl: Starting EXCLUSIVE background task UPDATE_HOTWORD_MODELS.
+11-28 08:29:10.504  1161  6501 I Auth    : [AuthManaged,PasswordComplexityHelperImpl] Updating password complexity components state.
+11-28 08:29:10.504  1161  6501 I Auth    : [AuthManaged,PasswordComplexityHelperImpl] Disabling com.google.android.gms.auth.managed.admin.DeviceAdminReceiver
+11-28 08:29:10.504  1161  6501 I Auth    : [AuthManaged,PasswordComplexityHelperImpl] Disabling com.google.android.gms.auth.managed.ui.SetNewPasswordActivity
+11-28 08:29:10.510  1830  2241 I OpaEligibilityChecker: send OpaEligibilityChange broadcast to CommonBroadcastReceiver
+11-28 08:29:10.518  1830  6562 I ModelDownloadController: requestHotwordModelUpdate modelType-2 modelLocale-en-US
+11-28 08:29:10.520  1161  6502 I PTCommittedOperation: Receive new configuration for com.google.android.gms.clearcut.public
+11-28 08:29:10.529  1369  6546 I ChromeSync: [Sync,SyncIntentOperation] Handling the intent: Intent { act=com.google.android.gms.phenotype.COMMITTED flg=0x10 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) }.
+11-28 08:29:10.530  1369  6546 I MdiSyncModule: flag handling is skipping irrelevant intent.
+11-28 08:29:10.532  1369  6546 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+11-28 08:29:10.534  1830  2238 W SearchServiceCore: Abort, client detached.
+11-28 08:29:10.535  1830  2238 I chatty  : uid=10123(com.google.android.googlequicksearchbox) EventBus0 identical 1 line
+11-28 08:29:10.535  1830  2238 W SearchServiceCore: Abort, client detached.
+11-28 08:29:10.560  1830  6562 I ModelDownloadController: shouldDownloadModel: modelLocale is en-US
+11-28 08:29:10.560  1830  6562 I ModelDownloadController: We already downloaded model from given location.
+11-28 08:29:10.560  1830  6562 I ModelDownloadController: Model download not requested.
+11-28 08:29:10.560  1830  2238 W SearchServiceCore: Abort, client detached.
+11-28 08:29:10.561  1830  2238 W SearchServiceCore: Abort, client detached.
+11-28 08:29:10.561  3370  3457 I BugleRcsEngine: [79] aeec.connect: Connecting SignupService
+11-28 08:29:10.576  3370  3457 I BugleRcsEngine: [79] aeec.connect: shouldUseCarrierServicesJibeService: true, CarrierServices rcs service found: true
+11-28 08:29:10.576  3370  3457 I BugleRcsEngine: [79] aeec.connect: Binding to JibeService in CarrierServices.
+11-28 08:29:10.577  3370  3370 I RcsClientLib: Service com.google.android.rcs.client.signup.SignupService connected. Will notify listeners: true
+11-28 08:29:10.579  1830  2241 W CorpusConfigHelper: Invalid input from icing corpus JSON flag.
+11-28 08:29:10.579  1830  2241 W CorpusConfigHelper: android.util.MalformedJsonException: Use JsonReader.setLenient(true) to accept malformed JSON at line 123 column 2
+11-28 08:29:10.579  1830  2241 W CorpusConfigHelper: 	at android.util.JsonReader.syntaxError(JsonReader.java:1162)
+11-28 08:29:10.579  1830  2241 W CorpusConfigHelper: 	at android.util.JsonReader.checkLenient(JsonReader.java:840)
+11-28 08:29:10.579  1830  2241 W CorpusConfigHelper: 	at android.util.JsonReader.nextInArray(JsonReader.java:615)
+11-28 08:29:10.579  1830  2241 W CorpusConfigHelper: 	at android.util.JsonReader.peek(JsonReader.java:345)
+11-28 08:29:10.579  1830  2241 W CorpusConfigHelper: 	at android.util.JsonReader.hasNext(JsonReader.java:321)
+11-28 08:29:10.579  1830  2241 W CorpusConfigHelper: 	at com.google.android.apps.gsa.searchbox.c.b.b.k.a(SourceFile:25)
+11-28 08:29:10.579  1830  2241 W CorpusConfigHelper: 	at com.google.android.apps.gsa.searchbox.c.b.b.j.a(SourceFile:1)
+11-28 08:29:10.579  1830  2241 W CorpusConfigHelper: 	at com.google.android.apps.gsa.search.core.i.i.run(Unknown Source:2)
+11-28 08:29:10.579  1830  2241 W CorpusConfigHelper: 	at com.google.android.libraries.gsa.l.a.l.call(Unknown Source:2)
+11-28 08:29:10.579  1830  2241 W CorpusConfigHelper: 	at java.util.concurrent.FutureTask.run(FutureTask.java:266)
+11-28 08:29:10.579  1830  2241 W CorpusConfigHelper: 	at com.google.apps.tiktok.concurrent.aq.run(SourceFile:1)
+11-28 08:29:10.579  1830  2241 W CorpusConfigHelper: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1167)
+11-28 08:29:10.579  1830  2241 W CorpusConfigHelper: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:641)
+11-28 08:29:10.579  1830  2241 W CorpusConfigHelper: 	at com.google.apps.tiktok.concurrent.f.run(Unknown Source:3)
+11-28 08:29:10.579  1830  2241 W CorpusConfigHelper: 	at java.lang.Thread.run(Thread.java:923)
+11-28 08:29:10.589  1369  2206 E GmsClient: unable to connect to service: com.google.android.gms.auth.key.retrieval.service.START on com.google.android.gms
+11-28 08:29:10.590  6061  6061 W IInputConnectionWrapper: getTextAfterCursor on inactive InputConnection
+11-28 08:29:10.592  3214  5705 I CarrierServices: [108] dtf.b: Bugle has minimum required RCS permissions: true
+11-28 08:29:10.593  1569  1569 W SessionManager: SessionManager.beginSession():53 Try to begin an already begun session [INPUT_SESSION], end it first
+11-28 08:29:10.594  1569  1569 W SessionManager: SessionManager.endSession():96 Child session [INPUT_VIEW_SESSION] is not ended while ending session [{IME_SESSION=1795854550248, TRAINING_CACHE_SESSION=1795854550248, INPUT_VIEW_SESSION=1795854550182, INPUT_SESSION=1795854550176}], ending it now.
+11-28 08:29:10.594  1569  1569 W SessionManager: SessionManager.endSession():96 Child session [IME_SESSION] is not ended while ending session [{IME_SESSION=1795854550248, TRAINING_CACHE_SESSION=1795854550248, INPUT_VIEW_SESSION=1795854550182, INPUT_SESSION=1795854550176}], ending it now.
+11-28 08:29:10.596  1569  1569 W SessionManager: SessionManager.endSession():96 Child session [TRAINING_CACHE_SESSION] is not ended while ending session [{IME_SESSION=1795854550248, TRAINING_CACHE_SESSION=1795854550248, INPUT_VIEW_SESSION=1795854550182, INPUT_SESSION=1795854550176}], ending it now.
+11-28 08:29:10.603  1369  2405 I Icing   : IndexChimeraService.getServiceInterface callingPackage=com.google.android.googlequicksearchbox componentName=agsa_icing_connection serviceId=32 [CONTEXT service_id=21 ]
+11-28 08:29:10.619  3214  5705 I CarrierServices: [108] dtf.a: Rcs is enabled from user settings: true
+11-28 08:29:10.626  3214  5705 I CarrierServices: [108] dtf.c: Bugle is default SMS app: true
+11-28 08:29:10.639  1369  3727 I Icing   : IndexChimeraService.getServiceInterface callingPackage=com.google.android.googlequicksearchbox componentName=agsa_icing_connection serviceId=33 [CONTEXT service_id=21 ]
+11-28 08:29:10.640  1369  5991 W Icing   : No valid account for uploading user actions [CONTEXT service_id=21 ]
+11-28 08:29:10.659  1569  1569 I KeyboardViewUtil: KeyboardViewUtil.getKeyboardHeightRatio():128 systemKeyboardHeightRatio:1.000000; userKeyboardHeightRatio:1.000000.
+11-28 08:29:10.659  1569  1569 W TooltipLifecycleManager: TooltipLifecycleManager.dismissTooltip():130 dismissTooltip(): tooltip with id inline_suggestion_tooltip not found in tooltipManager.
+11-28 08:29:10.660  1569  1569 W TooltipLifecycleManager: TooltipLifecycleManager.dismissTooltip():130 dismissTooltip(): tooltip with id inline_suggestion_tooltip not found in tooltipManager.
+11-28 08:29:10.661  1569  1569 I KeyboardWrapper: KeyboardWrapper.consumeEvent():264 Skip consuming an event as current keyboard is deactivated (state=0, keyboard existence=true)
+11-28 08:29:10.661  1569  1569 I VoiceInputManagerWrapper: VoiceInputManagerWrapper.shutdown():77 shutdown()
+11-28 08:29:10.661  1569  1569 W SessionManager: SessionManager.endSession():88 Try to end a not begun session [TRAINING_CACHE_SESSION].
+11-28 08:29:10.661  1569  1569 I AndroidIME: AbstractIme.onDeactivate():161 LatinIme.onDeactivate()
+11-28 08:29:10.662  1569  1569 W SessionManager: SessionManager.endSession():88 Try to end a not begun session [IME_SESSION].
+11-28 08:29:10.662  1569  1569 I AndroidIME: AbstractIme.onActivate():84 LatinIme.onActivate() : EditorInfo = Package = com.shiftrovia.app : Type = Text : Learning = Enable : Suggestion = Show : AutoCorrection = Enable : Microphone = Show : NoPersonalizedLearning = Disable : AutoStartVoiceInput = Disable, IncognitoMode = false
+11-28 08:29:10.662  1569  1569 I Delight5Facilitator: Delight5Facilitator.initializeForIme():561 initializeForIme() : Locale = [en_US], layout = qwerty
+11-28 08:29:10.662  1569  1569 I VoiceInputManagerWrapper: VoiceInputManagerWrapper.cancelShutdown():55 cancelShutdown()
+11-28 08:29:10.662  1569  1569 I VoiceInputManagerWrapper: VoiceInputManagerWrapper.syncLanguagePacks():67 syncLanguagePacks()
+11-28 08:29:10.664  1569  1569 I KeyboardWrapper: KeyboardWrapper.consumeEvent():264 Skip consuming an event as current keyboard is deactivated (state=0, keyboard existence=true)
+11-28 08:29:10.666  1569  6155 I SpeechFactory: SpeechRecognitionFactory.maybeScheduleAutoPackDownloadForFallback():160 maybeScheduleAutoPackDownloadForFallback()
+11-28 08:29:10.666  1569  6155 I FallbackOnDeviceRecognitionProvider: FallbackOnDeviceRecognitionProvider.maybeScheduleAutoPackDownload():197 maybeScheduleAutoPackDownload() for language tag en-US
+11-28 08:29:10.674  3214  5705 W CarrierServices: [108] dvk.a: No config URL. RCS will be disabled!
+11-28 08:29:10.675  3214  5705 I CarrierServices: [108] ekb.b: Checking if using CarrierServices.apk is possible. Enabled: true, isAtLeastM: true, runningInsideBugle: false
+11-28 08:29:10.680  1569  1569 W KeyboardModeManager: KeyboardModeManager.setInputView():302 setInputView() : inputView = com.google.android.apps.inputmethod.libs.framework.core.InputView{c74bb6 V.E...... ......ID 0,0-1920,1092}
+11-28 08:29:10.680  1569  1569 I ConversationToQueryExtension: ConversationToQueryExtension.isEnabledForHostApp():252 Conv2Query not enabled due to current app [com.shiftrovia.app] not in whitelist
+11-28 08:29:10.680  1569  1569 I ConversationToQueryExtension: ConversationToQueryExtension.onActivate():162 onActivate() : Disabled by unsupported host app
+11-28 08:29:10.680  1569  1569 I VoiceImeExtension: VoiceImeExtension.shouldStartVoiceInputAutomatically():336 No private IME option set to start voice input.
+11-28 08:29:10.697  3214  5705 I CarrierServices: [108] chn.h: BindingManager: binding and reset P/H Flag stay same
+11-28 08:29:10.697  3214  5705 I CarrierServices: [108] dsd.a: RcsAvailabilityManager: Rcs Availability still DISABLED_VIA_GSERVICES (RCS is disabled for this carrier by Google)
+11-28 08:29:10.697  3214  3236 I CarrierServices: [50] dsd.a: RcsAvailabilityManager: Calculating Rcs Availability
+11-28 08:29:10.712  3214  3236 I CarrierServices: [50] dtf.b: Bugle has minimum required RCS permissions: true
+11-28 08:29:10.718  3214  3236 I CarrierServices: [50] dtf.a: Rcs is enabled from user settings: true
+11-28 08:29:10.725  1830  2238 W SearchServiceCore: Abort, client detached.
+11-28 08:29:10.731  1830  6562 I BgTaskExecutorImpl: Starting EXCLUSIVE background task FETCH_CONFIGS_FROM_PHENOTYPE.
+11-28 08:29:10.743  3214  3236 I CarrierServices: [50] dtf.c: Bugle is default SMS app: true
+11-28 08:29:10.747  3214  3236 W CarrierServices: [50] dvk.a: No config URL. RCS will be disabled!
+11-28 08:29:10.748  3214  3236 I CarrierServices: [50] ekb.b: Checking if using CarrierServices.apk is possible. Enabled: true, isAtLeastM: true, runningInsideBugle: false
+11-28 08:29:10.748  3214  3236 I CarrierServices: [50] chn.h: BindingManager: binding and reset P/H Flag stay same
+11-28 08:29:10.748  3214  3236 I CarrierServices: [50] dsd.a: RcsAvailabilityManager: Rcs Availability still DISABLED_VIA_GSERVICES (RCS is disabled for this carrier by Google)
+11-28 08:29:10.748  3370  3457 I BugleRcs: RcsAvailabilityUtilForProvisioningEngineV2: Get Updated RcsAvailability, RcsAvailability: DISABLED_VIA_GSERVICES, SimId: Redacted-20
+11-28 08:29:10.748  3370  3457 I BugleRcsEngine: [79] aeec.disconnect: Disconnecting SignupService
+11-28 08:29:10.749  3370  3370 I BugleRcsEngine: [2] aeec.disconnect: Disconnecting ChatSessionService
+11-28 08:29:10.749  3370  3370 W RcsClientLib: Unexpected error when trying to unbind com.google.android.ims.rcsservice.chatsession.IChatSession: Service not registered: aeed@ef2e6c2
+11-28 08:29:10.749  3370  3370 W RcsClientLib: java.lang.IllegalArgumentException: Service not registered: aeed@ef2e6c2
+11-28 08:29:10.749  3370  3370 W RcsClientLib: 	at android.app.LoadedApk.forgetServiceDispatcher(LoadedApk.java:1757)
+11-28 08:29:10.749  3370  3370 W RcsClientLib: 	at android.app.ContextImpl.unbindService(ContextImpl.java:1874)
+11-28 08:29:10.749  3370  3370 W RcsClientLib: 	at android.content.ContextWrapper.unbindService(ContextWrapper.java:792)
+11-28 08:29:10.749  3370  3370 W RcsClientLib: 	at aeec.b(PG:43)
+11-28 08:29:10.749  3370  3370 W RcsClientLib: 	at aeec.disconnect(PG:41)
+11-28 08:29:10.749  3370  3370 W RcsClientLib: 	at koc.b(PG:36)
+11-28 08:29:10.749  3370  3370 W RcsClientLib: 	at kof.a(PG:38)
+11-28 08:29:10.749  3370  3370 W RcsClientLib: 	at riw.a(PG:43)
+11-28 08:29:10.749  3370  3370 W RcsClientLib: 	at rif.run(Unknown Source:1)
+11-28 08:29:10.749  3370  3370 W RcsClientLib: 	at afou.run(PG:3)
+11-28 08:29:10.749  3370  3370 W RcsClientLib: 	at android.os.Handler.handleCallback(Handler.java:938)
+11-28 08:29:10.749  3370  3370 W RcsClientLib: 	at android.os.Handler.dispatchMessage(Handler.java:99)
+11-28 08:29:10.749  3370  3370 W RcsClientLib: 	at android.os.Looper.loop(Looper.java:223)
+11-28 08:29:10.749  3370  3370 W RcsClientLib: 	at android.app.ActivityThread.main(ActivityThread.java:7656)
+11-28 08:29:10.749  3370  3370 W RcsClientLib: 	at java.lang.reflect.Method.invoke(Native Method)
+11-28 08:29:10.749  3370  3370 W RcsClientLib: 	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:592)
+11-28 08:29:10.749  3370  3370 W RcsClientLib: 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:947)
+11-28 08:29:10.750  3370  3370 I BugleRcsEngine: [2] aeec.disconnect: Disconnecting EventService
+11-28 08:29:10.751  3370  3370 W RcsClientLib: Unexpected error when trying to unbind com.google.android.ims.rcsservice.events.IEvent: Service not registered: aeed@6f1c709
+11-28 08:29:10.751  3370  3370 W RcsClientLib: java.lang.IllegalArgumentException: Service not registered: aeed@6f1c709
+11-28 08:29:10.751  3370  3370 W RcsClientLib: 	at android.app.LoadedApk.forgetServiceDispatcher(LoadedApk.java:1757)
+11-28 08:29:10.751  3370  3370 W RcsClientLib: 	at android.app.ContextImpl.unbindService(ContextImpl.java:1874)
+11-28 08:29:10.751  3370  3370 W RcsClientLib: 	at android.content.ContextWrapper.unbindService(ContextWrapper.java:792)
+11-28 08:29:10.751  3370  3370 W RcsClientLib: 	at aeec.b(PG:43)
+11-28 08:29:10.751  3370  3370 W RcsClientLib: 	at aeec.disconnect(PG:41)
+11-28 08:29:10.751  3370  3370 W RcsClientLib: 	at com.google.android.rcs.client.events.EventService.disconnect(PG:7)
+11-28 08:29:10.751  3370  3370 W RcsClientLib: 	at koc.b(PG:37)
+11-28 08:29:10.751  3370  3370 W RcsClientLib: 	at kof.a(PG:38)
+11-28 08:29:10.751  3370  3370 W RcsClientLib: 	at riw.a(PG:43)
+11-28 08:29:10.751  3370  3370 W RcsClientLib: 	at rif.run(Unknown Source:1)
+11-28 08:29:10.751  3370  3370 W RcsClientLib: 	at afou.run(PG:3)
+11-28 08:29:10.751  3370  3370 W RcsClientLib: 	at android.os.Handler.handleCallback(Handler.java:938)
+11-28 08:29:10.751  3370  3370 W RcsClientLib: 	at android.os.Handler.dispatchMessage(Handler.java:99)
+11-28 08:29:10.751  3370  3370 W RcsClientLib: 	at android.os.Looper.loop(Looper.java:223)
+11-28 08:29:10.751  3370  3370 W RcsClientLib: 	at android.app.ActivityThread.main(ActivityThread.java:7656)
+11-28 08:29:10.751  3370  3370 W RcsClientLib: 	at java.lang.reflect.Method.invoke(Native Method)
+11-28 08:29:10.751  3370  3370 W RcsClientLib: 	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:592)
+11-28 08:29:10.751  3370  3370 W RcsClientLib: 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:947)
+11-28 08:29:10.751  3370  3370 I BugleRcsEngine: [2] aeec.disconnect: Disconnecting ContactsService
+11-28 08:29:10.751  3370  3370 W RcsClientLib: Unexpected error when trying to unbind com.google.android.ims.rcsservice.contacts.IContactsManagement: Service not registered: aeed@474232f
+11-28 08:29:10.751  3370  3370 W RcsClientLib: java.lang.IllegalArgumentException: Service not registered: aeed@474232f
+11-28 08:29:10.751  3370  3370 W RcsClientLib: 	at android.app.LoadedApk.forgetServiceDispatcher(LoadedApk.java:1757)
+11-28 08:29:10.751  3370  3370 W RcsClientLib: 	at android.app.ContextImpl.unbindService(ContextImpl.java:1874)
+11-28 08:29:10.751  3370  3370 W RcsClientLib: 	at android.content.ContextWrapper.unbindService(ContextWrapper.java:792)
+11-28 08:29:10.751  3370  3370 W RcsClientLib: 	at aeec.b(PG:43)
+11-28 08:29:10.751  3370  3370 W RcsClientLib: 	at aeec.disconnect(PG:41)
+11-28 08:29:10.751  3370  3370 W RcsClientLib: 	at koc.b(PG:38)
+11-28 08:29:10.751  3370  3370 W RcsClientLib: 	at kof.a(PG:38)
+11-28 08:29:10.751  3370  3370 W RcsClientLib: 	at riw.a(PG:43)
+11-28 08:29:10.751  3370  3370 W RcsClientLib: 	at rif.run(Unknown Source:1)
+11-28 08:29:10.751  3370  3370 W RcsClientLib: 	at afou.run(PG:3)
+11-28 08:29:10.751  3370  3370 W RcsClientLib: 	at android.os.Handler.handleCallback(Handler.java:938)
+11-28 08:29:10.751  3370  3370 W RcsClientLib: 	at android.os.Handler.dispatchMessage(Handler.java:99)
+11-28 08:29:10.751  3370  3370 W RcsClientLib: 	at android.os.Looper.loop(Looper.java:223)
+11-28 08:29:10.751  3370  3370 W RcsClientLib: 	at android.app.ActivityThread.main(ActivityThread.java:7656)
+11-28 08:29:10.751  3370  3370 W RcsClientLib: 	at java.lang.reflect.Method.invoke(Native Method)
+11-28 08:29:10.751  3370  3370 W RcsClientLib: 	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:592)
+11-28 08:29:10.751  3370  3370 W RcsClientLib: 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:947)
+11-28 08:29:10.751  3370  3370 I BugleRcsEngine: [2] aeec.disconnect: Disconnecting FileTransferService
+11-28 08:29:10.751  3370  3370 W RcsClientLib: Unexpected error when trying to unbind com.google.android.ims.rcsservice.filetransfer.IFileTransfer: Service not registered: aeed@666cac5
+11-28 08:29:10.751  3370  3370 W RcsClientLib: java.lang.IllegalArgumentException: Service not registered: aeed@666cac5
+11-28 08:29:10.751  3370  3370 W RcsClientLib: 	at android.app.LoadedApk.forgetServiceDispatcher(LoadedApk.java:1757)
+11-28 08:29:10.751  3370  3370 W RcsClientLib: 	at android.app.ContextImpl.unbindService(ContextImpl.java:1874)
+11-28 08:29:10.751  3370  3370 W RcsClientLib: 	at android.content.ContextWrapper.unbindService(ContextWrapper.java:792)
+11-28 08:29:10.751  3370  3370 W RcsClientLib: 	at aeec.b(PG:43)
+11-28 08:29:10.751  3370  3370 W RcsClientLib: 	at aeec.disconnect(PG:41)
+11-28 08:29:10.751  3370  3370 W RcsClientLib: 	at koc.b(PG:39)
+11-28 08:29:10.751  3370  3370 W RcsClientLib: 	at kof.a(PG:38)
+11-28 08:29:10.751  3370  3370 W RcsClientLib: 	at riw.a(PG:43)
+11-28 08:29:10.751  3370  3370 W RcsClientLib: 	at rif.run(Unknown Source:1)
+11-28 08:29:10.751  3370  3370 W RcsClientLib: 	at afou.run(PG:3)
+11-28 08:29:10.751  3370  3370 W RcsClientLib: 	at android.os.Handler.handleCallback(Handler.java:938)
+11-28 08:29:10.751  3370  3370 W RcsClientLib: 	at android.os.Handler.dispatchMessage(Handler.java:99)
+11-28 08:29:10.751  3370  3370 W RcsClientLib: 	at android.os.Looper.loop(Looper.java:223)
+11-28 08:29:10.751  3370  3370 W RcsClientLib: 	at android.app.ActivityThread.main(ActivityThread.java:7656)
+11-28 08:29:10.751  3370  3370 W RcsClientLib: 	at java.lang.reflect.Method.invoke(Native Method)
+11-28 08:29:10.751  3370  3370 W RcsClientLib: 	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:592)
+11-28 08:29:10.751  3370  3370 W RcsClientLib: 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:947)
+11-28 08:29:10.751  3370  3370 I BugleRcsEngine: [2] aeec.disconnect: Disconnecting LocationSharingService
+11-28 08:29:10.751  3370  3370 W RcsClientLib: Unexpected error when trying to unbind com.google.android.ims.rcsservice.locationsharing.ILocationSharing: Service not registered: aeed@4a9c34b
+11-28 08:29:10.751  3370  3370 W RcsClientLib: java.lang.IllegalArgumentException: Service not registered: aeed@4a9c34b
+11-28 08:29:10.751  3370  3370 W RcsClientLib: 	at android.app.LoadedApk.forgetServiceDispatcher(LoadedApk.java:1757)
+11-28 08:29:10.751  3370  3370 W RcsClientLib: 	at android.app.ContextImpl.unbindService(ContextImpl.java:1874)
+11-28 08:29:10.751  3370  3370 W RcsClientLib: 	at android.content.ContextWrapper.unbindService(ContextWrapper.java:792)
+11-28 08:29:10.751  3370  3370 W RcsClientLib: 	at aeec.b(PG:43)
+11-28 08:29:10.751  3370  3370 W RcsClientLib: 	at aeec.disconnect(PG:41)
+11-28 08:29:10.751  3370  3370 W RcsClientLib: 	at koc.b(PG:40)
+11-28 08:29:10.751  3370  3370 W RcsClientLib: 	at kof.a(PG:38)
+11-28 08:29:10.751  3370  3370 W RcsClientLib: 	at riw.a(PG:43)
+11-28 08:29:10.751  3370  3370 W RcsClientLib: 	at rif.run(Unknown Source:1)
+11-28 08:29:10.751  3370  3370 W RcsClientLib: 	at afou.run(PG:3)
+11-28 08:29:10.751  3370  3370 W RcsClientLib: 	at android.os.Handler.handleCallback(Handler.java:938)
+11-28 08:29:10.751  3370  3370 W RcsClientLib: 	at android.os.Handler.dispatchMessage(Handler.java:99)
+11-28 08:29:10.751  3370  3370 W RcsClientLib: 	at android.os.Looper.loop(Looper.java:223)
+11-28 08:29:10.751  3370  3370 W RcsClientLib: 	at android.app.ActivityThread.main(ActivityThread.java:7656)
+11-28 08:29:10.751  3370  3370 W RcsClientLib: 	at java.lang.reflect.Method.invoke(Native Method)
+11-28 08:29:10.751  3370  3370 W RcsClientLib: 	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:592)
+11-28 08:29:10.751  3370  3370 W RcsClientLib: 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:947)
+11-28 08:29:10.751  3370  3370 I BugleRcsEngine: [2] aeec.disconnect: Disconnecting ImsConnectionTrackerService
+11-28 08:29:10.751  3370  3370 W RcsClientLib: Unexpected error when trying to unbind com.google.android.ims.rcsservice.ims.IImsConnectionTracker: Service not registered: aeed@a154fe6
+11-28 08:29:10.751  3370  3370 W RcsClientLib: java.lang.IllegalArgumentException: Service not registered: aeed@a154fe6
+11-28 08:29:10.751  3370  3370 W RcsClientLib: 	at android.app.LoadedApk.forgetServiceDispatcher(LoadedApk.java:1757)
+11-28 08:29:10.751  3370  3370 W RcsClientLib: 	at android.app.ContextImpl.unbindService(ContextImpl.java:1874)
+11-28 08:29:10.751  3370  3370 W RcsClientLib: 	at android.content.ContextWrapper.unbindService(ContextWrapper.java:792)
+11-28 08:29:10.751  3370  3370 W RcsClientLib: 	at aeec.b(PG:43)
+11-28 08:29:10.751  3370  3370 W RcsClientLib: 	at aeec.disconnect(PG:41)
+11-28 08:29:10.751  3370  3370 W RcsClientLib: 	at koc.b(PG:41)
+11-28 08:29:10.751  3370  3370 W RcsClientLib: 	at kof.a(PG:38)
+11-28 08:29:10.751  3370  3370 W RcsClientLib: 	at riw.a(PG:43)
+11-28 08:29:10.751  3370  3370 W RcsClientLib: 	at rif.run(Unknown Source:1)
+11-28 08:29:10.751  3370  3370 W RcsClientLib: 	at afou.run(PG:3)
+11-28 08:29:10.751  3370  3370 W RcsClientLib: 	at android.os.Handler.handleCallback(Handler.java:938)
+11-28 08:29:10.751  3370  3370 W RcsClientLib: 	at android.os.Handler.dispatchMessage(Handler.java:99)
+11-28 08:29:10.751  3370  3370 W RcsClientLib: 	at android.os.Looper.loop(Looper.java:223)
+11-28 08:29:10.751  3370  3370 W RcsClientLib: 	at android.app.ActivityThread.main(ActivityThread.java:7656)
+11-28 08:29:10.751  3370  3370 W RcsClientLib: 	at java.lang.reflect.Method.invoke(Native Method)
+11-28 08:29:10.751  3370  3370 W RcsClientLib: 	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:592)
+11-28 08:29:10.751  3370  3370 W RcsClientLib: 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:947)
+11-28 08:29:10.751  3370  3370 I BugleRcsEngine: [2] aeec.disconnect: Disconnecting RcsProfileService
+11-28 08:29:10.751  3370  3370 W RcsClientLib: Unexpected error when trying to unbind com.google.android.ims.rcsservice.profile.IRcsProfile: Service not registered: aeed@43637d4
+11-28 08:29:10.751  3370  3370 W RcsClientLib: java.lang.IllegalArgumentException: Service not registered: aeed@43637d4
+11-28 08:29:10.751  3370  3370 W RcsClientLib: 	at android.app.LoadedApk.forgetServiceDispatcher(LoadedApk.java:1757)
+11-28 08:29:10.751  3370  3370 W RcsClientLib: 	at android.app.ContextImpl.unbindService(ContextImpl.java:1874)
+11-28 08:29:10.751  3370  3370 W RcsClientLib: 	at android.content.ContextWrapper.unbindService(ContextWrapper.java:792)
+11-28 08:29:10.751  3370  3370 W RcsClientLib: 	at aeec.b(PG:43)
+11-28 08:29:10.751  3370  3370 W RcsClientLib: 	at aeec.disconnect(PG:41)
+11-28 08:29:10.751  3370  3370 W RcsClientLib: 	at koc.b(PG:42)
+11-28 08:29:10.751  3370  3370 W RcsClientLib: 	at kof.a(PG:38)
+11-28 08:29:10.751  3370  3370 W RcsClientLib: 	at riw.a(PG:43)
+11-28 08:29:10.751  3370  3370 W RcsClientLib: 	at rif.run(Unknown Source:1)
+11-28 08:29:10.751  3370  3370 W RcsClientLib: 	at afou.run(PG:3)
+11-28 08:29:10.751  3370  3370 W RcsClientLib: 	at android.os.Handler.handleCallback(Handler.java:938)
+11-28 08:29:10.751  3370  3370 W RcsClientLib: 	at android.os.Handler.dispatchMessage(Handler.java:99)
+11-28 08:29:10.751  3370  3370 W RcsClientLib: 	at android.os.Looper.loop(Looper.java:223)
+11-28 08:29:10.751  3370  3370 W RcsClientLib: 	at android.app.ActivityThread.main(ActivityThread.java:7656)
+11-28 08:29:10.751  3370  3370 W RcsClientLib: 	at java.lang.reflect.Method.invoke(Native Method)
+11-28 08:29:10.751  3370  3370 W RcsClientLib: 	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:592)
+11-28 08:29:10.751  3370  3370 W RcsClientLib: 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:947)
+11-28 08:29:10.751  3370  3370 I BugleRcsEngine: [2] aeec.disconnect: Disconnecting BusinessInfoService
+11-28 08:29:10.751  3370  3370 W RcsClientLib: Unexpected error when trying to unbind com.google.android.ims.rcsservice.businessinfo.IBusinessInfo: Service not registered: aeed@7d68472
+11-28 08:29:10.751  3370  3370 W RcsClientLib: java.lang.IllegalArgumentException: Service not registered: aeed@7d68472
+11-28 08:29:10.751  3370  3370 W RcsClientLib: 	at android.app.LoadedApk.forgetServiceDispatcher(LoadedApk.java:1757)
+11-28 08:29:10.751  3370  3370 W RcsClientLib: 	at android.app.ContextImpl.unbindService(ContextImpl.java:1874)
+11-28 08:29:10.751  3370  3370 W RcsClientLib: 	at android.content.ContextWrapper.unbindService(ContextWrapper.java:792)
+11-28 08:29:10.751  3370  3370 W RcsClientLib: 	at aeec.b(PG:43)
+11-28 08:29:10.751  3370  3370 W RcsClientLib: 	at aeec.disconnect(PG:41)
+11-28 08:29:10.751  3370  3370 W RcsClientLib: 	at koc.b(PG:43)
+11-28 08:29:10.751  3370  3370 W RcsClientLib: 	at kof.a(PG:38)
+11-28 08:29:10.751  3370  3370 W RcsClientLib: 	at riw.a(PG:43)
+11-28 08:29:10.751  3370  3370 W RcsClientLib: 	at rif.run(Unknown Source:1)
+11-28 08:29:10.751  3370  3370 W RcsClientLib: 	at afou.run(PG:3)
+11-28 08:29:10.751  3370  3370 W RcsClientLib: 	at android.os.Handler.handleCallback(Handler.java:938)
+11-28 08:29:10.751  3370  3370 W RcsClientLib: 	at android.os.Handler.dispatchMessage(Handler.java:99)
+11-28 08:29:10.751  3370  3370 W RcsClientLib: 	at android.os.Looper.loop(Looper.java:223)
+11-28 08:29:10.751  3370  3370 W RcsClientLib: 	at android.app.ActivityThread.main(ActivityThread.java:7656)
+11-28 08:29:10.751  3370  3370 W RcsClientLib: 	at java.lang.reflect.Method.invoke(Native Method)
+11-28 08:29:10.751  3370  3370 W RcsClientLib: 	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:592)
+11-28 08:29:10.751  3370  3370 W RcsClientLib: 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:947)
+11-28 08:29:10.752  3370  3370 I BugleRcsEngine: [2] aeec.disconnect: Disconnecting RcsMessagingService
+11-28 08:29:10.752  3370  3370 W RcsClientLib: Unexpected error when trying to unbind com.google.android.rcs.client.messaging.IMessaging: Service not registered: aeed@e0475be
+11-28 08:29:10.752  3370  3370 W RcsClientLib: java.lang.IllegalArgumentException: Service not registered: aeed@e0475be
+11-28 08:29:10.752  3370  3370 W RcsClientLib: 	at android.app.LoadedApk.forgetServiceDispatcher(LoadedApk.java:1757)
+11-28 08:29:10.752  3370  3370 W RcsClientLib: 	at android.app.ContextImpl.unbindService(ContextImpl.java:1874)
+11-28 08:29:10.752  3370  3370 W RcsClientLib: 	at android.content.ContextWrapper.unbindService(ContextWrapper.java:792)
+11-28 08:29:10.752  3370  3370 W RcsClientLib: 	at aeec.b(PG:43)
+11-28 08:29:10.752  3370  3370 W RcsClientLib: 	at aeec.disconnect(PG:41)
+11-28 08:29:10.752  3370  3370 W RcsClientLib: 	at koc.b(PG:44)
+11-28 08:29:10.752  3370  3370 W RcsClientLib: 	at kof.a(PG:38)
+11-28 08:29:10.752  3370  3370 W RcsClientLib: 	at riw.a(PG:43)
+11-28 08:29:10.752  3370  3370 W RcsClientLib: 	at rif.run(Unknown Source:1)
+11-28 08:29:10.752  3370  3370 W RcsClientLib: 	at afou.run(PG:3)
+11-28 08:29:10.752  3370  3370 W RcsClientLib: 	at android.os.Handler.handleCallback(Handler.java:938)
+11-28 08:29:10.752  3370  3370 W RcsClientLib: 	at android.os.Handler.dispatchMessage(Handler.java:99)
+11-28 08:29:10.752  3370  3370 W RcsClientLib: 	at android.os.Looper.loop(Looper.java:223)
+11-28 08:29:10.752  3370  3370 W RcsClientLib: 	at android.app.ActivityThread.main(ActivityThread.java:7656)
+11-28 08:29:10.752  3370  3370 W RcsClientLib: 	at java.lang.reflect.Method.invoke(Native Method)
+11-28 08:29:10.752  3370  3370 W RcsClientLib: 	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:592)
+11-28 08:29:10.752  3370  3370 W RcsClientLib: 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:947)
+11-28 08:29:10.752  3370  3370 I BugleRcsEngine: [2] aeec.disconnect: Disconnecting TransportControlService
+11-28 08:29:10.752  3370  3370 W RcsClientLib: Unexpected error when trying to unbind com.google.android.ims.rcsservice.transportcontrol.ITransportControl: Service not registered: aeed@14649b1
+11-28 08:29:10.752  3370  3370 W RcsClientLib: java.lang.IllegalArgumentException: Service not registered: aeed@14649b1
+11-28 08:29:10.752  3370  3370 W RcsClientLib: 	at android.app.LoadedApk.forgetServiceDispatcher(LoadedApk.java:1757)
+11-28 08:29:10.752  3370  3370 W RcsClientLib: 	at android.app.ContextImpl.unbindService(ContextImpl.java:1874)
+11-28 08:29:10.752  3370  3370 W RcsClientLib: 	at android.content.ContextWrapper.unbindService(ContextWrapper.java:792)
+11-28 08:29:10.752  3370  3370 W RcsClientLib: 	at aeec.b(PG:43)
+11-28 08:29:10.752  3370  3370 W RcsClientLib: 	at aeec.disconnect(PG:41)
+11-28 08:29:10.752  3370  3370 W RcsClientLib: 	at koc.b(PG:45)
+11-28 08:29:10.752  3370  3370 W RcsClientLib: 	at kof.a(PG:38)
+11-28 08:29:10.752  3370  3370 W RcsClientLib: 	at riw.a(PG:43)
+11-28 08:29:10.752  3370  3370 W RcsClientLib: 	at rif.run(Unknown Source:1)
+11-28 08:29:10.752  3370  3370 W RcsClientLib: 	at afou.run(PG:3)
+11-28 08:29:10.752  3370  3370 W RcsClientLib: 	at android.os.Handler.handleCallback(Handler.java:938)
+11-28 08:29:10.752  3370  3370 W RcsClientLib: 	at android.os.Handler.dispatchMessage(Handler.java:99)
+11-28 08:29:10.752  3370  3370 W RcsClientLib: 	at android.os.Looper.loop(Looper.java:223)
+11-28 08:29:10.752  3370  3370 W RcsClientLib: 	at android.app.ActivityThread.main(ActivityThread.java:7656)
+11-28 08:29:10.752  3370  3370 W RcsClientLib: 	at java.lang.reflect.Method.invoke(Native Method)
+11-28 08:29:10.752  3370  3370 W RcsClientLib: 	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:592)
+11-28 08:29:10.752  3370  3370 W RcsClientLib: 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:947)
+11-28 08:29:10.752  3370  3370 W BugleRcs: disconnecting from all Rcs Services
+11-28 08:29:10.761  1369  5991 I Icing   : Usage reports ok 2, Failed Usage reports 0, indexed 0, rejected 0 [CONTEXT service_id=21 ]
+11-28 08:29:10.764  3370  3457 I BugleRcs: RcsAvailabilityUtilForProvisioningEngineV2: success updating RCS availability async
+11-28 08:29:10.792  1369  5991 W Icing   : No valid account for uploading user actions [CONTEXT service_id=21 ]
+11-28 08:29:10.816  1369  5991 I Icing   : Usage reports ok 0, Failed Usage reports 0, indexed 0, rejected 0 [CONTEXT service_id=21 ]
+11-28 08:29:10.863  1369  1382 I gle.android.gm: Background concurrent copying GC freed 60900(2708KB) AllocSpace objects, 4(288KB) LOS objects, 49% free, 8682KB/16MB, paused 29us total 144.301ms
+11-28 08:29:10.884  1830  2289 W PhenotypeToGsaConfigs: Can't format flag AndroidGsaVelourJars__velour_birthdaydoodle_jar__name to integer.
+11-28 08:29:10.884  1830  2289 W PhenotypeToGsaConfigs: Can't format flag AndroidGsaVelourJars__velour_call_jar__name to integer.
+11-28 08:29:10.884  1830  2289 W PhenotypeToGsaConfigs: Can't format flag AndroidGsaVelourJars__velour_canvas_jar__name to integer.
+11-28 08:29:10.884  1830  2289 W PhenotypeToGsaConfigs: Can't format flag AndroidGsaVelourJars__velour_chkpkg_jar__name to integer.
+11-28 08:29:10.885  1830  2289 W PhenotypeToGsaConfigs: Can't format flag AndroidGsaVelourJars__velour_crashtest_jar__name to integer.
+11-28 08:29:10.885  1830  2289 W PhenotypeToGsaConfigs: Can't format flag AndroidGsaVelourJars__velour_dining_jar__name to integer.
+11-28 08:29:10.885  1830  2289 W PhenotypeToGsaConfigs: Can't format flag AndroidGsaVelourJars__velour_doodle_notifications_jar__name to integer.
+11-28 08:29:10.885  1830  2289 W PhenotypeToGsaConfigs: Can't format flag AndroidGsaVelourJars__velour_imageviewer_jar__name to integer.
+11-28 08:29:10.885  1830  2289 W PhenotypeToGsaConfigs: Can't format flag AndroidGsaVelourJars__velour_ipa_jar__name to integer.
+11-28 08:29:10.885  1830  2289 W PhenotypeToGsaConfigs: Can't format flag AndroidGsaVelourJars__velour_jslocation_jar__name to integer.
+11-28 08:29:10.886  1830  2289 W PhenotypeToGsaConfigs: Can't format flag AndroidGsaVelourJars__velour_localintent_jar__name to integer.
+11-28 08:29:10.886  1830  2289 W PhenotypeToGsaConfigs: Can't format flag AndroidGsaVelourJars__velour_messaging_jar__name to integer.
+11-28 08:29:10.886  1830  2289 W PhenotypeToGsaConfigs: Can't format flag AndroidGsaVelourJars__velour_nativesrp_activity_jar__name to integer.
+11-28 08:29:10.886  1830  2289 W PhenotypeToGsaConfigs: Can't format flag AndroidGsaVelourJars__velour_nativesrp_presenter_jar__name to integer.
+11-28 08:29:10.886  1830  2289 W PhenotypeToGsaConfigs: Can't format flag AndroidGsaVelourJars__velour_nowcontent_jar__name to integer.
+11-28 08:29:10.886  1830  2289 W PhenotypeToGsaConfigs: Can't format flag AndroidGsaVelourJars__velour_recents_activity_jar__name to integer.
+11-28 08:29:10.886  1830  2289 W PhenotypeToGsaConfigs: Can't format flag AndroidGsaVelourJars__velour_save_jar__name to integer.
+11-28 08:29:10.886  1830  2289 W PhenotypeToGsaConfigs: Can't format flag AndroidGsaVelourJars__velour_searchresults_activity_jar__name to integer.
+11-28 08:29:10.886  1830  2289 W PhenotypeToGsaConfigs: Can't format flag AndroidGsaVelourJars__velour_test_jar__name to integer.
+11-28 08:29:10.886  1830  2289 W PhenotypeToGsaConfigs: Can't format flag AndroidGsaVelourJars__velour_weather_jar__name to integer.
+11-28 08:29:10.886  1830  2289 W PhenotypeToGsaConfigs: Can't format flag bindle_flags__bloblobber_blob to integer.
+11-28 08:29:10.886  1830  2289 W PhenotypeToGsaConfigs: Can't format flag bindle_flags__velour_jar to integer.
+11-28 08:29:10.910  1830  2241 I EngineIdGenerator: Refusing EXCLUSIVE task 24, it is already pending. Try again in 353 seconds.
+11-28 08:29:10.928  1830  2247 I FedAssExpListener: Fed-ass not supported for signed out users.
+11-28 08:29:10.928  1830  2246 I FedAssExpListener: Successfully processed experiments changed.
+11-28 08:29:10.929  1830  2241 I ModelDownloadListener: Schdedule model download
+11-28 08:29:10.935  1830  2241 I OpaEligibilityChecker: send OpaEligibilityChange broadcast to CommonBroadcastReceiver
+11-28 08:29:10.936  1830  1830 I BgTaskExecutorImpl: Starting EXCLUSIVE background task UPDATE_HOTWORD_MODELS.
+11-28 08:29:10.945  1830  6562 I ModelDownloadController: requestHotwordModelUpdate modelType-2 modelLocale-en-US
+11-28 08:29:10.945  1830  6562 I ModelDownloadController: shouldDownloadModel: modelLocale is en-US
+11-28 08:29:10.946  1830  6562 I ModelDownloadController: We already downloaded model from given location.
+11-28 08:29:10.946  1830  6562 I ModelDownloadController: Model download not requested.
+11-28 08:29:10.950  1569  1614 I PeriodicStatsRunner: PeriodicStatsRunner.call():180 call()
+11-28 08:29:10.950  1569  1614 I PeriodicStatsRunner: PeriodicStatsRunner.call():184 No submit PeriodicStats since input started.
+11-28 08:29:10.950  1830  2238 W SearchServiceCore: Abort, client detached.
+11-28 08:29:10.950  1830  2238 W SearchServiceCore: Abort, client detached.
+11-28 08:29:10.952  1830  2241 W CorpusConfigHelper: Invalid input from icing corpus JSON flag.
+11-28 08:29:10.952  1830  2241 W CorpusConfigHelper: android.util.MalformedJsonException: Use JsonReader.setLenient(true) to accept malformed JSON at line 123 column 2
+11-28 08:29:10.952  1830  2241 W CorpusConfigHelper: 	at android.util.JsonReader.syntaxError(JsonReader.java:1162)
+11-28 08:29:10.952  1830  2241 W CorpusConfigHelper: 	at android.util.JsonReader.checkLenient(JsonReader.java:840)
+11-28 08:29:10.952  1830  2241 W CorpusConfigHelper: 	at android.util.JsonReader.nextInArray(JsonReader.java:615)
+11-28 08:29:10.952  1830  2241 W CorpusConfigHelper: 	at android.util.JsonReader.peek(JsonReader.java:345)
+11-28 08:29:10.952  1830  2241 W CorpusConfigHelper: 	at android.util.JsonReader.hasNext(JsonReader.java:321)
+11-28 08:29:10.952  1830  2241 W CorpusConfigHelper: 	at com.google.android.apps.gsa.searchbox.c.b.b.k.a(SourceFile:25)
+11-28 08:29:10.952  1830  2241 W CorpusConfigHelper: 	at com.google.android.apps.gsa.searchbox.c.b.b.j.a(SourceFile:1)
+11-28 08:29:10.952  1830  2241 W CorpusConfigHelper: 	at com.google.android.apps.gsa.search.core.i.i.run(Unknown Source:2)
+11-28 08:29:10.952  1830  2241 W CorpusConfigHelper: 	at com.google.android.libraries.gsa.l.a.l.call(Unknown Source:2)
+11-28 08:29:10.952  1830  2241 W CorpusConfigHelper: 	at java.util.concurrent.FutureTask.run(FutureTask.java:266)
+11-28 08:29:10.952  1830  2241 W CorpusConfigHelper: 	at com.google.apps.tiktok.concurrent.aq.run(SourceFile:1)
+11-28 08:29:10.952  1830  2241 W CorpusConfigHelper: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1167)
+11-28 08:29:10.952  1830  2241 W CorpusConfigHelper: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:641)
+11-28 08:29:10.952  1830  2241 W CorpusConfigHelper: 	at com.google.apps.tiktok.concurrent.f.run(Unknown Source:3)
+11-28 08:29:10.952  1830  2241 W CorpusConfigHelper: 	at java.lang.Thread.run(Thread.java:923)
+11-28 08:29:10.981  1569  1569 W TooltipLifecycleManager: TooltipLifecycleManager.dismissTooltip():130 dismissTooltip(): tooltip with id inline_suggestion_tooltip not found in tooltipManager.
+11-28 08:29:10.981  1569  1569 W TooltipLifecycleManager: TooltipLifecycleManager.dismissTooltip():130 dismissTooltip(): tooltip with id inline_suggestion_tooltip not found in tooltipManager.
+11-28 08:29:10.982  1569  1569 I KeyboardWrapper: KeyboardWrapper.consumeEvent():264 Skip consuming an event as current keyboard is deactivated (state=0, keyboard existence=true)
+11-28 08:29:10.982  1569  1569 I VoiceInputManagerWrapper: VoiceInputManagerWrapper.shutdown():77 shutdown()
+11-28 08:29:10.983  1569  1569 I AndroidIME: AbstractIme.onDeactivate():161 LatinIme.onDeactivate()
+11-28 08:29:11.021  6061  6061 W IInputConnectionWrapper: beginBatchEdit on inactive InputConnection
+11-28 08:29:11.021  6061  6061 W IInputConnectionWrapper: endBatchEdit on inactive InputConnection
+11-28 08:29:11.021  1830  2238 W SearchServiceCore: Abort, client detached.
+11-28 08:29:11.022  1830  2238 W SearchServiceCore: Abort, client detached.
+11-28 08:29:11.046  1369  3727 I Icing   : IndexChimeraService.getServiceInterface callingPackage=com.google.android.googlequicksearchbox componentName=agsa_icing_connection serviceId=32 [CONTEXT service_id=21 ]
+11-28 08:29:11.046  1369  2405 I Icing   : IndexChimeraService.getServiceInterface callingPackage=com.google.android.googlequicksearchbox componentName=agsa_icing_connection serviceId=33 [CONTEXT service_id=21 ]
+11-28 08:29:11.048  1369  5991 W Icing   : No valid account for uploading user actions [CONTEXT service_id=21 ]
+11-28 08:29:11.084  1369  5991 I Icing   : Usage reports ok 0, Failed Usage reports 0, indexed 0, rejected 0 [CONTEXT service_id=21 ]
+11-28 08:29:11.085  1369  5991 W Icing   : No valid account for uploading user actions [CONTEXT service_id=21 ]
+11-28 08:29:11.125  1369  5991 I Icing   : Usage reports ok 0, Failed Usage reports 0, indexed 0, rejected 0 [CONTEXT service_id=21 ]
+11-28 08:29:11.131  1830  2238 W SearchServiceCore: Abort, client detached.
+11-28 08:29:11.339  1569  1569 W SessionManager: SessionManager.beginSession():53 Try to begin an already begun session [INPUT_SESSION], end it first
+11-28 08:29:11.390  1569  1569 I KeyboardViewUtil: KeyboardViewUtil.getKeyboardHeightRatio():128 systemKeyboardHeightRatio:1.000000; userKeyboardHeightRatio:1.000000.
+11-28 08:29:11.391  1569  1569 I AndroidIME: AbstractIme.onActivate():84 LatinIme.onActivate() : EditorInfo = Package = com.shiftrovia.app : Type = Text : Learning = Enable : Suggestion = Show : AutoCorrection = Enable : Microphone = Show : NoPersonalizedLearning = Disable : AutoStartVoiceInput = Disable, IncognitoMode = false
+11-28 08:29:11.391  1569  1569 I Delight5Facilitator: Delight5Facilitator.initializeForIme():561 initializeForIme() : Locale = [en_US], layout = qwerty
+11-28 08:29:11.391  1569  1569 I VoiceInputManagerWrapper: VoiceInputManagerWrapper.cancelShutdown():55 cancelShutdown()
+11-28 08:29:11.391  1569  1569 I VoiceInputManagerWrapper: VoiceInputManagerWrapper.syncLanguagePacks():67 syncLanguagePacks()
+11-28 08:29:11.392  1569  1569 I KeyboardWrapper: KeyboardWrapper.consumeEvent():264 Skip consuming an event as current keyboard is deactivated (state=0, keyboard existence=true)
+11-28 08:29:11.398  1569  6155 I SpeechFactory: SpeechRecognitionFactory.maybeScheduleAutoPackDownloadForFallback():160 maybeScheduleAutoPackDownloadForFallback()
+11-28 08:29:11.398  1569  6155 I FallbackOnDeviceRecognitionProvider: FallbackOnDeviceRecognitionProvider.maybeScheduleAutoPackDownload():197 maybeScheduleAutoPackDownload() for language tag en-US
+11-28 08:29:11.412  1569  1569 W KeyboardModeManager: KeyboardModeManager.setInputView():302 setInputView() : inputView = com.google.android.apps.inputmethod.libs.framework.core.InputView{c74bb6 V.E...... ......ID 0,0-1920,1092}
+11-28 08:29:11.412  1569  1569 I ConversationToQueryExtension: ConversationToQueryExtension.isEnabledForHostApp():252 Conv2Query not enabled due to current app [com.shiftrovia.app] not in whitelist
+11-28 08:29:11.412  1569  1569 I ConversationToQueryExtension: ConversationToQueryExtension.onActivate():162 onActivate() : Disabled by unsupported host app
+11-28 08:29:11.431  1569  1569 I VoiceImeExtension: VoiceImeExtension.shouldStartVoiceInputAutomatically():336 No private IME option set to start voice input.
+11-28 08:29:11.475  6061  6073 I .shiftrovia.ap: Background young concurrent copying GC freed 412844(15MB) AllocSpace objects, 25(1088KB) LOS objects, 44% free, 20MB/36MB, paused 24us total 101.220ms
+11-28 08:29:11.530  6061  6075 W System  : A resource failed to call release.
+11-28 08:29:11.531  6061  6075 I chatty  : uid=10167(com.shiftrovia.app) FinalizerDaemon identical 2 lines
+11-28 08:29:11.531  6061  6075 W System  : A resource failed to call release.
+11-28 08:29:11.595  1569  1614 I PeriodicStatsRunner: PeriodicStatsRunner.call():180 call()
+11-28 08:29:11.595  1569  1614 I PeriodicStatsRunner: PeriodicStatsRunner.call():184 No submit PeriodicStats since input started.
+11-28 08:29:11.746  1569  1569 W TooltipLifecycleManager: TooltipLifecycleManager.dismissTooltip():130 dismissTooltip(): tooltip with id inline_suggestion_tooltip not found in tooltipManager.
+11-28 08:29:11.750  1569  1569 W TooltipLifecycleManager: TooltipLifecycleManager.dismissTooltip():130 dismissTooltip(): tooltip with id inline_suggestion_tooltip not found in tooltipManager.
+11-28 08:29:11.753  1569  1569 I KeyboardWrapper: KeyboardWrapper.consumeEvent():264 Skip consuming an event as current keyboard is deactivated (state=0, keyboard existence=true)
+11-28 08:29:11.753  1569  1569 I VoiceInputManagerWrapper: VoiceInputManagerWrapper.shutdown():77 shutdown()
+11-28 08:29:11.753  1569  1569 I AndroidIME: AbstractIme.onDeactivate():161 LatinIme.onDeactivate()
+11-28 08:29:11.785  1569  2815 I native  : input-context-store.cc:173 Ignoring stale client request for FetchSuggestions
+11-28 08:29:11.800  6061  6061 W IInputConnectionWrapper: beginBatchEdit on inactive InputConnection
+11-28 08:29:11.801  6061  6061 W IInputConnectionWrapper: endBatchEdit on inactive InputConnection
+11-28 08:29:11.801  6061  6061 W IInputConnectionWrapper: setComposingRegion on inactive InputConnection
+11-28 08:29:11.809  1569  1569 W InputContextProxy: InputContextProxy.applyClientDiffInternal():832 Ignore [FetchSuggestions] diff due to stale request: 257<258, inputStateId=238, lastInputStateId=238
+11-28 08:29:12.082  1569  1614 I PeriodicStatsRunner: PeriodicStatsRunner.call():180 call()
+11-28 08:29:12.082  1569  1614 I PeriodicStatsRunner: PeriodicStatsRunner.call():184 No submit PeriodicStats since input started.
+11-28 08:29:12.243   420   420 I perfetto: probes_producer.cc:329  Producer stop (id=18)
+11-28 08:29:12.244   422   422 E libc    : The property "ro.build.fingerprint" has a value with length 92 that is too large for __system_property_get()/__system_property_read(); use __system_property_read_callback() instead.
+11-28 08:29:12.244   422   422 I perfetto: ng_service_impl.cc:1948 Tracing session 18 ended, total sessions:1
+11-28 08:29:12.490  1569  1569 W SessionManager: SessionManager.beginSession():53 Try to begin an already begun session [INPUT_SESSION], end it first
+11-28 08:29:12.539  1569  1569 I KeyboardViewUtil: KeyboardViewUtil.getKeyboardHeightRatio():128 systemKeyboardHeightRatio:1.000000; userKeyboardHeightRatio:1.000000.
+11-28 08:29:12.540  1569  1569 I AndroidIME: AbstractIme.onActivate():84 LatinIme.onActivate() : EditorInfo = Package = com.shiftrovia.app : Type = Text : Learning = Enable : Suggestion = Show : AutoCorrection = Enable : Microphone = Show : NoPersonalizedLearning = Disable : AutoStartVoiceInput = Disable, IncognitoMode = false
+11-28 08:29:12.540  1569  1569 I Delight5Facilitator: Delight5Facilitator.initializeForIme():561 initializeForIme() : Locale = [en_US], layout = qwerty
+11-28 08:29:12.540  1569  1569 I VoiceInputManagerWrapper: VoiceInputManagerWrapper.cancelShutdown():55 cancelShutdown()
+11-28 08:29:12.540  1569  1569 I VoiceInputManagerWrapper: VoiceInputManagerWrapper.syncLanguagePacks():67 syncLanguagePacks()
+11-28 08:29:12.542  1569  1569 I KeyboardWrapper: KeyboardWrapper.consumeEvent():264 Skip consuming an event as current keyboard is deactivated (state=0, keyboard existence=true)
+11-28 08:29:12.542  1569  6155 I SpeechFactory: SpeechRecognitionFactory.maybeScheduleAutoPackDownloadForFallback():160 maybeScheduleAutoPackDownloadForFallback()
+11-28 08:29:12.542  1569  6155 I FallbackOnDeviceRecognitionProvider: FallbackOnDeviceRecognitionProvider.maybeScheduleAutoPackDownload():197 maybeScheduleAutoPackDownload() for language tag en-US
+11-28 08:29:12.553  1569  1569 W KeyboardModeManager: KeyboardModeManager.setInputView():302 setInputView() : inputView = com.google.android.apps.inputmethod.libs.framework.core.InputView{c74bb6 V.E...... ......ID 0,0-1920,1092}
+11-28 08:29:12.554  1569  1569 I ConversationToQueryExtension: ConversationToQueryExtension.isEnabledForHostApp():252 Conv2Query not enabled due to current app [com.shiftrovia.app] not in whitelist
+11-28 08:29:12.554  1569  1569 I ConversationToQueryExtension: ConversationToQueryExtension.onActivate():162 onActivate() : Disabled by unsupported host app
+11-28 08:29:12.554  1569  1569 I VoiceImeExtension: VoiceImeExtension.shouldStartVoiceInputAutomatically():336 No private IME option set to start voice input.
+11-28 08:29:12.564  1569  1614 I PeriodicStatsRunner: PeriodicStatsRunner.call():180 call()
+11-28 08:29:12.564  1569  1614 I PeriodicStatsRunner: PeriodicStatsRunner.call():184 No submit PeriodicStats since input started.
+11-28 08:29:12.742   420   420 I perfetto: probes_producer.cc:329  Producer stop (id=19)
+11-28 08:29:12.748   422   422 E libc    : The property "ro.build.fingerprint" has a value with length 92 that is too large for __system_property_get()/__system_property_read(); use __system_property_read_callback() instead.
+11-28 08:29:12.749   422   422 I perfetto: ng_service_impl.cc:1948 Tracing session 19 ended, total sessions:0
+11-28 08:29:12.749   420   420 I perfetto: ftrace_procfs.cc:183    disabled ftrace
+11-28 08:29:12.971  1569  1569 W SessionManager: SessionManager.beginSession():53 Try to begin an already begun session [INPUT_SESSION], end it first
+11-28 08:29:12.972  1569  1569 W SessionManager: SessionManager.endSession():96 Child session [INPUT_VIEW_SESSION] is not ended while ending session [{IME_SESSION=1795854552540, TRAINING_CACHE_SESSION=1795854552540, INPUT_VIEW_SESSION=1795854552498, INPUT_SESSION=1795854552490}], ending it now.
+11-28 08:29:12.972  1569  1569 W SessionManager: SessionManager.endSession():96 Child session [IME_SESSION] is not ended while ending session [{IME_SESSION=1795854552540, TRAINING_CACHE_SESSION=1795854552540, INPUT_VIEW_SESSION=1795854552498, INPUT_SESSION=1795854552490}], ending it now.
+11-28 08:29:12.972  1569  1569 W SessionManager: SessionManager.endSession():96 Child session [TRAINING_CACHE_SESSION] is not ended while ending session [{IME_SESSION=1795854552540, TRAINING_CACHE_SESSION=1795854552540, INPUT_VIEW_SESSION=1795854552498, INPUT_SESSION=1795854552490}], ending it now.
+11-28 08:29:12.974  1569  1614 I PeriodicStatsRunner: PeriodicStatsRunner.call():180 call()
+11-28 08:29:12.974  1569  1614 I PeriodicStatsRunner: PeriodicStatsRunner.call():184 No submit PeriodicStats since input started.
+11-28 08:29:13.065  1569  1569 I KeyboardViewUtil: KeyboardViewUtil.getKeyboardHeightRatio():128 systemKeyboardHeightRatio:1.000000; userKeyboardHeightRatio:1.000000.
+11-28 08:29:13.065  1569  1569 W TooltipLifecycleManager: TooltipLifecycleManager.dismissTooltip():130 dismissTooltip(): tooltip with id inline_suggestion_tooltip not found in tooltipManager.
+11-28 08:29:13.066  1569  1569 W TooltipLifecycleManager: TooltipLifecycleManager.dismissTooltip():130 dismissTooltip(): tooltip with id inline_suggestion_tooltip not found in tooltipManager.
+11-28 08:29:13.066  1569  1569 I KeyboardWrapper: KeyboardWrapper.consumeEvent():264 Skip consuming an event as current keyboard is deactivated (state=0, keyboard existence=true)
+11-28 08:29:13.067  1569  1569 I VoiceInputManagerWrapper: VoiceInputManagerWrapper.shutdown():77 shutdown()
+11-28 08:29:13.067  1569  1569 W SessionManager: SessionManager.endSession():88 Try to end a not begun session [TRAINING_CACHE_SESSION].
+11-28 08:29:13.067  1569  1569 I AndroidIME: AbstractIme.onDeactivate():161 LatinIme.onDeactivate()
+11-28 08:29:13.067  1569  1569 W SessionManager: SessionManager.endSession():88 Try to end a not begun session [IME_SESSION].
+11-28 08:29:13.067  1569  1569 I AndroidIME: AbstractIme.onActivate():84 LatinIme.onActivate() : EditorInfo = Package = com.shiftrovia.app : Type = Text : Learning = Enable : Suggestion = Show : AutoCorrection = Enable : Microphone = Show : NoPersonalizedLearning = Disable : AutoStartVoiceInput = Disable, IncognitoMode = false
+11-28 08:29:13.067  1569  1569 I Delight5Facilitator: Delight5Facilitator.initializeForIme():561 initializeForIme() : Locale = [en_US], layout = qwerty
+11-28 08:29:13.067  1569  1569 I VoiceInputManagerWrapper: VoiceInputManagerWrapper.cancelShutdown():55 cancelShutdown()
+11-28 08:29:13.068  1569  1569 I VoiceInputManagerWrapper: VoiceInputManagerWrapper.syncLanguagePacks():67 syncLanguagePacks()
+11-28 08:29:13.069  1569  1569 I KeyboardWrapper: KeyboardWrapper.consumeEvent():264 Skip consuming an event as current keyboard is deactivated (state=0, keyboard existence=true)
+11-28 08:29:13.069  1569  6155 I SpeechFactory: SpeechRecognitionFactory.maybeScheduleAutoPackDownloadForFallback():160 maybeScheduleAutoPackDownloadForFallback()
+11-28 08:29:13.069  1569  6155 I FallbackOnDeviceRecognitionProvider: FallbackOnDeviceRecognitionProvider.maybeScheduleAutoPackDownload():197 maybeScheduleAutoPackDownload() for language tag en-US
+11-28 08:29:13.157  1569  1614 I PeriodicStatsRunner: PeriodicStatsRunner.call():180 call()
+11-28 08:29:13.157  1569  1614 I PeriodicStatsRunner: PeriodicStatsRunner.call():184 No submit PeriodicStats since input started.
+11-28 08:29:13.168  1569  1569 W KeyboardModeManager: KeyboardModeManager.setInputView():302 setInputView() : inputView = com.google.android.apps.inputmethod.libs.framework.core.InputView{c74bb6 V.E...... ......ID 0,0-1920,1092}
+11-28 08:29:13.173  1569  1569 I ConversationToQueryExtension: ConversationToQueryExtension.isEnabledForHostApp():252 Conv2Query not enabled due to current app [com.shiftrovia.app] not in whitelist
+11-28 08:29:13.173  1569  1569 I ConversationToQueryExtension: ConversationToQueryExtension.onActivate():162 onActivate() : Disabled by unsupported host app
+11-28 08:29:13.174  1569  1569 I VoiceImeExtension: VoiceImeExtension.shouldStartVoiceInputAutomatically():336 No private IME option set to start voice input.
+11-28 08:29:13.344  1369  6607 I GmscoreIpa: Starting mediastore instant index
+11-28 08:29:13.569  1569  1569 W TooltipLifecycleManager: TooltipLifecycleManager.dismissTooltip():130 dismissTooltip(): tooltip with id inline_suggestion_tooltip not found in tooltipManager.
+11-28 08:29:13.577  1569  1569 W TooltipLifecycleManager: TooltipLifecycleManager.dismissTooltip():130 dismissTooltip(): tooltip with id inline_suggestion_tooltip not found in tooltipManager.
+11-28 08:29:13.579  1569  1569 I KeyboardWrapper: KeyboardWrapper.consumeEvent():264 Skip consuming an event as current keyboard is deactivated (state=0, keyboard existence=true)
+11-28 08:29:13.579  1569  1569 I VoiceInputManagerWrapper: VoiceInputManagerWrapper.shutdown():77 shutdown()
+11-28 08:29:13.579  1569  1569 I AndroidIME: AbstractIme.onDeactivate():161 LatinIme.onDeactivate()
+11-28 08:29:13.590  6061  6061 W IInputConnectionWrapper: beginBatchEdit on inactive InputConnection
+11-28 08:29:13.590  6061  6061 W IInputConnectionWrapper: endBatchEdit on inactive InputConnection
+11-28 08:29:13.595  1569  1569 W SessionManager: SessionManager.beginSession():53 Try to begin an already begun session [INPUT_SESSION], end it first
+11-28 08:29:13.685  1369  6607 I Vision  : Requesting optional module download of ocr.
+11-28 08:29:13.685  1369  6607 I Vision  : Checking for download completion for 407107 -- ocr
+11-28 08:29:14.593  1947  1971 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/en-GB/.pending-1796459354-14-workload-alerts.png
+11-28 08:29:14.682  1947  1971 D MediaProvider: Moving /storage/emulated/0/Pictures/Shiftrovia-QA/en-GB/.pending-1796459354-14-workload-alerts.png to /storage/emulated/0/Pictures/Shiftrovia-QA/en-GB/14-workload-alerts.png
+11-28 08:29:14.898  6061  6075 W System  : A resource failed to call release.
+11-28 08:29:14.898  6061  6075 I chatty  : uid=10167(com.shiftrovia.app) FinalizerDaemon identical 1 line
+11-28 08:29:14.898  6061  6075 W System  : A resource failed to call release.
+11-28 08:29:14.990  1569  1569 W SessionManager: SessionManager.beginSession():53 Try to begin an already begun session [INPUT_SESSION], end it first
+11-28 08:29:15.052  1569  1569 I KeyboardViewUtil: KeyboardViewUtil.getKeyboardHeightRatio():128 systemKeyboardHeightRatio:1.000000; userKeyboardHeightRatio:1.000000.
+11-28 08:29:15.053  1569  1569 I AndroidIME: AbstractIme.onActivate():84 LatinIme.onActivate() : EditorInfo = Package = com.shiftrovia.app : Type = Text : Learning = Enable : Suggestion = Show : AutoCorrection = Enable : Microphone = Show : NoPersonalizedLearning = Disable : AutoStartVoiceInput = Disable, IncognitoMode = false
+11-28 08:29:15.053  1569  1569 I Delight5Facilitator: Delight5Facilitator.initializeForIme():561 initializeForIme() : Locale = [en_US], layout = qwerty
+11-28 08:29:15.053  1569  1569 I VoiceInputManagerWrapper: VoiceInputManagerWrapper.cancelShutdown():55 cancelShutdown()
+11-28 08:29:15.053  1569  1569 I VoiceInputManagerWrapper: VoiceInputManagerWrapper.syncLanguagePacks():67 syncLanguagePacks()
+11-28 08:29:15.054  1569  1569 I KeyboardWrapper: KeyboardWrapper.consumeEvent():264 Skip consuming an event as current keyboard is deactivated (state=0, keyboard existence=true)
+11-28 08:29:15.055  1569  6155 I SpeechFactory: SpeechRecognitionFactory.maybeScheduleAutoPackDownloadForFallback():160 maybeScheduleAutoPackDownloadForFallback()
+11-28 08:29:15.055  1569  6155 I FallbackOnDeviceRecognitionProvider: FallbackOnDeviceRecognitionProvider.maybeScheduleAutoPackDownload():197 maybeScheduleAutoPackDownload() for language tag en-US
+11-28 08:29:15.069  1569  1569 W KeyboardModeManager: KeyboardModeManager.setInputView():302 setInputView() : inputView = com.google.android.apps.inputmethod.libs.framework.core.InputView{c74bb6 V.E...... ......ID 0,0-1920,1092}
+11-28 08:29:15.069  1569  1569 I ConversationToQueryExtension: ConversationToQueryExtension.isEnabledForHostApp():252 Conv2Query not enabled due to current app [com.shiftrovia.app] not in whitelist
+11-28 08:29:15.069  1569  1569 I ConversationToQueryExtension: ConversationToQueryExtension.onActivate():162 onActivate() : Disabled by unsupported host app
+11-28 08:29:15.069  1569  1569 I VoiceImeExtension: VoiceImeExtension.shouldStartVoiceInputAutomatically():336 No private IME option set to start voice input.
+11-28 08:29:15.158  1569  1614 I PeriodicStatsRunner: PeriodicStatsRunner.call():180 call()
+11-28 08:29:15.158  1569  1614 I PeriodicStatsRunner: PeriodicStatsRunner.call():184 No submit PeriodicStats since input started.
+11-28 08:29:15.175  1569  1614 I PeriodicStatsRunner: PeriodicStatsRunner.call():180 call()
+11-28 08:29:15.175  1569  1614 I PeriodicStatsRunner: PeriodicStatsRunner.call():184 No submit PeriodicStats since input started.
+11-28 08:29:15.260  1947  1971 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/en-GB/.pending-1796459355-13-help-search.png
+11-28 08:29:15.342  5802  5833 D CompatibilityChangeReporter: Compat change id reported: 150939131; UID 10143; state: DISABLED
+11-28 08:29:15.343  5716  5732 D CompatibilityChangeReporter: Compat change id reported: 150939131; UID 10149; state: DISABLED
+11-28 08:29:15.348  1947  1971 D MediaProvider: Moving /storage/emulated/0/Pictures/Shiftrovia-QA/en-GB/.pending-1796459355-13-help-search.png to /storage/emulated/0/Pictures/Shiftrovia-QA/en-GB/13-help-search.png
+11-28 08:29:15.658  1947  1971 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/ar/.pending-1796459355-16-help-rtl.png
+11-28 08:29:15.749  1947  1971 D MediaProvider: Moving /storage/emulated/0/Pictures/Shiftrovia-QA/ar/.pending-1796459355-16-help-rtl.png to /storage/emulated/0/Pictures/Shiftrovia-QA/ar/16-help-rtl.png
+11-28 08:29:15.977  1569  1569 W TooltipLifecycleManager: TooltipLifecycleManager.dismissTooltip():130 dismissTooltip(): tooltip with id inline_suggestion_tooltip not found in tooltipManager.
+11-28 08:29:15.978  1569  1569 W TooltipLifecycleManager: TooltipLifecycleManager.dismissTooltip():130 dismissTooltip(): tooltip with id inline_suggestion_tooltip not found in tooltipManager.
+11-28 08:29:15.978  1569  1569 I KeyboardWrapper: KeyboardWrapper.consumeEvent():264 Skip consuming an event as current keyboard is deactivated (state=0, keyboard existence=true)
+11-28 08:29:15.978  1569  1569 I VoiceInputManagerWrapper: VoiceInputManagerWrapper.shutdown():77 shutdown()
+11-28 08:29:15.979  1569  1569 I AndroidIME: AbstractIme.onDeactivate():161 LatinIme.onDeactivate()
+11-28 08:29:15.981  1569  1569 W SessionManager: SessionManager.beginSession():53 Try to begin an already begun session [INPUT_SESSION], end it first
+11-28 08:29:15.986  1569  1614 I PeriodicStatsRunner: PeriodicStatsRunner.call():180 call()
+11-28 08:29:15.986  1569  1614 I PeriodicStatsRunner: PeriodicStatsRunner.call():184 No submit PeriodicStats since input started.
+11-28 08:29:16.267  1569  1614 I PeriodicStatsRunner: PeriodicStatsRunner.call():180 call()
+11-28 08:29:16.267  1569  1614 I PeriodicStatsRunner: PeriodicStatsRunner.call():184 No submit PeriodicStats since input started.
+11-28 08:29:16.374  1569  1614 I PeriodicStatsRunner: PeriodicStatsRunner.call():180 call()
+11-28 08:29:16.375  1569  1614 I PeriodicStatsRunner: PeriodicStatsRunner.call():184 No submit PeriodicStats since input started.
+11-28 08:29:16.402  6061  6061 D LifecycleMonitor: Lifecycle status change: com.shiftrovia.app.MainActivity@83f51ab in: PAUSED
+11-28 08:29:16.403  6061  6061 V ActivityScenario: Update currentActivityStage to PAUSED, currentActivity=com.shiftrovia.app.MainActivity@83f51ab
+11-28 08:29:16.407  6061  6061 D LifecycleMonitor: Lifecycle status change: com.shiftrovia.app.MainActivity@83f51ab in: STOPPED
+11-28 08:29:16.407  6061  6061 V ActivityScenario: Update currentActivityStage to STOPPED, currentActivity=com.shiftrovia.app.MainActivity@83f51ab
+11-28 08:29:16.429  6061  6061 D LifecycleMonitor: Lifecycle status change: com.shiftrovia.app.MainActivity@83f51ab in: DESTROYED
+11-28 08:29:16.429  6061  6061 V ActivityScenario: Update currentActivityStage to DESTROYED, currentActivity=null
+11-28 08:29:16.435  6061  6061 D LifecycleMonitor: Lifecycle status change: com.shiftrovia.app.MainActivity@9c1868e in: PRE_ON_CREATE
+11-28 08:29:16.435  6061  6061 V ActivityScenario: Activity lifecycle changed event received but ignored because the reported transition was not ON_CREATE while the last known transition was DESTROYED
+11-28 08:29:16.442  6061  6061 D LifecycleMonitor: Lifecycle status change: com.shiftrovia.app.MainActivity@9c1868e in: CREATED
+11-28 08:29:16.442  6061  6061 V ActivityScenario: Update currentActivityStage to CREATED, currentActivity=com.shiftrovia.app.MainActivity@9c1868e
+11-28 08:29:16.443  6061  6061 D LifecycleMonitor: Lifecycle status change: com.shiftrovia.app.MainActivity@9c1868e in: STARTED
+11-28 08:29:16.444  6061  6061 V ActivityScenario: Update currentActivityStage to STARTED, currentActivity=com.shiftrovia.app.MainActivity@9c1868e
+11-28 08:29:16.444  6061  6061 D LifecycleMonitor: Lifecycle status change: com.shiftrovia.app.MainActivity@9c1868e in: RESUMED
+11-28 08:29:16.444  6061  6061 V ActivityScenario: Update currentActivityStage to RESUMED, currentActivity=com.shiftrovia.app.MainActivity@9c1868e
+11-28 08:29:16.474  6105  6105 I TTS.GoogleTTSService: Creating Google TTS service, version 22.10.313224691
+11-28 08:29:16.474  6061  6061 I TextToSpeech: Sucessfully bound to com.google.android.tts
+11-28 08:29:16.487  6105  6105 W TTS.Dispatcher: No network voice found, will fall back to local immediately
+11-28 08:29:16.565  6061  6061 I TextToSpeech: Connected to ComponentInfo{com.google.android.tts/com.google.android.tts.service.GoogleTTSService}
+11-28 08:29:16.567  6105  6230 W TTS.Dispatcher: The requested voice is not available for this app identifier
+11-28 08:29:16.567  6105  6230 I TTS.GoogleTTSServiceImp: currentLocale = en-US
+11-28 08:29:16.568  6105  6230 W TTS.Dispatcher: The requested voice is not available for this app identifier
+11-28 08:29:16.569  6105  6230 I TTS.GoogleTTSServiceImp: For default lang en-us is name en-US-language (en-us-x-sfg-server)
+11-28 08:29:16.578  6061  6574 I TextToSpeech: Set up connection to ComponentInfo{com.google.android.tts/com.google.android.tts.service.GoogleTTSService}
+11-28 08:29:16.598   499   534 D EventSequenceValidator: Transition from ACTIVITY_FINISHED to INTENT_STARTED
+11-28 08:29:16.599   422   422 I perfetto: ing_service_impl.cc:758 Configured tracing session 20, #sources:1, duration:5000 ms, #buffers:1, total buffer size:4096 KB, total sessions:1, uid:1071 session name: ""
+11-28 08:29:16.599   420   420 I perfetto: probes_producer.cc:230  Ftrace setup (target_buf=20)
+11-28 08:29:16.602   499   534 D EventSequenceValidator: Transition from INTENT_STARTED to ACTIVITY_LAUNCHED
+11-28 08:29:16.605  6061  6061 D LifecycleMonitor: Lifecycle status change: com.shiftrovia.app.MainActivity@9c1868e in: PAUSED
+11-28 08:29:16.605  6061  6061 V ActivityScenario: Update currentActivityStage to PAUSED, currentActivity=com.shiftrovia.app.MainActivity@9c1868e
+11-28 08:29:16.622   420   420 I perfetto: ftrace_procfs.cc:176    enabled ftrace
+11-28 08:29:16.669   499   534 D EventSequenceValidator: Transition from ACTIVITY_LAUNCHED to ACTIVITY_CANCELLED
+11-28 08:29:16.803   346   346 E Layer   : [Surface(name=Task=1)/@0xb4831ef - animation-leash#0] No local sync point found
+11-28 08:29:16.803   346   346 E Layer   : [Surface(name=Task=1)/@0xb4831ef - animation-leash#0] No local sync point found
+11-28 08:29:16.803   346   346 E Layer   : [Surface(name=Task=25)/@0xeb32596 - animation-leash#0] No local sync point found
+11-28 08:29:16.803   346   346 E Layer   : [Surface(name=Task=25)/@0xeb32596 - animation-leash#0] No local sync point found
+11-28 08:29:16.807  1830  2238 W ThreadPoolDumper: Queue length for executor EventBus is now 11. Perhaps some tasks are too long, or the pool is too small.
+11-28 08:29:16.809  1830  2246 W LocationOracle: No location history returned by ContextManager
+11-28 08:29:16.812  1161  2868 W GCoreFlp: No location to return for getLastLocation()
+11-28 08:29:16.832  1569  1614 I PeriodicStatsRunner: PeriodicStatsRunner.call():180 call()
+11-28 08:29:16.832  1569  1614 I PeriodicStatsRunner: PeriodicStatsRunner.call():184 No submit PeriodicStats since input started.
+11-28 08:29:16.842   499  6210 D HostConnection: HostConnection::get() New Host Connection established 0x7ba1b5510810, tid 6210
+11-28 08:29:16.849   499  6210 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID_EMU_vulkan ANDROID_EMU_deferred_vulkan_commands ANDROID_EMU_vulkan_null_optional_strings ANDROID_EMU_vulkan_create_resources_with_requirements ANDROID_EMU_YUV_Cache ANDROID_EMU_vulkan_ignored_handles ANDROID_EMU_has_shared_slots_host_memory_allocator ANDROID_EMU_vulkan_free_memory_sync ANDROID_EMU_vulkan_shader_float16_int8 ANDROID_EMU_vulkan_async_queue_submit ANDROID_EMU_sync_buffer_data ANDROID_EMU_vulkan_async_qsri ANDROID_EMU_read_color_buffer_dma ANDROID_EMU_hwc_color_transform ANDROID_EMU_hwc_display_power_mode GL_OES_EGL_image_external_essl3 GL_OES_vertex_array_object GL_KHR_texture_compression_astc_ldr ANDROID_EMU_host_side_tracing ANDROID_EMU_gles_max_version_3_0
+11-28 08:29:16.851   499  6210 D EGL_emulation: eglCreateContext: 0x7ba1a55fd7e0: maj 3 min 0 rcv 3
+11-28 08:29:16.867   499  6210 D EGL_emulation: eglMakeCurrent: 0x7ba1a55fd7e0: ver 3 0 (tinfo 0x7ba1455b6730) (first time)
+11-28 08:29:16.873  6061  6061 D LifecycleMonitor: Lifecycle status change: com.shiftrovia.app.MainActivity@9c1868e in: STOPPED
+11-28 08:29:16.873  6061  6061 V ActivityScenario: Update currentActivityStage to STOPPED, currentActivity=com.shiftrovia.app.MainActivity@9c1868e
+11-28 08:29:16.885  1830  1830 I BgTaskExecutorImpl: Starting EXCLUSIVE background task TNG_MINUS_ONE_SYNC.
+11-28 08:29:16.890  1830  2247 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.googlequicksearchbox/files/sharedminusonemodule/shared/SharedMinusOneData.pb.tmp
+11-28 08:29:16.891  1830  2238 I TngMinusOneSync: Syncing TNG:-1
+11-28 08:29:16.935  6061  6061 D LifecycleMonitor: Lifecycle status change: com.shiftrovia.app.MainActivity@9c1868e in: DESTROYED
+11-28 08:29:16.935  6061  6061 V ActivityScenario: Update currentActivityStage to DESTROYED, currentActivity=null
+11-28 08:29:16.944  6061  6081 D IdlingRegistry: Unregistering idling resources: [androidx.compose.ui.test.EspressoLink@50a03bb]
+11-28 08:29:16.955  6061  6081 I TestRunner: finished: optionalSetupCreatesRealRecordsAndHelpSearchesLocalGuidance(com.shiftrovia.app.WorkloadSetupUiTest)

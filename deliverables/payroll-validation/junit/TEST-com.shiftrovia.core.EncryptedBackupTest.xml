@@ -1,12 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testsuite name="com.shiftrovia.core.EncryptedBackupTest" tests="6" skipped="0" failures="0" errors="0" timestamp="2026-11-28T06:32:19.847Z" hostname="DESKTOP-MAKK9CA" time="5.889">
+<testsuite name="com.shiftrovia.core.EncryptedBackupTest" tests="6" skipped="0" failures="0" errors="0" timestamp="2026-11-28T08:03:12.361Z" hostname="DESKTOP-MAKK9CA" time="3.333">
   <properties/>
-  <testcase name="tamperingIsAuthenticated" classname="com.shiftrovia.core.EncryptedBackupTest" time="2.416"/>
+  <testcase name="tamperingIsAuthenticated" classname="com.shiftrovia.core.EncryptedBackupTest" time="0.998"/>
   <testcase name="shortPasswordRejected" classname="com.shiftrovia.core.EncryptedBackupTest" time="0.001"/>
-  <testcase name="repeatedBackupsUseDifferentSaltAndIv" classname="com.shiftrovia.core.EncryptedBackupTest" time="1.57"/>
+  <testcase name="repeatedBackupsUseDifferentSaltAndIv" classname="com.shiftrovia.core.EncryptedBackupTest" time="0.87"/>
   <testcase name="invalidEnvelopeRejected" classname="com.shiftrovia.core.EncryptedBackupTest" time="0.0"/>
-  <testcase name="wrongPasswordDoesNotReturnPlaintext" classname="com.shiftrovia.core.EncryptedBackupTest" time="1.016"/>
-  <testcase name="portableRoundTrip" classname="com.shiftrovia.core.EncryptedBackupTest" time="0.884"/>
+  <testcase name="wrongPasswordDoesNotReturnPlaintext" classname="com.shiftrovia.core.EncryptedBackupTest" time="0.784"/>
+  <testcase name="portableRoundTrip" classname="com.shiftrovia.core.EncryptedBackupTest" time="0.679"/>
   <system-out><![CDATA[]]></system-out>
   <system-err><![CDATA[]]></system-err>
 </testsuite>

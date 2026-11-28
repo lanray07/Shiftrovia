@@ -1,0 +1,270 @@
+11-28 08:25:10.856  6061  6081 I TestRunner: started: allAllowanceEntriesAreEditableAndHistoricalCurrencyAndSnapshotsSurvive(com.shiftrovia.app.AllowanceAssistantUiTest)
+11-28 08:25:10.863  6061  6081 D IdlingRegistry: Registering idling resources: [androidx.compose.ui.test.EspressoLink@fc2a596]
+11-28 08:25:10.869   499   532 W system_server: Long monitor contention with owner android.display (534) at void com.android.server.am.ProcessRecord.updateProcessInfo(boolean, boolean, boolean)(ProcessRecord.java:1461) waiters=0 in void com.android.server.am.ActivityManagerService.dispatchProcessesChanged() for 141ms
+11-28 08:25:10.914   910   934 I s.nexuslaunche: NativeAlloc concurrent copying GC freed 72785(3896KB) AllocSpace objects, 78(2120KB) LOS objects, 49% free, 4474KB/8948KB, paused 28us total 532.944ms
+11-28 08:25:10.914   910   948 I s.nexuslaunche: WaitForGcToComplete blocked ProfileSaver on ProfileSaver for 449.999ms
+11-28 08:25:10.952  1830  2238 W ThreadPoolDumper: Queue length for executor EventBus is now 11. Perhaps some tasks are too long, or the pool is too small.
+11-28 08:25:10.968  1830  2241 W LocationOracle: No location history returned by ContextManager
+11-28 08:25:10.992  1830  1830 I BgTaskExecutorImpl: Starting EXCLUSIVE background task TNG_MINUS_ONE_SYNC.
+11-28 08:25:11.011  1830  2247 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.googlequicksearchbox/files/sharedminusonemodule/shared/SharedMinusOneData.pb.tmp
+11-28 08:25:11.012  1830  2238 I TngMinusOneSync: Syncing TNG:-1
+11-28 08:25:11.017  1830  1830 W NowVeViewportMonitor: Attempting to report viewport hidden that is already hidden.
+11-28 08:25:11.031  6061  6081 W Settings: Setting always_finish_activities has moved from android.provider.Settings.System to android.provider.Settings.Global, returning read-only value.
+11-28 08:25:11.035   499   534 D EventSequenceValidator: Transition from ACTIVITY_FINISHED to INTENT_STARTED
+11-28 08:25:11.040  1569  1614 I PeriodicStatsRunner: PeriodicStatsRunner.call():180 call()
+11-28 08:25:11.040  1569  1614 I PeriodicStatsRunner: PeriodicStatsRunner.call():184 No submit PeriodicStats since input started.
+11-28 08:25:11.048   499   534 D EventSequenceValidator: Transition from INTENT_STARTED to ACTIVITY_LAUNCHED
+11-28 08:25:11.048  6061  6061 D LifecycleMonitor: Lifecycle status change: com.shiftrovia.app.MainActivity@36a721e in: PRE_ON_CREATE
+11-28 08:25:11.048  6061  6061 V ActivityScenario: Activity lifecycle changed event received but ignored because the reported transition was not ON_CREATE while the last known transition was PRE_ON_CREATE
+11-28 08:25:11.061  6061  6061 D LifecycleMonitor: Lifecycle status change: com.shiftrovia.app.MainActivity@36a721e in: CREATED
+11-28 08:25:11.061  6061  6061 V ActivityScenario: Update currentActivityStage to CREATED, currentActivity=com.shiftrovia.app.MainActivity@36a721e
+11-28 08:25:11.062  6061  6061 D LifecycleMonitor: Lifecycle status change: com.shiftrovia.app.MainActivity@36a721e in: STARTED
+11-28 08:25:11.063  6061  6061 V ActivityScenario: Update currentActivityStage to STARTED, currentActivity=com.shiftrovia.app.MainActivity@36a721e
+11-28 08:25:11.063  6061  6061 D LifecycleMonitor: Lifecycle status change: com.shiftrovia.app.MainActivity@36a721e in: RESUMED
+11-28 08:25:11.063  6061  6061 V ActivityScenario: Update currentActivityStage to RESUMED, currentActivity=com.shiftrovia.app.MainActivity@36a721e
+11-28 08:25:11.184  6061  6061 I TextToSpeech: Sucessfully bound to com.google.android.tts
+11-28 08:25:11.205  6105  6105 I TTS.GoogleTTSService: Creating Google TTS service, version 22.10.313224691
+11-28 08:25:11.210  6105  6105 I TTS.VoiceDataManager: Downloading en-us ...
+11-28 08:25:11.210  6105  6105 W TTS.Dispatcher: No local or network voice found, failing dispatch
+11-28 08:25:11.213  6105  6105 I TTS.GoogleTTSServiceImp: currentLocale = en-US
+11-28 08:25:11.285   499   539 D ArtManagerInternalImpl: /data/misc/iorapd/com.shiftrovia.app/4/com.shiftrovia.app.MainActivity/compiled_traces/compiled_trace.pb doesn't exist
+11-28 08:25:11.285   499   539 I ActivityTaskManager: Displayed com.shiftrovia.app/.MainActivity: +249ms
+11-28 08:25:11.286   499   534 D EventSequenceValidator: Transition from ACTIVITY_LAUNCHED to ACTIVITY_FINISHED
+11-28 08:25:11.317  6061  6061 I TextToSpeech: Connected to ComponentInfo{com.google.android.tts/com.google.android.tts.service.GoogleTTSService}
+11-28 08:25:11.335  1830  2954 I PBSessionCacheImpl: Deleted sessionId[8050220969512360] from persistence.
+11-28 08:25:11.340  6105  6222 W TTS.Dispatcher: The requested voice is not available for this app identifier
+11-28 08:25:11.341  6105  6222 I TTS.GoogleTTSServiceImp: currentLocale = en-US
+11-28 08:25:11.342  6105  6222 W TTS.Dispatcher: The requested voice is not available for this app identifier
+11-28 08:25:11.342  6105  6222 I TTS.GoogleTTSServiceImp: For default lang en-us is name en-US-language (en-us-x-sfg-server)
+11-28 08:25:11.348  1830  2238 W SearchServiceCore: Abort, client detached.
+11-28 08:25:11.367  6061  6138 I TextToSpeech: Set up connection to ComponentInfo{com.google.android.tts/com.google.android.tts.service.GoogleTTSService}
+11-28 08:25:11.400  6061  6073 I .shiftrovia.ap: Background concurrent copying GC freed 556656(19MB) AllocSpace objects, 15(584KB) LOS objects, 49% free, 10MB/21MB, paused 17.001ms total 420.206ms
+11-28 08:25:11.447  6061  6075 W System  : A resource failed to call release.
+11-28 08:25:11.448  6061  6075 W System  : A resource failed to call dispose.
+11-28 08:25:11.469  1830  1830 D l       : setAvailableAccounts() 0 -> 0.
+11-28 08:25:11.469  1830  1830 D l       : availableAccounts hasn't changed, returning.
+11-28 08:25:11.470  1830  1830 D l       : modelLoaded
+11-28 08:25:11.543   499  6210 D HostConnection: HostConnection::get() New Host Connection established 0x7ba1b5511dd0, tid 6210
+11-28 08:25:11.547   499  6210 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID_EMU_vulkan ANDROID_EMU_deferred_vulkan_commands ANDROID_EMU_vulkan_null_optional_strings ANDROID_EMU_vulkan_create_resources_with_requirements ANDROID_EMU_YUV_Cache ANDROID_EMU_vulkan_ignored_handles ANDROID_EMU_has_shared_slots_host_memory_allocator ANDROID_EMU_vulkan_free_memory_sync ANDROID_EMU_vulkan_shader_float16_int8 ANDROID_EMU_vulkan_async_queue_submit ANDROID_EMU_sync_buffer_data ANDROID_EMU_vulkan_async_qsri ANDROID_EMU_read_color_buffer_dma ANDROID_EMU_hwc_color_transform ANDROID_EMU_hwc_display_power_mode GL_OES_EGL_image_external_essl3 GL_OES_vertex_array_object GL_KHR_texture_compression_astc_ldr ANDROID_EMU_host_side_tracing ANDROID_EMU_gles_max_version_3_0
+11-28 08:25:11.549   499  6210 D EGL_emulation: eglCreateContext: 0x7ba1a55bcd30: maj 3 min 0 rcv 3
+11-28 08:25:11.550   499  6210 D EGL_emulation: eglMakeCurrent: 0x7ba1a55bcd30: ver 3 0 (tinfo 0x7ba1455b6730) (first time)
+11-28 08:25:12.183   286   286 I Zygote  : Process 4708 exited due to signal 9 (Killed)
+11-28 08:25:12.186   286   286 I Zygote  : Process 5246 exited due to signal 9 (Killed)
+11-28 08:25:12.210   499   542 I libprocessgroup: Successfully killed process cgroup uid 10141 pid 5246 in 45ms
+11-28 08:25:12.210   499   542 I libprocessgroup: Successfully killed process cgroup uid 10117 pid 4708 in 0ms
+11-28 08:25:12.212   715   715 V KeyguardUpdateMonitor: onSubscriptionInfoChanged()
+11-28 08:25:12.212   715   715 V KeyguardUpdateMonitor: SubInfo:{id=1 iccId=89014103211118510720 simSlotIndex=0 carrierId=1 displayName=T-Mobile carrierName=T-Mobile nameSource=3 iconTint=-16746133 number=+15555215554 dataRoaming=0 iconBitmap=android.graphics.Bitmap@8a538cd mcc=310 mnc=260 countryIso=us isEmbedded=false nativeAccessRules=null cardString=89014103211118510720 cardId=-1 isOpportunistic=false groupUUID=null isGroupDisabled=false profileClass=-1 ehplmns=null hplmns=null subscriptionType=0 groupOwner=null carrierConfigAccessRules=null areUiccApplicationsEnabled=true}
+11-28 08:25:12.226  1054  1054 D Telephony: isEmergencyPreferredAccount: subId=1, activeData=1
+11-28 08:25:12.226  1054  1054 D Telephony: isEmergencyPreferredAccount: Device does not require preference.
+11-28 08:25:12.775  1569  1569 W SessionManager: SessionManager.beginSession():53 Try to begin an already begun session [INPUT_SESSION], end it first
+11-28 08:25:12.885  1569  1569 I KeyboardViewUtil: KeyboardViewUtil.getKeyboardHeightRatio():128 systemKeyboardHeightRatio:1.000000; userKeyboardHeightRatio:1.000000.
+11-28 08:25:12.885  1569  1569 I AndroidIME: AbstractIme.onActivate():84 LatinIme.onActivate() : EditorInfo = Package = com.shiftrovia.app : Type = Text : Learning = Enable : Suggestion = Show : AutoCorrection = Enable : Microphone = Show : NoPersonalizedLearning = Disable : AutoStartVoiceInput = Disable, IncognitoMode = false
+11-28 08:25:12.885  1569  1569 I Delight5Facilitator: Delight5Facilitator.initializeForIme():561 initializeForIme() : Locale = [en_US], layout = qwerty
+11-28 08:25:12.885  1569  1569 I VoiceInputManagerWrapper: VoiceInputManagerWrapper.cancelShutdown():55 cancelShutdown()
+11-28 08:25:12.886  1569  1569 I VoiceInputManagerWrapper: VoiceInputManagerWrapper.syncLanguagePacks():67 syncLanguagePacks()
+11-28 08:25:12.887  1569  6155 I SpeechFactory: SpeechRecognitionFactory.maybeScheduleAutoPackDownloadForFallback():160 maybeScheduleAutoPackDownloadForFallback()
+11-28 08:25:12.888  1569  6155 I FallbackOnDeviceRecognitionProvider: FallbackOnDeviceRecognitionProvider.maybeScheduleAutoPackDownload():197 maybeScheduleAutoPackDownload() for language tag en-US
+11-28 08:25:12.889  1569  1569 I KeyboardWrapper: KeyboardWrapper.consumeEvent():264 Skip consuming an event as current keyboard is deactivated (state=0, keyboard existence=true)
+11-28 08:25:12.903  1569  1569 I KeyboardViewHelper: KeyboardViewHelper.getView():164 Get view with height ratio:1.000000; experiment height ratio:1.000000.
+11-28 08:25:12.914  1569  1569 W KeyboardModeManager: KeyboardModeManager.setInputView():302 setInputView() : inputView = com.google.android.apps.inputmethod.libs.framework.core.InputView{c74bb6 V.E...... ......ID 0,0-1920,1092}
+11-28 08:25:12.915  1569  1569 I ConversationToQueryExtension: ConversationToQueryExtension.isEnabledForHostApp():252 Conv2Query not enabled due to current app [com.shiftrovia.app] not in whitelist
+11-28 08:25:12.915  1569  1569 I ConversationToQueryExtension: ConversationToQueryExtension.onActivate():162 onActivate() : Disabled by unsupported host app
+11-28 08:25:12.916  1569  1569 I VoiceImeExtension: VoiceImeExtension.shouldStartVoiceInputAutomatically():336 No private IME option set to start voice input.
+11-28 08:25:13.028  1569  1614 I PeriodicStatsRunner: PeriodicStatsRunner.call():180 call()
+11-28 08:25:13.028  1569  1614 I PeriodicStatsRunner: PeriodicStatsRunner.call():184 No submit PeriodicStats since input started.
+11-28 08:25:13.327  1569  1569 W InputConnectionWrapper: InputConnectionWrapper.recordDuration():1447 IPC IC_GET_TEXT_AFTER_CURSOR took 229 ms
+11-28 08:25:13.569  6061  6061 W IInputConnectionWrapper: beginBatchEdit on inactive InputConnection
+11-28 08:25:13.569  6061  6061 W IInputConnectionWrapper: endBatchEdit on inactive InputConnection
+11-28 08:25:13.579  1569  1569 W TooltipLifecycleManager: TooltipLifecycleManager.dismissTooltip():130 dismissTooltip(): tooltip with id inline_suggestion_tooltip not found in tooltipManager.
+11-28 08:25:13.580  1569  1569 W TooltipLifecycleManager: TooltipLifecycleManager.dismissTooltip():130 dismissTooltip(): tooltip with id inline_suggestion_tooltip not found in tooltipManager.
+11-28 08:25:13.580  1569  1569 I KeyboardWrapper: KeyboardWrapper.consumeEvent():264 Skip consuming an event as current keyboard is deactivated (state=0, keyboard existence=true)
+11-28 08:25:13.580  1569  1569 I VoiceInputManagerWrapper: VoiceInputManagerWrapper.shutdown():77 shutdown()
+11-28 08:25:13.581  1569  1569 I AndroidIME: AbstractIme.onDeactivate():161 LatinIme.onDeactivate()
+11-28 08:25:13.742  1569  1614 I PeriodicStatsRunner: PeriodicStatsRunner.call():180 call()
+11-28 08:25:13.742  1569  1614 I PeriodicStatsRunner: PeriodicStatsRunner.call():184 No submit PeriodicStats since input started.
+11-28 08:25:13.965  1569  1614 I PeriodicStatsRunner: PeriodicStatsRunner.call():180 call()
+11-28 08:25:13.965  1569  1614 I PeriodicStatsRunner: PeriodicStatsRunner.call():184 No submit PeriodicStats since input started.
+11-28 08:25:14.160  6061  6073 I .shiftrovia.ap: Background young concurrent copying GC freed 202009(7733KB) AllocSpace objects, 9(312KB) LOS objects, 32% free, 14MB/21MB, paused 20us total 243.018ms
+11-28 08:25:14.161  6061  6075 W System  : A resource failed to call release.
+11-28 08:25:14.200  1569  1569 W SessionManager: SessionManager.beginSession():53 Try to begin an already begun session [INPUT_SESSION], end it first
+11-28 08:25:14.287  1569  1569 I KeyboardViewUtil: KeyboardViewUtil.getKeyboardHeightRatio():128 systemKeyboardHeightRatio:1.000000; userKeyboardHeightRatio:1.000000.
+11-28 08:25:14.287  1569  1569 I AndroidIME: AbstractIme.onActivate():84 LatinIme.onActivate() : EditorInfo = Package = com.shiftrovia.app : Type = Text : Learning = Enable : Suggestion = Show : AutoCorrection = Enable : Microphone = Show : NoPersonalizedLearning = Disable : AutoStartVoiceInput = Disable, IncognitoMode = false
+11-28 08:25:14.287  1569  1569 I Delight5Facilitator: Delight5Facilitator.initializeForIme():561 initializeForIme() : Locale = [en_US], layout = qwerty
+11-28 08:25:14.287  1569  1569 I VoiceInputManagerWrapper: VoiceInputManagerWrapper.cancelShutdown():55 cancelShutdown()
+11-28 08:25:14.287  1569  1569 I VoiceInputManagerWrapper: VoiceInputManagerWrapper.syncLanguagePacks():67 syncLanguagePacks()
+11-28 08:25:14.291  1569  1569 I KeyboardWrapper: KeyboardWrapper.consumeEvent():264 Skip consuming an event as current keyboard is deactivated (state=0, keyboard existence=true)
+11-28 08:25:14.292  1569  6155 I SpeechFactory: SpeechRecognitionFactory.maybeScheduleAutoPackDownloadForFallback():160 maybeScheduleAutoPackDownloadForFallback()
+11-28 08:25:14.292  1569  6155 I FallbackOnDeviceRecognitionProvider: FallbackOnDeviceRecognitionProvider.maybeScheduleAutoPackDownload():197 maybeScheduleAutoPackDownload() for language tag en-US
+11-28 08:25:14.307  1569  1569 W KeyboardModeManager: KeyboardModeManager.setInputView():302 setInputView() : inputView = com.google.android.apps.inputmethod.libs.framework.core.InputView{c74bb6 V.E...... ......ID 0,0-1920,1092}
+11-28 08:25:14.308  1569  1569 I ConversationToQueryExtension: ConversationToQueryExtension.isEnabledForHostApp():252 Conv2Query not enabled due to current app [com.shiftrovia.app] not in whitelist
+11-28 08:25:14.308  1569  1569 I ConversationToQueryExtension: ConversationToQueryExtension.onActivate():162 onActivate() : Disabled by unsupported host app
+11-28 08:25:14.308  1569  1569 I VoiceImeExtension: VoiceImeExtension.shouldStartVoiceInputAutomatically():336 No private IME option set to start voice input.
+11-28 08:25:14.568  1569  1569 W InputConnectionWrapper: InputConnectionWrapper.recordDuration():1447 IPC IC_GET_TEXT_AFTER_CURSOR took 123 ms
+11-28 08:25:14.800   420   420 I perfetto: probes_producer.cc:329  Producer stop (id=6)
+11-28 08:25:14.802   420   420 I perfetto: ftrace_procfs.cc:183    disabled ftrace
+11-28 08:25:14.803   422   422 E libc    : The property "ro.build.fingerprint" has a value with length 92 that is too large for __system_property_get()/__system_property_read(); use __system_property_read_callback() instead.
+11-28 08:25:14.805   422   422 I perfetto: ng_service_impl.cc:1948 Tracing session 6 ended, total sessions:0
+11-28 08:25:14.872  1569  1569 E InputContextLock: InputContextLock.maybeTrackAcquireLockTime():29 Acquire InputContextLock takes 6 ms, mainThreadForSure=true.
+11-28 08:25:14.982  1569  1569 W SessionManager: SessionManager.beginSession():53 Try to begin an already begun session [INPUT_SESSION], end it first
+11-28 08:25:14.982  1569  1569 W SessionManager: SessionManager.endSession():96 Child session [INPUT_VIEW_SESSION] is not ended while ending session [{IME_SESSION=1795854314287, TRAINING_CACHE_SESSION=1795854314287, INPUT_VIEW_SESSION=1795854314201, INPUT_SESSION=1795854314200}], ending it now.
+11-28 08:25:14.982  1569  1569 W SessionManager: SessionManager.endSession():96 Child session [IME_SESSION] is not ended while ending session [{IME_SESSION=1795854314287, TRAINING_CACHE_SESSION=1795854314287, INPUT_VIEW_SESSION=1795854314201, INPUT_SESSION=1795854314200}], ending it now.
+11-28 08:25:14.982  1569  1569 W SessionManager: SessionManager.endSession():96 Child session [TRAINING_CACHE_SESSION] is not ended while ending session [{IME_SESSION=1795854314287, TRAINING_CACHE_SESSION=1795854314287, INPUT_VIEW_SESSION=1795854314201, INPUT_SESSION=1795854314200}], ending it now.
+11-28 08:25:15.032  1569  1569 I KeyboardViewUtil: KeyboardViewUtil.getKeyboardHeightRatio():128 systemKeyboardHeightRatio:1.000000; userKeyboardHeightRatio:1.000000.
+11-28 08:25:15.032  1569  1569 W TooltipLifecycleManager: TooltipLifecycleManager.dismissTooltip():130 dismissTooltip(): tooltip with id inline_suggestion_tooltip not found in tooltipManager.
+11-28 08:25:15.032  1569  1569 W TooltipLifecycleManager: TooltipLifecycleManager.dismissTooltip():130 dismissTooltip(): tooltip with id inline_suggestion_tooltip not found in tooltipManager.
+11-28 08:25:15.033  1569  1569 I KeyboardWrapper: KeyboardWrapper.consumeEvent():264 Skip consuming an event as current keyboard is deactivated (state=0, keyboard existence=true)
+11-28 08:25:15.033  1569  1569 I VoiceInputManagerWrapper: VoiceInputManagerWrapper.shutdown():77 shutdown()
+11-28 08:25:15.033  1569  1569 W SessionManager: SessionManager.endSession():88 Try to end a not begun session [TRAINING_CACHE_SESSION].
+11-28 08:25:15.033  1569  1569 I AndroidIME: AbstractIme.onDeactivate():161 LatinIme.onDeactivate()
+11-28 08:25:15.035  1569  1569 W SessionManager: SessionManager.endSession():88 Try to end a not begun session [IME_SESSION].
+11-28 08:25:15.035  1569  1569 I AndroidIME: AbstractIme.onActivate():84 LatinIme.onActivate() : EditorInfo = Package = com.shiftrovia.app : Type = Text : Learning = Enable : Suggestion = Show : AutoCorrection = Enable : Microphone = Show : NoPersonalizedLearning = Disable : AutoStartVoiceInput = Disable, IncognitoMode = false
+11-28 08:25:15.036  1569  1569 I Delight5Facilitator: Delight5Facilitator.initializeForIme():561 initializeForIme() : Locale = [en_US], layout = qwerty
+11-28 08:25:15.036  1569  1569 I VoiceInputManagerWrapper: VoiceInputManagerWrapper.cancelShutdown():55 cancelShutdown()
+11-28 08:25:15.036  1569  1569 I VoiceInputManagerWrapper: VoiceInputManagerWrapper.syncLanguagePacks():67 syncLanguagePacks()
+11-28 08:25:15.036  1569  6155 I SpeechFactory: SpeechRecognitionFactory.maybeScheduleAutoPackDownloadForFallback():160 maybeScheduleAutoPackDownloadForFallback()
+11-28 08:25:15.036  1569  6155 I FallbackOnDeviceRecognitionProvider: FallbackOnDeviceRecognitionProvider.maybeScheduleAutoPackDownload():197 maybeScheduleAutoPackDownload() for language tag en-US
+11-28 08:25:15.039  1569  1569 I KeyboardWrapper: KeyboardWrapper.consumeEvent():264 Skip consuming an event as current keyboard is deactivated (state=0, keyboard existence=true)
+11-28 08:25:15.073  1569  1569 W KeyboardModeManager: KeyboardModeManager.setInputView():302 setInputView() : inputView = com.google.android.apps.inputmethod.libs.framework.core.InputView{c74bb6 V.E...... ......ID 0,0-1920,1092}
+11-28 08:25:15.073  1569  1569 I ConversationToQueryExtension: ConversationToQueryExtension.isEnabledForHostApp():252 Conv2Query not enabled due to current app [com.shiftrovia.app] not in whitelist
+11-28 08:25:15.073  1569  1569 I ConversationToQueryExtension: ConversationToQueryExtension.onActivate():162 onActivate() : Disabled by unsupported host app
+11-28 08:25:15.074  1569  1569 I VoiceImeExtension: VoiceImeExtension.shouldStartVoiceInputAutomatically():336 No private IME option set to start voice input.
+11-28 08:25:15.396  6105  6135 I SP      : Sync for en-us succeeded in 10481 ms: {added: [en-us-x-afh-r19, en-us-x-fis-r19, en-us-x-hol-r19, en-us-x-iod-r19, en-us-x-iof-r19, en-us-x-ioh-r19, en-us-x-ioj-r19, en-us-x-jmp-r19, en-us-x-sfg-r19, en-us-x-tme-r19, en-us-x-tpd-r19], metadata: false
+11-28 08:25:15.444  1569  1569 W SessionManager: SessionManager.beginSession():53 Try to begin an already begun session [INPUT_SESSION], end it first
+11-28 08:25:15.444  1569  1569 W SessionManager: SessionManager.endSession():96 Child session [INPUT_VIEW_SESSION] is not ended while ending session [{IME_SESSION=1795854315035, TRAINING_CACHE_SESSION=1795854315036, INPUT_VIEW_SESSION=1795854314997, INPUT_SESSION=1795854314982}], ending it now.
+11-28 08:25:15.444  1569  1569 W SessionManager: SessionManager.endSession():96 Child session [IME_SESSION] is not ended while ending session [{IME_SESSION=1795854315035, TRAINING_CACHE_SESSION=1795854315036, INPUT_VIEW_SESSION=1795854314997, INPUT_SESSION=1795854314982}], ending it now.
+11-28 08:25:15.444  1569  1569 W SessionManager: SessionManager.endSession():96 Child session [TRAINING_CACHE_SESSION] is not ended while ending session [{IME_SESSION=1795854315035, TRAINING_CACHE_SESSION=1795854315036, INPUT_VIEW_SESSION=1795854314997, INPUT_SESSION=1795854314982}], ending it now.
+11-28 08:25:15.466  1569  1614 I PeriodicStatsRunner: PeriodicStatsRunner.call():180 call()
+11-28 08:25:15.466  1569  1614 I PeriodicStatsRunner: PeriodicStatsRunner.call():184 No submit PeriodicStats since input started.
+11-28 08:25:15.486  6061  6061 W IInputConnectionWrapper: beginBatchEdit on inactive InputConnection
+11-28 08:25:15.486  6061  6061 W IInputConnectionWrapper: endBatchEdit on inactive InputConnection
+11-28 08:25:15.494  1569  1569 I KeyboardViewUtil: KeyboardViewUtil.getKeyboardHeightRatio():128 systemKeyboardHeightRatio:1.000000; userKeyboardHeightRatio:1.000000.
+11-28 08:25:15.495  1569  1569 W TooltipLifecycleManager: TooltipLifecycleManager.dismissTooltip():130 dismissTooltip(): tooltip with id inline_suggestion_tooltip not found in tooltipManager.
+11-28 08:25:15.495  1569  1569 W TooltipLifecycleManager: TooltipLifecycleManager.dismissTooltip():130 dismissTooltip(): tooltip with id inline_suggestion_tooltip not found in tooltipManager.
+11-28 08:25:15.496  1569  1569 I KeyboardWrapper: KeyboardWrapper.consumeEvent():264 Skip consuming an event as current keyboard is deactivated (state=0, keyboard existence=true)
+11-28 08:25:15.496  1569  1569 I VoiceInputManagerWrapper: VoiceInputManagerWrapper.shutdown():77 shutdown()
+11-28 08:25:15.496  1569  1569 W SessionManager: SessionManager.endSession():88 Try to end a not begun session [TRAINING_CACHE_SESSION].
+11-28 08:25:15.496  1569  1569 I AndroidIME: AbstractIme.onDeactivate():161 LatinIme.onDeactivate()
+11-28 08:25:15.496  1569  1569 W SessionManager: SessionManager.endSession():88 Try to end a not begun session [IME_SESSION].
+11-28 08:25:15.496  1569  1569 I AndroidIME: AbstractIme.onActivate():84 LatinIme.onActivate() : EditorInfo = Package = com.shiftrovia.app : Type = Text : Learning = Enable : Suggestion = Show : AutoCorrection = Enable : Microphone = Show : NoPersonalizedLearning = Disable : AutoStartVoiceInput = Disable, IncognitoMode = false
+11-28 08:25:15.496  1569  1569 I Delight5Facilitator: Delight5Facilitator.initializeForIme():561 initializeForIme() : Locale = [en_US], layout = qwerty
+11-28 08:25:15.497  1569  1569 I VoiceInputManagerWrapper: VoiceInputManagerWrapper.cancelShutdown():55 cancelShutdown()
+11-28 08:25:15.497  1569  1569 I VoiceInputManagerWrapper: VoiceInputManagerWrapper.syncLanguagePacks():67 syncLanguagePacks()
+11-28 08:25:15.498  1569  1569 I KeyboardWrapper: KeyboardWrapper.consumeEvent():264 Skip consuming an event as current keyboard is deactivated (state=0, keyboard existence=true)
+11-28 08:25:15.498  1569  6155 I SpeechFactory: SpeechRecognitionFactory.maybeScheduleAutoPackDownloadForFallback():160 maybeScheduleAutoPackDownloadForFallback()
+11-28 08:25:15.499  1569  6155 I FallbackOnDeviceRecognitionProvider: FallbackOnDeviceRecognitionProvider.maybeScheduleAutoPackDownload():197 maybeScheduleAutoPackDownload() for language tag en-US
+11-28 08:25:15.522  1569  1569 W KeyboardModeManager: KeyboardModeManager.setInputView():302 setInputView() : inputView = com.google.android.apps.inputmethod.libs.framework.core.InputView{c74bb6 V.E...... ......ID 0,0-1920,1092}
+11-28 08:25:15.523  1569  1569 I ConversationToQueryExtension: ConversationToQueryExtension.isEnabledForHostApp():252 Conv2Query not enabled due to current app [com.shiftrovia.app] not in whitelist
+11-28 08:25:15.523  1569  1569 I ConversationToQueryExtension: ConversationToQueryExtension.onActivate():162 onActivate() : Disabled by unsupported host app
+11-28 08:25:15.523  1569  1569 I VoiceImeExtension: VoiceImeExtension.shouldStartVoiceInputAutomatically():336 No private IME option set to start voice input.
+11-28 08:25:15.667  6105  6135 I SP      : GC for 'en-us' (<bpi@a154fe6 number=10 name=POST_SYNC_GC>) with ttl of 0 ms took 0 ms (0/0/0)
+11-28 08:25:15.667  6105  6131 I TTS.VoiceDataDownloader: Superpack download completed.
+11-28 08:25:15.667  6105  6131 I TTS.VoiceDataDownloader: Download en-us Success true
+11-28 08:25:15.668  6105  6131 I TTS.VoiceDataManager: Downloaded voice en-us
+11-28 08:25:15.683  6105  6131 I TTS.VoiceDataDownloader: getAvailableVoicesInfo en-us
+11-28 08:25:15.684  6105  6131 I TTS.VoiceGenerator: Cache cleared
+11-28 08:25:15.818  1569  1569 W SessionManager: SessionManager.beginSession():53 Try to begin an already begun session [INPUT_SESSION], end it first
+11-28 08:25:15.818  1569  1569 W SessionManager: SessionManager.endSession():96 Child session [INPUT_VIEW_SESSION] is not ended while ending session [{IME_SESSION=1795854315496, TRAINING_CACHE_SESSION=1795854315496, INPUT_VIEW_SESSION=1795854315446, INPUT_SESSION=1795854315444}], ending it now.
+11-28 08:25:15.818  1569  1569 W SessionManager: SessionManager.endSession():96 Child session [IME_SESSION] is not ended while ending session [{IME_SESSION=1795854315496, TRAINING_CACHE_SESSION=1795854315496, INPUT_VIEW_SESSION=1795854315446, INPUT_SESSION=1795854315444}], ending it now.
+11-28 08:25:15.818  1569  1569 W SessionManager: SessionManager.endSession():96 Child session [TRAINING_CACHE_SESSION] is not ended while ending session [{IME_SESSION=1795854315496, TRAINING_CACHE_SESSION=1795854315496, INPUT_VIEW_SESSION=1795854315446, INPUT_SESSION=1795854315444}], ending it now.
+11-28 08:25:15.833  6061  6061 W IInputConnectionWrapper: beginBatchEdit on inactive InputConnection
+11-28 08:25:15.833  6061  6061 W IInputConnectionWrapper: endBatchEdit on inactive InputConnection
+11-28 08:25:15.851  1569  1569 I KeyboardViewUtil: KeyboardViewUtil.getKeyboardHeightRatio():128 systemKeyboardHeightRatio:1.000000; userKeyboardHeightRatio:1.000000.
+11-28 08:25:15.853  1569  1569 W TooltipLifecycleManager: TooltipLifecycleManager.dismissTooltip():130 dismissTooltip(): tooltip with id inline_suggestion_tooltip not found in tooltipManager.
+11-28 08:25:15.854  1569  1569 W TooltipLifecycleManager: TooltipLifecycleManager.dismissTooltip():130 dismissTooltip(): tooltip with id inline_suggestion_tooltip not found in tooltipManager.
+11-28 08:25:15.855  1569  1569 I KeyboardWrapper: KeyboardWrapper.consumeEvent():264 Skip consuming an event as current keyboard is deactivated (state=0, keyboard existence=true)
+11-28 08:25:15.855  1569  1569 I VoiceInputManagerWrapper: VoiceInputManagerWrapper.shutdown():77 shutdown()
+11-28 08:25:15.855  1569  1569 W SessionManager: SessionManager.endSession():88 Try to end a not begun session [TRAINING_CACHE_SESSION].
+11-28 08:25:15.855  1569  1569 I AndroidIME: AbstractIme.onDeactivate():161 LatinIme.onDeactivate()
+11-28 08:25:15.861  1569  1614 I PeriodicStatsRunner: PeriodicStatsRunner.call():180 call()
+11-28 08:25:15.861  1569  1614 I PeriodicStatsRunner: PeriodicStatsRunner.call():184 No submit PeriodicStats since input started.
+11-28 08:25:15.862  1569  1569 W SessionManager: SessionManager.endSession():88 Try to end a not begun session [IME_SESSION].
+11-28 08:25:15.862  1569  1569 I AndroidIME: AbstractIme.onActivate():84 LatinIme.onActivate() : EditorInfo = Package = com.shiftrovia.app : Type = Text : Learning = Enable : Suggestion = Show : AutoCorrection = Enable : Microphone = Show : NoPersonalizedLearning = Disable : AutoStartVoiceInput = Disable, IncognitoMode = false
+11-28 08:25:15.862  1569  1569 I Delight5Facilitator: Delight5Facilitator.initializeForIme():561 initializeForIme() : Locale = [en_US], layout = qwerty
+11-28 08:25:15.862  1569  1569 I VoiceInputManagerWrapper: VoiceInputManagerWrapper.cancelShutdown():55 cancelShutdown()
+11-28 08:25:15.862  1569  1569 I VoiceInputManagerWrapper: VoiceInputManagerWrapper.syncLanguagePacks():67 syncLanguagePacks()
+11-28 08:25:15.864  1569  1569 I KeyboardWrapper: KeyboardWrapper.consumeEvent():264 Skip consuming an event as current keyboard is deactivated (state=0, keyboard existence=true)
+11-28 08:25:15.864  1569  6155 I SpeechFactory: SpeechRecognitionFactory.maybeScheduleAutoPackDownloadForFallback():160 maybeScheduleAutoPackDownloadForFallback()
+11-28 08:25:15.864  1569  6155 I FallbackOnDeviceRecognitionProvider: FallbackOnDeviceRecognitionProvider.maybeScheduleAutoPackDownload():197 maybeScheduleAutoPackDownload() for language tag en-US
+11-28 08:25:15.878  1569  1569 W KeyboardModeManager: KeyboardModeManager.setInputView():302 setInputView() : inputView = com.google.android.apps.inputmethod.libs.framework.core.InputView{c74bb6 V.E...... ......ID 0,0-1920,1092}
+11-28 08:25:15.878  1569  1569 I ConversationToQueryExtension: ConversationToQueryExtension.isEnabledForHostApp():252 Conv2Query not enabled due to current app [com.shiftrovia.app] not in whitelist
+11-28 08:25:15.878  1569  1569 I ConversationToQueryExtension: ConversationToQueryExtension.onActivate():162 onActivate() : Disabled by unsupported host app
+11-28 08:25:15.878  1569  1569 I VoiceImeExtension: VoiceImeExtension.shouldStartVoiceInputAutomatically():336 No private IME option set to start voice input.
+11-28 08:25:16.325  1569  1614 I PeriodicStatsRunner: PeriodicStatsRunner.call():180 call()
+11-28 08:25:16.325  1569  1614 I PeriodicStatsRunner: PeriodicStatsRunner.call():184 No submit PeriodicStats since input started.
+11-28 08:25:16.549   286   286 I Zygote  : Process 5159 exited due to signal 9 (Killed)
+11-28 08:25:16.584   499   542 I libprocessgroup: Successfully killed process cgroup uid 10112 pid 5159 in 44ms
+11-28 08:25:17.007  1569  1569 W TooltipLifecycleManager: TooltipLifecycleManager.dismissTooltip():130 dismissTooltip(): tooltip with id inline_suggestion_tooltip not found in tooltipManager.
+11-28 08:25:17.007  1569  1569 W TooltipLifecycleManager: TooltipLifecycleManager.dismissTooltip():130 dismissTooltip(): tooltip with id inline_suggestion_tooltip not found in tooltipManager.
+11-28 08:25:17.008  1569  1569 I KeyboardWrapper: KeyboardWrapper.consumeEvent():264 Skip consuming an event as current keyboard is deactivated (state=0, keyboard existence=true)
+11-28 08:25:17.008  1569  1569 I VoiceInputManagerWrapper: VoiceInputManagerWrapper.shutdown():77 shutdown()
+11-28 08:25:17.008  1569  1569 I AndroidIME: AbstractIme.onDeactivate():161 LatinIme.onDeactivate()
+11-28 08:25:17.149  1569  1614 I PeriodicStatsRunner: PeriodicStatsRunner.call():180 call()
+11-28 08:25:17.149  1569  1614 I PeriodicStatsRunner: PeriodicStatsRunner.call():184 No submit PeriodicStats since input started.
+11-28 08:25:17.606  1569  1614 I PeriodicStatsRunner: PeriodicStatsRunner.call():180 call()
+11-28 08:25:17.606  1569  1614 I PeriodicStatsRunner: PeriodicStatsRunner.call():184 No submit PeriodicStats since input started.
+11-28 08:25:17.699  6061  6075 W System  : A resource failed to call release.
+11-28 08:25:17.812  1569  1614 I PeriodicStatsRunner: PeriodicStatsRunner.call():180 call()
+11-28 08:25:17.812  1569  1614 I PeriodicStatsRunner: PeriodicStatsRunner.call():184 No submit PeriodicStats since input started.
+11-28 08:25:18.014  1369  6232 I Vision  : Requesting optional module download of ocr.
+11-28 08:25:18.014  1369  6232 I Vision  : Checking for download completion for 171436 -- ocr
+11-28 08:25:18.619  1569  1614 I PeriodicStatsRunner: PeriodicStatsRunner.call():180 call()
+11-28 08:25:18.620  1569  1614 I PeriodicStatsRunner: PeriodicStatsRunner.call():184 No submit PeriodicStats since input started.
+11-28 08:25:18.662  1569  1569 W SessionManager: SessionManager.beginSession():53 Try to begin an already begun session [INPUT_SESSION], end it first
+11-28 08:25:18.722  1569  1569 I KeyboardViewUtil: KeyboardViewUtil.getKeyboardHeightRatio():128 systemKeyboardHeightRatio:1.000000; userKeyboardHeightRatio:1.000000.
+11-28 08:25:18.722  1569  1569 I AndroidIME: AbstractIme.onActivate():84 LatinIme.onActivate() : EditorInfo = Package = com.shiftrovia.app : Type = Text : Learning = Enable : Suggestion = Show : AutoCorrection = Enable : Microphone = Show : NoPersonalizedLearning = Disable : AutoStartVoiceInput = Disable, IncognitoMode = false
+11-28 08:25:18.722  1569  1569 I Delight5Facilitator: Delight5Facilitator.initializeForIme():561 initializeForIme() : Locale = [en_US], layout = qwerty
+11-28 08:25:18.722  1569  1569 I VoiceInputManagerWrapper: VoiceInputManagerWrapper.cancelShutdown():55 cancelShutdown()
+11-28 08:25:18.722  1569  1569 I VoiceInputManagerWrapper: VoiceInputManagerWrapper.syncLanguagePacks():67 syncLanguagePacks()
+11-28 08:25:18.723  1569  6155 I SpeechFactory: SpeechRecognitionFactory.maybeScheduleAutoPackDownloadForFallback():160 maybeScheduleAutoPackDownloadForFallback()
+11-28 08:25:18.723  1569  6155 I FallbackOnDeviceRecognitionProvider: FallbackOnDeviceRecognitionProvider.maybeScheduleAutoPackDownload():197 maybeScheduleAutoPackDownload() for language tag en-US
+11-28 08:25:18.725  1569  1569 I KeyboardWrapper: KeyboardWrapper.consumeEvent():264 Skip consuming an event as current keyboard is deactivated (state=0, keyboard existence=true)
+11-28 08:25:18.732  1569  1569 W KeyboardModeManager: KeyboardModeManager.setInputView():302 setInputView() : inputView = com.google.android.apps.inputmethod.libs.framework.core.InputView{c74bb6 V.E...... ......ID 0,0-1920,1092}
+11-28 08:25:18.732  1569  1569 I ConversationToQueryExtension: ConversationToQueryExtension.isEnabledForHostApp():252 Conv2Query not enabled due to current app [com.shiftrovia.app] not in whitelist
+11-28 08:25:18.732  1569  1569 I ConversationToQueryExtension: ConversationToQueryExtension.onActivate():162 onActivate() : Disabled by unsupported host app
+11-28 08:25:18.732  1569  1569 I VoiceImeExtension: VoiceImeExtension.shouldStartVoiceInputAutomatically():336 No private IME option set to start voice input.
+11-28 08:25:18.838   286   286 I Zygote  : Process 4563 exited due to signal 9 (Killed)
+11-28 08:25:18.866   499   542 I libprocessgroup: Successfully killed process cgroup uid 10115 pid 4563 in 96ms
+11-28 08:25:18.879  5549  5549 I GH.CAR  : onDestroy
+11-28 08:25:18.879  5549  5549 I GH.CAR  : tearDown()
+11-28 08:25:18.879  5549  5549 I GH.DelegateMngCarSvc: tearDown()
+11-28 08:25:18.882  5549  5630 I GH.DelegateICarSupplier: Calling release callback on delegate com.google.android.gms.car.DelegatingCarServiceBinder@d291e75
+11-28 08:25:18.883  5549  5630 I GH.DelegateICarSupplier: Releasing delegate ICar.
+11-28 08:25:18.918  5549  5630 I GH.DelegateICarSupplier: Logging successful delegate lifespan (61407 ms). Acquisition (69 ms). [Generation: 1]
+11-28 08:25:19.023  1569  1569 W InputConnectionWrapper: InputConnectionWrapper.recordDuration():1447 IPC IC_GET_TEXT_AFTER_CURSOR took 160 ms
+11-28 08:25:19.053  1569  1614 I PeriodicStatsRunner: PeriodicStatsRunner.call():180 call()
+11-28 08:25:19.053  1569  1614 I PeriodicStatsRunner: PeriodicStatsRunner.call():184 No submit PeriodicStats since input started.
+11-28 08:25:19.193  1569  1614 I PeriodicStatsRunner: PeriodicStatsRunner.call():180 call()
+11-28 08:25:19.193  1569  1614 I PeriodicStatsRunner: PeriodicStatsRunner.call():184 No submit PeriodicStats since input started.
+11-28 08:25:19.355  1569  1569 W TooltipLifecycleManager: TooltipLifecycleManager.dismissTooltip():130 dismissTooltip(): tooltip with id inline_suggestion_tooltip not found in tooltipManager.
+11-28 08:25:19.355  1569  1569 W TooltipLifecycleManager: TooltipLifecycleManager.dismissTooltip():130 dismissTooltip(): tooltip with id inline_suggestion_tooltip not found in tooltipManager.
+11-28 08:25:19.356  1569  1569 I KeyboardWrapper: KeyboardWrapper.consumeEvent():264 Skip consuming an event as current keyboard is deactivated (state=0, keyboard existence=true)
+11-28 08:25:19.356  1569  1569 I VoiceInputManagerWrapper: VoiceInputManagerWrapper.shutdown():77 shutdown()
+11-28 08:25:19.356  1569  1569 I AndroidIME: AbstractIme.onDeactivate():161 LatinIme.onDeactivate()
+11-28 08:25:19.545   499   534 D EventSequenceValidator: Transition from ACTIVITY_FINISHED to INTENT_STARTED
+11-28 08:25:19.546   422   422 I perfetto: ing_service_impl.cc:758 Configured tracing session 7, #sources:1, duration:5000 ms, #buffers:1, total buffer size:4096 KB, total sessions:1, uid:1071 session name: ""
+11-28 08:25:19.547   420   420 I perfetto: probes_producer.cc:230  Ftrace setup (target_buf=7)
+11-28 08:25:19.549   499   534 D EventSequenceValidator: Transition from INTENT_STARTED to ACTIVITY_LAUNCHED
+11-28 08:25:19.549  6061  6061 D LifecycleMonitor: Lifecycle status change: com.shiftrovia.app.MainActivity@36a721e in: PAUSED
+11-28 08:25:19.550  6061  6061 V ActivityScenario: Update currentActivityStage to PAUSED, currentActivity=com.shiftrovia.app.MainActivity@36a721e
+11-28 08:25:19.583   420   420 I perfetto: ftrace_procfs.cc:176    enabled ftrace
+11-28 08:25:19.612   499   534 D EventSequenceValidator: Transition from ACTIVITY_LAUNCHED to ACTIVITY_CANCELLED
+11-28 08:25:19.828  1830  2238 W ThreadPoolDumper: Queue length for executor EventBus is now 11. Perhaps some tasks are too long, or the pool is too small.
+11-28 08:25:19.850  1830  2247 W LocationOracle: No location history returned by ContextManager
+11-28 08:25:19.898  1161  2868 W GCoreFlp: No location to return for getLastLocation()
+11-28 08:25:19.915   499  6210 D HostConnection: HostConnection::get() New Host Connection established 0x7ba1b5511dd0, tid 6210
+11-28 08:25:19.952   346   346 E Layer   : [Surface(name=Task=11)/@0xaf8e5af - animation-leash#0] No local sync point found
+11-28 08:25:19.953   346   346 E Layer   : [Surface(name=Task=11)/@0xaf8e5af - animation-leash#0] No local sync point found
+11-28 08:25:19.953   346   346 E Layer   : [Surface(name=Task=1)/@0xb4831ef - animation-leash#0] No local sync point found
+11-28 08:25:19.953   346   346 E Layer   : [Surface(name=Task=1)/@0xb4831ef - animation-leash#0] No local sync point found
+11-28 08:25:19.962   499  6210 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID_EMU_vulkan ANDROID_EMU_deferred_vulkan_commands ANDROID_EMU_vulkan_null_optional_strings ANDROID_EMU_vulkan_create_resources_with_requirements ANDROID_EMU_YUV_Cache ANDROID_EMU_vulkan_ignored_handles ANDROID_EMU_has_shared_slots_host_memory_allocator ANDROID_EMU_vulkan_free_memory_sync ANDROID_EMU_vulkan_shader_float16_int8 ANDROID_EMU_vulkan_async_queue_submit ANDROID_EMU_sync_buffer_data ANDROID_EMU_vulkan_async_qsri ANDROID_EMU_read_color_buffer_dma ANDROID_EMU_hwc_color_transform ANDROID_EMU_hwc_display_power_mode GL_OES_EGL_image_external_essl3 GL_OES_vertex_array_object GL_KHR_texture_compression_astc_ldr ANDROID_EMU_host_side_tracing ANDROID_EMU_gles_max_version_3_0
+11-28 08:25:20.008  6061  6061 D LifecycleMonitor: Lifecycle status change: com.shiftrovia.app.MainActivity@36a721e in: STOPPED
+11-28 08:25:20.008  6061  6061 V ActivityScenario: Update currentActivityStage to STOPPED, currentActivity=com.shiftrovia.app.MainActivity@36a721e
+11-28 08:25:20.019  1830  1830 I BgTaskExecutorImpl: Starting EXCLUSIVE background task TNG_MINUS_ONE_SYNC.
+11-28 08:25:20.046   499  6210 D EGL_emulation: eglCreateContext: 0x7ba1a5593040: maj 3 min 0 rcv 3
+11-28 08:25:20.049  1830  2247 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.googlequicksearchbox/files/sharedminusonemodule/shared/SharedMinusOneData.pb.tmp
+11-28 08:25:20.059  1830  2238 I TngMinusOneSync: Syncing TNG:-1
+11-28 08:25:20.073   499  6210 D EGL_emulation: eglMakeCurrent: 0x7ba1a5593040: ver 3 0 (tinfo 0x7ba1455b6730) (first time)
+11-28 08:25:20.170  6061  6061 D LifecycleMonitor: Lifecycle status change: com.shiftrovia.app.MainActivity@36a721e in: DESTROYED
+11-28 08:25:20.171  6061  6061 V ActivityScenario: Update currentActivityStage to DESTROYED, currentActivity=null
+11-28 08:25:20.228  6061  6081 D IdlingRegistry: Unregistering idling resources: [androidx.compose.ui.test.EspressoLink@fc2a596]
+11-28 08:25:20.230  6061  6081 I TestRunner: finished: allAllowanceEntriesAreEditableAndHistoricalCurrencyAndSnapshotsSurvive(com.shiftrovia.app.AllowanceAssistantUiTest)

@@ -2,9 +2,9 @@
   "locale": "en-AU",
   "reviewStatus": "NOT TESTED",
   "publication": "Do not publish. Financial terminology, regional wording, trademark and physical Fire compatibility require approval.",
-  "displayTitle": "Shiftrovia · Calendar · Payslips",
+  "displayTitle": "Shiftrovia - Calendar - Payslips",
   "shortDescription": "Record working hours, overtime and allowances. Compare your recorded gross earnings with the figures on your payslip.",
-  "longDescription": "Record working hours, overtime and allowances. Compare your recorded gross earnings with the figures on your payslip.\n\nPlan every shift with confidence\nSee hours, overtime and allowances\nMake sense of pay differences\nFollow the calculation behind your pay\nPlan repeating shifts and leave\n\nA difference is a reason to review your records, not proof of underpayment or wrongdoing.\n\nVoice uses an installed speech provider, which may send your speech to its own service. Only start it if you agree to that provider’s handling. Shift and payslip records are not supplied. Touch controls remain available.\n\nTimesheet earnings use completed records only and remain estimates. Calendar export includes recorded upcoming shifts. Exports may contain private work information.",
+  "longDescription": "Record working hours, overtime and allowances. Compare your recorded gross earnings with the figures on your payslip.\n\nPlan every shift with confidence\nSee hours, overtime and allowances\nMake sense of pay differences\nFollow the calculation behind your pay\nPlan repeating shifts and leave\n\nEstimates depend on your records. Enter payslip figures manually. A difference is a reason to review your records, not proof of underpayment. No tax calculation or legal entitlement is inferred.",
   "featureBullets": [
     "Plan every shift with confidence",
     "See hours, overtime and allowances",
@@ -24,7 +24,7 @@
   "screenshots": "../../screenshots/en-AU/ — eight actual native compositions; editorial approval pending.",
   "limitsChecked": {
     "shortDescriptionBytes": 117,
-    "longDescriptionCharacters": 766,
+    "longDescriptionCharacters": 483,
     "featureBullets": 5
   },
   "requirementsSource": "https://developer.amazon.com/docs/app-submission/add-store-listing-information"

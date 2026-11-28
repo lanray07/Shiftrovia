@@ -1,0 +1,24 @@
+11-28 08:25:22.708  6061  6081 I TestRunner: started: encryptedRestorePreservesFinancialSnapshotsAndRekeysDocuments(com.shiftrovia.app.BackupTest)
+11-28 08:25:22.727   429   429 I keystore: del USRPKEY_shiftrovia_documents 10167
+11-28 08:25:22.728   429   429 I keystore: del USRSKEY_shiftrovia_documents 10167
+11-28 08:25:22.728   429   429 I keystore: del USRCERT_shiftrovia_documents 10167
+11-28 08:25:22.728   429   429 I keystore: del CACERT_shiftrovia_documents 10167
+11-28 08:25:22.842  1569  1614 I PeriodicStatsRunner: PeriodicStatsRunner.call():180 call()
+11-28 08:25:22.842  1569  1614 I PeriodicStatsRunner: PeriodicStatsRunner.call():184 No submit PeriodicStats since input started.
+11-28 08:25:22.926   499   528 D WifiNl80211Manager: Scan result ready event
+11-28 08:25:22.926   499   528 D WifiNative: Scan result ready event
+11-28 08:25:23.206  1569  1614 I PeriodicStatsRunner: PeriodicStatsRunner.call():180 call()
+11-28 08:25:23.206  1569  1614 I PeriodicStatsRunner: PeriodicStatsRunner.call():184 No submit PeriodicStats since input started.
+11-28 08:25:23.539  1569  1614 I PeriodicStatsRunner: PeriodicStatsRunner.call():180 call()
+11-28 08:25:23.539  1569  1614 I PeriodicStatsRunner: PeriodicStatsRunner.call():184 No submit PeriodicStats since input started.
+11-28 08:25:23.692  1569  1614 I PeriodicStatsRunner: PeriodicStatsRunner.call():180 call()
+11-28 08:25:23.692  1569  1614 I PeriodicStatsRunner: PeriodicStatsRunner.call():184 No submit PeriodicStats since input started.
+11-28 08:25:24.406  1569  1614 I PeriodicStatsRunner: PeriodicStatsRunner.call():180 call()
+11-28 08:25:24.406  1569  1614 I PeriodicStatsRunner: PeriodicStatsRunner.call():184 No submit PeriodicStats since input started.
+11-28 08:25:24.549   420   420 I perfetto: probes_producer.cc:329  Producer stop (id=7)
+11-28 08:25:24.551   422   422 E libc    : The property "ro.build.fingerprint" has a value with length 92 that is too large for __system_property_get()/__system_property_read(); use __system_property_read_callback() instead.
+11-28 08:25:24.552   422   422 I perfetto: ng_service_impl.cc:1948 Tracing session 7 ended, total sessions:0
+11-28 08:25:24.552   420   420 I perfetto: ftrace_procfs.cc:183    disabled ftrace
+11-28 08:25:24.962  1569  1614 I PeriodicStatsRunner: PeriodicStatsRunner.call():180 call()
+11-28 08:25:24.962  1569  1614 I PeriodicStatsRunner: PeriodicStatsRunner.call():184 No submit PeriodicStats since input started.
+11-28 08:25:25.254  6061  6081 I TestRunner: finished: encryptedRestorePreservesFinancialSnapshotsAndRekeysDocuments(com.shiftrovia.app.BackupTest)

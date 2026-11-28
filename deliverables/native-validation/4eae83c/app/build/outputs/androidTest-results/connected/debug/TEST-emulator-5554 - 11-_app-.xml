@@ -1,0 +1,31 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<testsuite name="com.shiftrovia.app.AllowanceAssistantUiTest" tests="23" failures="0" errors="0" skipped="0" time="255.339" timestamp="2026-11-28T08:29:18" hostname="localhost">
+  <properties>
+    <property name="device" value="emulator-5554 - 11" />
+    <property name="flavor" value="" />
+    <property name="project" value=":app" />
+  </properties>
+  <testcase name="richAssistantDraftIsReviewedAndSavedWithoutInventingEmployerOrCurrency" classname="com.shiftrovia.app.AllowanceAssistantUiTest" time="8.3" />
+  <testcase name="allAllowanceEntriesAreEditableAndHistoricalCurrencyAndSnapshotsSurvive" classname="com.shiftrovia.app.AllowanceAssistantUiTest" time="9.329" />
+  <testcase name="wrongPasswordLeavesExistingRecordsUntouched" classname="com.shiftrovia.app.BackupTest" time="2.456" />
+  <testcase name="encryptedRestorePreservesFinancialSnapshotsAndRekeysDocuments" classname="com.shiftrovia.app.BackupTest" time="2.563" />
+  <testcase name="versionThreeBackupUpgradesWithoutInventingSalary" classname="com.shiftrovia.app.BackupTest" time="4.816" />
+  <testcase name="savedComparisonShowsSeventyPoundReviewAndExportsScreenshot" classname="com.shiftrovia.app.ComparisonUiTest" time="3.729" />
+  <testcase name="salaryMigrationKeepsJobsAndAllowsSalaryRecords" classname="com.shiftrovia.app.MigrationTest" time="0.104" />
+  <testcase name="migrationPreservesExistingEmployerAndCreatesPlanningTables" classname="com.shiftrovia.app.MigrationTest" time="0.052" />
+  <testcase name="jobMigrationPreservesExistingPlanningRecords" classname="com.shiftrovia.app.MigrationTest" time="0.052" />
+  <testcase name="manuallyEnteredPayslipAndCorrectionPreserveBothRevisions" classname="com.shiftrovia.app.PayslipEntryTest" time="11.781" />
+  <testcase name="completeCalculationRoundTripsWithoutDecimalLoss" classname="com.shiftrovia.app.PersistenceTest" time="0.148" />
+  <testcase name="comparisonRevisionIsNotOverwrittenByWorkCorrection" classname="com.shiftrovia.app.PersistenceTest" time="0.078" />
+  <testcase name="documentVaultDecryptsAndRejectsTampering" classname="com.shiftrovia.app.PersistenceTest" time="0.026" />
+  <testcase name="generatedMultilingualPdfOpensAndPaginatesInAndroid" classname="com.shiftrovia.app.PersistenceTest" time="0.253" />
+  <testcase name="csvNeutralizesFormulaPrefixesAndEscapesQuotes" classname="com.shiftrovia.app.PersistenceTest" time="0.001" />
+  <testcase name="recordsSurviveDatabaseCloseAndReopen" classname="com.shiftrovia.app.PersistenceTest" time="0.048" />
+  <testcase name="documentVaultRejectsMislabeledContent" classname="com.shiftrovia.app.PersistenceTest" time="0.001" />
+  <testcase name="fixedShiftAndCustomRotaSaveThroughRealForms" classname="com.shiftrovia.app.PlanningControlsTest" time="6.214" />
+  <testcase name="salaryPreparationComparisonAndLocalDraftAreRealPersistentFlows" classname="com.shiftrovia.app.SalaryAssistantUiTest" time="16.557" />
+  <testcase name="captureEightActualScreensPerLocale" classname="com.shiftrovia.app.StoreCaptureTest" time="176.836" />
+  <testcase name="receiverPostsGenericAlertAndDisablingCancelsIt" classname="com.shiftrovia.app.WorkloadNotificationTest" time="0.272" />
+  <testcase name="freshInstallCanSkipWithoutCreatingRecordsAndRepeatSetup" classname="com.shiftrovia.app.WorkloadSetupUiTest" time="1.431" />
+  <testcase name="optionalSetupCreatesRealRecordsAndHelpSearchesLocalGuidance" classname="com.shiftrovia.app.WorkloadSetupUiTest" time="9.244" />
+</testsuite>

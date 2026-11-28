@@ -35,3 +35,6 @@ Salary records and frozen calculation snapshots remain local app data and are in
 ## Workload, onboarding and help extension
 
 Workload alerts inspect local recorded shifts across employers. Optional notifications use generic text without employer names, shift times, amounts or alert counts. Personal thresholds and display/setup preferences stay in app-private device settings and are excluded from record backups. Disabling cancels the workload alarm and notification; record deletion disables workload notifications. Setup and help do not introduce account collection, external support requests, analytics or remote AI. API 33+ permission denial, OEM alarm behavior and physical Fire review remain separate untested release gates.
+
+
+Allowance labels remain local record/snapshot data. Assistant parsing and employer-name resolution run on-device; queries and previews do not send, delete or save anything. Unknown command clauses and ambiguous employer matches fail validation. Public implementation notices are now in PRIVACY.md and SUPPORT.md; Amazon privacy/age declarations still require owner review. No store submission, store binary upload or legal acceptance is part of this development delivery.

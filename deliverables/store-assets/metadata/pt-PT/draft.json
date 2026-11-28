@@ -2,9 +2,9 @@
   "locale": "pt-PT",
   "reviewStatus": "NOT TESTED",
   "publication": "Do not publish. Financial terminology, regional wording, trademark and physical Fire compatibility require approval.",
-  "displayTitle": "Shiftrovia · Calendário · Recibos de pagamento",
+  "displayTitle": "Shiftrovia - Calendário - Recibos de pagamento",
   "shortDescription": "Registe horas de trabalho, horas extraordinárias e suplementos. Compare a remuneração bruta estimada com os valores do seu recibo de vencimento.",
-  "longDescription": "Registe horas de trabalho, horas extraordinárias e suplementos. Compare a remuneração bruta estimada com os valores do seu recibo de vencimento.\n\nPlaneie cada turno com clareza\nHoras, horas extra e suplementos\nCompreenda as diferenças no vencimento\nConsulte cada cálculo da remuneração\nOrganize turnos recorrentes e férias\n\nUma diferença é uma razão para revisar seus registros, não prova de subpagamento ou de erro.\n\nA voz usa um provedor de fala instalado, que pode enviar a sua fala para o seu próprio serviço. só comece se você concorda com a manipulação desse provedor. os registros de transferência e pagamentos não são fornecidos. controles de toque permanecem disponíveis.\n\nOs rendimentos da tabela de tempo só usam registros completos e permanecem estimativas. exportação de calendário inclui mudanças futuras registadas. exportações podem conter informações de trabalho privadas.",
+  "longDescription": "Registe horas de trabalho, horas extraordinárias e suplementos. Compare a remuneração bruta estimada com os valores do seu recibo de vencimento.\n\nPlaneie cada turno com clareza\nHoras, horas extra e suplementos\nCompreenda as diferenças no vencimento\nConsulte cada cálculo da remuneração\nOrganize turnos recorrentes e férias\n\nAs estimativas dependem dos seus registos. Introduza manualmente os dados do recibo de vencimento. Uma diferença justifica uma verificação e não comprova um pagamento insuficiente. A aplicação não calcula impostos nem determina direitos legais.",
   "featureBullets": [
     "Planeie cada turno com clareza",
     "Horas, horas extra e suplementos",
@@ -24,7 +24,7 @@
   "screenshots": "../../screenshots/pt-PT/ — eight actual native compositions; editorial approval pending.",
   "limitsChecked": {
     "shortDescriptionBytes": 147,
-    "longDescriptionCharacters": 889,
+    "longDescriptionCharacters": 568,
     "featureBullets": 5
   },
   "requirementsSource": "https://developer.amazon.com/docs/app-submission/add-store-listing-information"

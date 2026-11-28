@@ -1,13 +1,13 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testsuite name="com.shiftrovia.app.ReceiptTokenTest" tests="7" skipped="0" failures="0" errors="0" timestamp="2026-11-28T07:04:59.609Z" hostname="DESKTOP-MAKK9CA" time="1.659">
+<testsuite name="com.shiftrovia.app.ReceiptTokenTest" tests="7" skipped="0" failures="0" errors="0" timestamp="2026-11-28T08:23:02.402Z" hostname="DESKTOP-MAKK9CA" time="2.039">
   <properties/>
-  <testcase name="wrongUserIsRejected" classname="com.shiftrovia.app.ReceiptTokenTest" time="0.58"/>
-  <testcase name="verifiedActiveReceipt" classname="com.shiftrovia.app.ReceiptTokenTest" time="0.129"/>
-  <testcase name="sandboxIsNotProductionEntitlement" classname="com.shiftrovia.app.ReceiptTokenTest" time="0.189"/>
-  <testcase name="cancellationCannotRemainActive" classname="com.shiftrovia.app.ReceiptTokenTest" time="0.457"/>
-  <testcase name="expiredProofIsNotGranted" classname="com.shiftrovia.app.ReceiptTokenTest" time="0.092"/>
-  <testcase name="wrongSkuIsRejected" classname="com.shiftrovia.app.ReceiptTokenTest" time="0.114"/>
-  <testcase name="alteredPayloadFailsSignature" classname="com.shiftrovia.app.ReceiptTokenTest" time="0.097"/>
+  <testcase name="wrongUserIsRejected" classname="com.shiftrovia.app.ReceiptTokenTest" time="0.795"/>
+  <testcase name="verifiedActiveReceipt" classname="com.shiftrovia.app.ReceiptTokenTest" time="0.396"/>
+  <testcase name="sandboxIsNotProductionEntitlement" classname="com.shiftrovia.app.ReceiptTokenTest" time="0.18"/>
+  <testcase name="cancellationCannotRemainActive" classname="com.shiftrovia.app.ReceiptTokenTest" time="0.185"/>
+  <testcase name="expiredProofIsNotGranted" classname="com.shiftrovia.app.ReceiptTokenTest" time="0.202"/>
+  <testcase name="wrongSkuIsRejected" classname="com.shiftrovia.app.ReceiptTokenTest" time="0.168"/>
+  <testcase name="alteredPayloadFailsSignature" classname="com.shiftrovia.app.ReceiptTokenTest" time="0.113"/>
   <system-out><![CDATA[]]></system-out>
   <system-err><![CDATA[]]></system-err>
 </testsuite>

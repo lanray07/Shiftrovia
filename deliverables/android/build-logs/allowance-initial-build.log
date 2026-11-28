@@ -1,0 +1,360 @@
+> Task :core:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :core:processResources NO-SOURCE
+> Task :core:processTestResources NO-SOURCE
+> Task :app:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :app:preBuild UP-TO-DATE
+> Task :app:preDebugBuild UP-TO-DATE
+> Task :app:generateDebugBuildConfig UP-TO-DATE
+> Task :app:checkDebugAarMetadata UP-TO-DATE
+> Task :app:generateDebugResValues UP-TO-DATE
+> Task :app:mapDebugSourceSetPaths UP-TO-DATE
+> Task :app:generateDebugResources UP-TO-DATE
+> Task :app:mergeDebugResources UP-TO-DATE
+> Task :app:packageDebugResources UP-TO-DATE
+> Task :app:parseDebugLocalResources UP-TO-DATE
+> Task :app:createDebugCompatibleScreenManifests UP-TO-DATE
+> Task :app:extractDeepLinksDebug UP-TO-DATE
+> Task :app:processDebugMainManifest UP-TO-DATE
+> Task :app:processDebugManifest UP-TO-DATE
+> Task :app:processDebugManifestForPackage UP-TO-DATE
+> Task :app:processDebugResources UP-TO-DATE
+> Task :app:javaPreCompileDebug UP-TO-DATE
+> Task :app:preDebugUnitTestBuild UP-TO-DATE
+> Task :app:javaPreCompileDebugUnitTest UP-TO-DATE
+> Task :app:preDebugAndroidTestBuild SKIPPED
+> Task :app:processDebugAndroidTestManifest UP-TO-DATE
+> Task :app:generateDebugAndroidTestBuildConfig UP-TO-DATE
+> Task :app:checkDebugAndroidTestAarMetadata UP-TO-DATE
+> Task :app:generateDebugAndroidTestResValues UP-TO-DATE
+> Task :app:mapDebugAndroidTestSourceSetPaths UP-TO-DATE
+> Task :core:compileKotlin
+> Task :app:generateDebugAndroidTestResources UP-TO-DATE
+> Task :core:compileJava NO-SOURCE
+> Task :core:classes UP-TO-DATE
+> Task :core:jar
+> Task :core:compileTestKotlin
+> Task :core:compileTestJava NO-SOURCE
+> Task :core:testClasses UP-TO-DATE
+
+> Task :core:test
+
+AssistantCommandsTest > duplicateOptionsAndUnknownClausesRejected PASSED
+
+AssistantCommandsTest > unspecifiedRateIsNotInvented PASSED
+
+AssistantCommandsTest > richerDraftProducesExactRecordedPayAfterExplicitCompletion PASSED
+
+AssistantCommandsTest > canonicalQueriesAndLocalizedQueriesAreTyped PASSED
+
+AssistantCommandsTest > overtimeCannotExceedPaidDuration PASSED
+
+AssistantCommandsTest > queryWithExtraInstructionsDoesNotExecute PASSED
+
+AssistantCommandsTest > invalidBreaksRejected PASSED
+
+AssistantCommandsTest > invalidMoneyAndMultiplierRejected PASSED
+
+AssistantCommandsTest > paidAndUnpaidBreaksRemainSeparate PASSED
+
+AssistantCommandsTest > ambiguousDstBreakRequiresCorrection PASSED
+
+AssistantCommandsTest > overlappingBreaksRejected PASSED
+
+AssistantCommandsTest > explicitEmployerAndZoneAreReviewable PASSED
+
+AssistantCommandsTest > adjacentBreaksAreValid PASSED
+
+AssistantCommandsTest > nextShiftSummaryRespectsCurrency PASSED
+
+AllowanceEditingTest > multipleEntriesUseIndependentFiltersAndDoNotCompound PASSED
+
+AllowanceEditingTest > editedCopiesCannotMutatePreviousRecords PASSED
+
+AllowanceEditingTest > labelIsBounded PASSED
+
+AllowanceEditingTest > duplicateIdentifiersCannotDoubleCount PASSED
+
+AllowanceEditingTest > overtimeEligibilityIsPerEntry PASSED
+
+CalendarExportTest > multibyteLinesStayWithinLimit PASSED
+
+CalendarExportTest > utcTimesAndEscapedSummary PASSED
+
+EncryptedBackupTest > tamperingIsAuthenticated PASSED
+
+EncryptedBackupTest > shortPasswordRejected PASSED
+
+EncryptedBackupTest > repeatedBackupsUseDifferentSaltAndIv PASSED
+
+EncryptedBackupTest > invalidEnvelopeRejected PASSED
+
+EncryptedBackupTest > wrongPasswordDoesNotReturnPlaintext PASSED
+
+EncryptedBackupTest > portableRoundTrip PASSED
+
+FixedPaymentTest > automaticOvertimeRequiresExplicitSeparateArrangement PASSED
+
+FixedPaymentTest > unpaidBreakChangesAllocationButNotAgreedPayment PASSED
+
+FixedPaymentTest > mixedHourlyAndFixedIsRejected PASSED
+
+FixedPaymentTest > noPaidMinutesIsRejected PASSED
+
+FixedPaymentTest > fixedPaymentIsBasicPayWithoutInventingOvertime PASSED
+
+FixedPaymentTest > percentageAllowanceUsesFixedBase PASSED
+
+FixedPaymentTest > splitPeriodsKeepExactUnroundedShares PASSED
+
+FixedPaymentTest > explicitCurrencyRoundingIsAppliedOncePerCategory PASSED
+
+PayCalendarTest > fortnightIncludesDayBeforeAnchor PASSED
+
+PayCalendarTest > monthEndAnchorDoesNotDrift PASSED
+
+PayCalendarTest > leapMonthBoundary PASSED
+
+PayCalendarTest > monthlyMidmonth PASSED
+
+PayrollTest > unpaidOverridesOverlappingPaidBreak PASSED
+
+PayrollTest > partialMinutesNotRoundedPrematurely PASSED
+
+PayrollTest > negativeRateRejected PASSED
+
+PayrollTest > effectiveRatePreservesPast PASSED
+
+PayrollTest > requiredSeventyPoundDifference PASSED
+
+PayrollTest > bonusIsNotAssumedExpected PASSED
+
+PayrollTest > unpaidBreak PASSED
+
+PayrollTest > knownAllowanceSurvivesMissingRate PASSED
+
+PayrollTest > weeklyThresholdIncludesWorkBeforePeriodStart PASSED
+
+PayrollTest > springForwardContractual PASSED
+
+PayrollTest > endAtMidnightBelongsToPriorDay PASSED
+
+PayrollTest > offsettingComponentsStillRequireReview PASSED
+
+PayrollTest > weeklyOvertimeUsesPriorDays PASSED
+
+PayrollTest > springForwardElapsed PASSED
+
+PayrollTest > allowanceCanExcludeOvertime PASSED
+
+PayrollTest > autumnElapsed PASSED
+
+PayrollTest > additionalOvertimeNotDoubleCounted PASSED
+
+PayrollTest > missingRateIsIncomplete PASSED
+
+PayrollTest > weeklyContextMustBeConfirmed PASSED
+
+PayrollTest > wrongCurrencyBlocked PASSED
+
+PayrollTest > scheduledIsNotWorked PASSED
+
+PayrollTest > aboveEstimateIsNegativeDifference PASSED
+
+PayrollTest > unconfirmedSlipIsNotTrusted PASSED
+
+PayrollTest > invalidBreakRejected PASSED
+
+PayrollTest > wrongPeriodBlocked PASSED
+
+PayrollTest > negativeAdjustmentsAllowed PASSED
+
+PayrollTest > jpyPrecision PASSED
+
+PayrollTest > sameCurrencyEmployersRemainSeparated PASSED
+
+PayrollTest > regularPay PASSED
+
+PayrollTest > kwdPrecision PASSED
+
+PayrollTest > deductionsAreRecordedOnly PASSED
+
+PayrollTest > percentageAllowance PASSED
+
+PayrollTest > sameGrossWithMissingRateIsIncomplete PASSED
+
+PayrollTest > wrongEmployerBlocked PASSED
+
+PayrollTest > extremeExponentRejected PASSED
+
+PayrollTest > currencyCannotBeMixed PASSED
+
+PayrollTest > hoursMismatchIndependentOfPay PASSED
+
+PayrollTest > overlappingWorkNeedsReview PASSED
+
+PayrollTest > netReconciliationFlag PASSED
+
+PayrollTest > boundaryStartAllocation PASSED
+
+PayrollTest > fixedAllowance PASSED
+
+PayrollTest > cancelledDoesNotCount PASSED
+
+PayrollTest > allowanceWindowAcrossMidnight PASSED
+
+PayrollTest > boundaryEndAllocation PASSED
+
+PayrollTest > payPeriodSplitAndFixedAllowanceDoesNotDuplicate PASSED
+
+PayrollTest > excessiveDecimalPrecisionRejected PASSED
+
+PayrollTest > missingBreakdownIsNotFullMatch PASSED
+
+PayrollTest > paidBreakRemainsPaid PASSED
+
+PayrollTest > componentsNeedReconciliation PASSED
+
+PayrollTest > comparisonIsDeterministic PASSED
+
+PayrollTest > netNeverReplacesGross PASSED
+
+PayrollTest > autumnContractual PASSED
+
+PayrollTest > negativeHoursRejected PASSED
+
+PayrollTest > overlappingUnpaidBreaksAreUnioned PASSED
+
+PayrollTest > overtimeCannotExceedPaidWork PASSED
+
+PayrollTest > currencyPrecisionValidated PASSED
+
+PayrollTest > duplicateShiftRejected PASSED
+
+PayrollTest > overlappingOvertimeRulesChoosePriority PASSED
+
+PayrollTest > exactMatch PASSED
+
+PlanningTest > requestedLeaveDoesNotReduceApprovedBalance PASSED
+
+PlanningTest > ambiguousRotaTimeRequiresCorrection PASSED
+
+PlanningTest > fourDayRotationProducesFourShiftsInEightDays PASSED
+
+PlanningTest > regenerationPreservesEditedOccurrences PASSED
+
+PlanningTest > leapYearBoundary PASSED
+
+PlanningTest > hourlyLeaveAndEmployerIsolation PASSED
+
+PlanningTest > datesBeforeAnchorUseCycleCorrectly PASSED
+
+ReminderCadenceTest > todayBeforeNineIsIncludedButDeliveredReminderAdvances PASSED
+
+ReminderCadenceTest > localNineSurvivesDstAndUsesRequestedFrequency PASSED
+
+ReminderCadenceTest > monthEndDoesNotSkipFebruaryOrDrift PASSED
+
+SalaryAssistantTest > missingHourlyRatesRemainUnknownWhileKnownAllowancesStayVisible PASSED
+
+SalaryAssistantTest > exactDraftAndOvernightAreReviewable PASSED
+
+SalaryAssistantTest > salaryWorksWithoutInventedWorkOrHourlyRate PASSED
+
+SalaryAssistantTest > conflictingDatesRejected PASSED
+
+SalaryAssistantTest > adjustmentsRequireExplanation PASSED
+
+SalaryAssistantTest > recordedBonusAndExplainedAdjustmentHaveSeparateLedgerCategories PASSED
+
+SalaryAssistantTest > explicitExtrasUseRecordedRates PASSED
+
+SalaryAssistantTest > salaryRetainsRecordedWorkValidationGuards PASSED
+
+SalaryAssistantTest > salaryCannotCrossEmployerOrCurrencyScope PASSED
+
+SalaryAssistantTest > dstAmbiguityRequiresClarification PASSED
+
+SalaryAssistantTest > summariesRespectScope PASSED
+
+SalaryAssistantTest > annualCalculatorUsesExplicitPaymentCount PASSED
+
+SalaryAssistantTest > salaryDoesNotDoubleCountHourlyBaseOrExtras PASSED
+
+SalaryAssistantTest > overlappingAndPartialPeriodsBlock PASSED
+
+SalaryAssistantTest > missingSalaryMoneyStaysUnknownInTheComparisonRows PASSED
+
+SalaryAssistantTest > localeCaseFoldingAndArabicDiacriticsAreHandled PASSED
+
+SalaryAssistantTest > ambiguousDateRejected PASSED
+
+SalaryAssistantTest > adjustedSalaryNeedsExplanation PASSED
+
+SalaryAssistantTest > annualSnapshotIsIndependentOfFutureChanges PASSED
+
+SalaryAssistantTest > missingNextSalaryPeriodCannotSilentlyRevertToHourly PASSED
+
+SalaryAssistantTest > missingExtraRateBlocksComparison PASSED
+
+SalaryAssistantTest > unsupportedCompoundsDoNotMatchEmbeddedRelativeWords PASSED
+
+SalaryAssistantTest > localizedRelativeDate PASSED
+
+SalaryAssistantTest > unconfirmedSalaryCannotMatch PASSED
+
+WorkloadAlertsTest > disabledHasNoAlerts PASSED
+
+WorkloadAlertsTest > displayZoneControlsDays PASSED
+
+WorkloadAlertsTest > midnightEndDoesNotOccupyNextDay PASSED
+
+WorkloadAlertsTest > overlapsAcrossEmployersCountOnce PASSED
+
+WorkloadAlertsTest > invalidThresholdsRejected PASSED
+
+WorkloadAlertsTest > restUsesPreviousPeriodAndExactThresholdIsAccepted PASSED
+
+WorkloadAlertsTest > overnightOccupiesBothDates PASSED
+
+WorkloadAlertsTest > futureWorkOutsideRangeCannotAlert PASSED
+
+WorkloadAlertsTest > consecutiveDaysCrossViewingBoundaryAndEmployers PASSED
+
+WorkloadAlertsTest > adjacentWorkHasZeroRestButNoOverlap PASSED
+
+WorkloadAlertsTest > dstRestUsesElapsedTime PASSED
+
+WorkloadAlertsTest > cancelledIsExcluded PASSED
+
+WorkloadAlertsTest > nestedWorkCannotInventRest PASSED
+
+WorkloadAlertsTest > zeroDisablesThresholds PASSED
+
+WorkloadTest > nestedOverlapDoesNotInventRest PASSED
+
+WorkloadTest > overnightWorkCountsBothDatesAndCancelledWorkIsExcluded PASSED
+
+WorkloadTest > adjacentShiftsAreNotOverlapping PASSED
+
+> Task :app:mergeDebugAndroidTestResources UP-TO-DATE
+> Task :app:processDebugAndroidTestResources UP-TO-DATE
+> Task :app:kspDebugKotlin
+
+> Task :app:compileDebugKotlin
+w: file:///D:/App%20Projects/Shiftrovia/app/src/main/java/com/shiftrovia/app/ui/DeviceLockGate.kt:47:94 'fun createConfirmDeviceCredentialIntent(p0: CharSequence!, p1: CharSequence!): Intent!' is deprecated. Deprecated in Java.
+w: file:///D:/App%20Projects/Shiftrovia/app/src/main/java/com/shiftrovia/app/ui/PrivacyControls.kt:45:28 'fun createConfirmDeviceCredentialIntent(p0: CharSequence!, p1: CharSequence!): Intent!' is deprecated. Deprecated in Java.
+
+> Task :app:compileDebugJavaWithJavac UP-TO-DATE
+> Task :app:bundleDebugClassesToCompileJar
+> Task :app:bundleDebugClassesToRuntimeJar
+> Task :app:processDebugJavaRes
+> Task :app:kspDebugUnitTestKotlin
+> Task :app:kspDebugAndroidTestKotlin
+> Task :app:compileDebugUnitTestKotlin
+> Task :app:compileDebugUnitTestJavaWithJavac NO-SOURCE
+> Task :app:processDebugUnitTestJavaRes UP-TO-DATE
+> Task :app:compileDebugAndroidTestKotlin
+> Task :app:testDebugUnitTest
+
+BUILD SUCCESSFUL in 1m 31s
+40 actionable tasks: 14 executed, 26 up-to-date

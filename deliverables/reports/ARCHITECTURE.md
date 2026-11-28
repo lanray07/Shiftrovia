@@ -60,3 +60,10 @@ WorkloadPolicy and workloadAlerts are deterministic core functions independent o
 DisplayPreferences is a tested value object for formatting region, default new-employer currency, ISO/regional dates and device/12/24-hour clocks. Translation resource language remains independent of formatting region. Setup completion and device preferences use SharedPreferences, outside the encrypted financial backup format. Five setup steps reuse ordinary record forms; Help is local, translated and searchable. Room schema and backup format stay at 4. Existing audit dates and frozen financial calculations remain explicit.
 
 AppState.payZone centralizes employer-scoped pay-zone defaults for estimate callers and new comparison forms. Dashboard and timesheet memoization include this zone, so configuration changes invalidate estimates. Existing comparison edits keep the zone in their frozen estimate; workload checks remain device-zone based.
+
+
+## Allowance editing and explicit command extension
+
+AllowanceControls owns a shift-draft list, editing one immutable allowance at a time. IDs survive edits; cloning creates a new ID. Every entry retains independent type/value/day/window/overtime filters. An optional bounded label is added to existing JSON payloads with an empty legacy default, without a Room/backup format migration. Frozen comparison source JSON remains authoritative for trail labels. ShiftDialog retains an existing record's currency rather than replacing it with an edited employer default.
+
+AssistantCommands parses typed local queries or bounded explicit clauses layered over LocalAssistant's conservative date/time draft. It validates duplicate/unknown keys, monetary values, break placement/overlap/DST and overtime bounds. The UI resolves a quoted employer to exactly one active profile, constructs a scheduled candidate and displays the details. Preview is pure; the existing ShiftDialog and model Save remain the persistence boundary. Query results use the selected-scope deterministic facts and saved snapshots. Canonical option tokens are independent of translation; controlled query aliases cover the priority language families.

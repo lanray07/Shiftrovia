@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testsuite name="com.shiftrovia.app.PayContextTest" tests="2" skipped="0" failures="0" errors="0" timestamp="2026-11-28T07:04:59.298Z" hostname="DESKTOP-MAKK9CA" time="0.275">
+<testsuite name="com.shiftrovia.app.PayContextTest" tests="2" skipped="0" failures="0" errors="0" timestamp="2026-11-28T08:23:02.276Z" hostname="DESKTOP-MAKK9CA" time="0.121">
   <properties/>
-  <testcase name="midnightBoundaryUsesConfiguredPayZone" classname="com.shiftrovia.app.PayContextTest" time="0.274"/>
-  <testcase name="configuredZoneIsEmployerScopedAndFallbackIsExplicit" classname="com.shiftrovia.app.PayContextTest" time="0.0"/>
+  <testcase name="midnightBoundaryUsesConfiguredPayZone" classname="com.shiftrovia.app.PayContextTest" time="0.12"/>
+  <testcase name="configuredZoneIsEmployerScopedAndFallbackIsExplicit" classname="com.shiftrovia.app.PayContextTest" time="0.001"/>
   <system-out><![CDATA[]]></system-out>
   <system-err><![CDATA[]]></system-err>
 </testsuite>

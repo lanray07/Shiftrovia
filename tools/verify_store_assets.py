@@ -21,7 +21,7 @@ assert counts and all(count==8 for count in counts.values())
 for locale in counts:
     data=json.loads((root/'deliverables/store-assets/metadata'/locale/'draft.json').read_text(encoding='utf8'))
     assert data['reviewStatus']=='NOT TESTED'
-    assert len(data['shortDescription'].encode('utf8'))<=2000 and len(data['longDescription'])<=4000
+    assert len(data['displayTitle'])<=200 and len(data['shortDescription'])<=1200 and len(data['longDescription'])<=4000
     assert 3<=len(data['featureBullets'])<=5
 for size in (114,512):
     path=root/f'deliverables/brand-assets/icons/shiftrovia-amazon-{size}.png'

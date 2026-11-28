@@ -2,9 +2,9 @@
   "locale": "es-419",
   "reviewStatus": "NOT TESTED",
   "publication": "Do not publish. Financial terminology, regional wording, trademark and physical Fire compatibility require approval.",
-  "displayTitle": "Shiftrovia · Calendario · Nóminas",
+  "displayTitle": "Shiftrovia - Calendario - Nóminas",
   "shortDescription": "Registra horas de trabajo, horas extra y complementos. Compara tus ingresos brutos estimados con los importes de tu recibo de sueldo.",
-  "longDescription": "Registra horas de trabajo, horas extra y complementos. Compara tus ingresos brutos estimados con los importes de tu recibo de sueldo.\n\nPlanifica cada turno con confianza\nHoras, horas extra y complementos\nComprende las diferencias en tu pago\nConsulta cómo se calcula tu salario\nOrganiza turnos rotativos y vacaciones\n\nUna diferencia es una razón para revisar sus registros, no una prueba de mal pago o maltrato.\n\nVoice usa un proveedor de discurso instalado, que puede enviar su discurso a su propio servicio. Sólo comienza si usted está de acuerdo con el manejo de ese proveedor. No se suministran los registros de cambio y pagos. Controles de toque permanecen disponibles.\n\nLos ingresos de la hoja de tiempo sólo utilizan registros completos y permanecen estimaciones.Exportación de calendario incluye cambios registrados en el futuro.Exportación puede contener información de trabajo privado.",
+  "longDescription": "Registra horas de trabajo, horas extra y complementos. Compara tus ingresos brutos estimados con los importes de tu recibo de sueldo.\n\nPlanifica cada turno con confianza\nHoras, horas extra y complementos\nComprende las diferencias en tu pago\nConsulta cómo se calcula tu salario\nOrganiza turnos rotativos y vacaciones\n\nLas estimaciones dependen de tus registros. Ingresa manualmente los datos de tu recibo de nómina. Una diferencia es motivo para revisar los registros y no demuestra un pago insuficiente. No se calculan impuestos ni derechos laborales.",
   "featureBullets": [
     "Planifica cada turno con confianza",
     "Horas, horas extra y complementos",
@@ -24,7 +24,7 @@
   "screenshots": "../../screenshots/es-419/ — eight actual native compositions; editorial approval pending.",
   "limitsChecked": {
     "shortDescriptionBytes": 133,
-    "longDescriptionCharacters": 894,
+    "longDescriptionCharacters": 551,
     "featureBullets": 5
   },
   "requirementsSource": "https://developer.amazon.com/docs/app-submission/add-store-listing-information"

@@ -2,6 +2,39 @@
 
 Only executed JVM JUnit results are listed here. Executed native instrumentation and screenshots are recorded separately under native-validation and the release-readiness report.
 
+## com.shiftrovia.core.AllowanceEditingTest
+
+Tests: 5; failures: 0; errors: 0; skipped: 0.
+
+| Test | Status |
+|---|---|
+| multipleEntriesUseIndependentFiltersAndDoNotCompound | PASS |
+| editedCopiesCannotMutatePreviousRecords | PASS |
+| labelIsBounded | PASS |
+| duplicateIdentifiersCannotDoubleCount | PASS |
+| overtimeEligibilityIsPerEntry | PASS |
+
+## com.shiftrovia.core.AssistantCommandsTest
+
+Tests: 14; failures: 0; errors: 0; skipped: 0.
+
+| Test | Status |
+|---|---|
+| duplicateOptionsAndUnknownClausesRejected | PASS |
+| unspecifiedRateIsNotInvented | PASS |
+| richerDraftProducesExactRecordedPayAfterExplicitCompletion | PASS |
+| canonicalQueriesAndLocalizedQueriesAreTyped | PASS |
+| overtimeCannotExceedPaidDuration | PASS |
+| queryWithExtraInstructionsDoesNotExecute | PASS |
+| invalidBreaksRejected | PASS |
+| invalidMoneyAndMultiplierRejected | PASS |
+| paidAndUnpaidBreaksRemainSeparate | PASS |
+| ambiguousDstBreakRequiresCorrection | PASS |
+| overlappingBreaksRejected | PASS |
+| explicitEmployerAndZoneAreReviewable | PASS |
+| adjacentBreaksAreValid | PASS |
+| nextShiftSummaryRespectsCurrency | PASS |
+
 ## com.shiftrovia.core.CalendarExportTest
 
 Tests: 2; failures: 0; errors: 0; skipped: 0.
@@ -201,6 +234,15 @@ Tests: 3; failures: 0; errors: 0; skipped: 0.
 | nestedOverlapDoesNotInventRest | PASS |
 | overnightWorkCountsBothDatesAndCancelledWorkIsExcluded | PASS |
 | adjacentShiftsAreNotOverlapping | PASS |
+
+## com.shiftrovia.app.AllowanceCodecTest
+
+Tests: 2; failures: 0; errors: 0; skipped: 0.
+
+| Test | Status |
+|---|---|
+| independentEntriesAndLabelsRoundTripExactly | PASS |
+| olderSnapshotsWithoutLabelsRemainReadable | PASS |
 
 ## com.shiftrovia.app.DisplayPreferencesTest
 

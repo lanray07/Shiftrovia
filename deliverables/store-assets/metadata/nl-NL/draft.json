@@ -2,9 +2,9 @@
   "locale": "nl-NL",
   "reviewStatus": "NOT TESTED",
   "publication": "Do not publish. Financial terminology, regional wording, trademark and physical Fire compatibility require approval.",
-  "displayTitle": "Shiftrovia · kalender · Loonstroken",
+  "displayTitle": "Shiftrovia - kalender - Loonstroken",
   "shortDescription": "Registreer werkuren, overuren en toeslagen. Vergelijk je geschatte brutoloon met de bedragen op je loonstrook.",
-  "longDescription": "Registreer werkuren, overuren en toeslagen. Vergelijk je geschatte brutoloon met de bedragen op je loonstrook.\n\nPlan elke dienst met overzicht\nUren, overwerk en toeslagen\nBegrijp verschillen op je loonstrook\nBekijk de berekening achter je loon\nPlan terugkerende diensten en verlof\n\nEen verschil is een reden om uw records te beoordelen, niet bewijs van onderbetaling of misbruik.\n\nVoice maakt gebruik van een geïnstalleerde spreekleverancier, die uw spreek naar zijn eigen service kan sturen. Begin het alleen als u het akkoord gaat met de behandeling van die leverancier. Shift en payslip records worden niet geleverd. Touch controls blijven beschikbaar.\n\nTimeheet-inkomsten gebruiken alleen voltooide records en blijven schattingen. kalenderuitvoer omvat opgenomen nadere veranderingen. uitvoer kan privé werkinformatie bevatten.",
+  "longDescription": "Registreer werkuren, overuren en toeslagen. Vergelijk je geschatte brutoloon met de bedragen op je loonstrook.\n\nPlan elke dienst met overzicht\nUren, overwerk en toeslagen\nBegrijp verschillen op je loonstrook\nBekijk de berekening achter je loon\nPlan terugkerende diensten en verlof\n\nSchattingen zijn gebaseerd op je gegevens. Voer de bedragen van je loonstrook handmatig in. Een verschil vraagt om controle en bewijst geen onderbetaling. Belastingen en wettelijke aanspraken worden niet berekend.",
   "featureBullets": [
     "Plan elke dienst met overzicht",
     "Uren, overwerk en toeslagen",
@@ -24,7 +24,7 @@
   "screenshots": "../../screenshots/nl-NL/ — eight actual native compositions; editorial approval pending.",
   "limitsChecked": {
     "shortDescriptionBytes": 110,
-    "longDescriptionCharacters": 831,
+    "longDescriptionCharacters": 495,
     "featureBullets": 5
   },
   "requirementsSource": "https://developer.amazon.com/docs/app-submission/add-store-listing-information"

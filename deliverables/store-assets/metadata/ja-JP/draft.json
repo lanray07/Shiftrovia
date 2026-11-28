@@ -2,9 +2,9 @@
   "locale": "ja-JP",
   "reviewStatus": "NOT TESTED",
   "publication": "Do not publish. Financial terminology, regional wording, trademark and physical Fire compatibility require approval.",
-  "displayTitle": "Shiftrovia · 日程 · 給与明細",
+  "displayTitle": "Shiftrovia - 日程 - 給与明細",
   "shortDescription": "勤務時間、残業、手当を記録。記録から計算した総支給額の見積もりと、給与明細の金額を比較できます。",
-  "longDescription": "勤務時間、残業、手当を記録。記録から計算した総支給額の見積もりと、給与明細の金額を比較できます。\n\n毎日のシフトを見やすく管理\n勤務時間・時間外手当・諸手当を確認\n給与の差額を理解する\n給与の計算根拠をたどる\n繰り返しシフトと休暇を管理\n\n違いは、あなたの記録を検討する理由であり、過払いや不正行為の証拠ではありません。\n\nVoice はインストールされたスピーチプロバイダーを使用し、そのサービスにスピーチを送信することができます. あなたがそのプロバイダーの処理に同意した場合にのみそれを開始します. Shift と payslip レコードは提供されません. Touch コントロールは利用可能です。\n\nタイムシートの収益は完了記録のみを使用し、推定が残ります。 暦の輸出には記録された将来の転換が含まれます。",
+  "longDescription": "勤務時間、残業、手当を記録。記録から計算した総支給額の見積もりと、給与明細の金額を比較できます。\n\n毎日のシフトを見やすく管理\n勤務時間・時間外手当・諸手当を確認\n給与の差額を理解する\n給与の計算根拠をたどる\n繰り返しシフトと休暇を管理\n\n見積もりは入力した記録に基づきます。給与明細の数値は手動で入力します。差額があれば記録を確認してください。差額だけでは給与の未払いを証明できません。税額の計算や法的な権利の判定は行いません。",
   "featureBullets": [
     "毎日のシフトを見やすく管理",
     "勤務時間・時間外手当・諸手当を確認",
@@ -24,7 +24,7 @@
   "screenshots": "../../screenshots/ja-JP/ — eight actual native compositions; editorial approval pending.",
   "limitsChecked": {
     "shortDescriptionBytes": 144,
-    "longDescriptionCharacters": 358,
+    "longDescriptionCharacters": 215,
     "featureBullets": 5
   },
   "requirementsSource": "https://developer.amazon.com/docs/app-submission/add-store-listing-information"
