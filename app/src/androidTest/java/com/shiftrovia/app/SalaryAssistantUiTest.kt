@@ -55,7 +55,7 @@ class SalaryAssistantUiTest {
             assertEquals(decimal("3000.00"),Codec.readEstimate(runBlocking{db.records().revisions().first().single().estimateJson}).gross)
             compose.onNodeWithTag("nav:4").performClick();compose.onNodeWithText("Plan, leave and reports").performScrollTo().performClick()
             field("assistant_request","${first.plusDays(1)} 22:00 to 06:00")
-            compose.onNodeWithText("Preview shift draft").performScrollTo().performClick()
+            compose.onNodeWithText("Preview command").performScrollTo().performClick()
             compose.onNodeWithText("Review shift details").performScrollTo()
             saveQaCapture(context,"en-GB","10-assistant-draft",compose.onRoot().captureToImage().asAndroidBitmap())
             assertEquals(1,runBlocking{db.records().shifts().first().size})

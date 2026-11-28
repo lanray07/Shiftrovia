@@ -168,7 +168,7 @@
     <string name="delete_all_note">Bu işverenleri, değişiklikleri, payslip incelemeleri, zamanlama kayıtları ve şifreli eklentileri kalıcı olarak silecektir.</string>
     <string name="premium">Ödülü</string>
     <string name="billing_unavailable">Satın alma bu geliştirme yapısında mevcut değildir. hiçbir ücret ve hiçbir simülasyon hakkı yoktur. fiyat ve özellik sınırları nihai değildir.</string>
-    <string name="version">Geliştirme yapı 0.3.0 · serbest bırakma doğrulama bekleniyor</string>
+    <string name="version">Geliştirme yapı 0.4.0 · serbest bırakma doğrulama bekleniyor</string>
     <string name="voice">Ses Navigasyonu</string>
     <string name="voice_privacy">Ses, konuşmanızı kendi servisine gönderebilecek bir konuşma sağlayıcısı kullanır. yalnızca bu sağlayıcının işleyişine katılıyorsanız başlatın. Shift ve payslip kayıtları sağlanmaz. dokunmatik kontroller mevcut kalır.</string>
     <string name="voice_commands">Navigasyon etiketlerinden birini söyleyin: Dashboard, Takvim, Kazançlar, Payslips veya Daha fazlası.</string>
@@ -409,6 +409,25 @@
     <string name="help_assistant_body">Plan, tatil ve raporlar asistanı kaydedilen iş ve kaydedilen karşılaştırmalar özetler. bir değişim taslağı için, bir ISO tarihi veya destekli yerel dün / bugün / yarın kelime artı iki 24 saat. isteksiz talimatları anlamaz. önizleme hiçbir şey kaydeder; işveren incelemesi, zaman aralığı, kesintiler, değişim formunda oran ve durum, sonra kaydeder. sorgu metni düzenlenebilir ve yalnızca isteğe göre kopyalanır. diktatörlük yüklü bir sağlayıcıya bağlıdır; konuşulan finansal özetler çevrimdışı bir ses gerektirir.</string>
     <string name="help_privacy">Yedekleme, gizlilik ve sorun çözme</string>
     <string name="help_privacy_body">Kayıtlar yerel uygulama depolama alanında kalır. cihazları değiştirmeden veya uygulama kaldırmadan önce daha fazla şifreli bir yedekleme ihraç edin. geri yükleme, doğrulama sonrası kayıtları değiştirir; şifreyi ayrı tutun. Gösterim tercihleri, çalışma yükü sınırları ve bildirim seçenekleri cihaz ayarlarıdır ve yedeklemeye yerleştirilmez. Tüm kayıtları silin. Sistem bildirim izinleri ve batarya ayarları eksik olduğunda kontrol edin. Ses sağlayıcıları kendi kullanılabilirlik ve gizlilik koşulları vardır. Dokunmatik ve metin mevcut kalır.</string>
+    <string name="allowance_editor">izin girişleri</string>
+    <string name="add_allowance">Bir bağış ekleyin</string>
+    <string name="allowance_label">İsim Adı (Seçmeli)</string>
+    <string name="allowance_value">% veya %</string>
+    <string name="save_allowance">Destek değişiklikleri yapın</string>
+    <string name="delete_allowance">Bu değişimden bu ücreti çıkarmak mı?</string>
+    <string name="allowance_whole_day">Zaman penceresi sınırlaması yok</string>
+    <string name="allowance_ot_included">Süreç dakikaları içerir</string>
+    <string name="allowance_ot_excluded">Süreç dakikaları hariç</string>
+    <string name="allowance_editor_note">Her giriş kendi türü, miktarı, günleri, zaman penceresi ve aşırı zaman seçeneğine sahiptir. Çok sayıda giriş yapabilir. Yeterlilik ödeme süresi zaman aralığını kullanır. Bir sabit miktar, ilk uygun ödeme dakikasında bir kez ödenir, günde bir kez değil veya karşılaştırma süresi.</string>
+    <string name="allowance_window_note">Her iki gün boyunca boş bırakın. aksi takdirde iki farklı 24 saat kullanın. bir gece penceresi, her uygun dakikanın takvim günü kullanır. en az bir gün seçin. yüzde girişler uygun dakikalar için temel ücret kullanır; diğer ücretlere karışmazlar.</string>
+    <string name="allowance_save_shift_note">Bu değişiklikler değişim-grafik değişiklikleridir. değişimleri devam ettirmek için kaydedin. değişim editörünü iptal etmek, önceden kaydedilen kayıtları değişmez tutar.</string>
+    <string name="assistant_commands_note">Bir ISO tarihi veya destekli yerel relative-date kelimesini ve iki 24 saat süren bir değişim önceden görüntüleyin.Aşağıda açık yarı kolon ayrılmış seçenekler ekleyin veya yerel bir sorguyu seçin.Hiçbir şey otomatik olarak kaydedilmez veya gönderilmez.</string>
+    <string name="assistant_options_note">Komut seçeneği anahtarları ve ücretli/ücretsiz tokenler tam olarak gösterilen çarpışma kullanır. Çoğu kesme seçeneği izin verilir. Tam olarak bir aktif profili eşleşen bir işveren adını alın. Destek edilmeyen veya çoğaltma seçenekleri, aşırı kesme ve çarpıcı gün ışığı tasarrufu zamanları düzeltme gerektirir. Tarih/saat bölümünde diğer prozlar yorumlanmaz. Kayıt öncesi her alanı incelemek.</string>
+    <string name="assistant_insert_example">Gece geçiş örnekleri</string>
+    <string name="assistant_query_summary">Bu süreyi özetle</string>
+    <string name="assistant_query_missing">saatlik ücretler olmadan list değişiklikleri</string>
+    <string name="assistant_query_comparison">Kurtarılmış bir karşılaştırma</string>
+    <string name="assistant_run_command">Önceki komut</string>
     <string-array name="voice_commands">
         <item>dashboard için</item>
         <item>takvim</item>

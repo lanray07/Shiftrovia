@@ -3,11 +3,11 @@ package com.shiftrovia.core
 import java.time.*
 
 data class AssistantFacts(val estimate:Estimate,val completed:Int,val scheduled:Int,val missingRates:List<String>,val workload:Workload,val nextShift:Shift?)
-data class ShiftDraft(val start:ZonedDateTime,val end:ZonedDateTime,val request:String,val overnight:Boolean)
+data class ShiftDraft(val start:ZonedDateTime,val end:ZonedDateTime,val request:String,val overnight:Boolean,val breaks:List<Break> = emptyList(),val rate:java.math.BigDecimal?=null,val overtimeMinutes:Long=0,val multiplier:java.math.BigDecimal=java.math.BigDecimal.ONE,val employerName:String?=null)
 object LocalAssistant {
     fun summarize(period:PayPeriod,shifts:List<Shift>,salaries:List<SalaryPayment>,now:Instant):AssistantFacts {
         val selected=shifts.filter{it.employerId==period.employerId && it.currency==period.currency && it.start.withZoneSameInstant(period.zone).toLocalDate()<=period.endInclusive && it.end.minusNanos(1).withZoneSameInstant(period.zone).toLocalDate()>=period.start}
-        return AssistantFacts(PayEngine.calculate(period,shifts,salaries),selected.count{it.status==ShiftStatus.COMPLETED},selected.count{it.status==ShiftStatus.SCHEDULED},selected.filter{it.status!=ShiftStatus.CANCELLED&&it.hourlyRate==null&&it.fixedPayment==null}.map{it.id},workload(selected,period.start,period.endInclusive,period.zone),shifts.filter{it.employerId==period.employerId&&it.status==ShiftStatus.SCHEDULED&&it.start.toInstant()>now}.minByOrNull{it.start.toInstant()})
+        return AssistantFacts(PayEngine.calculate(period,shifts,salaries),selected.count{it.status==ShiftStatus.COMPLETED},selected.count{it.status==ShiftStatus.SCHEDULED},selected.filter{it.status!=ShiftStatus.CANCELLED&&it.hourlyRate==null&&it.fixedPayment==null}.map{it.id},workload(selected,period.start,period.endInclusive,period.zone),shifts.filter{it.employerId==period.employerId&&it.currency==period.currency&&it.status==ShiftStatus.SCHEDULED&&it.start.toInstant()>now}.minByOrNull{it.start.toInstant()})
     }
     private val relative=mapOf(
         "en" to listOf("yesterday","today","tomorrow"),"fr" to listOf("hier","aujourd’hui","demain"),"es" to listOf("ayer","hoy","mañana"),"de" to listOf("gestern","heute","morgen"),"it" to listOf("ieri","oggi","domani"),"pt" to listOf("ontem","hoje","amanhã"),"nl" to listOf("gisteren","vandaag","morgen"),"pl" to listOf("wczoraj","dzisiaj","jutro"),"sv" to listOf("igår","idag","imorgon"),"ar" to listOf("أمس","اليوم","غدًا"),"hi" to listOf("बीता कल","आज","आने वाला कल"),"ja" to listOf("昨日","今日","明日"),"ko" to listOf("어제","오늘","내일"),"tr" to listOf("dün","bugün","yarın"),"id" to listOf("kemarin","hari ini","besok"),"zh" to listOf("昨天","今天","明天"))

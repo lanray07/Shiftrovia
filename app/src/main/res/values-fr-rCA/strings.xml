@@ -168,7 +168,7 @@
     <string name="delete_all_note">Ceci supprime permanentement les employeurs, les changements, les révisions payslip, les enregistrements de timer et les annexes cryptées. Les fichiers exportés et les copies du clipboard resteront hors de cette application.</string>
     <string name="premium">Première</string>
     <string name="billing_unavailable">L\'achat n\'est pas disponible dans cette construction de développement. Il n\'y a pas de frais et aucun droit simulé. Les prix et les limites de fonctionnalités ne sont pas définitives.</string>
-    <string name="version">Développement construit 0.3.0 · validation de sortie en attente</string>
+    <string name="version">Développement construit 0.4.0 · validation de sortie en attente</string>
     <string name="voice">Navigation vocale</string>
     <string name="voice_privacy">Voix utilise un fournisseur de parole installé, qui peut envoyer votre parole à son propre service. Seulement commencer si vous acceptez le traitement de ce fournisseur. Les enregistrements de changement et de payslip ne sont pas fournis. Contrôles de touch restent disponibles.</string>
     <string name="voice_commands">Dis un des étiquettes de navigation: Dashboard, Calendrier, Rentages, Payslips ou Plus. Aucun enregistrement financier n\'est modifié par un commandement vocal.</string>
@@ -409,6 +409,25 @@
     <string name="help_assistant_body">L\'assistant dans le plan, les vacances et les rapports résume le travail enregistré et les comparaisons sauvées. Pour un projet de changement, utilisez une date ISO ou le mot local soutenu hier / aujourd\'hui / demain plus deux fois 24 heures. Il ne comprend pas les instructions arbitraires. Prévision ne sauvage rien; révision de l\'employeur, zone de temps, ruptures, taux et état dans le formulaire de changement, puis enregistrer. Texte de recherche est édité et copié uniquement sur demande. La dictation dépend d\'un fournisseur installé; les résumés financiers parlés nécessitent une voix hors ligne.</string>
     <string name="help_privacy">Backups, confidentialité et résolution des problèmes</string>
     <string name="help_privacy_body">Vos enregistrements restent dans le stockage de l\'application locale. Exporter une sauvegarde cryptée de Plus avant de changer les appareils ou de supprimer l\'application. Restaurer remplacera les enregistrements après validation; garder le mot de passe séparément. Afficher les préférences, les limites de charge et les options de notification sont les paramètres du dispositif et ne sont pas dans la sauvegarde. Supprimer tous les enregistrements est dans Plus. Vérifier les permissions de notification du système et les paramètres de la batterie si les rappels sont manquants. Fournisseurs de voix ont leurs propres conditions de disponibilité et de confidentialité. Touch et le texte restent disponibles.</string>
+    <string name="allowance_editor">Entrée de permis</string>
+    <string name="add_allowance">Ajoutez une autorisation</string>
+    <string name="allowance_label">Nom de la licence (optionnel)</string>
+    <string name="allowance_value">Le montant ou le pourcentage</string>
+    <string name="save_allowance">Mettre en place les changements de cotisations</string>
+    <string name="delete_allowance">La remise de cette cotisation du changement ?</string>
+    <string name="allowance_whole_day">Pas de limite de fenêtre</string>
+    <string name="allowance_ot_included">Il y a des minutes de surtime</string>
+    <string name="allowance_ot_excluded">Exclusion des minutes de surtime</string>
+    <string name="allowance_editor_note">Chaque entrée a son propre type, quantité, jours, fenêtre de temps et choix de temps supplémentaire. Plusieurs entrées peuvent être placées. L\'éligibilité utilise la zone de temps de paiement. Un montant fixe est payé une fois à sa première minute payée éligible, pas une fois par jour ou une période de comparaison.</string>
+    <string name="allowance_window_note">Laissez les deux fois blanches pendant toute la journée. sinon utilisez deux fois différentes 24 heures. Une fenêtre de nuit utilise le jour de calendrier de chaque minute éligible. Sélectionnez au moins un jour. Les entrées de pourcentage utilisent le paiement de base pour les minutes éligibles; ils ne se composent pas sur d\'autres allocations.</string>
+    <string name="allowance_save_shift_note">Ce sont les changements de schéma de change. Sauver le schéma pour les persister. Annuler l\'éditeur de change maintient les enregistrements précédemment sauvés inchangés.</string>
+    <string name="assistant_commands_note">Prévisez un changement en utilisant une date ISO ou un mot de date relative local supporté et deux fois 24 heures. Ajouter explicite options séparées par semicolon ci-dessous, ou sélectionnez une requête locale. Rien ne est sauvé ou envoyé automatiquement.</string>
+    <string name="assistant_options_note">Les clés d\'option de commande et les tokens payés/non payés utilisent la définition exacte affichée. Les options de rupture multiples sont autorisées. Cité un nom d\'employeur qui correspond exactement à un profil actif. Options non soutenues ou dupliquées, ruptures de rupture et temps ambigues d\'épargne jour nécessitent une correction. Autres prose dans la partie date/heure n\'est pas interprétée. Revue chaque champ avant de sauvegarder.</string>
+    <string name="assistant_insert_example">Un exemple de nuit</string>
+    <string name="assistant_query_summary">Résumé de cette période</string>
+    <string name="assistant_query_missing">Les changements de liste sans taux horaire</string>
+    <string name="assistant_query_comparison">Expliquer une comparaison sauvée</string>
+    <string name="assistant_run_command">Commande prévisuelle</string>
     <string-array name="voice_commands">
         <item>tableau de bord</item>
         <item>calendrier</item>

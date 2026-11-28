@@ -168,7 +168,7 @@
     <string name="delete_all_note">이 영구적으로 고용주, 스위트, payslip 검토, 타이머 기록 및 암호화 된 첨부 파일을 삭제합니다.</string>
     <string name="premium">프리미엄</string>
     <string name="billing_unavailable">구매는이 개발 건물에서 사용할 수 없습니다. 부담이 없으며 시뮬레이션 된 권한이 없습니다. 가격 및 기능 제한은 최종이 아닙니다.</string>
-    <string name="version">개발 건설 0.3.0 · 발행 유효 기간</string>
+    <string name="version">개발 건설 0.4.0 · 발행 유효 기간</string>
     <string name="voice">목소리 항해</string>
     <string name="voice_privacy">음성은 설치된 연설 공급 업체를 사용하여 자신의 서비스에 연설을 보낼 수 있습니다.이 공급 업체의 처리에 동의하는 경우에만 시작합니다. Shift 및 payslip 레코드는 제공되지 않습니다. 터치 컨트롤은 여전히 사용할 수 있습니다.</string>
     <string name="voice_commands">탐색 라벨 중 하나를 말하십시오 : Dashboard, Calendar, Income, Payslips 또는 More.</string>
@@ -409,6 +409,25 @@
     <string name="help_assistant_body">계획, 휴가 및 보고서의 보조원은 기록 된 작업과 저장 된 비교를 요약합니다. 변환 계획을 위해, 하나의 ISO 날짜 또는 지원 지역 어제 / 오늘 / 내일 단어 플러스 2 24 시간 시간. 그것은 자발적인 지침을 이해하지 못합니다. 사전 통보는 아무것도 저장하지 않습니다; 검토 고용주, 시간대, 붕괴, 속도 및 상태 변환 양식, 그 다음 저장. 설문 조사는 편집 가능하고 요청에만 복사됩니다. 판단은 설치 된 공급자에 따라 달라집니다. 말한 재정적 요약은 오프라인 할 수있는 목소리를 필요로합니다.</string>
     <string name="help_privacy">백업, 개인 정보 보호 및 문제 해결</string>
     <string name="help_privacy_body">귀하의 기록은 지역 앱 저장소에 남아 있습니다. 장치를 변경하거나 앱을 제거하기 전에 더 이상에서 암호화 된 백업을 수출합니다. 복구는 유효 후 기록을 대체합니다. 암호를 별도로 유지합니다. 표시 선호도, 작업 부하 범위 및 알림 옵션은 장치 설정이며 백업에 있지 않습니다. 모든 기록을 삭제하십시오. 시스템 알림 허가 및 배터리 설정이 없으면 확인합니다. 음성 공급 업체는 자신의 사용 가능성 및 개인 정보 보호 조건을 가지고 있습니다. 터치 및 텍스트는 사용할 수 있습니다.</string>
+    <string name="allowance_editor">입장권 입장권</string>
+    <string name="add_allowance">추가 보조금</string>
+    <string name="allowance_label">옵션 이름 (Optional Name)</string>
+    <string name="allowance_value">금액 또는 비율</string>
+    <string name="save_allowance">보조금 변경을 유지</string>
+    <string name="delete_allowance">이 수수료를 교환에서 제거하나요?</string>
+    <string name="allowance_whole_day">시간 창 제한 없음</string>
+    <string name="allowance_ot_included">시간을 초과하는 분</string>
+    <string name="allowance_ot_excluded">시간을 초과하는 분을 제외합니다.</string>
+    <string name="allowance_editor_note">각 입금은 자신의 유형, 금액, 날짜, 시간 창 및 과도한 시간 선택을 가지고 있습니다. 여러 입금은 스택 할 수 있습니다. 합당성은 지불 기간 시간 영역을 사용합니다. 고정 금액은 첫 번째 합당한 지불 분에 한 번 지불됩니다, 하루에 한 번 또는 비교 기간이 아닙니다.</string>
+    <string name="allowance_window_note">하루 종일 두 번 빈 시간을 남겨 두십시오.그렇지 않으면 두 번의 다른 24 시간을 사용하십시오.밤중 창은 각 적절한 분의 일정일을 사용합니다.최소한 하루를 선택합니다.수분 입금은 적절한 분에 대한 기본 지불을 사용합니다.그들은 다른 보조금에 결합하지 않습니다.</string>
+    <string name="allowance_save_shift_note">이것은 스위트 드래프트 변경입니다. 스위트를 저장하여 지속됩니다. 스위트 에디터를 취소하면 이전에 저장된 레코드를 변경되지 않습니다.</string>
+    <string name="assistant_commands_note">1 ISO 날짜 또는 지원되는 지역 상대 날짜 단어와 2 24 시간 시간을 사용하여 전환을 예측하십시오. 아래에 명시적인 반 콜론 분리 옵션을 추가하거나 지역 쿼리를 선택하십시오.</string>
+    <string name="assistant_options_note">명령 옵션 키와 지불/불금 지정 토큰은 정확한 표시를 사용합니다. 여러 개의 중단 옵션이 허용됩니다. 정확히 하나의 활성 프로필과 일치하는 고용주 이름을 인용합니다. 지원되지 않거나 복제 옵션, 녹음 중단 및 틀림없는 날씨 절약 시간은 수정이 필요합니다. 날짜/시간 부분의 다른 프로세스는 해석되지 않습니다. 저장하기 전에 각 필드를 검토합니다.</string>
+    <string name="assistant_insert_example">밤에 한 번의 예를 들어보세요.</string>
+    <string name="assistant_query_summary">이 기간을 요약해 보세요.</string>
+    <string name="assistant_query_missing">시간별 요금 없이 숫자 변경</string>
+    <string name="assistant_query_comparison">저장된 비교를 설명해 주세요.</string>
+    <string name="assistant_run_command">사전 명령</string>
     <string-array name="voice_commands">
         <item>다시보드</item>
         <item>일정</item>

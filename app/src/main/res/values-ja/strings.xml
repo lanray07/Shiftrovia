@@ -168,7 +168,7 @@
     <string name="delete_all_note">これは、雇用者、転送、 payslip レビュー、タイマー レコード、暗号化された付属を永久に削除します。</string>
     <string name="premium">プレミアム</string>
     <string name="billing_unavailable">購入はこの開発構造では利用できません. 料金やシミュレート資格はありません. 価格と機能の制限は最終的ではありません。</string>
-    <string name="version">開発構築 0.3.0 · リリース 認証 待っている</string>
+    <string name="version">開発構築 0.4.0 · リリース 認証 待っている</string>
     <string name="voice">音声ナビゲーション</string>
     <string name="voice_privacy">Voice はインストールされたスピーチプロバイダーを使用し、そのサービスにスピーチを送信することができます. あなたがそのプロバイダーの処理に同意した場合にのみそれを開始します. Shift と payslip レコードは提供されません. Touch コントロールは利用可能です。</string>
     <string name="voice_commands">ナビゲーションラベルの一つを言いなさい: ダッシュボード、カレンダー、収益、Payslips、またはそれ以上. 財務記録は音声コマンドによって変更されません。</string>
@@ -409,6 +409,25 @@
     <string name="help_assistant_body">計画、休暇、レポートのアシスタントは記録された作業と保存された比較をまとめます。 転送の計画には、ISOの日付またはサポートされた現地の昨日/今日の/明日の単語を2回24時間使用します。 意志的な指示を理解していません。 予測は何も保存しません。 転送のフォームで雇用者、タイムゾーン、休憩、割合、状態をレビューし、保存します。 調査テキストは編集可能であり、要求に応じてのみコピーされます。 判断はインストールされたプロバイダーに依存します。 話された財務概要はオフラインで可能な声を必要とします。</string>
     <string name="help_privacy">バックアップ、プライバシー、トラブル解決</string>
     <string name="help_privacy_body">あなたのレコードは現地のアプリストレージに残ります. デバイスを変更する前に、またはアプリを削除する前に、より暗号化されたバックアップを輸出します. 復元は、確認後にレコードを置き換えます. パスワードを別々に保管します. 表示の好み、作業負荷の範囲および通知の選択肢は、デバイスの設定であり、バックアップではありません. すべてのレコードを削除します. システムの通知の許可とバッテリーの設定をチェックします. メモリが欠けている場合. 音声プロバイダーは、独自の利用可能性とプライバシーの条件を持っています. タッチとテキストは利用可能です。</string>
+    <string name="allowance_editor">入場許可</string>
+    <string name="add_allowance">補助金を追加</string>
+    <string name="allowance_label">名称(オプション)</string>
+    <string name="allowance_value">金額または割合</string>
+    <string name="save_allowance">補助金の変更を維持</string>
+    <string name="delete_allowance">この補助金は転換から取り除く?</string>
+    <string name="allowance_whole_day">タイムウィンドウ制限なし</string>
+    <string name="allowance_ot_included">時間の過剰分数</string>
+    <string name="allowance_ot_excluded">過剰時間分を除外</string>
+    <string name="allowance_editor_note">各入力は、その種類、金額、日、時間の窓、時間の選択があります。複数の入力は、ストックすることができます. 資格は、支払い期間の時間ゾーンを使用します. 固定金額は、その最初の有効な支払い分で1回、日または比較期間で1回ではなく、支払い期間の1回に1回、支払い期間の1回に1回、支払い期間の1回に1回、支払い期間の1回に1回、支払い期間の1回、支払い期間の1回、支払い期間の1回、支払い期間の1回、支払い期間の1回、支払い期間の1回、支払い期間の1回、支払い期間の1回、支払い期間の1回、支払い期間の1回、支払い期間の1回、支払い期間の1回、支払い期間の1回</string>
+    <string name="allowance_window_note">昼間の両回を空にしておいてください. そうでないと、24時間の2回の異なる時間を使用します. 夜間のウィンドウは、各有効分の日程を使用します. 少なくとも1日を選択します. 割合入力は、有効分のためのベース料金を使用します. 他の補助金に組み込まれません。</string>
+    <string name="allowance_save_shift_note">これらはスイート・ドラフトの変更です。スイートを保存してそれらを継続します.スイートエディターをキャンセルすると、以前保存されたレコードは変わらないままにします。</string>
+    <string name="assistant_commands_note">変更を 1 ISO 日付またはサポートされたローカル 相対日付 単語と 2 24 時間 時刻を使用して予測します. 明確な半分分割のオプションを以下に追加するか、またはローカル リクエストを選択します. 何も保存され、または自動的に送信されません。</string>
+    <string name="assistant_options_note">コマンドオプションキーと有料/無償のトークンは、正確な表示を表示します。複数のブレイクオプションが許可されます. 正確に1つのアクティブプロファイルと一致する雇用者名を引用します. サポートされていないまたは複製するオプション、ブレイクブレイクと曖昧な日光節約時間は修正を必要とします. 日付/時間部分の他のプロセスは解釈されません. 保存する前に各フィールドをレビューします。</string>
+    <string name="assistant_insert_example">夜間の例を挙げる</string>
+    <string name="assistant_query_summary">この期間をまとめます。</string>
+    <string name="assistant_query_missing">時間料金なしのリスト変更</string>
+    <string name="assistant_query_comparison">保存された比較を説明する</string>
+    <string name="assistant_run_command">コマンド前編</string>
     <string-array name="voice_commands">
         <item>ダッシュボード</item>
         <item>日程</item>

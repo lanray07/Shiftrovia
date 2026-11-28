@@ -168,7 +168,7 @@
     <string name="delete_all_note">To trwale usuwa pracodawców, przeniesienia, przeglądy payslip, rekordy timer i szyfrowane załączniki. eksportowane pliki i kopie klipboard pozostają poza tą aplikacją.</string>
     <string name="premium">Premium</string>
     <string name="billing_unavailable">Zakup nie jest dostępny w tym budynku rozwoju. nie ma opłaty i nie ma symulowanych uprawnień. Ceny i limity cech nie są ostateczne.</string>
-    <string name="version">Rozwój budowy 0.3.0 · wydanie weryfikacji w oczekiwaniu</string>
+    <string name="version">Rozwój budowy 0.4.0 · wydanie weryfikacji w oczekiwaniu</string>
     <string name="voice">nawigacja głosu</string>
     <string name="voice_privacy">Głos używa zainstalowanego dostawcy mowy, który może wysłać mowę do własnej usługi. Zacznij od niego tylko wtedy, gdy zgadzasz się na obsługę tego dostawcy. Rejestracje przesyłek i plików nie są dostarczane. Kontrole dotykowe pozostają dostępne.</string>
     <string name="voice_commands">Powiedz jedną z etykiet nawigacji: Dashboard, Kalendarz, Zarobki, Payslips lub Więcej.</string>
@@ -409,6 +409,25 @@
     <string name="help_assistant_body">Asystent w planie, urlopie i sprawozdaniach podsumowuje zarejestrowane prace i zapisane porównania. Dla projektu przeniesienia, użyj jednej daty ISO lub wspierane lokalne wczoraj / dziś / jutro słowo plus dwa 24-godzinne razy. Nie rozumie arbitralnych instrukcji. Preview nie oszczędza nic; przegląd pracodawcy, strefy czasowej, przerwy, stawki i status w formularzu przeniesienia, a następnie Save. Tekst ankiety jest edytowalny i kopiowany tylko na żądanie. Diktacja zależy od zainstalowanego dostawcy; mówione sumy finansowe wymagają głosów offline.</string>
     <string name="help_privacy">Backupy, prywatność i rozwiązywanie problemów</string>
     <string name="help_privacy_body">Twoje rekordy pozostają w lokalnym magazynie aplikacji. Export szyfrowaną kopii zapasowej z Więcej przed zmianą urządzeń lub usunięciem aplikacji. Restore zastępuje rekordy po weryfikacji; przechowywać hasło oddzielnie. Wyświetlanie preferencji, granice obciążenia roboczego i opcje powiadomienia są ustawienia urządzenia i nie są w kopii zapasowej. Usuń wszystkie rekordy są w Więcej. Sprawdź systemowe zezwolenia powiadomienia i ustawienia akumulatora, jeśli przypomnienia są brakiem. Dostawcy dźwięku mają swoje własne warunki dostępności i prywatności.</string>
+    <string name="allowance_editor">Wstępy pozwolenia</string>
+    <string name="add_allowance">Dodaj dodatek</string>
+    <string name="allowance_label">Nazwa licencji (opcjonalna)</string>
+    <string name="allowance_value">kwota lub odsetek</string>
+    <string name="save_allowance">Zmiany w dopuszczeniach</string>
+    <string name="delete_allowance">Czy można usunąć tę kwotę z przeniesienia?</string>
+    <string name="allowance_whole_day">Brak ograniczeń czasowych</string>
+    <string name="allowance_ot_included">Włączaj minuty nadgodzinne</string>
+    <string name="allowance_ot_excluded">Wyłączenie minut nadgodzinnych</string>
+    <string name="allowance_editor_note">Każdy wpis ma swój własny typ, kwotę, dni, okno czasu i wybór nadczasu. Wiele wpisów może być wstępne. kwalifikacja wykorzystuje strefę czasową okresu płatności. stała kwota jest wypłacana raz w pierwszej kwalifikującej się minucie płatności, a nie raz dziennie lub okresu porównania.</string>
+    <string name="allowance_window_note">Pozostaw obie razy na cały dzień. W przeciwnym razie użyj dwóch różnych 24-godzinnych razy. Okno nocne używa dnia kalendarzowego każdej kwalifikującej się minuty. Wybierz co najmniej jeden dzień. Wstępy procentowe używają płatności bazowych na kwalifikujące się minuty; nie łączy się z innymi dopłatami.</string>
+    <string name="allowance_save_shift_note">To zmiany schematu przesuwania. zaoszczędzić przesuwanie, aby je utrzymać. anulując edytor przesuwania, zapisy wcześniej zapisane pozostają niezmienione.</string>
+    <string name="assistant_commands_note">Zaprezentuj zmianę za pomocą jednej daty ISO lub lokalnej słownej daty relacyjnej obsługiwanej i dwóch 24-godzinnych razy. Dodaj wyraźne opcje oddzielone półkolonem poniżej, lub wybierz lokalną zapytanie. Nic nie jest zapisywane lub automatycznie wysyłane.</string>
+    <string name="assistant_options_note">Klucze opcji polecenia i płatne/nieopłacone tokeny używają dokładnego wyświetlania. Dostępne są opcje przerwy wielokrotne. Cytuje nazwę pracodawcy, która odpowiada dokładnie jednym aktywnym profilem. Opcje nieopatrzone lub podwójne, przerwy w przerwie i niejasne godziny oszczędzania dziennego wymaga korekty. Inne prozy w części daty/czasu nie są interpretowane. Przegląd każdego pola przed zapisaniem.</string>
+    <string name="assistant_insert_example">Wprowadź przykład nocny</string>
+    <string name="assistant_query_summary">Podsumuj ten okres</string>
+    <string name="assistant_query_missing">Zmiany list bez stawek godzinowych</string>
+    <string name="assistant_query_comparison">Wyjaśnij zachowane porównanie</string>
+    <string name="assistant_run_command">Preview polecenie</string>
     <string-array name="voice_commands">
         <item>dashboardy</item>
         <item>kalendarz</item>

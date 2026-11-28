@@ -168,7 +168,7 @@
     <string name="delete_all_note">Ini secara permanen menghapus majikan, pergeseran, revisi payslip, rekaman timer dan lampiran tersulit. file yang diekspor dan salinan klipboard akan tetap di luar aplikasi ini.</string>
     <string name="premium">Premium</string>
     <string name="billing_unavailable">Pembelian tidak tersedia dalam konstruksi pengembangan ini. tidak ada biaya dan tidak ada hak simulasi. harga dan batas fitur tidak akhir.</string>
-    <string name="version">Pembangunan membangun 0.3.0 · release validation pendengaran</string>
+    <string name="version">Pembangunan membangun 0.4.0 · release validation pendengaran</string>
     <string name="voice">Navigasi suara</string>
     <string name="voice_privacy">Voice menggunakan penyedia ucapan yang terinstal, yang dapat mengirimkan ucapan Anda ke layanan mereka sendiri. hanya memulai jika Anda setuju dengan pengendalian penyedia itu. rekaman Shift dan payslip tidak disediakan. kontrol sentuh tetap tersedia.</string>
     <string name="voice_commands">Katakan salah satu label navigasi: Dashboard, Kalendar, Pendapatan, Payslips atau Lebih. Tidak ada rekaman keuangan yang diubah oleh perintah suara.</string>
@@ -409,6 +409,25 @@
     <string name="help_assistant_body">Penolong dalam Rencana, Pelepasan dan Laporan menyimpulkan kerja yang tercatat dan perbandingan yang disimpan. Untuk rancangan pertukaran, gunakan satu tanggal ISO atau kata lokal yang disokong kemarin/hari ini/hari esok ditambah dua kali 24 jam. Ini tidak memahami instruksi arbitrary. Preview tidak menyimpan apa-apa; ulasan majikan, zon waktu, breaks, kadar dan status dalam bentuk pertukaran, kemudian Save. teks pertanyaan dapat diedit dan disalin hanya atas permintaan. Diktasi tergantung pada penyedia yang terinstal; sumbangan keuangan yang diucapkan membutuhkan suara yang dapat diakses secara offline.</string>
     <string name="help_privacy">Backup, Privasi dan Penyelesaian Masalah</string>
     <string name="help_privacy_body">Rekor Anda tetap dalam penyimpanan aplikasi lokal. Ekspor sandaran tersulit dari More sebelum mengubah perangkat atau menghapus aplikasi. Restore mengganti rekor setelah validasi; simpan kata sandi secara terpisah. Tampilan preferensi, batas beban kerja dan pilihan pemberitahuan adalah pengaturan perangkat dan tidak dalam sandaran. Hapus semua rekor adalah di More. Periksa izin pemberitahuan sistem dan pengaturan baterai jika pengingat hilang. Penyedia suara memiliki ketersediaan dan ketentuan privasi mereka sendiri. Touch dan teks tetap tersedia.</string>
+    <string name="allowance_editor">Kemasukan izin</string>
+    <string name="add_allowance">Tambahkan subsidi</string>
+    <string name="allowance_label">Nama Pendaftaran (Optional)</string>
+    <string name="allowance_value">Jumlah atau Peratusan</string>
+    <string name="save_allowance">Mengekalkan perubahan subsidi</string>
+    <string name="delete_allowance">Apakah Anda akan menghapus subsidi ini dari pertukaran?</string>
+    <string name="allowance_whole_day">Tidak ada pembatasan jendela waktu</string>
+    <string name="allowance_ot_included">Termasuk waktu berlebihan menit</string>
+    <string name="allowance_ot_excluded">Mengecualikan waktu berlebihan menit</string>
+    <string name="allowance_editor_note">Setiap entri memiliki jenis, jumlah, hari, jendela waktu dan pilihan waktu berlebihan. Multiple entries dapat stack. Kelayakan menggunakan zona waktu periode pembayaran. Jumlah tetap dibayar sekali pada menit pertama yang layak dibayar, bukan sekali per hari atau periode perbandingan.</string>
+    <string name="allowance_window_note">Biarkan kedua kali kosong sepanjang hari. jika tidak, gunakan dua kali 24 jam yang berbeda. jendela malam menggunakan hari kalender setiap menit yang layak. Pilih setidaknya satu hari. entri peratusan menggunakan bayaran dasar untuk menit yang layak; mereka tidak menggabungkan pada biaya lain.</string>
+    <string name="allowance_save_shift_note">Ini adalah perubahan shift-draft.Save the shift to persist them.Cancelling the shift editor keeps the previously saved records unchanged.</string>
+    <string name="assistant_commands_note">Prospek pergeseran menggunakan satu tanggal ISO atau kata tanggal relatif lokal yang didukung dan dua kali 24 jam. Tambahkan pilihan separasi semikolon eksplisit di bawah, atau pilih pertanyaan lokal. Tidak ada yang disimpan atau dikirim secara otomatis.</string>
+    <string name="assistant_options_note">Kunci opsi perintah dan token berbayar/tidak dibayar menggunakan penunjuk yang tepat. pilihan break berbilang yang diizinkan. mengutip nama majikan yang sesuai dengan profil aktif yang sama. opsi yang tidak disokong atau duplikat, break overlapping dan waktu penjimatan siang yang tidak jelas memerlukan koreksi. prose lain dalam bagian tanggal/waktu tidak ditafsirkan. ulasan setiap medan sebelum Simpan.</string>
+    <string name="assistant_insert_example">Contohnya, contoh malam</string>
+    <string name="assistant_query_summary">Mengumpulkan periode ini</string>
+    <string name="assistant_query_missing">Perubahan daftar tanpa kadar jam</string>
+    <string name="assistant_query_comparison">Menjelaskan perbandingan yang diselamatkan</string>
+    <string name="assistant_run_command">Perintah Preview</string>
     <string-array name="voice_commands">
         <item>dashboard yang</item>
         <item>kalendar</item>

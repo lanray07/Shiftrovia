@@ -168,7 +168,7 @@
     <string name="delete_all_note">Detta permanent raderar arbetsgivare, växlingar, payslip recensioner, timer-registrar och krypterade bifogar. Exporterade filer och clipboard-kopior kommer att förbli utanför denna app.</string>
     <string name="premium">Premium</string>
     <string name="billing_unavailable">Inköp är inte tillgänglig i denna utveckling byggnad. Det finns ingen belastning och ingen simulerad rättighet. Priser och funktioner gränser är inte slutgiltiga.</string>
-    <string name="version">Utveckling bygg 0.3.0 · release validation pending</string>
+    <string name="version">Utveckling bygg 0.4.0 · release validation pending</string>
     <string name="voice">Röstnavigering</string>
     <string name="voice_privacy">Voice använder en installerad talleverantör, som kan skicka ditt tal till sin egen tjänst. Börja det endast om du håller med om den leverantörens hantering. Shift och payslip-registret levereras inte. Touch kontroller förblir tillgängliga.</string>
     <string name="voice_commands">Säg en av navigationsetiketterna: Dashboard, Kalender, Inkomst, Payslips eller Mer. Ingen finansiell rekord ändras av en röstkommando.</string>
@@ -409,6 +409,25 @@
     <string name="help_assistant_body">Assistenten i Plan, semester och rapporter sammanfattar registrerad arbete och sparade jämförelser. För en skiftplan, använd en ISO-datum eller stöds lokalt igår/dag/dag ord plus två 24-timmars gånger. Det förstår inte arbitrariska instruktioner. Förhandsgranskning sparar ingenting; granskning arbetsgivare, tidszon, avbrott, pris och status i skiftformuläret, sedan Spara. Frågan text kan redigeras och kopieras endast på begäran. Diktation beror på en installerad leverantör; talade finansiella sammanfattningar kräver en offline-kapabel röst.</string>
     <string name="help_privacy">Backup, integritet och problemlösning</string>
     <string name="help_privacy_body">Dina poster förblir i lokal app lagring. Exportera en krypterad säkerhetskopia från Mer innan du ändrar enheter eller ta bort appen. Återställ ersätter poster efter validering; Håll lösenordet separat. Visa preferenser, arbetsbelastningsgränser och meddelande alternativ är enhetens inställningar och är inte i säkerhetskopieringen. Ta bort alla poster är i Mer. Kontrollera systemmeddelande tillstånd och batterisättningar om minnen saknas. Röstleverantörer har sina egna tillgänglighet och sekretessvillkor. Touch och text förblir tillgängliga.</string>
+    <string name="allowance_editor">Tillståndsförmåner</string>
+    <string name="add_allowance">Lägg till ett tillstånd</string>
+    <string name="allowance_label">Tillståndsnamn (alternativt)</string>
+    <string name="allowance_value">Månad eller procent</string>
+    <string name="save_allowance">Håll ändringar i tillståndet</string>
+    <string name="delete_allowance">Ta bort detta bidrag från bytet?</string>
+    <string name="allowance_whole_day">Inga tidvindu begränsningar</string>
+    <string name="allowance_ot_included">Inkluderar övertid minuter</string>
+    <string name="allowance_ot_excluded">Undvik övertid minuter</string>
+    <string name="allowance_editor_note">Varje inkomst har sin egen typ, belopp, dagar, tidfönster och övertidsval. Flera inkomst kan stack. Eligibilitet använder betalningsperiod tidszon. Ett fast belopp betalas en gång vid sin första stödberättigande betalningsminut, inte en gång per dag eller jämförelseperiod.</string>
+    <string name="allowance_window_note">Lämna båda gånger tomt under en hel dag. Annars använd två olika 24-timmars gånger. Ett övernattningsfönster använder kalenderdagen för varje kvalificerad minut. Välj minst en dag. Procent entréer använder basavgift för kvalificerade minuter; de kombinerar inte på andra avgifter.</string>
+    <string name="allowance_save_shift_note">Dessa är shift-draft ändringar. spara shift för att hålla dem kvar. Annullering av shift editor håller tidigare spara poster oförändrade.</string>
+    <string name="assistant_commands_note">Förutse en växling med hjälp av en ISO-datum eller stöds lokala relativdatum-ord och två 24-timmars gånger. Lägg till explicita halvkolon separerade alternativ nedan, eller välj en lokal fråga. Inget sparas eller skickas automatiskt.</string>
+    <string name="assistant_options_note">Kommandoalternativnycklar och betalda/unpaid tokens använder exakt spell som visas. Multiple break options är tillåtet. Citat ett arbetsgivarnamn som matchar exakt en aktiv profil. Osupported eller duplicate options, överlappning av avbrott och ambigu dagsljus-sparningstider kräver korrigering. Andra prosa i datum/tidsdelen tolkas inte. Överväg varje fält innan du sparar.</string>
+    <string name="assistant_insert_example">Lägg till ett övernattningsexempel</string>
+    <string name="assistant_query_summary">Sammanfattning av denna period</string>
+    <string name="assistant_query_missing">Lista ändringar utan timmeavgifter</string>
+    <string name="assistant_query_comparison">Förklara en sparat jämförelse</string>
+    <string name="assistant_run_command">Förhandsföreläggande</string>
     <string-array name="voice_commands">
         <item>dashboard</item>
         <item>kalender</item>

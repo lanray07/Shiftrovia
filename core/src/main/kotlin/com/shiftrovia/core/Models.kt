@@ -31,8 +31,9 @@ data class OvertimeRule(val id: String, val threshold: Threshold, val afterMinut
 }
 data class Allowance(val id: String, val kind: AllowanceKind, val value: BigDecimal,
     val startTime: LocalTime? = null, val endTime: LocalTime? = null,
-    val days: Set<DayOfWeek> = DayOfWeek.entries.toSet(), val includeOvertime: Boolean = true) {
+    val days: Set<DayOfWeek> = DayOfWeek.entries.toSet(), val includeOvertime: Boolean = true, val label:String="") {
     init {
+        require(label.length<=120)
         require(value >= ZERO)
         validateAmount(value)
         require((startTime == null) == (endTime == null))

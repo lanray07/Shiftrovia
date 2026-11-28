@@ -168,7 +168,7 @@
     <string name="delete_all_note">此永久删除雇主、转换、 payslip 审查、时间记录和加密附件。</string>
     <string name="premium">奖金</string>
     <string name="billing_unavailable">購買在這個發展建築中不可用. 沒有收費和沒有模擬的權利. 價格和功能限制並不最終。</string>
-    <string name="version">开发构建 0.3.0 · 发布验证等待</string>
+    <string name="version">开发构建 0.4.0 · 发布验证等待</string>
     <string name="voice">声音导航</string>
     <string name="voice_privacy">Voice 使用安装的演讲提供商,可以将您的演讲发送到其自己的服务. 只有当您同意该提供商的处理时才开始。</string>
     <string name="voice_commands">说一个导航标签: 磁盘, 日历, 收入, Payslips 或 更多. 没有财务记录由语音命令更改。</string>
@@ -409,6 +409,25 @@
     <string name="help_assistant_body">计划、假期和报告中的助理总结记录的工作和保存的比较。 对于转换草案,使用一个ISO日期或支持的当地昨天/今天/明天字加上两次24小时。 它不理解自愿的指示. 预览节省了什么; 审查雇主,时间区,休息,转换表格的速度和状态,然后保存。 调查文本只能编辑和复制, 指控依赖于安装的供应商; 发言的财务总结需要一个离线可用的声音。</string>
     <string name="help_privacy">备份、隐私和解决问题</string>
     <string name="help_privacy_body">您的记录保持在本地应用存储中. 提取加密备份从 更改设备或删除应用程序之前. 恢复后更换记录; 保持密码单独. 显示偏好,工作负载限制和通知选项是设备设置,并且不处于备份中. 删除所有记录在 更多. 检查系统通知许可和电池设置,如果提醒缺乏。 声音提供商有自己的可用性和隐私条款. 触摸和文本仍然可用。</string>
+    <string name="allowance_editor">许可入口</string>
+    <string name="add_allowance">添加补贴</string>
+    <string name="allowance_label">许可名称(可选)</string>
+    <string name="allowance_value">百分比或数量</string>
+    <string name="save_allowance">保持补贴变更</string>
+    <string name="delete_allowance">取消此补贴从转换?</string>
+    <string name="allowance_whole_day">没有时间窗限制</string>
+    <string name="allowance_ot_included">包括超时分钟</string>
+    <string name="allowance_ot_excluded">排除过时分钟</string>
+    <string name="allowance_editor_note">每個入口都有自己的類型、數量、日期、時間窗和過時間選擇。 多個入口可存取. 可用性使用付款期時間區域. 固定金額在其第一個可用付款分鐘支付一次,而不是每日或比較期一次。</string>
+    <string name="allowance_window_note">两次白天,不然,使用两次不同的24小时,一夜间窗口使用每分钟的日历日,选择至少一天,百分比输入使用基本支付,适当的分钟,他们不结合其他补贴。</string>
+    <string name="allowance_save_shift_note">这些是转图变更. 保存转图以保持它们. 取消转图编辑器将保留以前保存的记录不变。</string>
+    <string name="assistant_commands_note">预测一个转换使用一个ISO日期或支持的当地相对日期词和两个24小时时间。 添加明确的半分分离选项下面,或选择一个当地查询. 没有什么是保存或自动发送。</string>
+    <string name="assistant_options_note">命令选项键和付费/未付费的代币使用准确的输入显示。 允许多次中断选项. 引用一个与一个活跃的个人资料相匹配的雇主名称. 未支持或复制选项, 过度中断和双重日光节约时间需要纠正。 其他日期/时间部分的预言不被解释. 查看每个字段之前保存。</string>
+    <string name="assistant_insert_example">举一个夜晚的例子</string>
+    <string name="assistant_query_summary">总结这个时期</string>
+    <string name="assistant_query_missing">列表变更 无时率</string>
+    <string name="assistant_query_comparison">解释一个保存的比较</string>
+    <string name="assistant_run_command">预告命令</string>
     <string-array name="voice_commands">
         <item>戴斯板</item>
         <item>日历</item>

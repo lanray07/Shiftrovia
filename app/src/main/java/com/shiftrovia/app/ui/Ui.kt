@@ -223,6 +223,7 @@ private val statusLabels = mapOf(ComparisonStatus.MATCH to R.string.match, Compa
 @Composable fun ShiftDialog(state: AppState, employerId: String, existing: Shift?, dismiss: () -> Unit, save: (Shift) -> Unit) {
     var employer by rememberSaveable { mutableStateOf(existing?.employerId ?: employerId) }
     val e = state.employers.first { it.id == employer }
+    var shiftCurrency by rememberSaveable{mutableStateOf(existing?.currency ?: e.currency)}
     var selectedJob by rememberSaveable { mutableStateOf(existing?.jobId) }
     var jobMenu by remember { mutableStateOf(false) }
     val default = ZonedDateTime.now().withHour(9).withMinute(0).withSecond(0).withNano(0)
@@ -238,14 +239,7 @@ private val statusLabels = mapOf(ComparisonStatus.MATCH to R.string.match, Compa
     var breakMinutes by rememberSaveable { mutableStateOf(existing?.breaks?.firstOrNull()?.let { Duration.between(it.start, it.end).toMinutes().toString() } ?: "0") }
     var paid by rememberSaveable { mutableStateOf(existing?.breaks?.firstOrNull()?.paid ?: false) }
     var extraBreaks by remember { mutableStateOf(existing?.breaks?.drop(1) ?: emptyList<Break>()) }
-    var fixed by rememberSaveable { mutableStateOf(existing?.allowances?.firstOrNull { it.kind == AllowanceKind.FIXED_SHIFT }?.value?.toPlainString() ?: "") }
-    var percent by rememberSaveable { mutableStateOf(existing?.allowances?.firstOrNull { it.kind == AllowanceKind.PERCENT_BASE }?.value?.toPlainString() ?: "") }
-    var perHour by rememberSaveable { mutableStateOf(existing?.allowances?.firstOrNull { it.kind == AllowanceKind.PER_HOUR }?.value?.toPlainString() ?: "") }
-    val enhancement=existing?.allowances?.firstOrNull { it.kind != AllowanceKind.FIXED_SHIFT }
-    var windowStart by rememberSaveable { mutableStateOf(enhancement?.startTime?.toString() ?: "") }
-    var windowEnd by rememberSaveable { mutableStateOf(enhancement?.endTime?.toString() ?: "") }
-    var includeOt by rememberSaveable { mutableStateOf(enhancement?.includeOvertime ?: true) }
-    var days by remember { mutableStateOf(enhancement?.days ?: DayOfWeek.entries.toSet()) }
+    var allowances by remember { mutableStateOf(existing?.allowances ?: emptyList<Allowance>()) }
     var rules by remember { mutableStateOf(existing?.rules ?: emptyList<OvertimeRule>()) }
     var ruleEditor by remember { mutableStateOf<OvertimeRule?>(null) }
     var addRule by remember { mutableStateOf(false) }
@@ -254,23 +248,24 @@ private val statusLabels = mapOf(ComparisonStatus.MATCH to R.string.match, Compa
     var contractual by rememberSaveable { mutableStateOf(existing?.method == ClockMethod.CONTRACTUAL_CLOCK) }
     var invalid by remember { mutableStateOf(false) }
     FormDialog(R.string.shift_details, dismiss) {
-        EmployerChoice(state, employer) { employer = it; selectedJob=null; rate = state.employers.first { e -> e.id == it }.rate ?: "" }
+        EmployerChoice(state, employer) { employer = it; selectedJob=null; shiftCurrency=state.employers.first{e->e.id==it}.currency; rate = state.employers.first { e -> e.id == it }.rate ?: "" }
         Box { OutlinedButton({jobMenu=true}) { Text(state.jobs.find{it.id==selectedJob}?.title ?: tr(R.string.jobs)) }; DropdownMenu(jobMenu,{jobMenu=false}) {
-            state.jobs.filter{it.employerId==employer && !it.archived && it.currency==e.currency}.forEach{job->DropdownMenuItem({Text(job.title+" · "+job.effectiveFrom)},{
+            state.jobs.filter{it.employerId==employer && !it.archived && it.currency==shiftCurrency}.forEach{job->DropdownMenuItem({Text(job.title+" · "+job.effectiveFrom)},{
                 val date=runCatching{OffsetDateTime.parse(start).toLocalDate()}.getOrNull()
                 if(date!=null && date>=LocalDate.parse(job.effectiveFrom)){selectedJob=job.id;rate=job.rate ?: ""}else invalid=true
                 jobMenu=false
             })}
         } }
         DateTimeField(R.string.start_time, start, zone) { start = it }; DateTimeField(R.string.end_time, end, zone) { end = it }; Field(R.string.time_zone, zone, { zone = it }, "Europe/London")
+        Text(tr(R.string.currency)+" · "+shiftCurrency)
         Toggle(R.string.use_fixed_payment,useFixedPay,{useFixedPay=it})
         if(useFixedPay){Field(R.string.fixed_shift_payment,fixedPay,{fixedPay=it});Text(tr(R.string.fixed_payment_note))}else Field(R.string.hourly_rate, rate, { rate = it })
         Toggle(R.string.completed, completed, { completed = it; if(it)cancelled=false }); Toggle(R.string.cancelled,cancelled,{cancelled=it;if(it)completed=false}); Toggle(R.string.contractual_clock, contractual, { contractual = it })
         DateTimeField(R.string.break_start, breakStart, zone) { breakStart = it }; Field(R.string.break_minutes, breakMinutes, { breakMinutes = it }); Toggle(R.string.paid_break, paid, { paid = it })
         extraBreaks.forEach { b -> Row { Text(b.start.atZone(ZoneId.of(zone)).format(dateTimeFormatter(FormatStyle.SHORT)), Modifier.weight(1f)); TextButton({ extraBreaks = extraBreaks - b }) { Text(tr(R.string.delete)) } } }
         Action(R.string.add_break) { runCatching { val beginning=OffsetDateTime.parse(breakStart).toInstant(); val length=breakMinutes.toLong(); require(length>0); extraBreaks=extraBreaks+Break(beginning,beginning.plusSeconds(length*60),paid); breakStart=""; breakMinutes="0" }.onFailure { invalid=true } }
-        Field(R.string.overtime_minutes, overtime, { overtime = it }); Field(R.string.overtime_multiplier, multiplier, { multiplier = it }); Field(R.string.fixed_allowance, fixed, { fixed = it }); Field(R.string.percentage_allowance, percent, { percent = it }); Field(R.string.hourly_allowance, perHour, {perHour=it}); Field(R.string.night_window_start,windowStart,{windowStart=it}); Field(R.string.night_window_end,windowEnd,{windowEnd=it}); Toggle(R.string.allowance_include_ot,includeOt,{includeOt=it})
-        Row(Modifier.horizontalScroll(rememberScrollState()),horizontalArrangement=Arrangement.spacedBy(6.dp)) { DayOfWeek.entries.forEach { day -> FilterChip(day in days,{days=if(day in days)days-day else days+day},label={Text(day.getDisplayName(java.time.format.TextStyle.SHORT,locale()))}) } }
+        Field(R.string.overtime_minutes, overtime, { overtime = it }); Field(R.string.overtime_multiplier, multiplier, { multiplier = it })
+        AllowanceControls(allowances){allowances=it}
         Text(tr(R.string.rate_precision))
         Text(tr(R.string.threshold_note)); Text(tr(R.string.band_priority_note))
         rules.forEach { rule -> Row(verticalAlignment=Alignment.CenterVertically) {
@@ -286,19 +281,10 @@ private val statusLabels = mapOf(ComparisonStatus.MATCH to R.string.match, Compa
                 val s = parse(start); val f = parse(end)
                 val b = breakMinutes.toLong(); require(b >= 0)
                 val breaks = (if (b == 0L) emptyList() else listOf(Break(parse(breakStart).toInstant(), parse(breakStart).toInstant().plusSeconds(b * 60), paid))) + extraBreaks
-                require((windowStart.isBlank()) == (windowEnd.isBlank()))
-                val ws=windowStart.takeIf{it.isNotBlank()}?.let(LocalTime::parse); val we=windowEnd.takeIf{it.isNotBlank()}?.let(LocalTime::parse)
-                val editedIds=AllowanceKind.entries.mapNotNull { kind -> existing?.allowances?.firstOrNull { it.kind == kind }?.id }.toSet()
-                val allowances = buildList {
-                    if(fixed.isNotBlank())add(Allowance(existing?.allowances?.firstOrNull{it.kind==AllowanceKind.FIXED_SHIFT}?.id ?: "fixed",AllowanceKind.FIXED_SHIFT,decimal(fixed)))
-                    if(percent.isNotBlank())add(Allowance(existing?.allowances?.firstOrNull{it.kind==AllowanceKind.PERCENT_BASE}?.id ?: "percentage",AllowanceKind.PERCENT_BASE,decimal(percent),ws,we,days,includeOt))
-                    if(perHour.isNotBlank())add(Allowance(existing?.allowances?.firstOrNull{it.kind==AllowanceKind.PER_HOUR}?.id ?: "hourly",AllowanceKind.PER_HOUR,decimal(perHour),ws,we,days,includeOt))
-                    addAll(existing?.allowances?.filterNot { it.id in editedIds } ?: emptyList())
-                }
                 require(!useFixedPay || (overtime.toLong()==0L && rules.isEmpty()))
-                val value = Shift(existing?.id ?: UUID.randomUUID().toString(), employer, s, f, e.currency, if(useFixedPay)null else rate.takeIf { it.isNotBlank() }?.let(::decimal), if(cancelled)ShiftStatus.CANCELLED else if (completed) ShiftStatus.COMPLETED else ShiftStatus.SCHEDULED,
+                val value = Shift(existing?.id ?: UUID.randomUUID().toString(), employer, s, f, shiftCurrency, if(useFixedPay)null else rate.takeIf { it.isNotBlank() }?.let(::decimal), if(cancelled)ShiftStatus.CANCELLED else if (completed) ShiftStatus.COMPLETED else ShiftStatus.SCHEDULED,
                     breaks, overtime.toLong(), decimal(multiplier), rules, allowances, if (contractual) ClockMethod.CONTRACTUAL_CLOCK else ClockMethod.ELAPSED, selectedJob,if(useFixedPay)decimal(fixedPay)else null)
-                EarningsEngine.calculate(PayPeriod(employer, s.toLocalDate(), f.toLocalDate(), zoneId, e.currency), listOf(value))
+                EarningsEngine.calculate(PayPeriod(employer, s.toLocalDate(), f.toLocalDate(), zoneId, shiftCurrency), listOf(value))
                 save(value)
             }.onFailure { invalid = true }
         }

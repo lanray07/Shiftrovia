@@ -168,7 +168,7 @@
     <string name="delete_all_note">Isso permanentemente exclui empregadores, mudanças, revisões de payslip, registros de timer e anexos criptografados. arquivos exportados e cópias de clipboard permanecerão fora desta aplicação.</string>
     <string name="premium">Prémios</string>
     <string name="billing_unavailable">A compra não está disponível neste edifício de desenvolvimento. não há cargas e não há direitos simulados. os limites de preço e recursos não são finais.</string>
-    <string name="version">Desenvolvimento build 0.3.0 · lançamento validação pendente</string>
+    <string name="version">Desenvolvimento build 0.4.0 · lançamento validação pendente</string>
     <string name="voice">Navegação de voz</string>
     <string name="voice_privacy">A voz usa um provedor de fala instalado, que pode enviar a sua fala para o seu próprio serviço. só comece se você concorda com a manipulação desse provedor. os registros de transferência e pagamentos não são fornecidos. controles de toque permanecem disponíveis.</string>
     <string name="voice_commands">Diga uma das etiquetas de navegação: Dashboard, Calendário, Ganhos, Payslips ou Mais. Nenhum registro financeiro é alterado por um comando de voz.</string>
@@ -409,6 +409,25 @@
     <string name="help_assistant_body">O assistente em Plano, despedimento e relatórios resume o trabalho registrado e as comparações salvas. Para um projeto de mudança, use uma data ISO ou palavra local apoiada ontem/dia/morne mais duas vezes 24 horas. não entende instruções arbitrárias. Preview salva nada; revisão do empregador, zona horária, pausas, taxa e estado no formulário de mudança, então Save. texto de pesquisa é editável e copiado apenas a pedido. Dictation depende de um provedor instalado; resumo financeiro falado requer uma voz offline-capable.</string>
     <string name="help_privacy">Backups, privacidade e resolução de problemas</string>
     <string name="help_privacy_body">Os seus registros permanecem no armazenamento local do aplicativo. Expor uma backup criptografada de Mais antes de mudar dispositivos ou remover o aplicativo. Restauração substitui registros após a validação; Mantenha a senha separada. As preferências de exibição, os limites de carga de trabalho e as opções de notificação são as configurações do dispositivo e não estão na backup. Remover todos os registros está em Mais. Verifique as permissões de notificação do sistema e as configurações da bateria se os lembranças estão faltando. Os provedores de voz têm suas próprias condições de disponibilidade e privacidade. Touch e texto permanecem disponíveis.</string>
+    <string name="allowance_editor">Licença de ingresso</string>
+    <string name="add_allowance">Adicione uma subvenção</string>
+    <string name="allowance_label">Nome de licença (opcional)</string>
+    <string name="allowance_value">Quantidade ou percentagem</string>
+    <string name="save_allowance">Mantenha as mudanças de subsídio</string>
+    <string name="delete_allowance">Remover essa taxa do cambio?</string>
+    <string name="allowance_whole_day">Não há restrição de janela de tempo</string>
+    <string name="allowance_ot_included">-Minute de horas excessivas</string>
+    <string name="allowance_ot_excluded">Exclude minutos de excesso de tempo</string>
+    <string name="allowance_editor_note">Cada entrada tem seu próprio tipo, quantidade, dias, janela de tempo e opção de tempo. Multiples entradas podem ser selecionadas. Eligibilidade utiliza a zona de tempo de pagamento. Uma quantidade fixa é paga uma vez em seu primeiro minuto de pagamento elegível, não uma vez por dia ou período de comparação.</string>
+    <string name="allowance_window_note">Deixe ambos os tempos brancos por um dia inteiro. Caso contrário, use dois diferentes 24 horas. Uma janela de noite usa o dia do calendário de cada minuto elegível. Selecione pelo menos um dia. As entradas percentuais usam o pagamento de base por minutos elegíveis; eles não se combinam com outras concessões.</string>
+    <string name="allowance_save_shift_note">Estes são mudanças de gráfico de mudança. Salve a mudança para persistir. Cancelando o editor de mudança mantém os registros anteriormente salvos inalterados.</string>
+    <string name="assistant_commands_note">Previsão de uma mudança usando uma data ISO ou palavra de data relativa local suportada e duas vezes 24 horas. Adicione opções separadas semicolon explicitamente abaixo, ou escolha uma consulta local. Nada é salvo ou enviado automaticamente.</string>
+    <string name="assistant_options_note">A opção de comando e os tokens pagos/inpaid utilizam a pontuação exata mostrada. Opções de interrupção múltipla são permitidas. Cita um nome de empregador que corresponde exatamente a um perfil ativo. Opções não suportadas ou duplicadas, interrupções de sobrecarregamento e tempos ambíguos de poupança de luz do dia exigem correção. Outras prose na parte de data/hora não é interpretada. Revisar cada campo antes de salvar.</string>
+    <string name="assistant_insert_example">Faça um exemplo de noite</string>
+    <string name="assistant_query_summary">Resumo deste período</string>
+    <string name="assistant_query_missing">Cambios de lista sem taxas horárias</string>
+    <string name="assistant_query_comparison">Explique uma comparação salvável</string>
+    <string name="assistant_run_command">Previsão comando</string>
     <string-array name="voice_commands">
         <item>dashboard em</item>
         <item>calendário</item>

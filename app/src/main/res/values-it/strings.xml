@@ -168,7 +168,7 @@
     <string name="delete_all_note">Questo cancella permanentemente i datori di lavoro, i cambiamenti, le revisioni di payslip, i registri di timer e gli allegati crittografati. i file esportati e le copie del clipboard rimarranno al di fuori di questa applicazione.</string>
     <string name="premium">Prezioso</string>
     <string name="billing_unavailable">L\'acquisto non è disponibile in questa costruzione di sviluppo. non ci sono costi e non ci sono diritti simulati. i limiti di prezzo e di funzionalità non sono finali.</string>
-    <string name="version">Sviluppo costruito 0.3.0 · rilascio validazione in attesa</string>
+    <string name="version">Sviluppo costruito 0.4.0 · rilascio validazione in attesa</string>
     <string name="voice">Navigazione vocale</string>
     <string name="voice_privacy">Voice utilizza un fornitore di discorso installato, che può inviare il tuo discorso al proprio servizio. Inizia solo se accetti il trattamento di quel fornitore. Non vengono fornite registri di spostamento e pagamenti. I controlli di tocco rimangono disponibili.</string>
     <string name="voice_commands">Dite una delle etichette di navigazione: Dashboard, Calendario, Risorse, Payslips o Più. Nessun registro finanziario viene modificato da un comando vocale.</string>
@@ -409,6 +409,25 @@
     <string name="help_assistant_body">L\'assistente in Piano, partenza e rapporti riassume il lavoro registrato e le confronti salvate. Per un progetto di cambio, utilizzare una data ISO o il termine locale supportato ieri/oggi/domani più due 24 ore. Non capisce istruzioni arbitrari. Preview salva nulla; revisione dell\'impiegatore, zona oraria, pause, tasso e stato nel modulo di cambio, poi Salva. Il testo di ricerca è edilizzabile e copiato solo su richiesta. La dittatura dipende da un fornitore installato; le sintesi finanziarie parlate richiedono una voce offline-capable.</string>
     <string name="help_privacy">Backup, privacy e risoluzione dei problemi</string>
     <string name="help_privacy_body">I tuoi record rimangono in locale app storage. esportare una backup crittografata da More prima di cambiare dispositivi o rimuovere l\'app. Ristrutturare sostituisce i record dopo la validazione; mantenere la password separatamente. Visualizza le preferenze, i limiti di carico di lavoro e le opzioni di notifica sono le impostazioni del dispositivo e non sono nella backup. Rimuovere tutti i record è in More. Controlla le autorizzazioni di notifica del sistema e le impostazioni della batteria se gli avvertimenti sono mancanti. Proveditori di voce hanno le proprie condizioni di disponibilità e privacy. Touch e testo rimangono disponibili.</string>
+    <string name="allowance_editor">Le entrate di licenza</string>
+    <string name="add_allowance">Aggiungi un’autorizzazione</string>
+    <string name="allowance_label">Nome di licenza (opzionale)</string>
+    <string name="allowance_value">quantità o percentuale</string>
+    <string name="save_allowance">Mantenere i cambiamenti di sovvenzione</string>
+    <string name="delete_allowance">Rimuovere questa sovvenzione dal cambio?</string>
+    <string name="allowance_whole_day">Nessuna restrizione temporale</string>
+    <string name="allowance_ot_included">Include i minuti di overtime</string>
+    <string name="allowance_ot_excluded">Esclude i minuti di tempo</string>
+    <string name="allowance_editor_note">Ogni ingresso ha il suo tipo, quantità, giorni, orario e scelta del tempo. Multiple entries può essere tagliato. Eligibility utilizza la zona oraria di pagamento. Un importo fisso viene pagato una volta al suo primo minuto di pagamento idoneo, non una volta al giorno o il periodo di confronto.</string>
+    <string name="allowance_window_note">Lascia entrambe le volte vuote per un giorno intero. altrimenti utilizzare due diverse 24 ore. Una finestra di notte utilizza il giorno calendario di ogni minuto idoneo. Selezionare almeno un giorno. Le entrate percentuali utilizzano il pagamento di base per i minuti idonei; non si combinano con altre sovvenzioni.</string>
+    <string name="allowance_save_shift_note">Questi sono i cambiamenti di scheda di cambio.Salva il cambio per persistere.Cancellire il editor di cambio mantiene i record precedentemente salvati invariati.</string>
+    <string name="assistant_commands_note">Previsione di un cambio utilizzando una data ISO o il termine data relativa locale supportato e due volte 24 ore. Aggiungi opzioni esplicite separate semicolone qui sotto, o scegli una query locale. Niente viene salvato o inviato automaticamente.</string>
+    <string name="assistant_options_note">Le chiavi di opzione di comando e i tokens pagati/non pagati utilizzano la precisione indicata. sono consentite molte opzioni di interruzione. citare un nome di datore di lavoro che corrisponde esattamente a un profilo attivo. Opzioni non supportate o duplicate, interruzioni di interruzione e ambiguo tempo di risparmio di luce giornaliera richiedono una correzione. Altri prozi nella parte data/ora non sono interpretati. Revisione di ogni campo prima di salvare.</string>
+    <string name="assistant_insert_example">Un esempio di notte</string>
+    <string name="assistant_query_summary">Raccontare questo periodo</string>
+    <string name="assistant_query_missing">Cambiamenti di lista senza tasse orarie</string>
+    <string name="assistant_query_comparison">Scopri una comparsa salata</string>
+    <string name="assistant_run_command">Previsioni di comando</string>
     <string-array name="voice_commands">
         <item>il dashboard</item>
         <item>calendario</item>

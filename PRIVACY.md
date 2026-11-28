@@ -1,0 +1,25 @@
+# Shiftrovia privacy notice
+
+Updated 28 November 2026. This notice describes the current development build. Store declarations, publisher details and third-party SDK disclosures require final review before distribution.
+
+## Work records and settings
+
+Shiftrovia stores employer nicknames, jobs, shifts, breaks, rates, allowances, salary periods, payslip entries and comparison history locally in the app's private storage. Core calculations, workload observations, assistant command parsing and help search run on device without a mandatory account or remote AI service. The app does not include an advertising or analytics SDK. The Room database is protected by the operating-system app sandbox; it is not separately encrypted by the app.
+
+Display preferences, setup completion, workload thresholds, notification choices and app-lock choices are device settings. They are not included in financial-record backups. Workload notifications use generic text without employer names or pay figures. Notifications and speech are optional.
+
+## Documents, backups and exports
+
+Imported supported documents are encrypted using a device-bound Android Keystore key. Manual password-encrypted backups include financial records and supported attachments. Keep the backup password separately; removing the app can remove local records and device keys. Restore replaces records after validation.
+
+Timesheet/document exports, clipboard copies and files you share leave the app's protection. Delete all records removes local work records and document keys and disables workload notifications. It does not erase copies you exported, files held by other apps, backups you retained, or any store/provider records.
+
+## Voice and purchases
+
+Recognition is delegated to an installed speech provider only when you choose dictation. That provider may process speech using its own services and privacy terms. Work-record payloads are not attached to recognition requests. Reading a financial summary explicitly supplies its text to an installed offline-capable text-to-speech voice. Provider availability and behavior require device-specific verification; touch and text alternatives remain available.
+
+Optional Amazon purchase/restore support, when commercially configured, uses Amazon and a receipt-verification service. Receipt/user identifiers needed for verification may be processed by those services; shift and payslip records are not sent to the verifier. The current development build has no approved product or production verifier configured. Amazon and installed providers have their own terms and data practices.
+
+## Support
+
+Use the developer support contact shown in the Amazon listing, or see [support guidance](SUPPORT.md). GitHub issues are public: do not attach wages, payslips, employer details, passwords, receipts, backups or other private records. This notice describes implementation behavior and does not certify legal compliance or physical-device compatibility.

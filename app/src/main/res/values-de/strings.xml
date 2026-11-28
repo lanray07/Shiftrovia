@@ -168,7 +168,7 @@
     <string name="delete_all_note">Dies löscht dauerhaft Arbeitgeber, Wechseln, payslip-Reviews, Timer-Dateien und verschlüsselte Anhänge. Exportierte Dateien und Clipboard-Kopien bleiben außerhalb dieser App.</string>
     <string name="premium">Premium</string>
     <string name="billing_unavailable">Einkauf ist in diesem Entwicklungsbau nicht verfügbar. Es gibt keine Gebühr und keine simulierten Rechte. Preis- und Funktionsgrenzwerte sind nicht endgültig.</string>
-    <string name="version">Entwicklung Bau 0.3.0 · Release Validation pending</string>
+    <string name="version">Entwicklung Bau 0.4.0 · Release Validation pending</string>
     <string name="voice">Stimmen Navigation</string>
     <string name="voice_privacy">Voice verwendet einen installierten Sprachanbieter, der Ihren Sprach an seinen eigenen Service senden kann. Beginnen Sie ihn nur, wenn Sie mit der Handhabung des Anbieters einverstanden sind. Shift und payslip-Dokumente werden nicht bereitgestellt. Touch-Controls bleiben verfügbar.</string>
     <string name="voice_commands">Sagen Sie eine der Navigationszeichen: Dashboard, Kalender, Einnahmen, Payslips oder Mehr. Kein Finanzbuch wird durch eine Stimmkommando geändert.</string>
@@ -409,6 +409,25 @@
     <string name="help_assistant_body">Der Assistant in Plan, Urlaub und Berichte zusammenfällt die aufgezeichneten Arbeit und gespeicherten Vergleichungen. Für einen Schiffentwurf verwenden Sie eine ISO-Datei oder unterstützte lokale Wort gestern / heute / morgen plus zwei 24-Stunden. Es versteht keine arbiträren Anweisungen. Vorhersage speichert nichts; Prüfung Arbeitgeber, Zeitzone, Pause, Rate und Status im Schiffentwurf, dann Speichern. Nachfrage Text kann nur auf Anfrage geändert und kopiert werden. Die Diktation hängt von einem installierten Anbieter ab; sprachliche Finanzsummen benötigen eine offline-fähige Stimme.</string>
     <string name="help_privacy">Backups, Privatsphäre und Problemlösung</string>
     <string name="help_privacy_body">Ihre Aufzeichnungen bleiben in lokaler App-Speicher. Exportieren Sie eine verschlüsselte Backup von Mehr vor dem Ändern von Geräten oder Entfernen der App. Restaurieren ersetzt Aufzeichnungen nach Validierung; halten Sie das Passwort separat. Zeichnen-Vorstellungen, Arbeitsbelastungsgrenzwerte und Benachrichtigungsoptionen sind Gerät-Einstellungen und sind nicht in der Backup. Löschen Sie alle Aufzeichnungen in Mehr. Überprüfen Sie System-Nachrichtigungs-Erlaubnisse und Batteriebestimmungen, wenn Erinnerungen fehlen. Voice-Anbieter haben ihre eigenen Verfügbarkeit und Datenschutz-Bedingungen. Touch und Text bleiben verfügbar.</string>
+    <string name="allowance_editor">Zulassungsangaben</string>
+    <string name="add_allowance">Erhöhen Sie eine Zuschüsse</string>
+    <string name="allowance_label">Name der Anzahlung (optional)</string>
+    <string name="allowance_value">Höhe oder Prozentsatz</string>
+    <string name="save_allowance">Behalten Sie die Zuschüsse Änderungen</string>
+    <string name="delete_allowance">Entfernen Sie diese Beihilfe aus dem Umzug?</string>
+    <string name="allowance_whole_day">Keine Zeit-Window-Beschränkung</string>
+    <string name="allowance_ot_included">Überzeit Minuten</string>
+    <string name="allowance_ot_excluded">Überzeit Minuten ausgeschlossen</string>
+    <string name="allowance_editor_note">Jede Einzahlung hat ihren eigenen Typ, Betrag, Tage, Zeitfenster und Überzeitwahl. Mehrere Einträge können stack. Eligibility verwendet die Zahlungszeitzeitzone. Ein fester Betrag wird einmal in seiner ersten Eligible Zahlungsminute bezahlt, nicht einmal pro Tag oder Vergleichsperiode.</string>
+    <string name="allowance_window_note">Lassen Sie beide Mal für einen ganzen Tag leer. Andernfalls verwenden Sie zwei verschiedene 24-Stunden-Touren. Ein Übernachtung Fenster verwendet den Kalendertag jeder qualifizierten Minute. Wählen Sie mindestens einen Tag. Prozentsatz-Einträge verwenden Basisschalt für qualifizierte Minuten; sie kombinieren nicht auf andere Ausgaben.</string>
+    <string name="allowance_save_shift_note">Diese sind Schalt-Draft-Veränderungen.Speit die Schalt, um sie zu verbleiben.Kanneln der Schalt-Editor hält die vorher gespeicherten Dateien unverändert.</string>
+    <string name="assistant_commands_note">Vorhersagen Sie eine Umstellung mit einem ISO-Datum oder unterstütztes lokales relativdatum-Word und zwei 24-Stunden-Tages. fügen Sie unten ausdrückliche Semicolon-separierte Optionen hinzu oder wählen Sie eine lokale Umfrage. Nichts wird automatisch gespeichert oder gesendet.</string>
+    <string name="assistant_options_note">Befehl-Option-Schlüssel und bezahlte/unpaid-Token verwenden die genaue Spelling angezeigt. Mehrfachbrechende Optionen sind erlaubt. Zitate ein Arbeitgeber-Namen, das genau einem aktiven Profil entspricht. Ununterstützte oder Duplikate Optionen, überlappende Brechen und ambiguierte Tageslicht-Sparing-Times erfordert Korrektur. Andere Prose in der Date/Tim-Parte wird nicht interpretiert. Überprüfen Sie jedes Feld vor Speichern.</string>
+    <string name="assistant_insert_example">Ein Beispiel für Übernachtung</string>
+    <string name="assistant_query_summary">Zusammenfassung dieser Periode</string>
+    <string name="assistant_query_missing">Listewechsel ohne Stunde</string>
+    <string name="assistant_query_comparison">Erläutern Sie eine gesparte Vergleich</string>
+    <string name="assistant_run_command">Vorhersage Befehl</string>
     <string-array name="voice_commands">
         <item>übersicht</item>
         <item>kalender</item>

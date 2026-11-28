@@ -168,7 +168,7 @@
     <string name="delete_all_note">This permanently deletes employers, shifts, payslip revisions, timer records and encrypted attachments. Exported files and clipboard copies will remain outside this app.</string>
     <string name="premium">Premium</string>
     <string name="billing_unavailable">Purchasing is unavailable in this development build. There is no charge and no simulated entitlement. Pricing and feature limits are not final.</string>
-    <string name="version">Development build 0.3.0 · release validation pending</string>
+    <string name="version">Development build 0.4.0 · release validation pending</string>
     <string name="voice">Voice navigation</string>
     <string name="voice_privacy">Voice uses an installed speech provider, which may send your speech to its own service. Only start it if you agree to that provider’s handling. Shift and payslip records are not supplied. Touch controls remain available.</string>
     <string name="voice_commands">Say one of the navigation labels: Dashboard, Calendar, Earnings, Payslips or More. No financial record is changed by a voice command.</string>
@@ -409,6 +409,25 @@
     <string name="help_assistant_body">The assistant in Plan, leave and reports summarises recorded work and saved comparisons. For a shift draft, use one ISO date or supported local yesterday/today/tomorrow word plus two 24-hour times. It does not understand arbitrary instructions. Preview saves nothing; review employer, time zone, breaks, rate and status in the shift form, then Save. Enquiry text is editable and copied only on request. Dictation depends on an installed provider; spoken financial summaries require an offline-capable voice.</string>
     <string name="help_privacy">Backups, privacy and troubleshooting</string>
     <string name="help_privacy_body">Your records stay in local app storage. Export an encrypted backup from More before changing devices or removing the app. Restore replaces records after validation; keep the password separately. Display preferences, workload thresholds and notification choices are device settings and are not in the backup. Delete all records is in More. Check system notification permissions and battery settings if reminders are missing. Voice providers have their own availability and privacy terms. Touch and text remain available.</string>
+    <string name="allowance_editor">Allowance entries</string>
+    <string name="add_allowance">Add an allowance</string>
+    <string name="allowance_label">Allowance name (optional)</string>
+    <string name="allowance_value">Amount or percentage</string>
+    <string name="save_allowance">Keep allowance changes</string>
+    <string name="delete_allowance">Remove this allowance from the shift?</string>
+    <string name="allowance_whole_day">No time-window restriction</string>
+    <string name="allowance_ot_included">Includes overtime minutes</string>
+    <string name="allowance_ot_excluded">Excludes overtime minutes</string>
+    <string name="allowance_editor_note">Each entry has its own type, amount, days, time window and overtime choice. Multiple entries can stack. Eligibility uses the pay-period time zone. A fixed amount is paid once at its first eligible paid minute, not once per day or comparison period.</string>
+    <string name="allowance_window_note">Leave both times blank for a whole day. Otherwise use two different 24-hour times. An overnight window uses the calendar day of each eligible minute. Select at least one day. Percentage entries use base pay for eligible minutes; they do not compound on other allowances.</string>
+    <string name="allowance_save_shift_note">These are shift-draft changes. Save the shift to persist them. Cancelling the shift editor keeps the previously saved records unchanged.</string>
+    <string name="assistant_commands_note">Preview a shift using one ISO date or supported local relative-date word and two 24-hour times. Add explicit semicolon-separated options below, or choose a local query. Nothing is saved or sent automatically.</string>
+    <string name="assistant_options_note">Command option keys and paid/unpaid tokens use the exact spelling shown. Multiple break options are allowed. Quote an employer name that matches exactly one active profile. Unsupported or duplicate options, overlapping breaks and ambiguous daylight-saving times require correction. Other prose in the date/time part is not interpreted. Review every field before Save.</string>
+    <string name="assistant_insert_example">Insert an overnight example</string>
+    <string name="assistant_query_summary">Summarize this period</string>
+    <string name="assistant_query_missing">List shifts without hourly rates</string>
+    <string name="assistant_query_comparison">Explain a saved comparison</string>
+    <string name="assistant_run_command">Preview command</string>
     <string-array name="voice_commands">
         <item>dashboard</item>
         <item>calendar</item>

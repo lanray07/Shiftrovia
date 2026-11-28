@@ -168,7 +168,7 @@
     <string name="delete_all_note">Dit permanent verwijdert werkgevers, shifts, payslip reviews, timer records en versleutelde bijlagen. Exporteerde bestanden en clipboard kopieën blijven buiten deze app.</string>
     <string name="premium">Premium</string>
     <string name="billing_unavailable">Koop is niet beschikbaar in deze ontwikkeling bouw. Er is geen kosten en geen simulatie-recht. Prijzen en kenmerken beperkingen zijn niet definitief.</string>
-    <string name="version">Ontwikkeling bouw 0.3.0 · release validatie pending</string>
+    <string name="version">Ontwikkeling bouw 0.4.0 · release validatie pending</string>
     <string name="voice">Voice navigatie</string>
     <string name="voice_privacy">Voice maakt gebruik van een geïnstalleerde spreekleverancier, die uw spreek naar zijn eigen service kan sturen. Begin het alleen als u het akkoord gaat met de behandeling van die leverancier. Shift en payslip records worden niet geleverd. Touch controls blijven beschikbaar.</string>
     <string name="voice_commands">Zeg één van de navigatie-etiketten: Dashboard, Calendar, Profits, Payslips of Meer. Geen financiële record wordt gewijzigd door een stembevel.</string>
@@ -409,6 +409,25 @@
     <string name="help_assistant_body">De assistent in Plan, leave en rapporten verzamelt geregistreerde werk en gereserveerde vergelijkingen. Voor een schijf ontwerp, gebruik een ISO-datum of ondersteunde lokale woorden gisteren/dag/dag plus twee 24-uurs. Het begrijpt niet arbitrary instructies. Preview bespaart niets; beoordeling werkgever, tijdzone, pauzes, tarief en status in het schijfformulier, dan Save. enquête tekst is bewerkt en gecopierd alleen op verzoek. Dictatie hangt af van een geïnstalleerde provider; gesproken financiële verzamelingen vereisen een offline-capable stem.</string>
     <string name="help_privacy">Backups, privacy en probleemoplossing</string>
     <string name="help_privacy_body">Uw records blijven in de lokale app opslag. Exporteer een versleutelde backup van More voordat u de apparaten wijzigt of de app verwijdert. Restore vervangt records na validatie; houd het wachtwoord apart. Display-voorkeuren, werkloadsgrenzen en meldingsopties zijn apparaatinstellingen en zijn niet in de backup. Verwijder alle records is in More. Check system notification permissions en batterijinstellingen als herinneringen ontbreken. Voice providers hebben hun eigen beschikbaarheid en privacyvoorwaarden. Touch en tekst blijven beschikbaar.</string>
+    <string name="allowance_editor">Toelating inloggen</string>
+    <string name="add_allowance">Voeg een toelating toe</string>
+    <string name="allowance_label">De naam van de toelating (optional)</string>
+    <string name="allowance_value">Aantal of percentage</string>
+    <string name="save_allowance">Hou de aanpassing van de toelating</string>
+    <string name="delete_allowance">Verwijder deze vergoeding van de wisseling?</string>
+    <string name="allowance_whole_day">Geen tijd-venster beperking</string>
+    <string name="allowance_ot_included">Overtijd minuten inclusief</string>
+    <string name="allowance_ot_excluded">Uitgesloten overtijd minuten</string>
+    <string name="allowance_editor_note">Elke invoer heeft zijn eigen type, bedrag, dagen, tijdvenster en overtijd keuze.Veel invoer kan stack.Eligibiliteit gebruikt de betaalde tijdzone.Een vaste bedrag wordt eenmaal betaald op zijn eerste kwalificerende betaalde minuut, niet eenmaal per dag of vergelijkingsperiode.</string>
+    <string name="allowance_window_note">Laat beide keren leeg voor een hele dag. anders gebruik twee verschillende 24-uurs keer. een overnachtend venster gebruikt de kalenderdag van elke kwalificerende minuut. Selecteer ten minste een dag. percentage inzichten gebruiken basisvergoeding voor kwalificerende minuten; ze combineren niet op andere vergoedingen.</string>
+    <string name="allowance_save_shift_note">Dit zijn shift-draft-wijzigingen.Save the shift to persist them.Cancelling the shift editor keeps the previously saved records unchanged.</string>
+    <string name="assistant_commands_note">Voorzien een verandering met één ISO-datum of ondersteunde lokale relatieve datumwoord en twee 24-uurs keer. Voeg hieronder uitdrukkelijke semi-colon-afzonderlijke opties toe, of kies een lokale query. Niets wordt automatisch opgeslagen of verzonden.</string>
+    <string name="assistant_options_note">Commandopties sleutels en betaalde/onpaid tokens gebruiken de exacte spelling aangegeven.Multiple break opties zijn toegestaan.Citeer een werkgevernaam dat precies overeenkomt met één actieve profiel.Unsupported of duplicate opties, overlapping break en ambiguur daglicht-sparingstijden vereisen correctie.Andere prose in de datum/tijd gedeelte wordt niet geinterpreterd.Review elk veld voordat Save.</string>
+    <string name="assistant_insert_example">Een voorbeeld van overnachtingen</string>
+    <string name="assistant_query_summary">Samenvatting van deze periode</string>
+    <string name="assistant_query_missing">Lijstveranderingen zonder uurtarieven</string>
+    <string name="assistant_query_comparison">Een gered vergelijking uitleggen</string>
+    <string name="assistant_run_command">Voorbeeld Command</string>
     <string-array name="voice_commands">
         <item>dashboards</item>
         <item>kalender</item>
