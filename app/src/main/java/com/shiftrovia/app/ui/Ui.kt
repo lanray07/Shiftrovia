@@ -330,7 +330,7 @@ private val statusLabels = mapOf(ComparisonStatus.MATCH to R.string.match, Compa
     var invalid by remember { mutableStateOf(false) }
     FormDialog(R.string.shift_details, dismiss) {
         EmployerChoice(state, employer) { employer = it; selectedJob=null; shiftCurrency=state.employers.first{e->e.id==it}.currency; rate = state.employers.first { e -> e.id == it }.rate ?: "" }
-        Box { OutlinedButton({jobMenu=true}) { Text(state.jobs.find{it.id==selectedJob}?.title ?: tr(R.string.jobs)) }; DropdownMenu(jobMenu,{jobMenu=false}) {
+        Box { OutlinedButton({jobMenu=true}) { Text(state.jobs.find{it.id==selectedJob}?.title ?: tr(R.string.jobs)) }; DropdownMenu(jobMenu,{jobMenu=false},modifier=Modifier.dismissOnEscape{jobMenu=false}) {
             state.jobs.filter{it.employerId==employer && !it.archived && it.currency==shiftCurrency}.forEach{job->DropdownMenuItem({Text(job.title+" · "+job.effectiveFrom)},{
                 val date=runCatching{OffsetDateTime.parse(start).toLocalDate()}.getOrNull()
                 if(date!=null && date>=LocalDate.parse(job.effectiveFrom)){selectedJob=job.id;rate=job.rate ?: ""}else invalid=true

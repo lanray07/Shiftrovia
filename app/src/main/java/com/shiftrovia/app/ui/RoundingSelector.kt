@@ -9,5 +9,5 @@ import java.math.RoundingMode
 internal fun roundingLabel(mode:RoundingMode)=when(mode){RoundingMode.HALF_EVEN->R.string.round_half_even;RoundingMode.DOWN->R.string.round_down;else->R.string.round_half_up}
 @Composable internal fun RoundingSelector(value:RoundingMode,change:(RoundingMode)->Unit){
     var open by remember{mutableStateOf(false)}
-    Box{OutlinedButton({open=true}){Text(tr(R.string.payroll_rounding)+" · "+tr(roundingLabel(value)))};DropdownMenu(open,{open=false}){listOf(RoundingMode.HALF_UP,RoundingMode.HALF_EVEN,RoundingMode.DOWN).forEach{mode->DropdownMenuItem({Text(tr(roundingLabel(mode)))},{change(mode);open=false})}}}
+    Box{OutlinedButton({open=true}){Text(tr(R.string.payroll_rounding)+" · "+tr(roundingLabel(value)))};DropdownMenu(open,{open=false},modifier=Modifier.dismissOnEscape{open=false}){listOf(RoundingMode.HALF_UP,RoundingMode.HALF_EVEN,RoundingMode.DOWN).forEach{mode->DropdownMenuItem({Text(tr(roundingLabel(mode)))},{change(mode);open=false})}}}
 }
