@@ -31,6 +31,7 @@ class AccessibilityLayoutTest {
     private var originalFont="1.0"
     private var originalSize:String?=null
     @Before fun rememberDisplaySettings() {
+        Assume.assumeTrue("Display override matrix is restricted to an isolated emulator",android.os.Build.HARDWARE in listOf("ranchu","goldfish"))
         originalFont=shell("settings get system font_scale").takeIf{it.toFloatOrNull()!=null} ?: "1.0"
         originalSize=Regex("Override size: (\\d+x\\d+)").find(shell("wm size"))?.groupValues?.get(1)
     }
