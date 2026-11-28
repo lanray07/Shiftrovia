@@ -1,0 +1,29 @@
+Cold series: normal-01
+baseline: PASS
+pagination-fixture-preflight: PASS
+Rebooting the Fire with an actual restore continuation held
+Fire boot complete; persisted cache and local test routing verified
+device-reboot-resumed: PASS
+Restored SDK routing, original App Tester fixture and reverse mapping; isolated apps removed
+Cold series: normal-02
+baseline: PASS
+pagination-fixture-preflight: PASS
+Rebooting the Fire with an actual restore continuation held
+Fire boot complete; persisted cache and local test routing verified
+device-reboot-resumed: PASS
+Restored SDK routing, original App Tester fixture and reverse mapping; isolated apps removed
+Cold series: late-first
+baseline: PASS
+pagination-fixture-preflight: PASS
+Rebooting the Fire with an actual restore continuation held
+Fire boot complete; persisted cache and local test routing verified
+device-reboot-resumed: PASS
+Restored SDK routing, original App Tester fixture and reverse mapping; isolated apps removed
+Cold series: late-continuation
+baseline: PASS
+pagination-fixture-preflight: PASS
+Rebooting the Fire with an actual restore continuation held
+Fire boot complete; persisted cache and local test routing verified
+device-reboot-resumed: PASS
+Restored SDK routing, original App Tester fixture and reverse mapping; isolated apps removed
+Cold series complete

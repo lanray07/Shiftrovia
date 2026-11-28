@@ -140,3 +140,6 @@ First restore-callback loss and actual Fire reboot recovery now pass. The visibl
 
 
 Product/user callback loss now recovers on the Fire: independent metadata deadlines release busy state, reject late replies and let Restore retry metadata and signed purchase history. Twenty-nine qualified native invocations passed; a separate intermittent reboot regression failure and its successful diagnostic repeat are retained. See [the metadata callback report](deliverables/reports/AMAZON_METADATA_CALLBACKS.md). Amazon draft saved and verified; production release gates remain open.
+
+
+Five real Fire reboots now cover three ordinary cold restores and two intentionally late page replies, including visible Restore recovery. Twenty-one native invocations passed. The original intermittent failure did not recur naturally; its cause remains unproven and production deadlines are unchanged. See [the cold restore investigation](deliverables/reports/AMAZON_COLD_RESTORE.md). Amazon test draft updated and verified; release requirements remain open.

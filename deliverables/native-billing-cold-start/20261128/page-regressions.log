@@ -1,0 +1,8 @@
+baseline: PASS
+pagination-fixture-preflight: PASS
+fail-second: PASS
+fail-final: PASS
+missing-page: PASS
+process-restarted: PASS
+Restored SDK routing, original App Tester fixture and reverse mapping; isolated apps removed
+Page regressions archived

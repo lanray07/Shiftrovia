@@ -1,0 +1,23 @@
+{
+  "events": [
+    "restart-request:ms:21450",
+    "captured-restart:ms:40542:age:19092:expected:true:busy:true:error:false",
+    "restarted-page:0:count:10:more:true",
+    "deliver-restart:ms:40613:age:19163:expected:true:busy:true:error:false",
+    "restart-request:ms:40629",
+    "captured-restart:ms:58867:age:18238:expected:true:busy:true:error:false",
+    "restarted-page:1:count:10:more:true",
+    "deliver-restart:ms:58896:age:18267:expected:true:busy:true:error:false",
+    "restart-request:ms:58911",
+    "captured-restart:ms:76969:age:18058:expected:true:busy:true:error:false",
+    "restarted-page:2:count:2:more:false",
+    "deliver-restart:ms:76983:age:18072:expected:true:busy:true:error:false"
+  ],
+  "stages": [
+    "signed-cache-revalidated-after-device-reboot",
+    "device-reboot-explicit-restore-recovered-full-history"
+  ],
+  "sku": "com.shiftrovia.premium.sandbox",
+  "applicationId": "com.shiftrovia.app.sandbox",
+  "sandbox": true
+}

@@ -1,0 +1,29 @@
+{
+  "events": [
+    "restart-request:ms:24030",
+    "captured-restart:ms:42540:age:18510:expected:true:busy:true:error:false",
+    "restarted-page:0:count:10:more:true",
+    "deliver-restart:ms:57031:age:33001:expected:false:busy:false:error:true",
+    "restart-request:ms:57378",
+    "captured-restart:ms:69808:age:12430:expected:true:busy:true:error:false",
+    "restarted-page:0:count:10:more:true",
+    "deliver-restart:ms:69828:age:12450:expected:true:busy:true:error:false",
+    "restart-request:ms:69848",
+    "captured-restart:ms:87965:age:18117:expected:true:busy:true:error:false",
+    "restarted-page:1:count:10:more:true",
+    "deliver-restart:ms:88022:age:18174:expected:true:busy:true:error:false",
+    "restart-request:ms:88037",
+    "captured-restart:ms:88091:age:54:expected:true:busy:true:error:false",
+    "restarted-page:2:count:2:more:false",
+    "deliver-restart:ms:88139:age:102:expected:true:busy:true:error:false"
+  ],
+  "stages": [
+    "signed-cache-revalidated-after-device-reboot",
+    "cold-page-0-expired-reply-ignored",
+    "cold-timeout-visible-restore-retry",
+    "device-reboot-explicit-restore-recovered-full-history"
+  ],
+  "sku": "com.shiftrovia.premium.sandbox",
+  "applicationId": "com.shiftrovia.app.sandbox",
+  "sandbox": true
+}

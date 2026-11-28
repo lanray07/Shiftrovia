@@ -112,3 +112,10 @@ See AMAZON_BOOT_RECOVERY.md and native-billing-boot/20261128/EVIDENCE.json. Ten 
 The unpublished test entitlement description now explicitly includes product-data and user-data callback loss. Exact saved wording and Ready to Submit were verified after reload. Main Release Tracks remains No releases created; audience 18+, rating Complete and privacy Saved for review remain saved with existing GitHub URLs. Consumer screenshots and privacy answers are unchanged because these changes add no strings, layouts or data collection.
 
 See AMAZON_METADATA_CALLBACKS.md and native-billing-metadata/20261128/EVIDENCE.json. Twenty-nine qualified native invocations passed, with pre-fix metadata failures and a separate intermittent reboot failure retained honestly. Production billing/signing, paid live-store/DevTest/DRM, approved translations, publisher/privacy/accessibility and broader device approval remain incomplete. The conditional submission requirement is unmet. No binary upload, IAP/app submission or publication occurred.
+
+
+## Repeated cold-start restore investigation
+
+The unpublished free test-entitlement description now includes repeated cold-start restores and late page replies after device reboot. Exact wording and Ready to Submit were confirmed after reload. Release Tracks remains No releases created; audience 18+, rating Complete and privacy Saved for review remain saved with existing GitHub URLs. No consumer assets/privacy answers changed.
+
+See AMAZON_COLD_RESTORE.md and native-billing-cold-start/20261128/EVIDENCE.json. Five hardware reboots and 21 native invocations passed, including two injected expired-reply/visible-retry paths. The original intermittent failure did not recur naturally and its cause remains unproven. Production commercial/signing, paid live-store/DevTest/DRM, approved translations, publisher/privacy/accessibility and broader device gates remain open. No submission, binary upload or publication occurred.

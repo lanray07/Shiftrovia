@@ -1,0 +1,22 @@
+{
+  "events": [
+    "restart-request:ms:1128",
+    "captured-restart:ms:1208:age:80:expected:true:busy:true:error:false",
+    "restarted-page:0:count:10:more:true",
+    "deliver-restart:ms:1231:age:103:expected:true:busy:true:error:false",
+    "restart-request:ms:1243",
+    "captured-restart:ms:1306:age:63:expected:true:busy:true:error:false",
+    "restarted-page:1:count:10:more:true",
+    "deliver-restart:ms:1344:age:101:expected:true:busy:true:error:false",
+    "restart-request:ms:1351",
+    "captured-restart:ms:1404:age:53:expected:true:busy:true:error:false",
+    "restarted-page:2:count:2:more:false",
+    "deliver-restart:ms:1453:age:102:expected:true:busy:true:error:false"
+  ],
+  "stages": [
+    "process-restart-explicit-restore-recovered-full-history"
+  ],
+  "sku": "com.shiftrovia.premium.sandbox",
+  "applicationId": "com.shiftrovia.app.sandbox",
+  "sandbox": true
+}

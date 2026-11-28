@@ -383,6 +383,8 @@ class SandboxBillingTest {
         assertEquals("com.shiftrovia.app.sandbox",BuildConfig.APPLICATION_ID)
         assertTrue(BuildConfig.RECEIPT_SANDBOX)
         val phase=InstrumentationRegistry.getArguments().getString("restoreInterruption")?:error("restoreInterruption required")
+        val delayPage=InstrumentationRegistry.getArguments().getString("coldDelayPage")?.toInt()?:-1
+        assertTrue(delayPage in -1..1)
         val clockStart=SystemClock.uptimeMillis()
         val directory=File(instrumentation.targetContext.getExternalFilesDir(null),"billing-evidence").apply{mkdirs()}
         lateinit var model:AppModel
@@ -390,7 +392,18 @@ class SandboxBillingTest {
         val billing=model.billing
         compose.setContent{ShiftroviaTheme{PremiumPanel(model)}}
         val pages=CopyOnWriteArrayList<PurchaseUpdatesResponse>()
-        fun expects(page:PurchaseUpdatesResponse)=AmazonBilling::class.java.getDeclaredField("updatesRequest").apply{isAccessible=true}.get(billing)==page.requestId.toString()
+        val starts=java.util.concurrent.ConcurrentHashMap<String,Long>()
+        fun currentRequest()=AmazonBilling::class.java.getDeclaredField("updatesRequest").apply{isAccessible=true}.get(billing) as String?
+        fun markRequest(){currentRequest()?.let{starts[it]=SystemClock.uptimeMillis()};events+="restart-request:ms:${SystemClock.uptimeMillis()-clockStart}"}
+        fun trace(label:String,page:PurchaseUpdatesResponse){
+            val age=starts[page.requestId.toString()]?.let{SystemClock.uptimeMillis()-it}?:-1
+            events+="$label:ms:${SystemClock.uptimeMillis()-clockStart}:age:$age:expected:${currentRequest()==page.requestId.toString()}:busy:${billing.state.value.busy}:error:${billing.state.value.error}"
+        }
+        fun deliver(page:PurchaseUpdatesResponse){
+            trace("deliver-restart",page)
+            billing.onPurchaseUpdatesResponse(page)
+            if(currentRequest()!=null)markRequest()
+        }
         try{
             await("reopened app metadata and idle billing"){billing.state.value.price!=null&&!billing.state.value.busy}
             if(phase=="reboot-resume"){
@@ -402,13 +415,13 @@ class SandboxBillingTest {
                     override fun onUserDataResponse(r:UserDataResponse){billing.onUserDataResponse(r)}
                     override fun onProductDataResponse(r:ProductDataResponse){billing.onProductDataResponse(r)}
                     override fun onPurchaseResponse(r:PurchaseResponse){billing.onPurchaseResponse(r)}
-                    override fun onPurchaseUpdatesResponse(r:PurchaseUpdatesResponse){events+="captured-restart:ms:${SystemClock.uptimeMillis()-clockStart}:expected:${expects(r)}:busy:${billing.state.value.busy}:error:${billing.state.value.error}";pages+=r}
-                });billing.restore()
+                    override fun onPurchaseUpdatesResponse(r:PurchaseUpdatesResponse){trace("captured-restart",r);pages+=r}
+                });billing.restore();markRequest()
             }
             await("actual reset first page"){pages.isNotEmpty()}
             assertTrue("Real history must have continuation",pages[0].hasMore())
             if(phase=="pause" || phase=="pause-reboot"){
-                compose.runOnUiThread{billing.onPurchaseUpdatesResponse(pages[0])}
+                compose.runOnUiThread{deliver(pages[0])}
                 await("actual continuation captured before process stop"){pages.size==2}
                 assertTrue(billing.state.value.busy)
                 if(phase=="pause-reboot"){
@@ -425,13 +438,30 @@ class SandboxBillingTest {
                 assertTrue(phase in listOf("resume","reboot-resume"))
                 val skus=mutableSetOf<String>()
                 var index=0
+                var delayed=false
                 while(true){
                     await("restarted full history page $index"){pages.size>index}
                     val page=pages[index]
                     assertEquals(PurchaseUpdatesResponse.RequestStatus.SUCCESSFUL,page.requestStatus)
                     skus+=page.receipts.map{it.sku}
                     events+="restarted-page:$index:count:${page.receipts.size}:more:${page.hasMore()}"
-                    compose.runOnUiThread{events+="deliver-restart:ms:${SystemClock.uptimeMillis()-clockStart}:expected:${expects(page)}:busy:${billing.state.value.busy}:error:${billing.state.value.error}";billing.onPurchaseUpdatesResponse(page)}
+                    if(!delayed&&index==delayPage){
+                        delayed=true
+                        val started=starts.getValue(page.requestId.toString())
+                        SystemClock.sleep(maxOf(0,started+33000-SystemClock.uptimeMillis()))
+                        await("cold request deadline releases busy with error"){!billing.state.value.busy&&billing.state.value.error}
+                        val expired=billing.state.value
+                        compose.runOnUiThread{deliver(page)}
+                        assertEquals("Expired cold response must leave recoverable error unchanged",expired,billing.state.value)
+                        assertNull("Expired cold response must not request a continuation",currentRequest())
+                        stages+="cold-page-$index-expired-reply-ignored"
+                        pages.clear();skus.clear();index=0
+                        compose.onNodeWithText(instrumentation.targetContext.getString(R.string.restore_purchases)).assertIsEnabled().performClick()
+                        compose.runOnUiThread{markRequest()}
+                        stages+="cold-timeout-visible-restore-retry"
+                        continue
+                    }
+                    compose.runOnUiThread{deliver(page)}
                     if(!page.hasMore())break
                     index++;check(index<20)
                 }

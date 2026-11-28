@@ -240,3 +240,18 @@ Scoped metadata PASS; commercial release BLOCKED. This closes the product-data/u
 - [ ] Loss on the very first listener-registration calls, arbitrary account/transport transitions, offline/abrupt-power-loss recovery and continuous reconciliation; explain the intermittent reboot deadline failure across further cold runs.
 
 See AMAZON_METADATA_CALLBACKS.md and native-billing-metadata/20261128/EVIDENCE.json for test bounds and actual artifacts. No customer screenshot layouts changed. Submission condition is unmet; no submission/publication occurred.
+
+
+## Repeated Fire cold-start restore investigation
+
+Scoped revalidation PASS; original intermittent cause UNPROVEN; commercial release BLOCKED. Five real reboots passed: three ordinary cold restores plus first-page and continuation-page replies deliberately held past the unchanged 30-second deadline. Twenty-one native invocations passed with the same production implementation, including six page-recovery regressions. Intentionally interrupted runs are excluded. No production change was justified by these observations.
+
+- [x] Changed kernel boot identity, boot completion, persisted signed-cache/fixture bytes and reestablished local routing verified at every reboot, without exporting raw IDs.
+- [x] Request-relative callback/delivery ages and current-request booleans recorded; ordinary enhanced runs accepted every current page.
+- [x] Both deliberately expired page replies preserve the recoverable error and cannot start continuation; visible Restore retry recovers all fixture SKUs and signed access.
+- [x] Default/sandbox builds pass, 180 JVM results verified, 24 Python/11 verifier checks pass; lint zero errors/144 warnings/one information finding. Debug APK matches the prior artifact; the current unsigned release is archived, with only embedded Git revision entry contents changed.
+- [x] Amazon test draft saved/reloaded, privacy/rating/no-release state verified; original test settings/routing restored, sandbox removed and primary APK unchanged.
+- [ ] Establish the original intermittent failure's cause; three ordinary successful cold restores do not prove elimination. Offline/abrupt-power-loss, other accounts/devices and broader lifecycle stress remain unverified.
+- [ ] Production verifier/SKU/pricing/signing, paid live-store/DevTest/DRM, approved translations, final publisher/privacy/TalkBack/spoken-output and broader device approval.
+
+See AMAZON_COLD_RESTORE.md and native-billing-cold-start/20261128/EVIDENCE.json. Conditional submission is ineligible; no binary upload, app/IAP submission or publication occurred.

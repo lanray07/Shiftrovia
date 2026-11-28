@@ -6,9 +6,9 @@ import time
 from measure_provider_network import native_run_passed
 
 
-def run(adb, local, package, only=None, boot=False, metadata=None):
-    boot_profile=boot or only in ('initial-loss','device-reboot')
-    output=local/('metadata-flows' if metadata else 'boot-flows' if boot_profile else 'recovery-flows');output.mkdir(exist_ok=True)
+def run(adb, local, package, only=None, boot=False, metadata=None, cold=None):
+    boot_profile=boot or cold is not None or only in ('initial-loss','device-reboot')
+    output=local/('cold-flows' if cold else 'metadata-flows' if metadata else 'boot-flows' if boot_profile else 'recovery-flows');output.mkdir(exist_ok=True)
     tester='com.amazon.sdktestclient'
     results=[];audit=[];child=None;touched=False
     def note(event):
@@ -63,7 +63,7 @@ def run(adb, local, package, only=None, boot=False, metadata=None):
                     configure('FAILED');command('failed')
                     wait('native failed page and error retained',lambda:state()=='configure-default')
                     configure('Default');command('default')
-                child.wait(timeout=150)
+                child.wait(timeout=240 if cold else 150)
             except (RuntimeError,TimeoutError,subprocess.TimeoutExpired) as error:
                 note('controller-stopped: '+str(error))
             finally:
@@ -163,7 +163,9 @@ def run(adb, local, package, only=None, boot=False, metadata=None):
         user(3)
         (output/'device-boot.json').write_text(json.dumps({'actualKernelBootChanged':True,'bootCompleted':True,'signedCacheBytesPreserved':True,'testerFixtureBytesPreserved':True,'sandboxRoutingReestablished':True,'localVerifierReverseReestablished':True,'rawBootOrReceiptIdsExported':False},indent=2))
         print('Fire boot complete; persisted cache and local test routing verified',flush=True)
-        return invoke('interruptedRestoreScenario','device-reboot-resumed',('-e','restoreInterruption','reboot-resume'))
+        extra=('-e','restoreInterruption','reboot-resume')
+        if cold:extra+=('-e','coldDelayPage',str({'normal':-1,'late-first':0,'late-continuation':1}[cold]))
+        return invoke('interruptedRestoreScenario','device-reboot-resumed',extra)
     try:
         user(3)
         if not invoke('sdkFailureAndRevocationScenario','baseline',('-e','billingPhase','restore-active')):return False
@@ -173,7 +175,7 @@ def run(adb, local, package, only=None, boot=False, metadata=None):
                 if metadata not in ('all',case):continue
                 if not invoke('metadataCallbackLossScenario',case,('-e','metadataLoss',case)):return False
             return True
-        cases=[('initial-loss',0),('device-reboot',0)] if boot_profile else [('fail-second',1),('fail-final',2),('missing-page',1),('process-restart',1)]
+        cases=[('device-reboot',0)] if cold else [('initial-loss',0),('device-reboot',0)] if boot_profile else [('fail-second',1),('fail-final',2),('missing-page',1),('process-restart',1)]
         for case,index in cases:
             if only and only!=case:continue
             if case=='device-reboot':

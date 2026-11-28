@@ -1,0 +1,22 @@
+[
+  {
+    "event": "fictional-user-3",
+    "monotonic": 25667.375
+  },
+  {
+    "event": "signed-cache-flushed-and-real-continuation-held-before-reboot",
+    "monotonic": 25693.5
+  },
+  {
+    "event": "new-kernel-boot-and-boot-completed-confirmed",
+    "monotonic": 25745.109
+  },
+  {
+    "event": "fictional-user-3",
+    "monotonic": 25754.64
+  },
+  {
+    "event": "fictional-user-1",
+    "monotonic": 25855.218
+  }
+]

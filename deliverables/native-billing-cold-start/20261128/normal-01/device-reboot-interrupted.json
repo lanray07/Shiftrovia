@@ -1,0 +1,16 @@
+{
+  "events": [
+    "restart-request:ms:1137",
+    "captured-restart:ms:1207:age:70:expected:true:busy:true:error:false",
+    "deliver-restart:ms:1239:age:102:expected:true:busy:true:error:false",
+    "restart-request:ms:1254",
+    "captured-restart:ms:1314:age:60:expected:true:busy:true:error:false"
+  ],
+  "stages": [
+    "signed-cache-flushed-before-device-reboot",
+    "real-continuation-held-before-device-reboot"
+  ],
+  "sku": "com.shiftrovia.premium.sandbox",
+  "applicationId": "com.shiftrovia.app.sandbox",
+  "sandbox": true
+}

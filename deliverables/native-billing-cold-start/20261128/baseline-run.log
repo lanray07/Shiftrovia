@@ -1,0 +1,6 @@
+baseline: PASS
+pagination-fixture-preflight: PASS
+Rebooting the Fire with an actual restore continuation held
+Fire boot complete; persisted cache and local test routing verified
+device-reboot-resumed: PASS
+Restored SDK routing, original App Tester fixture and reverse mapping; isolated apps removed
