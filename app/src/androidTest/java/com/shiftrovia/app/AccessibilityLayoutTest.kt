@@ -38,7 +38,7 @@ class AccessibilityLayoutTest {
             val shift=Shift("access-shift","access",start,start.plusHours(8),"GBP",decimal("15"))
             db.records().saveShift(ShiftEntity(shift.id,shift.employerId,Codec.shift(shift)))
             val period=PayPeriod("access",LocalDate.parse("2026-11-01"),LocalDate.parse("2026-11-30"),start.zone,"GBP")
-            val expected=PayEngine.calculate(period,listOf(shift))
+            val expected=PayEngine.calculate(period,listOf(shift),emptyList())
             val slip=Payslip("access-slip","access",period.start,period.endInclusive,"GBP",null,gross=decimal("100"))
             db.records().insertRevision(PayslipRevision("access-revision",slip.id,1,"access",Instant.now().toString(),Codec.payslip(slip),Codec.estimate(expected),org.json.JSONArray(listOf(Codec.shift(shift))).toString(),Codec.comparison(ComparisonEngine.compare(expected,slip))))
         }
