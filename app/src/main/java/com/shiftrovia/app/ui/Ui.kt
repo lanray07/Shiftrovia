@@ -224,7 +224,8 @@ private val statusLabels = mapOf(ComparisonStatus.MATCH to R.string.match, Compa
         val shifts = state.shifts.filter { it.employerId == employer && YearMonth.from(it.start) == month }
         BoxWithConstraints(Modifier.fillMaxWidth()) {
             val gridWidth=maxOf(maxWidth,336.dp)
-            Column(Modifier.horizontalScroll(rememberScrollState())) {
+            val horizontal=rememberScrollState()
+            Column(if(maxWidth<336.dp)Modifier.horizontalScroll(horizontal)else Modifier) {
                 Column(Modifier.width(gridWidth)) {
                     (0 until (leading+month.lengthOfMonth()+6)/7).forEach { week -> Row(Modifier.fillMaxWidth()) {
                         (0..6).forEach { day ->

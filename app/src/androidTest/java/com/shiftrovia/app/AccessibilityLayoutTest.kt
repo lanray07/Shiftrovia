@@ -103,11 +103,11 @@ class AccessibilityLayoutTest {
                     }
                     click(strings.getString(R.string.back))
                     navigate(1)
-                    val day=compose.onNodeWithTag("calendar:day:1").performScrollTo()
+                    val day=compose.onNodeWithTag("calendar:day:1").performScrollTo().assertIsDisplayed()
                     day.assert(SemanticsMatcher.expectValue(SemanticsProperties.Role,Role.Button))
                     val bounds=day.fetchSemanticsNode().boundsInRoot
-                    assertTrue(bounds.width>=48*context.resources.displayMetrics.density-1)
-                    assertTrue(bounds.height>=48*context.resources.displayMetrics.density-1)
+                    assertTrue("Calendar width $bounds at ${context.resources.displayMetrics.density} density ($device/$language)",bounds.width>=48*context.resources.displayMetrics.density-1)
+                    assertTrue("Calendar height $bounds at ${context.resources.displayMetrics.density} density ($device/$language)",bounds.height>=48*context.resources.displayMetrics.density-1)
                     assertTrue(day.fetchSemanticsNode().config[SemanticsProperties.ContentDescription].single().length>10)
                 }
                 }
