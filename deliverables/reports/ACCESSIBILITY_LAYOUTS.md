@@ -1,6 +1,6 @@
 # Accessibility and adaptive layouts — 0.4.3
 
-Development delivery only. No store submission or publication.
+Historical 0.4.3 evidence. The current 0.4.4 keyboard/VoiceView work is documented in [SCREEN_READER_KEYBOARD.md](SCREEN_READER_KEYBOARD.md); its emulator-only resize matrix was not rerun because GitHub Actions is disabled. No store submission or publication.
 
 ## Implemented changes
 

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testsuite name="com.shiftrovia.app.AllowanceCodecTest" tests="2" skipped="0" failures="0" errors="0" timestamp="2026-11-28T11:43:12.354Z" hostname="DESKTOP-MAKK9CA" time="0.099">
+<testsuite name="com.shiftrovia.app.AllowanceCodecTest" tests="2" skipped="0" failures="0" errors="0" timestamp="2026-11-28T14:29:32.111Z" hostname="DESKTOP-MAKK9CA" time="0.126">
   <properties/>
-  <testcase name="independentEntriesAndLabelsRoundTripExactly" classname="com.shiftrovia.app.AllowanceCodecTest" time="0.097"/>
+  <testcase name="independentEntriesAndLabelsRoundTripExactly" classname="com.shiftrovia.app.AllowanceCodecTest" time="0.124"/>
   <testcase name="olderSnapshotsWithoutLabelsRemainReadable" classname="com.shiftrovia.app.AllowanceCodecTest" time="0.002"/>
   <system-out><![CDATA[]]></system-out>
   <system-err><![CDATA[]]></system-err>

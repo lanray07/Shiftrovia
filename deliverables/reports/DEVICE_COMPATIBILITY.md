@@ -6,7 +6,7 @@ Date: 28 November 2026. No physical Fire model is certified.
 
 |---|---|---|
 
-| Native API 30 Android emulator | PASS | GitHub Actions run 46141158015, commit 7d7e1da; all 25 instrumented tests passed. KVM, x86_64 google_apis image, tablet window 1920×1200, density 240. Native Compose captures exclude system chrome. |
+| Native API 30 Android emulator — historical 0.4.3 | PASS for that source | GitHub Actions run 46141158015, commit 7d7e1da; all 25 instrumented tests passed. KVM, x86_64 google_apis image, tablet window 1920×1200, density 240. Native Compose captures exclude system chrome. |
 
 | Payslip entry and correction | PASS | Actual manual form entry, £70 review, corrected match, immutable prior revision. |
 
@@ -16,13 +16,15 @@ Date: 28 November 2026. No physical Fire model is certified.
 
 | Testing alternative | PASS | Hosted Linux KVM runner boots and executes the actual app. It resolves the native-testing blocker, not the local firmware condition. |
 
-| Physical Fire tablets | NOT TESTED | Hardware unavailable; no model, Fire OS, ABI, RAM or screen configuration certified. |
+| Physical Fire KFTRWI / Android 9 API 28 | PASS for tested scope | 29 native cases passed, two emulator-only display cases skipped; all 24 normal capture locales completed. Native landscape app window 1920×1092 at density 240. This is not broad physical-device certification. |
 
 | Other Android APIs/devices | NOT TESTED | minSdk 26 / target 35 are build settings, not a compatibility promise. |
 
-| Orientation and large text | PASS for tested matrix | Phone/tablet-sized API 30 windows, portrait/landscape, 200% text in English GB/German/Arabic; strict monetary text-layout checks, landscape calendar targets and rotation/live 150% font-change form retention. See ACCESSIBILITY_LAYOUTS.md. |
+| Orientation and large text — historical 0.4.3 | PASS for that tested matrix | Phone/tablet-sized API 30 windows, portrait/landscape, 200% text in English GB/German/Arabic; strict monetary text-layout checks, landscape calendar targets and rotation/live 150% font-change form retention. See ACCESSIBILITY_LAYOUTS.md. |
 
-| TalkBack, Fire VoiceView and other accessibility combinations | NOT TESTED | Semantics tests are not screen-reader/device certification. |
+| Built-in Fire VoiceView | PASS for scoped interaction | Version 1.0.1121.0_100117810 continuously bound in 23 monitored samples while all six accessibility/keyboard cases passed. Raw output retained. Spoken audio was not audited. |
+
+| TalkBack / additional accessibility combinations | NOT TESTED | Actual TalkBack, speech listening, braille and switch-access review remain required. |
 
 | Amazon purchase sandbox | BLOCKED | Approved SKU, store authentication public key, signed-verifier deployment/key and App Tester/device setup required. |
 
@@ -48,3 +50,7 @@ Localization 0.4.3: the hosted native suite passed after the Amazon language cor
 The 0.4.3 capture journey also checks the localized salary dialog, annual/payment-count calculation and cancellation, plus repeated setup, in every one of the 15 Amazon description locales. This caught and verifies the selected-app-language/device-language dialog boundary. It retains 45 additional QA images. Exact visible navigation labels are structurally accepted as speech aliases; installed speech-provider behavior remains NOT TESTED.
 
 Accessibility 0.4.3: 12 comparison captures cover phone/tablet-sized windows, portrait/landscape and 200% system text in English GB, German and Arabic. A thirteenth capture records a rotated unsaved shift after a live 150% font change. Calendar minimum targets, headings, single checkbox actions, error semantics and cancellation are checked. See ACCESSIBILITY_LAYOUTS.md for exact scope and remaining review; no general accessibility or device certification is implied.
+
+## 0.4.4 execution limits
+
+Source f55b5c5: current physical evidence is under native-validation/f55b5c5. GitHub Actions dispatch returned “Actions has been disabled for this user”; no current API 30 rerun is claimed. The prior 0.4.3 large-text/orientation matrix remains historical evidence. Applying phone-size display overrides destabilized the Fire system UI; the run was stopped and the tablet restarted after restoring its original size/font settings. Current display-override tests skip physical hardware. Native-resolution verification subsequently passed. Original display, font, accessibility/touch exploration and animation settings were restored, and only fictional records from this newly installed QA app were cleared after capture import.

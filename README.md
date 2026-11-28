@@ -102,3 +102,11 @@ Persistent correction tables protect all 428 interface, financial, privacy, shif
 Financial comparisons use labeled stacked values in narrow windows and at larger text sizes. Action groups wrap, navigation exposes full labels in large-text/short-window layouts, and calendar dates keep minimum touch targets with complete date descriptions. Headings, single-target checkboxes/radio choices and polite error semantics improve assistive-service information.
 
 Financial forms keep a fixed title and Close control above their scrolling content. Compose handles orientation, window-size and font-scale changes in place, retaining current unsaved state and refreshing selected-language resources. This does not persist arbitrary drafts across process death or every other configuration change. See [accessibility scope and executed evidence](deliverables/reports/ACCESSIBILITY_LAYOUTS.md) for the native matrix and remaining TalkBack/VoiceView, keyboard and physical-device review.
+
+## Screen-reader and keyboard development review (0.4.4)
+
+Financial accessibility descriptions now carry column names and localized unknown values. Selection controls expose one explicit labeled parent, allowance actions identify their numbered entry, and weekday chips expose full names. Custom controls show keyboard focus and accept Space; forms and selector menus support Escape, IME Next and focus return. Page/form pane titles expose navigation context. See the [executed screen-reader and keyboard report](deliverables/reports/SCREEN_READER_KEYBOARD.md).
+
+Final source f55b5c5 passed 180 JVM, 29 native Fire (31 discovered, two emulator-only cases skipped), 14 localization and nine synthetic receipt tests. Six keyboard/accessibility cases were repeated with built-in VoiceView continuously bound and passed; spoken-output listening review and actual TalkBack testing remain pending. The physical run supplies 192 fresh store captures across 24 locales. GitHub Actions is currently disabled for the account, so no new hosted-emulator pass is claimed. Amazon draft image replacement is pending browser-panel recovery; no submission/publication occurred.
+
+The localization regression suite now requires `python -m pip install opencc-python-reimplemented==0.1.7`. Traditional Chinese conversion runs at the resource output boundary, including incremental writes.

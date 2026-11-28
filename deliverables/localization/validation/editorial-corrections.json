@@ -2,16 +2,16 @@
   "method": "AI editorial corrections with deterministic terminology/placeholder checks",
   "professionalReview": "NOT TESTED",
   "correctedKeys": {
-    "de": 428,
-    "fr": 428,
-    "es": 428,
-    "it": 428,
-    "nl": 428,
-    "pl": 428,
-    "pt-rBR": 428,
-    "pt-rPT": 428,
-    "sv": 428,
-    "ja": 428
+    "de": 429,
+    "fr": 429,
+    "es": 429,
+    "it": 429,
+    "nl": 429,
+    "pl": 429,
+    "pt-rBR": 429,
+    "pt-rPT": 429,
+    "sv": 429,
+    "ja": 429
   },
   "regionalAliases": {
     "fr-rCA": "fr",
@@ -20,13 +20,13 @@
     "b+es+419": "es",
     "es-rMX": "es"
   },
-  "sourceSha256": "99b4025d64ad7fe412a8a2d3b1948296b31e35f02308eb7683c7e19757edce85",
+  "sourceSha256": "fe39b249068d0b4f80205c8c428356a988d300f180afc90edb787114eb59999e",
   "tableSha256": {
-    "amazon-labels.tsv": "f4629394ea41880cc2f586f865bfaecefe56225285e9f913a509cf14ddbe4d82",
+    "amazon-labels.tsv": "4b43cfbf24aa560017afb7425fb83cc7483427df1c0b264efff5662bb5ae95b1",
     "amazon-guidance.tsv": "743edc4350b2ee0e3e94b6960f8c80534ce1d7612e6e93e6488285c1419f99eb",
     "amazon-workflows.tsv": "2357dc3eb4c670bc1ba9011b8a8910e3b3eedbea21bceadcf81e6bff19529c14",
     "amazon-remaining.tsv": "b0e2f1101775be943baeedfd3800d305d0d7f90a3eb4a505b1a71317b394f65c",
     "amazon-help-fragments.tsv": "2b1413b125afdc611d651c9244525df3888d89b13701866995af9d0e62ebf0e9",
-    "amazon-editorial-source.json": "a65cd8ece12971a04a036b387f057855c120a549ad546eaf180eb3d81011fd58"
+    "amazon-editorial-source.json": "5daae84f940c397b45405fafda7ca591cc2ec4362492abe64366149e0dcfe41b"
   }
 }

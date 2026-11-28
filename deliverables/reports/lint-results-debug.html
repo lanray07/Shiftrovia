@@ -179,7 +179,7 @@ document.getElementById(id).style.display = 'none';
     <div class="mdl-layout__header-row">
       <span class="mdl-layout-title">Lint Report: 144 warnings</span>
       <div class="mdl-layout-spacer"></div>
-      <nav class="mdl-navigation mdl-layout--large-screen-only">Check performed at Sat Nov 28 11:43:46 GMT 2026 by AGP (8.9.2)</nav>
+      <nav class="mdl-navigation mdl-layout--large-screen-only">Check performed at Sat Nov 28 14:50:01 GMT 2026 by AGP (8.9.2)</nav>
     </div>
   </header>
   <div class="mdl-layout__drawer">
@@ -424,24 +424,24 @@ Dismiss</button>            </div>
               <div class="mdl-card__supporting-text">
 <div class="issue">
 <div class="warningslist">
-<span class="location"><a href="../../src/main/java/com/shiftrovia/app/ui/PeriodSelector.kt">../../src/main/java/com/shiftrovia/app/ui/PeriodSelector.kt</a>:13</span>: <span class="message">Composable functions with a return type should start with a lowercase letter</span><br /><pre class="errorlines">
-<span class="lineno"> 10 </span>import java.time.*
-<span class="lineno"> 11 </span>import java.time.format.*
-<span class="lineno"> 12 </span>
-<span class="caretline"><span class="lineno"> 13 </span><span class="annotation">@Composable</span> <span class="keyword">fun</span> <span class="warning">ReportingPeriod</span>(state:AppState,employer:String):PeriodDates {&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>
-<span class="lineno"> 14 </span>    <span class="keyword">val</span> config=state.planning.pay.find{it.employerId==employer}
-<span class="lineno"> 15 </span>    <span class="keyword">val</span> today=LocalDate.now(config?.let{ZoneId.of(it.zone)} ?: ZoneId.systemDefault())
-<span class="lineno"> 16 </span>    <span class="keyword">val</span> monthly=PeriodDates(today.withDayOfMonth(<span class="number">1</span>),today.withDayOfMonth(today.lengthOfMonth()))
+<span class="location"><a href="../../src/main/java/com/shiftrovia/app/ui/PeriodSelector.kt">../../src/main/java/com/shiftrovia/app/ui/PeriodSelector.kt</a>:14</span>: <span class="message">Composable functions with a return type should start with a lowercase letter</span><br /><pre class="errorlines">
+<span class="lineno"> 11 </span>import java.time.*
+<span class="lineno"> 12 </span>import java.time.format.*
+<span class="lineno"> 13 </span>
+<span class="caretline"><span class="lineno"> 14 </span><span class="annotation">@Composable</span> <span class="keyword">fun</span> <span class="warning">ReportingPeriod</span>(state:AppState,employer:String):PeriodDates {&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>
+<span class="lineno"> 15 </span>    <span class="keyword">val</span> config=state.planning.pay.find{it.employerId==employer}
+<span class="lineno"> 16 </span>    <span class="keyword">val</span> today=LocalDate.now(config?.let{ZoneId.of(it.zone)} ?: ZoneId.systemDefault())
+<span class="lineno"> 17 </span>    <span class="keyword">val</span> monthly=PeriodDates(today.withDayOfMonth(<span class="number">1</span>),today.withDayOfMonth(today.lengthOfMonth()))
 </pre>
 
-<span class="location"><a href="../../src/main/java/com/shiftrovia/app/ui/PeriodSelector.kt">../../src/main/java/com/shiftrovia/app/ui/PeriodSelector.kt</a>:27</span>: <span class="message">Composable functions with a return type should start with a lowercase letter</span><br /><pre class="errorlines">
-<span class="lineno"> 24 </span>    <span class="keyword">return</span> selected
-<span class="lineno"> 25 </span>}
-<span class="lineno"> 26 </span>
-<span class="caretline"><span class="lineno"> 27 </span><span class="annotation">@Composable</span> <span class="keyword">fun</span> <span class="warning">CurrencyChoice</span>(state:AppState,employer:String,initial:String):String {&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>
-<span class="lineno"> 28 </span>    <span class="keyword">var</span> selected by rememberSaveable(employer){mutableStateOf(initial)};<span class="keyword">var</span> open by remember{mutableStateOf(<span class="keyword">false</span>)}
-<span class="lineno"> 29 </span>    <span class="keyword">val</span> currencies=(state.shifts.filter{it.employerId==employer}.map{it.currency}+state.salaries.filter{it.employerId==employer}.map{it.currency}+initial).distinct().sorted()
-<span class="lineno"> 30 </span>    <span class="keyword">if</span>(currencies.size><span class="number">1</span>){OutlinedButton({open=<span class="keyword">true</span>}){Text(tr(R.string.currency_display)+<span class="string">" · "</span>+selected)};DropdownMenu(open,{open=<span class="keyword">false</span>}){currencies.forEach{currency->DropdownMenuItem({Text(currency)},{selected=currency;open=<span class="keyword">false</span>})}}}
+<span class="location"><a href="../../src/main/java/com/shiftrovia/app/ui/PeriodSelector.kt">../../src/main/java/com/shiftrovia/app/ui/PeriodSelector.kt</a>:28</span>: <span class="message">Composable functions with a return type should start with a lowercase letter</span><br /><pre class="errorlines">
+<span class="lineno"> 25 </span>    <span class="keyword">return</span> selected
+<span class="lineno"> 26 </span>}
+<span class="lineno"> 27 </span>
+<span class="caretline"><span class="lineno"> 28 </span><span class="annotation">@Composable</span> <span class="keyword">fun</span> <span class="warning">CurrencyChoice</span>(state:AppState,employer:String,initial:String):String {&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>
+<span class="lineno"> 29 </span>    <span class="keyword">var</span> selected by rememberSaveable(employer){mutableStateOf(initial)};<span class="keyword">var</span> open by remember{mutableStateOf(<span class="keyword">false</span>)}
+<span class="lineno"> 30 </span>    <span class="keyword">val</span> currencies=(state.shifts.filter{it.employerId==employer}.map{it.currency}+state.salaries.filter{it.employerId==employer}.map{it.currency}+initial).distinct().sorted()
+<span class="lineno"> 31 </span>    <span class="keyword">if</span>(currencies.size><span class="number">1</span>){OutlinedButton({open=<span class="keyword">true</span>}){Text(tr(R.string.currency_display)+<span class="string">" · "</span>+selected)};DropdownMenu(open,{open=<span class="keyword">false</span>},modifier=Modifier.dismissOnEscape{open=<span class="keyword">false</span>}){currencies.forEach{currency->DropdownMenuItem({Text(currency)},{selected=currency;open=<span class="keyword">false</span>})}}}
 </pre>
 
 </div>
@@ -1230,7 +1230,7 @@ Dismiss</button>            </div>
 <span class="lineno"> 168 </span>  <span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"delete_all_note"</span>>This permanently deletes employers, shifts, payslip revisions, timer records and encrypted attachments. Exported files and clipboard copies will remain outside this app.<span class="tag">&lt;/string></span>
 <span class="lineno"> 169 </span>  <span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"premium"</span>>Premium<span class="tag">&lt;/string></span>
 <span class="caretline"><span class="lineno"> 170 </span>  <span class="tag">&lt;string</span><span class="attribute"> </span><span class="warning"><span class="attribute">name</span>=<span class="value">"billing_unavailable"</span></span>>Purchasing is unavailable in this development build. There is no charge and no simulated entitlement. Pricing and feature limits are not final.<span class="tag">&lt;/string></span></span>
-<span class="lineno"> 171 </span>  <span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"version"</span>>Development build 0.4.3 · release validation pending<span class="tag">&lt;/string></span>
+<span class="lineno"> 171 </span>  <span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"version"</span>>Development build 0.4.4 · release validation pending<span class="tag">&lt;/string></span>
 <span class="lineno"> 172 </span>  <span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"voice"</span>>Voice navigation<span class="tag">&lt;/string></span>
 <span class="lineno"> 173 </span>  <span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"voice_privacy"</span>>Voice uses an installed speech provider, which may send your speech to its own service. Only start it if you agree to that provider’s handling. Shift and payslip records are not supplied. Touch controls remain available.<span class="tag">&lt;/string></span>
 </pre>
@@ -2104,24 +2104,24 @@ Dismiss</button>            </div>
 <span class="lineno"> 42 </span>  <span class="keyword">if</span>(saved)Text(tr(R.string.preferences_saved))
 </pre>
 
-<span class="location"><a href="../../src/main/java/com/shiftrovia/app/ui/Ui.kt">../../src/main/java/com/shiftrovia/app/ui/Ui.kt</a>:134</span>: <span class="message">Use the KTX extension function <code>SharedPreferences.edit</code> instead?</span><br /><pre class="errorlines">
-<span class="lineno"> 131 </span>  <span class="keyword">var</span> planning by rememberSaveable { mutableStateOf(<span class="keyword">false</span>) }
-<span class="lineno"> 132 </span>  <span class="keyword">var</span> setup by rememberSaveable { mutableStateOf(<span class="keyword">false</span>) };<span class="keyword">var</span> help by rememberSaveable{mutableStateOf(<span class="keyword">false</span>)}
-<span class="lineno"> 133 </span>  LaunchedEffect(state.loaded){<span class="keyword">if</span>(state.loaded &amp;&amp; state.employers.isEmpty() &amp;&amp; !devicePreferences.getBoolean(<span class="string">"setup_complete"</span>,<span class="keyword">false</span>))setup=<span class="keyword">true</span>}
-<span class="caretline"><span class="lineno"> 134 </span>  <span class="keyword">fun</span> finishSetup(){<span class="warning">devicePreferences.edit()</span>.putBoolean(<span class="string">"setup_complete"</span>,<span class="keyword">true</span>).apply();setup=<span class="keyword">false</span>}</span>
-<span class="lineno"> 135 </span>
-<span class="lineno"> 136 </span>  <span class="keyword">val</span> pageScroll=rememberScrollState()
-<span class="lineno"> 137 </span>  LaunchedEffect(tab,detail?.id,planning,tag,setup,help){pageScroll.scrollTo(<span class="number">0</span>)}
+<span class="location"><a href="../../src/main/java/com/shiftrovia/app/ui/Ui.kt">../../src/main/java/com/shiftrovia/app/ui/Ui.kt</a>:146</span>: <span class="message">Use the KTX extension function <code>SharedPreferences.edit</code> instead?</span><br /><pre class="errorlines">
+<span class="lineno"> 143 </span>  <span class="keyword">var</span> planning by rememberSaveable { mutableStateOf(<span class="keyword">false</span>) }
+<span class="lineno"> 144 </span>  <span class="keyword">var</span> setup by rememberSaveable { mutableStateOf(<span class="keyword">false</span>) };<span class="keyword">var</span> help by rememberSaveable{mutableStateOf(<span class="keyword">false</span>)}
+<span class="lineno"> 145 </span>  LaunchedEffect(state.loaded){<span class="keyword">if</span>(state.loaded &amp;&amp; state.employers.isEmpty() &amp;&amp; !devicePreferences.getBoolean(<span class="string">"setup_complete"</span>,<span class="keyword">false</span>))setup=<span class="keyword">true</span>}
+<span class="caretline"><span class="lineno"> 146 </span>  <span class="keyword">fun</span> finishSetup(){<span class="warning">devicePreferences.edit()</span>.putBoolean(<span class="string">"setup_complete"</span>,<span class="keyword">true</span>).apply();setup=<span class="keyword">false</span>}</span>
+<span class="lineno"> 147 </span>
+<span class="lineno"> 148 </span>  <span class="keyword">val</span> pageScroll=rememberScrollState()
+<span class="lineno"> 149 </span>  LaunchedEffect(tab,detail?.id,planning,tag,setup,help){pageScroll.scrollTo(<span class="number">0</span>)}
 </pre>
 
-<span class="location"><a href="../../src/main/java/com/shiftrovia/app/ui/Ui.kt">../../src/main/java/com/shiftrovia/app/ui/Ui.kt</a>:442</span>: <span class="message">Use the KTX function <code>createBitmap</code> instead?</span><br /><pre class="errorlines">
-<span class="lineno"> 439 </span>  <span class="keyword">val</span> (info, bytes) = model.attachment(revision.attachmentId)
-<span class="lineno"> 440 </span>  image = <span class="keyword">if</span> (info.mimeType == <span class="string">"application/pdf"</span>) {
-<span class="lineno"> 441 </span>      <span class="keyword">val</span> temp = java.io.File(context.cacheDir, <span class="string">"document-preview.pdf"</span>)
-<span class="caretline"><span class="lineno"> 442 </span>      <span class="keyword">try</span> { temp.writeBytes(bytes); ParcelFileDescriptor.open(temp, ParcelFileDescriptor.MODE_READ_ONLY).use { fd -> PdfRenderer(fd).use { renderer -> renderer.openPage(<span class="number">0</span>).use { page -> <span class="keyword">val</span> scale = minOf(<span class="number">2f</span>, <span class="number">1400f</span> / page.width, <span class="number">1800f</span> / page.height); <span class="warning">Bitmap.createBitmap((page.width * scale).toInt().coerceAtLeast(<span class="number">1</span>), (page.height * scale).toInt().coerceAtLeast(<span class="number">1</span>), Bitmap.Config.ARGB_8888)</span>.also { bitmap -> bitmap.eraseColor(android.graphics.Color.WHITE); page.render(bitmap, <span class="keyword">null</span>, <span class="keyword">null</span>, PdfRenderer.Page.RENDER_MODE_FOR_DISPLAY) } } } } } finally { temp.delete() }</span>
-<span class="lineno"> 443 </span>  } <span class="keyword">else</span> {
-<span class="lineno"> 444 </span>      <span class="keyword">val</span> options = android.graphics.BitmapFactory.Options().apply { inJustDecodeBounds = <span class="keyword">true</span> }
-<span class="lineno"> 445 </span>      android.graphics.BitmapFactory.decodeByteArray(bytes, <span class="number">0</span>, bytes.size, options)
+<span class="location"><a href="../../src/main/java/com/shiftrovia/app/ui/Ui.kt">../../src/main/java/com/shiftrovia/app/ui/Ui.kt</a>:461</span>: <span class="message">Use the KTX function <code>createBitmap</code> instead?</span><br /><pre class="errorlines">
+<span class="lineno"> 458 </span>  <span class="keyword">val</span> (info, bytes) = model.attachment(revision.attachmentId)
+<span class="lineno"> 459 </span>  image = <span class="keyword">if</span> (info.mimeType == <span class="string">"application/pdf"</span>) {
+<span class="lineno"> 460 </span>      <span class="keyword">val</span> temp = java.io.File(context.cacheDir, <span class="string">"document-preview.pdf"</span>)
+<span class="caretline"><span class="lineno"> 461 </span>      <span class="keyword">try</span> { temp.writeBytes(bytes); ParcelFileDescriptor.open(temp, ParcelFileDescriptor.MODE_READ_ONLY).use { fd -> PdfRenderer(fd).use { renderer -> renderer.openPage(<span class="number">0</span>).use { page -> <span class="keyword">val</span> scale = minOf(<span class="number">2f</span>, <span class="number">1400f</span> / page.width, <span class="number">1800f</span> / page.height); <span class="warning">Bitmap.createBitmap((page.width * scale).toInt().coerceAtLeast(<span class="number">1</span>), (page.height * scale).toInt().coerceAtLeast(<span class="number">1</span>), Bitmap.Config.ARGB_8888)</span>.also { bitmap -> bitmap.eraseColor(android.graphics.Color.WHITE); page.render(bitmap, <span class="keyword">null</span>, <span class="keyword">null</span>, PdfRenderer.Page.RENDER_MODE_FOR_DISPLAY) } } } } } finally { temp.delete() }</span>
+<span class="lineno"> 462 </span>  } <span class="keyword">else</span> {
+<span class="lineno"> 463 </span>      <span class="keyword">val</span> options = android.graphics.BitmapFactory.Options().apply { inJustDecodeBounds = <span class="keyword">true</span> }
+<span class="lineno"> 464 </span>      android.graphics.BitmapFactory.decodeByteArray(bytes, <span class="number">0</span>, bytes.size, options)
 </pre>
 
 <span class="location"><a href="../../src/main/java/com/shiftrovia/app/WorkloadReminders.kt">../../src/main/java/com/shiftrovia/app/WorkloadReminders.kt</a>:19</span>: <span class="message">Use the KTX extension function <code>SharedPreferences.edit</code> instead?</span><br /><pre class="errorlines">

@@ -1,0 +1,25 @@
+{
+  "sourceCommit": "f55b5c55aee4906caa68fafedfce25b2eba3c5cb",
+  "workflowRun": null,
+  "executionId": "physical-fire-20261128-f55b5c5",
+  "executionKind": "physical-device",
+  "platform": "KFTRWI; Android 9/API 28; density240; landscape native 1920x1092 app captures",
+  "tests": 31,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 2,
+  "passed": 29,
+  "uniqueDeviceIdentifierRedactions": 0,
+  "emulatorOnlyTests": "2 skipped by hardware guard; GitHub Actions disabled for this user",
+  "nativeCaptureCount": 249,
+  "storeLocales": 24,
+  "storeCaptures": 192,
+  "voiceView": {
+    "version": "1.0.1121.0_100117810",
+    "tests": 6,
+    "failures": 0,
+    "continuousBindingSamples": 23,
+    "spokenOutputAudited": false
+  },
+  "restoredOriginalDisplayAndAccessibilitySettings": true
+}

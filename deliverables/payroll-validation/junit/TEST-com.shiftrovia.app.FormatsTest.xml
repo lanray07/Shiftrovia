@@ -1,12 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testsuite name="com.shiftrovia.app.FormatsTest" tests="6" skipped="0" failures="0" errors="0" timestamp="2026-11-28T11:43:12.477Z" hostname="DESKTOP-MAKK9CA" time="0.037">
+<testsuite name="com.shiftrovia.app.FormatsTest" tests="6" skipped="0" failures="0" errors="0" timestamp="2026-11-28T14:29:32.264Z" hostname="DESKTOP-MAKK9CA" time="0.051">
   <properties/>
-  <testcase name="yenUsesNoFractionalDigits" classname="com.shiftrovia.app.FormatsTest" time="0.024"/>
-  <testcase name="preciseRateIsNotRoundedToTwoDecimals" classname="com.shiftrovia.app.FormatsTest" time="0.004"/>
-  <testcase name="kwdKeepsThreeDecimalsInAnEnglishLocale" classname="com.shiftrovia.app.FormatsTest" time="0.002"/>
-  <testcase name="grossDifferenceKeepsItsSign" classname="com.shiftrovia.app.FormatsTest" time="0.0"/>
-  <testcase name="unknownIsNeverRenderedAsZero" classname="com.shiftrovia.app.FormatsTest" time="0.001"/>
-  <testcase name="germanFormattingUsesCommaForCurrencyFraction" classname="com.shiftrovia.app.FormatsTest" time="0.006"/>
+  <testcase name="yenUsesNoFractionalDigits" classname="com.shiftrovia.app.FormatsTest" time="0.029"/>
+  <testcase name="preciseRateIsNotRoundedToTwoDecimals" classname="com.shiftrovia.app.FormatsTest" time="0.007"/>
+  <testcase name="kwdKeepsThreeDecimalsInAnEnglishLocale" classname="com.shiftrovia.app.FormatsTest" time="0.003"/>
+  <testcase name="grossDifferenceKeepsItsSign" classname="com.shiftrovia.app.FormatsTest" time="0.001"/>
+  <testcase name="unknownIsNeverRenderedAsZero" classname="com.shiftrovia.app.FormatsTest" time="0.0"/>
+  <testcase name="germanFormattingUsesCommaForCurrencyFraction" classname="com.shiftrovia.app.FormatsTest" time="0.01"/>
   <system-out><![CDATA[]]></system-out>
   <system-err><![CDATA[]]></system-err>
 </testsuite>

@@ -721,7 +721,7 @@
     "failures": 0,
     "errors": 0,
     "skipped": 0,
-    "timestamp": "2026-11-28T11:43:12.354Z",
+    "timestamp": "2026-11-28T14:29:32.111Z",
     "cases": [
       {
         "name": "independentEntriesAndLabelsRoundTripExactly",
@@ -739,7 +739,7 @@
     "failures": 0,
     "errors": 0,
     "skipped": 0,
-    "timestamp": "2026-11-28T11:43:12.456Z",
+    "timestamp": "2026-11-28T14:29:32.241Z",
     "cases": [
       {
         "name": "regionChangesFormattingWithoutChangingLanguage",
@@ -765,7 +765,7 @@
     "failures": 0,
     "errors": 0,
     "skipped": 0,
-    "timestamp": "2026-11-28T11:43:12.477Z",
+    "timestamp": "2026-11-28T14:29:32.264Z",
     "cases": [
       {
         "name": "yenUsesNoFractionalDigits",
@@ -799,7 +799,7 @@
     "failures": 0,
     "errors": 0,
     "skipped": 0,
-    "timestamp": "2026-11-28T11:43:12.519Z",
+    "timestamp": "2026-11-28T14:29:32.321Z",
     "cases": [
       {
         "name": "midnightBoundaryUsesConfiguredPayZone",
@@ -817,7 +817,7 @@
     "failures": 0,
     "errors": 0,
     "skipped": 0,
-    "timestamp": "2026-11-28T11:43:12.590Z",
+    "timestamp": "2026-11-28T14:29:32.410Z",
     "cases": [
       {
         "name": "wrongUserIsRejected",
@@ -855,7 +855,7 @@
     "failures": 0,
     "errors": 0,
     "skipped": 0,
-    "timestamp": "2026-11-28T11:43:13.750Z",
+    "timestamp": "2026-11-28T14:29:33.611Z",
     "cases": [
       {
         "name": "csvEscapesQuotationMarksAndFormulaStarts",

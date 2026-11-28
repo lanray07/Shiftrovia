@@ -26,7 +26,7 @@ def copy(source, destination):
 copy("app/build/outputs/apk/debug/app-debug.apk", f"android/debug/Shiftrovia-{version}-debug.apk")
 copy("app/build/outputs/apk/release/app-release-unsigned.apk", f"android/release/Shiftrovia-{version}-release-unsigned.apk")
 copy("app/build/outputs/apk/androidTest/debug/app-debug-androidTest.apk", f"android/tests/Shiftrovia-{version}-androidTest.apk")
-for name in ["accessibility-build.log", "accessibility-test-package.log", "accessibility-regressions.log", "accessibility-backend-tests.log", "localization-polish-build.log", "localization-polish-test-package.log", "localization-polish-regressions.log", "localization-polish-backend-tests.log", "localization-fix-build.log", "localization-test-package.log", "localization-regressions.log", "localization-backend-tests.log", "allowance-final-build.log", "allowance-backend-tests.log", "allowance-initial-build.log", "allowance-localization.log", "workload-native-package.log", "workload-backend-tests.log", "workload-final-build.log", "workload-core.log", "workload-compile.log", "workload-localization.log", "verification-build.log", "final-build.log", "final-package.log", "salary-final-build.log", "salary-build.log", "localization-salary.log", "core-tests-verified.log", "backend-tests.log", "localization-final.log", "emulator-final-attempt.log", "emulator.log"]:
+for name in ["screenreader-final-validation.log", "screenreader-render-screenshots.log", "screenreader-regressions.log", "screenreader-backend-tests.log", "accessibility-build.log", "accessibility-test-package.log", "accessibility-regressions.log", "accessibility-backend-tests.log", "localization-polish-build.log", "localization-polish-test-package.log", "localization-polish-regressions.log", "localization-polish-backend-tests.log", "localization-fix-build.log", "localization-test-package.log", "localization-regressions.log", "localization-backend-tests.log", "allowance-final-build.log", "allowance-backend-tests.log", "allowance-initial-build.log", "allowance-localization.log", "workload-native-package.log", "workload-backend-tests.log", "workload-final-build.log", "workload-core.log", "workload-compile.log", "workload-localization.log", "verification-build.log", "final-build.log", "final-package.log", "salary-final-build.log", "salary-build.log", "localization-salary.log", "core-tests-verified.log", "backend-tests.log", "localization-final.log", "emulator-final-attempt.log", "emulator.log"]:
     copy(name, "android/build-logs/" + name)
 copy("app/build/reports/lint-results-debug.html", "reports/lint-results-debug.html")
 copy("app/build/reports/lint-results-debug.xml", "reports/lint-results-debug.xml")
@@ -55,7 +55,8 @@ native=out/'native-validation'/commit[:7]/'EVIDENCE.json'
 if native.exists():
     executed=json.loads(native.read_text(encoding='utf8'))
     assert executed['sourceCommit']==commit
-    provenance.update(nativeTests=executed['tests'],nativeFailures=executed['failures'],nativeRun=executed['workflowRun'])
+    provenance.update(nativeTests=executed['tests'],nativeFailures=executed['failures'],nativeSkipped=executed.get('skipped',0),nativePassed=executed['tests']-executed['failures']-executed.get('errors',0)-executed.get('skipped',0),nativeRun=executed['workflowRun'])
+    provenance.update(nativeExecutionId=executed.get('executionId',executed['workflowRun']),nativeExecutionKind=executed.get('executionKind','GitHub Actions'))
 (out/'android/BUILD_PROVENANCE.json').write_text(json.dumps(provenance,indent=2),encoding='utf8')
 
 paths = sorted(p for p in out.rglob("*") if p.is_file() and p.name != "DELIVERABLES_MANIFEST.csv")

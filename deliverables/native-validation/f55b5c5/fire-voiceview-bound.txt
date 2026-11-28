@@ -1,0 +1,8 @@
+ACCESSIBILITY MANAGER (dumpsys accessibility)
+
+User state[attributes:{id=0, currentUser=true, touchExplorationEnabled=true, displayMagnificationEnabled=false, navBarMagnificationEnabled=false, autoclickEnabled=false}
+           services:{Service[label=VoiceView, feedbackType[FEEDBACK_SPOKEN, FEEDBACK_HAPTIC, FEEDBACK_AUDIBLE], capabilities=27, eventTypes=TYPES_ALL_MASK, notificationTimeout=0]}]
+
+Window[AccessibilityWindowInfo[title=Navigation bar, id=156, type=TYPE_SYSTEM, layer=2, bounds=Rect(0, 1128 - 1920, 1200), focused=false, active=false, pictureInPicture=false, hasParent=false, isAnchored=false, hasChildren=false]],
+Window[AccessibilityWindowInfo[title=null, id=153, type=TYPE_SYSTEM, layer=1, bounds=Rect(0, 0 - 1920, 36), focused=false, active=false, pictureInPicture=false, hasParent=false, isAnchored=false, hasChildren=false]],
+Window[AccessibilityWindowInfo[title=Shiftrovia, id=154, type=TYPE_APPLICATION, layer=0, bounds=Rect(0, 0 - 1920, 1200), focused=true, active=true, pictureInPicture=false, hasParent=false, isAnchored=false, hasChildren=false]]

@@ -1,12 +1,16 @@
 {
-  "appVersion": "0.4.3",
-  "sourceCommit": "7d7e1da26410b89b4f8975b4c0d5dddd9950e2b4",
-  "collectedAtUtc": "2026-11-28T12:38:59.740714+00:00",
+  "appVersion": "0.4.4",
+  "sourceCommit": "f55b5c55aee4906caa68fafedfce25b2eba3c5cb",
+  "collectedAtUtc": "2026-11-28T15:04:36.415190+00:00",
   "jvmTests": 180,
   "jvmFailures": 0,
   "releaseSigning": "unsigned; no publisher signing or submission",
   "nativeEvidence": "See native-validation and store screenshot manifest for separately executed run/source provenance.",
-  "nativeTests": 25,
+  "nativeTests": 31,
   "nativeFailures": 0,
-  "nativeRun": 46141158015
+  "nativeSkipped": 2,
+  "nativePassed": 29,
+  "nativeRun": null,
+  "nativeExecutionId": "physical-fire-20261128-f55b5c5",
+  "nativeExecutionKind": "physical-device"
 }

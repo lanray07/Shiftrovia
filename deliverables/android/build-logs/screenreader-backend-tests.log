@@ -1,0 +1,17 @@
+✔ only Amazon-verified entitlement produces a valid signed active token (77.9236ms)
+✔ wrong SKU cannot grant premium (0.7134ms)
+✔ consumable cannot grant lifetime entitlement (0.6982ms)
+✔ sandbox receipt rejected in production (0.8948ms)
+✔ cancelled receipt produces signed inactive state (4.7291ms)
+✔ HTTP 410 revokes receipt (3.8555ms)
+✔ throttling is retryable and never a grant (0.6853ms)
+✔ unconfigured service fails closed (0.2925ms)
+✔ malformed request is rejected before contacting Amazon (0.5617ms)
+ℹ tests 9
+ℹ suites 0
+ℹ pass 9
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 532.1649
