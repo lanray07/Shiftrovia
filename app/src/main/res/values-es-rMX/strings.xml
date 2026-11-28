@@ -4,7 +4,7 @@
     <string name="dashboard">Inicio</string>
     <string name="calendar">Calendario</string>
     <string name="earnings">Ingresos</string>
-    <string name="payslips">Nóminas</string>
+    <string name="payslips">Recibos de nómina</string>
     <string name="more">Más</string>
     <string name="welcome">Tu trabajo, tus registros, tu claridad.</string>
     <string name="tagline">Organiza tus turnos. Registra tus horas. Entiende tu salario.</string>
@@ -29,13 +29,13 @@
     <string name="incomplete_estimate">Estimación bruta parcial · revisa los datos que faltan</string>
     <string name="gross_not_net">El importe bruto es una estimación antes de deducciones, no el salario neto.</string>
     <string name="add_shift">Añadir turno</string>
-    <string name="add_payslip">Comparar una nómina</string>
+    <string name="add_payslip">Comparar un recibo de nómina</string>
     <string name="your_work">Tu trabajo registrado</string>
     <string name="regular_hours">Horas ordinarias</string>
     <string name="overtime_hours">Horas extra</string>
     <string name="basic_pay">Salario base</string>
     <string name="overtime_pay">Pago de horas extra</string>
-    <string name="allowances">Complementos</string>
+    <string name="allowances">Percepciones adicionales</string>
     <string name="bonuses">Bonos</string>
     <string name="adjustments">Adaptaciones</string>
     <string name="gross">Salario bruto</string>
@@ -130,15 +130,15 @@
     <string name="attachment_notice">PDF, JPEG o PNG, hasta 15 MB. Los documentos se cifran localmente utilizando una clave conectada al dispositivo y nunca se cargan automáticamente.</string>
     <string name="saving">ahorrar...</string>
     <string name="save_comparison">Salva la comparación</string>
-    <string name="comparison_report">Comparación de nómina</string>
-    <string name="payslip_gross">Salario bruto de la nómina</string>
+    <string name="comparison_report">Comparación del recibo de nómina</string>
+    <string name="payslip_gross">Salario bruto del recibo de nómina</string>
     <string name="difference_direction">Diferencia = bruto estimado menos bruto de la nómina. Un valor positivo significa que tu estimación registrada es mayor.</string>
     <string name="review_guidance">Una diferencia es motivo para revisar tus registros, no una prueba de pago insuficiente ni de conducta indebida.</string>
     <string name="snapshot_notice">Esta es una copia guardada. Las correcciones crean una nueva revisión; las comparaciones anteriores se conservan.</string>
     <string name="side_by_side">Cada cifra, lado a lado</string>
     <string name="item">Concepto</string>
     <string name="expected">Estimación registrada</string>
-    <string name="payslip">Nómina</string>
+    <string name="payslip">Recibo de nómina</string>
     <string name="difference">Diferencia</string>
     <string name="unexplained">Diferencia bruta no explicada por los conceptos introducidos</string>
     <string name="review_checklist">Qué revisar a continuación</string>

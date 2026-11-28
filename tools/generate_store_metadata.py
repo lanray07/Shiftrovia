@@ -42,7 +42,7 @@ amazon_notices={
 'sv':'Uppskattningarna bygger på dina uppgifter. Ange uppgifterna från lönebeskedet manuellt. En skillnad är en anledning att kontrollera uppgifterna och bevisar inte att lönen är för låg. Appen beräknar inte skatt eller rättsliga anspråk.'}
 for locale in locales:
     key='es-419' if locale=='es-MX' else locale if locale in summaries else locale.split('-')[0]
-    copy=captions[key];qualifier=resources[key];res=ROOT/'app/src/main/res'/('values'+('-'+qualifier if qualifier else ''))/'strings.xml'
+    copy=captions[key];qualifier='es-rMX' if locale=='es-MX' else resources[key];res=ROOT/'app/src/main/res'/('values'+('-'+qualifier if qualifier else ''))/'strings.xml'
     strings={node.attrib['name']:''.join(node.itertext()).replace("\\'", "'") for node in ET.parse(res).getroot().findall('string')}
     bullets=[copy['headlines'][i] for i in (1,2,4,6,7)]
     description='\n\n'.join([summaries[key],'\n'.join(bullets),strings['review_guidance'],strings['voice_privacy'],strings['timesheet_note']])

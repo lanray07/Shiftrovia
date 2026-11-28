@@ -3,7 +3,7 @@ import json
 import re
 import xml.etree.ElementTree as ET
 from pathlib import Path
-from editorial import ROOT, load_overrides, PLACEHOLDER
+from editorial import ROOT, load_overrides, PLACEHOLDER, REGIONAL
 
 ALIASES={'fr-rFR':'fr','fr-rCA':'fr','es-rES':'es','b+es+419':'es','es-rMX':'es'}
 ENGLISH_LEAK=re.compile(r'\b(?:payslip|gross|shifts?|voice|timesheets?|timeheet)\b',re.I)
@@ -29,7 +29,7 @@ def main():
     for qualifier, family in {**{k:k for k in overrides},**ALIASES}.items():
         file=ROOT/'app/src/main/res'/('values-'+qualifier)/'strings.xml'
         values={n.attrib['name']:decode(n.text or '') for n in ET.parse(file).getroot().findall('string')}
-        errors=audit(family,values,source,overrides[family])
+        errors=audit(family,values,source,{**overrides[family],**REGIONAL.get(qualifier,{})})
         results.append({'resource':qualifier,'correctedKeys':len(overrides[family]),'errors':errors})
     for qualifier in ('','en-rGB','en-rUS','en-rAU','en-rIN'):
         file=ROOT/'app/src/main/res'/('values'+('-'+qualifier if qualifier else ''))/'strings.xml'

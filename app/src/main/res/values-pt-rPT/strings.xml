@@ -4,7 +4,7 @@
     <string name="dashboard">Início</string>
     <string name="calendar">Calendário</string>
     <string name="earnings">Rendimentos</string>
-    <string name="payslips">Recibos de pagamento</string>
+    <string name="payslips">Recibos de vencimento</string>
     <string name="more">Mais</string>
     <string name="welcome">Seu trabalho, seus registros, sua clareza.</string>
     <string name="tagline">Organize os seus turnos. Registe as suas horas. Compreenda o seu vencimento.</string>
@@ -32,10 +32,10 @@
     <string name="add_payslip">Comparar recibo de vencimento</string>
     <string name="your_work">O seu trabalho registado</string>
     <string name="regular_hours">Horas normais</string>
-    <string name="overtime_hours">Horas extras</string>
+    <string name="overtime_hours">Horas extraordinárias</string>
     <string name="basic_pay">Remuneração base</string>
-    <string name="overtime_pay">Pagamento de horas extras</string>
-    <string name="allowances">Adicionais</string>
+    <string name="overtime_pay">Pagamento de horas extraordinárias</string>
+    <string name="allowances">Suplementos</string>
     <string name="bonuses">Bônus</string>
     <string name="adjustments">Adaptações</string>
     <string name="gross">Remuneração bruta</string>
@@ -432,7 +432,7 @@
         <item>início</item>
         <item>calendário</item>
         <item>rendimentos</item>
-        <item>recibos de pagamento</item>
+        <item>recibos de vencimento</item>
         <item>mais</item>
     </string-array>
 </resources>

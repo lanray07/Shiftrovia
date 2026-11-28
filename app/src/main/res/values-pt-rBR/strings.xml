@@ -4,7 +4,7 @@
     <string name="dashboard">Início</string>
     <string name="calendar">Calendário</string>
     <string name="earnings">Ganhos</string>
-    <string name="payslips">Recibos de pagamento</string>
+    <string name="payslips">Contracheques</string>
     <string name="more">Mais</string>
     <string name="welcome">Seu trabalho, seus registros, sua clareza.</string>
     <string name="tagline">Organize seus turnos. Registre suas horas. Entenda seu pagamento.</string>
@@ -432,7 +432,7 @@
         <item>início</item>
         <item>calendário</item>
         <item>ganhos</item>
-        <item>recibos de pagamento</item>
+        <item>contracheques</item>
         <item>mais</item>
     </string-array>
 </resources>

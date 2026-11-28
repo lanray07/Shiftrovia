@@ -4,7 +4,7 @@
     <string name="dashboard">Översikt</string>
     <string name="calendar">Kalender</string>
     <string name="earnings">Inkomst</string>
-    <string name="payslips">Lönespecifikationer</string>
+    <string name="payslips">Lönebesked</string>
     <string name="more">Mer</string>
     <string name="welcome">Ditt arbete, dina rekord, din klarhet.</string>
     <string name="tagline">Planera dina pass. Registrera dina timmar. Förstå din lön.</string>
@@ -432,7 +432,7 @@
         <item>översikt</item>
         <item>kalender</item>
         <item>inkomst</item>
-        <item>lönespecifikationer</item>
+        <item>lönebesked</item>
         <item>mer</item>
     </string-array>
 </resources>

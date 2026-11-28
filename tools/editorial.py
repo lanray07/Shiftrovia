@@ -13,6 +13,9 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 TABLES = ('amazon-labels.tsv', 'amazon-guidance.tsv')
 FRAGMENTS = 'amazon-help-fragments.tsv'
+REGIONAL={'es-rMX':{'payslips':'Recibos de nómina','payslip':'Recibo de nómina','allowances':'Percepciones adicionales',
+                    'comparison_report':'Comparación del recibo de nómina','payslip_gross':'Salario bruto del recibo de nómina',
+                    'add_payslip':'Comparar un recibo de nómina'}}
 PLACEHOLDER = re.compile(r'%\d+\$[ds]')
 
 def load_overrides(source):
@@ -53,7 +56,7 @@ def apply_editorial(source, cache, write_resource, commands):
     # Preserve the corrected family wording in every associated regional resource.
     aliases = {'fr-rCA':'fr', 'fr-rFR':'fr', 'es-rES':'es', 'b+es+419':'es', 'es-rMX':'es'}
     for target, family in aliases.items():
-        write_resource(target, cache[family], commands[family])
+        write_resource(target, {**cache[family],**REGIONAL.get(target,{})}, commands[family])
     write_resource('en-rIN', source, commands['en'])
     (ROOT/'tools/translations.json').write_text(json.dumps(cache, ensure_ascii=False, indent=2), encoding='utf8')
     report = {'method':'AI editorial corrections with deterministic terminology/placeholder checks',
