@@ -21,13 +21,19 @@ import org.junit.runner.RunWith
 import java.time.*
 import java.util.Locale
 
-/** Changes only the isolated CI emulator; every setting is restored in finally. */
+/** Use only a disposable QA app installation. Device display settings are restored in finally. */
 @RunWith(AndroidJUnit4::class)
 class AccessibilityLayoutTest {
     @get:Rule val compose=createEmptyComposeRule()
     private val instrumentation=InstrumentationRegistry.getInstrumentation()
     private val context get()=instrumentation.targetContext
-    private fun shell(command:String) { instrumentation.uiAutomation.executeShellCommand(command).use { fd -> java.io.FileInputStream(fd.fileDescriptor).use { it.readBytes() } } }
+    private fun shell(command:String):String = instrumentation.uiAutomation.executeShellCommand(command).use { fd -> java.io.FileInputStream(fd.fileDescriptor).use { String(it.readBytes()).trim() } }
+    private var originalFont="1.0"
+    private var originalSize:String?=null
+    @Before fun rememberDisplaySettings() {
+        originalFont=shell("settings get system font_scale").takeIf{it.toFloatOrNull()!=null} ?: "1.0"
+        originalSize=Regex("Override size: (\\d+x\\d+)").find(shell("wm size"))?.groupValues?.get(1)
+    }
     private fun fixture():ShiftroviaDatabase {
         WorkloadOptions.preferences(context).edit().clear().putBoolean("setup_complete",true).commit()
         val db=ShiftroviaDatabase.open(context)
@@ -71,7 +77,7 @@ class AccessibilityLayoutTest {
     }
 
     private fun reset() {
-        shell("settings put system font_scale 1.0");shell("wm size 1920x1200")
+        shell("settings put system font_scale $originalFont");shell("wm size ${originalSize ?: "reset"}")
         ActivityScenario.launch(MainActivity::class.java).use { scenario ->
             scenario.onActivity{ViewModelProvider(it)[AppModel::class.java].locale("en-GB")}
             compose.waitUntil(15000){compose.onAllNodesWithTag("locale:en-GB").fetchSemanticsNodes().isNotEmpty()}
