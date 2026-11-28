@@ -26,7 +26,9 @@ class AmazonBilling(private val context:Context,private val scope:CoroutineScope
     private var restoreFound=false
     private var userDataFailed=false
     private var productDataFailed=false
-    fun clearLocalProof(){preferences.edit().clear().apply();state.value=state.value.copy(active=false)}
+    private var proofGeneration=0L
+    private var currentUser:String?=null
+    fun clearLocalProof(){proofGeneration++;preferences.edit().clear().apply();state.value=state.value.copy(active=false)}
     private fun clearCancelledProof(receipt:String){if(preferences.getString("receipt",null)==receipt)clearLocalProof()}
     private fun register():Boolean {
         if(!configured)return false
@@ -37,8 +39,10 @@ class AmazonBilling(private val context:Context,private val scope:CoroutineScope
     fun restore(){if(!register())return;restoreFound=false;state.value=state.value.copy(busy=true,error=false);PurchasingService.getPurchaseUpdates(true)}
     override fun onUserDataResponse(response:UserDataResponse){
         userDataFailed=response.requestStatus!=UserDataResponse.RequestStatus.SUCCESSFUL
-        if(userDataFailed){state.value=state.value.copy(active=false,busy=false,error=true);return}
+        if(userDataFailed){proofGeneration++;state.value=state.value.copy(active=false,busy=false,error=true);return}
         val user=response.userData.userId
+        if(currentUser!=null&&currentUser!=user)clearLocalProof()
+        currentUser=user
         val receipt=preferences.getString("receipt",null)
         val payload=preferences.getString("payload",null);val signature=preferences.getString("signature",null)
         val verified=if(receipt!=null&&payload!=null&&signature!=null)ReceiptToken.verify(payload,signature,publicPem,sku,user,receipt,allowSandbox=BuildConfig.RECEIPT_SANDBOX)else null
@@ -68,21 +72,24 @@ class AmazonBilling(private val context:Context,private val scope:CoroutineScope
         if(receipt.sku!=sku||receipt.productType!=ProductType.ENTITLED){state.value=state.value.copy(busy=false,error=true);return}
         if(receipt.isCanceled){cancelledReceipts.add(receipt.receiptId);clearCancelledProof(receipt.receiptId)}
         if(!pending.add(receipt.receiptId))return
+        val generation=proofGeneration
         scope.launch{
             try{
                 val result=withContext(Dispatchers.IO){
                     val connection=URI(endpoint).toURL().openConnection() as HttpURLConnection
-                    try{connection.requestMethod="POST";connection.instanceFollowRedirects=false;connection.connectTimeout=8000;connection.readTimeout=8000;connection.doOutput=true;connection.setRequestProperty("Content-Type","application/json");connection.outputStream.use{it.write(JSONObject().put("userId",user).put("receiptId",receipt.receiptId).toString().toByteArray(Charsets.UTF_8))};require(connection.responseCode==200);val input=connection.inputStream.bufferedReader().use{reader->val out=StringBuilder();val buffer=CharArray(2048);while(true){val count=reader.read(buffer);if(count<0)break;require(out.length+count<=16384);out.append(buffer,0,count)};out.toString()};JSONObject(input)}finally{connection.disconnect()}
+                    try{connection.requestMethod="POST";connection.instanceFollowRedirects=false;connection.connectTimeout=8000;connection.readTimeout=if(BuildConfig.RECEIPT_SANDBOX)120000 else 8000;connection.doOutput=true;connection.setRequestProperty("Content-Type","application/json");connection.outputStream.use{it.write(JSONObject().put("userId",user).put("receiptId",receipt.receiptId).toString().toByteArray(Charsets.UTF_8))};require(connection.responseCode==200);val input=connection.inputStream.bufferedReader().use{reader->val out=StringBuilder();val buffer=CharArray(2048);while(true){val count=reader.read(buffer);if(count<0)break;require(out.length+count<=16384);out.append(buffer,0,count)};out.toString()};JSONObject(input)}finally{connection.disconnect()}
                 }
                 val payload=result.getString("payload");val signature=result.getString("signature")
                 val entitlement=ReceiptToken.verify(payload,signature,publicPem,sku,user,receipt.receiptId,allowSandbox=BuildConfig.RECEIPT_SANDBOX)?:error("Receipt not verified")
+                // An empty store response, explicit deletion, or changed user invalidates older work.
+                if(generation!=proofGeneration)return@launch
                 // SDK cancellation wins over an older active RVS claim, including a verification already in flight.
                 if(receipt.receiptId in cancelledReceipts){clearCancelledProof(receipt.receiptId);state.value=state.value.copy(error=false);return@launch}
                 preferences.edit().putString("receipt",receipt.receiptId).putString("payload",payload).putString("signature",signature).apply()
                 state.value=state.value.copy(active=entitlement.active,busy=pending.size>1,error=false)
                 val fulfilled=preferences.getStringSet("fulfilled",emptySet())!!.toMutableSet()
                 if(fulfill&&entitlement.active&&fulfilled.add(entitlement.receiptHash)){PurchasingService.notifyFulfillment(receipt.receiptId,FulfillmentResult.FULFILLED);preferences.edit().putStringSet("fulfilled",fulfilled).apply()}
-            }catch(_:Exception){state.value=state.value.copy(error=true)}finally{pending.remove(receipt.receiptId);state.value=state.value.copy(busy=pending.isNotEmpty())}
+            }catch(_:Exception){if(generation==proofGeneration)state.value=state.value.copy(error=true)}finally{pending.remove(receipt.receiptId);if(pending.isEmpty()||generation==proofGeneration)state.value=state.value.copy(busy=pending.isNotEmpty())}
         }
     }
 }

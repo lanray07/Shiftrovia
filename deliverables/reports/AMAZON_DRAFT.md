@@ -79,3 +79,8 @@ The main draft was reread: U.S. description/media Complete, 18+ audience selecte
 ## Cancellation/failure draft update
 
 The existing unpublished test entitlement description now covers purchase, restore, cancellation/revocation and SDK failure verification, explicitly says no real payment, and retains the no-public-sale/production-disabled wording. Reload showed Ready to Submit; Submit IAP was not clicked. The sandbox's nine matrix phases and original workflow passed across ten qualified instrumentation invocations; see AMAZON_REFUNDS_FAILURES.md for callback-order and cancellation fixes, raw evidence and explicit limits. An optional empty-receipt-list step was stopped because cancelled rows lacked individual Delete controls; no unrelated tester history was deleted. No production paid refund or live catalog result is implied. Existing privacy/listing declarations remain conservative. No APK/release upload, submission or publication occurred.
+
+
+## Empty-list and held-verification draft update
+
+The unpublished entitlement description now explicitly includes empty-receipt restore and cancellation during held verification, alongside purchase/restore/SDK failure testing. No real payment/public sale and production-disabled statements remain. Reload confirmed the exact saved text and Ready to Submit. Submit IAP was not clicked; no app binary/release upload or publication occurred. Eight scoped native invocations passed; see AMAZON_EMPTY_INFLIGHT.md for the late-response fix, same-user empty-list race and cancellation race. Consumer language/media/privacy declarations were retained conservatively.

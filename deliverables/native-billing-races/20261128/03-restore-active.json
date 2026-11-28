@@ -1,0 +1,17 @@
+{
+  "events": [
+    "products:SUCCESSFUL",
+    "user:SUCCESSFUL",
+    "updates:SUCCESSFUL",
+    "receipt-count:0:more:false",
+    "cancelled-receipts:0",
+    "purchase:SUCCESSFUL"
+  ],
+  "stages": [
+    "baseline-created-real-purchase",
+    "restore-active:passed"
+  ],
+  "sku": "com.shiftrovia.premium.sandbox",
+  "applicationId": "com.shiftrovia.app.sandbox",
+  "sandbox": true
+}

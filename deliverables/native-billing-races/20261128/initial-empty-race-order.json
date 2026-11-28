@@ -1,0 +1,38 @@
+[
+  {
+    "event": "fictional-user-1-selected",
+    "monotonic": 15409.156
+  },
+  {
+    "event": "fictional-user-2-selected",
+    "monotonic": 15421.265
+  },
+  {
+    "event": "fictional-user-1-selected",
+    "monotonic": 15432.546
+  },
+  {
+    "event": "empty-inflight:real-response-held",
+    "monotonic": 15444.64
+  },
+  {
+    "event": "fictional-user-2-selected",
+    "monotonic": 15449.562
+  },
+  {
+    "event": "empty-inflight:store-state-changed",
+    "monotonic": 15449.562
+  },
+  {
+    "event": "empty-inflight:SDK-change-observed-before-release",
+    "monotonic": 15450.046
+  },
+  {
+    "event": "empty-inflight:real-response-released",
+    "monotonic": 15450.078
+  },
+  {
+    "event": "fictional-user-1-selected",
+    "monotonic": 15457.39
+  }
+]

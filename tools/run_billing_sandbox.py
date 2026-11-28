@@ -18,8 +18,10 @@ def adb(*args, check=True):
 
 
 def main():
+    adb.binary = ADB
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--failure-flows", action="store_true")
+    parser.add_argument("--race-flows", action="store_true")
     parser.add_argument("--failure-phase", choices=["product-failed", "user-failed", "updates-failed", "purchase-failed", "invalid-sku", "revocation", "revoked-repeat"])
     args = parser.parse_args()
     LOCAL.mkdir(parents=True, exist_ok=True)
@@ -54,6 +56,9 @@ def main():
             installed = True
             adb("install", str(ROOT / "app/build/outputs/apk/androidTest/sandbox/app-sandbox-androidTest.apk"))
             test_installed = True
+            if args.race_flows:
+                from billing_race_scenarios import run
+                return 0 if run(adb, LOCAL, PACKAGE) else 1
             if args.failure_flows or args.failure_phase:
                 from billing_failure_scenarios import run
                 passed = run(adb, LOCAL, PACKAGE, args.failure_phase)

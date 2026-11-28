@@ -1,6 +1,6 @@
 // Explicit developer-only listener. No public binding or production RVS/secret support.
 import { createServer } from 'node:https';
-import { readFileSync, writeFileSync } from 'node:fs';
+import { readFileSync, writeFileSync, existsSync } from 'node:fs';
 import { resolve, join } from 'node:path';
 import { verifyReceipt } from './verify.mjs';
 
@@ -12,6 +12,7 @@ const env = {
   ENTITLEMENT_SIGNING_KEY: readFileSync(join(directory, 'verifier-private.pem'), 'utf8'),
 };
 const outcomes = [];
+let held = 0;
 writeFileSync(join(directory, 'verification-outcomes.json'), '[]');
 const server = createServer({ key: readFileSync(join(directory, 'tls-private.pem')),
   cert: readFileSync(join(directory, 'res/raw/sandbox_verifier_ca.pem')) }, async (request, response) => {
@@ -37,7 +38,16 @@ const server = createServer({ key: readFileSync(join(directory, 'tls-private.pem
       }
       return upstream;
     });
-    outcomes.push({ utc: new Date().toISOString(), amazonEnvironment: 'sandbox', amazonStatus,
+    const gated = existsSync(join(directory, 'gate-enabled'));
+    if (gated) {
+      held++;
+      writeFileSync(join(directory, 'gate-held.json'), JSON.stringify({ held, realAmazonResponseReady: amazonStatus === 200 }));
+      const deadline = Date.now() + 90000;
+      while (!existsSync(join(directory, 'gate-release')) && Date.now() < deadline)
+        await new Promise(resolve => setTimeout(resolve, 100));
+      if (!existsSync(join(directory, 'gate-release'))) throw Error('gate_timeout');
+    }
+    outcomes.push({ utc: new Date().toISOString(), gated, amazonEnvironment: 'sandbox', amazonStatus,
       status: result.status, receiptChecks, error: result.body.error || null, signed: Boolean(result.body.signature),
       active: result.body.payload ? JSON.parse(Buffer.from(result.body.payload, 'base64url').toString()).active : false });
     writeFileSync(join(directory, 'verification-outcomes.json'), JSON.stringify(outcomes, null, 2));

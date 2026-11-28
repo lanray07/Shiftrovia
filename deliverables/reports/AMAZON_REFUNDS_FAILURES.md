@@ -53,3 +53,6 @@ The unpublished test entitlement's description now explicitly covers purchase, r
 - Commercial product/pricing, deployed verifier/signing infrastructure, publisher signing and existing privacy/language/accessibility/device gates remain open. Local test trust expires and must not be shipped as production configuration.
 
 Amazon's [App Tester guide](https://developer.amazon.com/docs/in-app-purchasing/iap-app-tester-user-guide) describes response simulation and per-transaction cancellation/deletion. The [RVS Cloud Sandbox guide](https://developer.amazon.com/docs/in-app-purchasing/rvs-cloud-sandbox) describes verification of App Tester receipts. These test services do not establish production-store readiness.
+
+
+Subsequent scope update: the empty receipt-list and controlled in-flight verification gaps above are now verified on Fire in AMAZON_EMPTY_INFLIGHT.md. That report retains production/pagination and broader release gates; the earlier observations remain historical.

@@ -1,0 +1,27 @@
+[
+  {
+    "variant": "debug",
+    "defaultBillingDisabled": true,
+    "pemFiles": [],
+    "sandboxTrustConfigurationPresent": false,
+    "privateKeysAbsent": true
+  },
+  {
+    "variant": "release",
+    "defaultBillingDisabled": true,
+    "pemFiles": [],
+    "sandboxTrustConfigurationPresent": false,
+    "privateKeysAbsent": true
+  },
+  {
+    "variant": "sandbox",
+    "defaultBillingDisabled": false,
+    "pemFiles": [
+      "assets/AppstoreAuthenticationKey.pem",
+      "assets/receipt-verifier-public.pem",
+      "res/raw/sandbox_verifier_ca.pem"
+    ],
+    "sandboxTrustConfigurationPresent": true,
+    "privateKeysAbsent": true
+  }
+]

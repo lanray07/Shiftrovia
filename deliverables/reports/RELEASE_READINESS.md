@@ -151,7 +151,23 @@ Ten qualified Fire instrumentation invocations passed with zero skips: nine matr
 - [x] Default debug/unsigned release/instrumentation builds, 180 JVM results, 24 Python and 11 synthetic Node checks; lint zero errors, 144 warnings, one information finding.
 - [x] Default billing isolation verified; original routing/JSON/reverse mappings restored; primary APK unchanged; response selectors visually Default.
 - [x] Unpublished test entitlement description updated and reread; no binary upload/submission/publication.
-- [ ] Empty receipt-list device test: cancelled App Tester rows exposed no individual Delete control after refresh. The optional step stopped safely; no Delete All operation or unrelated transaction deletion occurred. Repeated revoked restore passed separately.
-- [ ] Paid production refunds, real-store/DevTest/DRM, cancellation propagation, background reconciliation, deliberate concurrent/pagination stress and existing release gates.
+- [x] Empty receipt-list device test is now closed by AMAZON_EMPTY_INFLIGHT.md: use a fictional user with no Shiftrovia receipts, then delete only its newly purchased active test entitlement for the same-user in-flight empty case. The earlier cancelled-row Delete limitation was preserved safely; Delete All was never used.
+- [ ] Paid production refunds, real-store/DevTest/DRM, cancellation propagation, background reconciliation, broader concurrency/pagination stress and existing release gates.
 
 See AMAZON_REFUNDS_FAILURES.md and native-billing-refunds/20261128/EVIDENCE.json. Eight matrix cases were qualified before an optional driver step stopped, then the repeated-revocation and original-workflow invocations passed separately. No fully green single matrix-controller run is claimed. New 0.4.4 debug/unsigned release builds with billing fixes are archived in that evidence directory; historical app artifacts/provenance remain intact. The primary installed app was not replaced. Production billing is disabled.
+
+
+## Empty-receipt and in-flight verification supplement
+
+Eight qualified native invocations passed on the Fire: six race-profile invocations, the original purchase/restore/cache/tamper workflow and the forced user-failure ordering case. A late active response after an authoritative empty restore was reproduced, then fixed with proof generations. Invalidated verification work cannot reinstate a proof/access, mark fulfillment or overwrite newer error state. The final empty-race regression keeps the same fictional user selected and deletes only that user's active Shiftrovia test item. Real SDK empty arrays (hasMore=false) and cancellation arrive before held real RVS replies are released; the queue drains with access inactive and proof absent.
+
+- [x] Entirely empty final receipt list, repeated restore and stale-proof removal on Fire.
+- [x] Same-user empty restore while real verification is pending; late active response denied.
+- [x] SDK cancellation during held real verification; late active responses denied.
+- [x] Original positive workflow and user-failure error-ordering regressions after the fix.
+- [x] 180 JVM results, 24 Python and 11 verifier checks; final builds pass, lint zero errors/144 warnings/one information finding.
+- [x] Test user/settings, routing, original fixture and reverse mappings restored; isolated packages removed; primary APK unchanged.
+- [x] Amazon test description saved and reread, Ready to Submit; no submission/publication.
+- [ ] Production paid refunds/live store/DevTest/DRM, continuous reconciliation, broad pagination/history stress and existing release gates.
+
+See AMAZON_EMPTY_INFLIGHT.md and native-billing-races/20261128/EVIDENCE.json. The earlier empty-list and deliberately in-flight test gaps are closed for this scoped Fire run. Previous reports retain their historical observations. Test-only response gates and extended sandbox timeout do not change the default production eight-second timeout or enable production billing.

@@ -91,10 +91,70 @@ class SandboxBillingTest {
             override fun onPurchaseUpdatesResponse(r: PurchaseUpdatesResponse) {
                 events += "updates:${r.requestStatus}"
                 if (r.requestStatus == PurchaseUpdatesResponse.RequestStatus.SUCCESSFUL)
+                    events += "receipt-count:${r.receipts.size}:more:${r.hasMore()}"
+                if (r.requestStatus == PurchaseUpdatesResponse.RequestStatus.SUCCESSFUL)
                     events += "cancelled-receipts:${r.receipts.count { it.sku == BuildConfig.AMAZON_SKU && it.isCanceled }}"
                 billing.onPurchaseUpdatesResponse(r)
             }
         })
+    }
+
+    @Test fun emptyAndInFlightScenario() {
+        assertEquals("com.shiftrovia.app.sandbox", BuildConfig.APPLICATION_ID)
+        assertTrue(BuildConfig.RECEIPT_SANDBOX)
+        val mode = instrumentation.uiAutomation.executeShellCommand("getprop debug.amazon.sandboxmode")
+            .use { android.os.ParcelFileDescriptor.AutoCloseInputStream(it).bufferedReader().readText().trim() }
+        assertEquals("debug",mode)
+        val phase = InstrumentationRegistry.getArguments().getString("billingRace") ?: error("billingRace required")
+        val directory = File(instrumentation.targetContext.getExternalFilesDir(null), "billing-evidence").apply { mkdirs() }
+        fun signal(value:String) { File(directory,"race-state.txt").writeText(value) }
+        fun command(value:String) = File(directory,"race-command.txt").let { it.exists() && it.readText().trim()==value }
+        lateinit var model:AppModel
+        compose.runOnUiThread { model=ViewModelProvider(compose.activity)[AppModel::class.java] }
+        val billing=model.billing
+        compose.setContent { ShiftroviaTheme { PremiumPanel(model) } }
+        try {
+            await("initial product") { billing.state.value.price!=null || billing.state.value.error }
+            compose.runOnUiThread { observe(billing); billing.load() }
+            await("SDK user and products") { events.contains("user:SUCCESSFUL") && events.contains("products:SUCCESSFUL") }
+            compose.runOnIdle { }
+            if (phase=="empty") {
+                assertTrue("An earlier real proof is present before authoritative empty restore",instrumentation.targetContext.getSharedPreferences("verified_entitlements",0).contains("receipt"))
+                repeat(2) { attempt ->
+                    val before=events.count { it=="receipt-count:0:more:false" }
+                    compose.runOnUiThread { billing.restore() }
+                    await("truly empty final page") { events.count { it=="receipt-count:0:more:false" }>before && !billing.state.value.busy }
+                    assertFalse(billing.state.value.active)
+                    assertFalse(instrumentation.targetContext.getSharedPreferences("verified_entitlements",0).contains("receipt"))
+                    stages += "empty-restore-${attempt+1}-proof-absent"
+                }
+            } else {
+                assertTrue("Start with actual signed access",billing.state.value.active)
+                compose.runOnUiThread { billing.restore() }
+                await("restore callback") { events.contains("updates:SUCCESSFUL") }
+                signal("awaiting-store-change")
+                await("host changed only test store state",90000) { command("changed") }
+                val before=events.count { it.startsWith("receipt-count:") }
+                compose.runOnUiThread { if(phase=="empty-inflight") billing.load(); billing.restore() }
+                await("second SDK restore callback") { events.count { it.startsWith("receipt-count:") }>before }
+                compose.runOnIdle { }
+                if(phase=="empty-inflight") assertTrue(events.contains("receipt-count:0:more:false"))
+                else assertTrue(events.any { it.startsWith("cancelled-receipts:") && it.substringAfter(':').toInt()>0 })
+                assertFalse("Store change revokes current access before releasing network response",billing.state.value.active)
+                assertFalse(instrumentation.targetContext.getSharedPreferences("verified_entitlements",0).contains("receipt"))
+                signal("store-change-observed")
+                await("host released real RVS response",90000) { command("released") }
+                // Observe completion of the actual production verification queue, without exposing identifiers.
+                val pending=AmazonBilling::class.java.getDeclaredField("pending").apply { isAccessible=true }
+                await("all real verification coroutines finished") { (pending.get(billing) as Set<*>).isEmpty() }
+                compose.runOnIdle { }
+                assertFalse("A late active assertion cannot undo authoritative store state",billing.state.value.active)
+                assertFalse(instrumentation.targetContext.getSharedPreferences("verified_entitlements",0).contains("receipt"))
+                assertFalse(billing.state.value.busy)
+                stages += "$phase-late-response-denied"
+            }
+            signal("passed"); stages += "$phase:passed"
+        } finally { record() }
     }
 
     @Test fun sdkFailureAndRevocationScenario() {

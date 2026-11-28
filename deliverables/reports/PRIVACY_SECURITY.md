@@ -63,3 +63,8 @@ Actual Fire SDK callbacks and Amazon Cloud Sandbox receipt verification now pass
 ## Cancelled sandbox receipts and failure handling
 
 Real SDK/App Tester failure and cancellation cases were exercised using only fictional tester identifiers. Callback errors are retained across response ordering; cancelled receipts cannot regain access from older active cloud-sandbox assertions. Matching proof deletion and repeated inactive reload/restore passed. Other receipts' proofs are not indiscriminately erased. Response selectors, routing and the original JSON fixture were restored; raw receipt trees/screenshots and local private keys stay ignored. The optional empty-receipt-list step stopped safely and is not claimed tested. No real customer records, production secret or paid refund was used. Provider retention, live-store behavior and commercial release gates remain open. See AMAZON_REFUNDS_FAILURES.md.
+
+
+## Empty-store and superseded verification work
+
+A real late-response entitlement reactivation after an empty restore was reproduced and fixed. Proof generations invalidate older work when local proofs are cleared, the store reports no receipts or SDK user state changes. The final same-user empty-list race and cancellation during held real cloud verification passed; no cached proof/access survived the late responses. Only fictional App Tester users and scoped Shiftrovia transactions were changed, with original user/settings restored. Real customer account/data, private keys and raw receipt/user identifiers were not exported. No production paid refund or live-store certification is implied. See AMAZON_EMPTY_INFLIGHT.md.

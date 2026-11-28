@@ -125,3 +125,6 @@ Amazon billing sandbox: a free unpublished test entitlement and the existing app
 
 
 Fire cancellation/failure review found and fixed callback-error masking and cancelled receipts being reactivated by older active sandbox assertions. Cancellation is scoped to its receipt and clears its proof; other valid receipts are preserved. See [device evidence, reproduction and limits](deliverables/reports/AMAZON_REFUNDS_FAILURES.md). Production billing remains disabled; no app or IAP submission/publication occurred.
+
+
+Empty-list and in-flight Fire checks now pass. Superseded verification results cannot restore a cleared entitlement after an empty store response or changed user. The same-user empty-list race and SDK cancellation race use real SDK callbacks and held real Amazon Cloud Sandbox responses. See [execution, restoration and remaining gates](deliverables/reports/AMAZON_EMPTY_INFLIGHT.md). Production billing stays disabled; nothing submitted or published to Amazon.
