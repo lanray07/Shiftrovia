@@ -216,6 +216,7 @@ class SandboxBillingTest {
         val fault=args.getString("pageFault")?:error("pageFault required")
         val faultIndex=args.getString("faultIndex")?.toInt()?:1
         assertTrue(fault in listOf("failed","timeout"))
+        assertTrue(faultIndex in 0..2 && (faultIndex>0 || fault=="timeout"))
         val directory=File(instrumentation.targetContext.getExternalFilesDir(null),"billing-evidence").apply{mkdirs()}
         fun signal(value:String){File(directory,"recovery-state.txt").writeText(value)}
         fun command(value:String)=File(directory,"recovery-command.txt").let{it.exists()&&it.readText().trim()==value}
@@ -245,8 +246,10 @@ class SandboxBillingTest {
             if(fault=="failed"){
                 signal("configure-failed");await("host configured FAILED",60000){command("failed")}
             }
-            compose.runOnUiThread{billing.onPurchaseUpdatesResponse(pages[faultIndex-1])}
-            await("real continuation callback"){pages.size>faultIndex}
+            if(faultIndex>0){
+                compose.runOnUiThread{billing.onPurchaseUpdatesResponse(pages[faultIndex-1])}
+                await("real continuation callback"){pages.size>faultIndex}
+            }
             val delayed=pages[faultIndex]
             if(fault=="failed"){
                 assertEquals(PurchaseUpdatesResponse.RequestStatus.FAILED,delayed.requestStatus)
@@ -256,6 +259,8 @@ class SandboxBillingTest {
                 assertTrue("Unanswered continuation remains busy before deadline",billing.state.value.busy)
             }
             await("failed or missing page releases busy and reports error",40000){!billing.state.value.busy&&billing.state.value.error}
+            // The initial-loss journey keeps the client visible. Other cases use App Tester settings in front.
+            if(faultIndex==0)compose.onNodeWithText(instrumentation.targetContext.getString(R.string.restore_purchases)).assertIsEnabled()
             stages+="$fault-page-$faultIndex-recoverable-error"
             // A successful metadata refresh does not repair an incomplete purchase history.
             val before=events.count{it=="user:SUCCESSFUL"}
@@ -267,7 +272,10 @@ class SandboxBillingTest {
                 signal("configure-default");await("host restored Default",60000){command("default")}
             }
             val retryStart=pages.size
-            compose.runOnUiThread{billing.restore();billing.onPurchaseUpdatesResponse(delayed)}
+            if(faultIndex==0){
+                compose.onNodeWithText(instrumentation.targetContext.getString(R.string.restore_purchases)).performClick()
+                compose.runOnUiThread{billing.onPurchaseUpdatesResponse(delayed)}
+            }else compose.runOnUiThread{billing.restore();billing.onPurchaseUpdatesResponse(delayed)}
             assertTrue("Retry stays busy when a stale failed/late page is replayed",billing.state.value.busy)
             assertFalse("Consumed old page cannot fail a new restore",billing.state.value.error)
             val skus=mutableSetOf<String>()
@@ -301,6 +309,10 @@ class SandboxBillingTest {
         val pages=CopyOnWriteArrayList<PurchaseUpdatesResponse>()
         try{
             await("reopened app metadata and idle billing"){billing.state.value.price!=null&&!billing.state.value.busy}
+            if(phase=="reboot-resume"){
+                assertTrue("Persisted signed cache is revalidated with the actual SDK user after reboot",billing.state.value.active)
+                stages+="signed-cache-revalidated-after-device-reboot"
+            }
             compose.runOnUiThread{
                 PurchasingService.registerListener(instrumentation.targetContext,object:PurchasingListener{
                     override fun onUserDataResponse(r:UserDataResponse){billing.onUserDataResponse(r)}
@@ -311,15 +323,22 @@ class SandboxBillingTest {
             }
             await("actual reset first page"){pages.isNotEmpty()}
             assertTrue("Real history must have continuation",pages[0].hasMore())
-            if(phase=="pause"){
+            if(phase=="pause" || phase=="pause-reboot"){
                 compose.runOnUiThread{billing.onPurchaseUpdatesResponse(pages[0])}
                 await("actual continuation captured before process stop"){pages.size==2}
                 assertTrue(billing.state.value.busy)
-                stages+="real-continuation-held-before-process-stop";record()
-                File(directory,"recovery-state.txt").writeText("process-stop-ready")
+                if(phase=="pause-reboot"){
+                    val pending=AmazonBilling::class.java.getDeclaredField("pending").apply{isAccessible=true}
+                    await("signed page verification finishes before device reboot"){(pending.get(billing) as Set<*>).isEmpty()}
+                    assertTrue(billing.state.value.active)
+                    assertTrue(instrumentation.targetContext.getSharedPreferences("verified_entitlements",0).edit().commit())
+                    stages+="signed-cache-flushed-before-device-reboot"
+                }
+                stages+=if(phase=="pause-reboot")"real-continuation-held-before-device-reboot" else "real-continuation-held-before-process-stop";record()
+                File(directory,"recovery-state.txt").writeText(if(phase=="pause-reboot")"device-reboot-ready" else "process-stop-ready")
                 await("host force-stops only isolated sandbox",60000){false}
             }else{
-                assertEquals("resume",phase)
+                assertTrue(phase in listOf("resume","reboot-resume"))
                 val skus=mutableSetOf<String>()
                 var index=0
                 while(true){
@@ -335,7 +354,7 @@ class SandboxBillingTest {
                 await("restarted restore completes"){!billing.state.value.busy&&billing.state.value.active}
                 assertFalse(billing.state.value.error)
                 assertEquals(21,skus.count{it.startsWith("com.shiftrovia.pagination.probe.")})
-                stages+="process-restart-explicit-restore-recovered-full-history"
+                stages+=if(phase=="reboot-resume")"device-reboot-explicit-restore-recovered-full-history" else "process-restart-explicit-restore-recovered-full-history"
             }
         }finally{record()}
     }

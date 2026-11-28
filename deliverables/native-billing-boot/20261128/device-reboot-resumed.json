@@ -1,0 +1,14 @@
+{
+  "events": [
+    "restarted-page:0:count:10:more:true",
+    "restarted-page:1:count:10:more:true",
+    "restarted-page:2:count:2:more:false"
+  ],
+  "stages": [
+    "signed-cache-revalidated-after-device-reboot",
+    "device-reboot-explicit-restore-recovered-full-history"
+  ],
+  "sku": "com.shiftrovia.premium.sandbox",
+  "applicationId": "com.shiftrovia.app.sandbox",
+  "sandbox": true
+}

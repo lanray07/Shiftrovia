@@ -206,3 +206,21 @@ Scoped result PASS; overall commercial release BLOCKED. Seventeen qualified Fire
 - [ ] Production verifier/SKU/pricing/signing; paid live-store/DevTest/DRM; approved launch translations, publisher/privacy, TalkBack/listening and broader device approval.
 
 See AMAZON_RESTORE_RECOVERY.md and native-billing-recovery/20261128/EVIDENCE.json. The submit-only-if-all-jobs-complete condition is unmet. No IAP/app submission or publication occurred.
+
+
+## Initial restore-callback loss and actual Fire reboot
+
+Scoped PASS; commercial release BLOCKED. Ten qualified final-source native invocations passed without skips: four boot-profile invocations and six existing page-recovery regressions. Two interrupted invocations (one device reboot, one process stop) are explicitly excluded from passing counts. A separate initial boot run and a failing test-driver UI probe are retained with their own provenance. The production billing source is unchanged from c1b079c.
+
+- [x] Withheld genuine first purchase-update response: production deadline releases busy state, visible Restore button is enabled and its retry recovers all 22 receipts.
+- [x] Late first response ignored; error survives successful metadata refresh; all 21 fixture SKUs recovered across 10/10/2 pages.
+- [x] Actual normal Fire reboot proved by changed kernel boot identity and boot completion, with raw identities excluded.
+- [x] Flushed signed-cache and tester-fixture bytes preserved; post-reboot cache revalidated with the actual SDK user before full restore.
+- [x] Local SDK routing/verifier reverse mapping reestablished after reboot; original routing/fixture restored at teardown, isolated packages removed and primary APK unchanged.
+- [x] Second/final-page failures, continuation timeout/retry and explicit process-restart recovery repeated with final test source.
+- [x] Default/sandbox builds pass; 180 current-input JVM results verified (tasks up to date), 24 Python and 11 Node checks passed; lint zero errors/144 warnings/one information finding.
+- [x] Amazon test draft saved/reloaded, exact new wording/Ready to Submit and main no-release/rating/privacy status verified after portal recovery.
+- [ ] Product-data/user-data callback loss, abrupt power loss during unflushed writes/checkout, offline reboot, other accounts/devices and continuous reconciliation.
+- [ ] Production verifier/SKU/pricing/signing, paid live-store/DevTest/DRM, approved translations, final publisher/privacy, TalkBack/spoken-output and broader device approval.
+
+See AMAZON_BOOT_RECOVERY.md and native-billing-boot/20261128/EVIDENCE.json. Existing debug APK matches the prior recovery artifact; the current unsigned-release build is archived separately. No screenshots/layouts changed. The submit-only-if-all-required-jobs-are-complete condition is unmet; no submission or publication occurred.

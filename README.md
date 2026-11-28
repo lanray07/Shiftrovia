@@ -134,3 +134,6 @@ Purchase-update pagination and callback-order checks passed on the Fire. Three r
 
 
 Fire restore-recovery checks passed. SDK page errors remain visible through metadata reload, and a missing restore-page callback now releases busy state after 30 seconds so the user can retry. Second/final-page failures, late callbacks and full-history recovery after an isolated process stop passed with genuine App Tester responses. See [the recovery report](deliverables/reports/AMAZON_RESTORE_RECOVERY.md). Production release requirements remain open; nothing submitted or published.
+
+
+First restore-callback loss and actual Fire reboot recovery now pass. The visible Restore button becomes usable after callback timeout and its retry recovers the complete history. A normal reboot preserves a flushed signed cache, which is revalidated against the SDK user before an explicit full restore. See [the boot recovery report](deliverables/reports/AMAZON_BOOT_RECOVERY.md). Existing production billing logic passed unchanged; test-only reboot orchestration and foreground-specific UI checks were added. Amazon draft saved and verified; commercial release requirements remain open.

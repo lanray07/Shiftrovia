@@ -1,0 +1,18 @@
+[
+  {
+    "scenario": "baseline",
+    "passed": true
+  },
+  {
+    "scenario": "pagination-fixture-preflight",
+    "passed": true
+  },
+  {
+    "scenario": "initial-loss",
+    "passed": true
+  },
+  {
+    "scenario": "device-reboot-resumed",
+    "passed": true
+  }
+]
