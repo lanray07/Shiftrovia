@@ -91,3 +91,10 @@ The unpublished entitlement description now explicitly includes empty-receipt re
 The unpublished free test entitlement description now includes purchase-update pagination and reordered SDK callbacks. Exact saved text and Ready to Submit were verified after reload. Main Release Tracks still says No releases created; audience 18+, content rating Complete, privacy Saved for review, collection/transfer Yes, account creation No and data deletion Yes remain saved with GitHub URLs. No privacy answers were changed. See AMAZON_PAGINATION_ORDERING.md and native-billing-pagination/20261128/.
 
 The latest instruction authorizes submission only if all jobs are complete. Production billing/verifier/signing, paid/live-store/DevTest/DRM, approved translations, final publisher/privacy/accessibility and broader device QA remain open. That condition is unmet; no IAP/app submission, binary upload or publication occurred. The billing changes add no screenshot text or layout changes; existing consumer assets are retained.
+
+
+## Restore-recovery draft update
+
+The unpublished test entitlement description now also names page failures/retries and interrupted restores. Exact text and Ready to Submit were confirmed after reload. Main Release Tracks still says No releases created; audience remains 18+, rating Complete and privacy Saved for review, with existing GitHub support/privacy/deletion URLs. No consumer metadata/privacy answers or images changed. See AMAZON_RESTORE_RECOVERY.md and native-billing-recovery/20261128/ for actual failures, corrections, test limits and new APKs.
+
+Conditional submission is not eligible: production SKU/pricing/verifier/signing, paid live-store/DevTest/DRM, reviewed launch translations, publisher/privacy assessment, accessibility listening and broader device QA remain open. No binary upload, IAP/app submission or publication occurred.

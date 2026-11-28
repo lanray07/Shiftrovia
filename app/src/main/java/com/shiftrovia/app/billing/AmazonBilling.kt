@@ -34,6 +34,7 @@ class AmazonBilling(private val context:Context,private val scope:CoroutineScope
     private var purchaseRequest:String?=null
     private var purchaseGeneration=0L
     private var updatesRequest:String?=null
+    private var updatesTimeout:Job?=null
     private var restoreOpen=false
     private var restoreUser:String?=null
     private var operationError=false
@@ -59,9 +60,22 @@ class AmazonBilling(private val context:Context,private val scope:CoroutineScope
         if(!configured)return false
         return runCatching{if(!registered){PurchasingService.registerListener(context.applicationContext,this);registered=true};true}.getOrElse{state.value=state.value.copy(error=true,busy=false);false}
     }
-    fun load(){if(register()){operationError=false;productRequest=PurchasingService.getProductData(setOf(sku)).toString();userSequence=++sequence;userRequest=PurchasingService.getUserData().toString();refreshState()}}
-    fun purchase(){if(!configured||state.value.price==null||!register())return;proofGeneration++;restoreOpen=false;updatesRequest=null;operationError=false;purchaseGeneration=proofGeneration;purchaseSequence=++sequence;purchaseRequest=PurchasingService.purchase(sku).toString();refreshState()}
-    fun restore(){if(!register())return;proofGeneration++;updatesSequence=++sequence;restoreFound=false;restoreUser=null;restoreOpen=true;operationError=false;updatesRequest=PurchasingService.getPurchaseUpdates(true).toString();refreshState()}
+    // Metadata success cannot repair an incomplete purchase/restore operation.
+    fun load(){if(register()){productRequest=PurchasingService.getProductData(setOf(sku)).toString();userSequence=++sequence;userRequest=PurchasingService.getUserData().toString();refreshState()}}
+    fun purchase(){if(!configured||state.value.price==null||!register())return;proofGeneration++;restoreOpen=false;updatesRequest=null;updatesTimeout?.cancel();updatesTimeout=null;operationError=false;purchaseGeneration=proofGeneration;purchaseSequence=++sequence;purchaseRequest=PurchasingService.purchase(sku).toString();refreshState()}
+    fun restore(){if(!register())return;proofGeneration++;updatesSequence=++sequence;restoreFound=false;restoreUser=null;restoreOpen=true;operationError=false;requestUpdates(true);refreshState()}
+    private fun requestUpdates(reset:Boolean){
+        updatesTimeout?.cancel()
+        val request=PurchasingService.getPurchaseUpdates(reset).toString()
+        updatesRequest=request
+        updatesTimeout=scope.launch{
+            delay(30_000)
+            if(updatesRequest==request){
+                // A lost SDK callback must not disable Restore indefinitely. Late pages are ignored.
+                updatesRequest=null;restoreOpen=false;proofGeneration++;operationError=true;refreshState()
+            }
+        }
+    }
     override fun onUserDataResponse(response:UserDataResponse){
         if(response.requestId.toString()!=userRequest)return
         userRequest=null
@@ -95,6 +109,7 @@ class AmazonBilling(private val context:Context,private val scope:CoroutineScope
     override fun onPurchaseUpdatesResponse(response:PurchaseUpdatesResponse){
         if(response.requestId.toString()!=updatesRequest)return
         updatesRequest=null
+        updatesTimeout?.cancel();updatesTimeout=null
         if(response.requestStatus!=PurchaseUpdatesResponse.RequestStatus.SUCCESSFUL){proofGeneration++;restoreOpen=false;operationError=true;refreshState();return}
         val user=response.userData.userId
         if(restoreUser!=null&&restoreUser!=user){clearLocalProof();restoreOpen=false;operationError=true;refreshState();return}
@@ -104,7 +119,7 @@ class AmazonBilling(private val context:Context,private val scope:CoroutineScope
         if(receipts.isNotEmpty())restoreFound=true
         receipts.filter{it.isCanceled}.forEach{cancelledReceipts.add(it.receiptId);clearCancelledProof(it.receiptId)}
         receipts.forEach{verify(user,it,false)}
-        if(response.hasMore())updatesRequest=PurchasingService.getPurchaseUpdates(false).toString()
+        if(response.hasMore())requestUpdates(false)
         else {restoreOpen=false;if(!restoreFound)clearLocalProof()}
         refreshState()
     }

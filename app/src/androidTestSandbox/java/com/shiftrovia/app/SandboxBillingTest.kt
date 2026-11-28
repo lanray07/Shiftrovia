@@ -209,6 +209,137 @@ class SandboxBillingTest {
         } finally { record() }
     }
 
+    @Test fun pageRecoveryScenario() {
+        assertEquals("com.shiftrovia.app.sandbox",BuildConfig.APPLICATION_ID)
+        assertTrue(BuildConfig.RECEIPT_SANDBOX)
+        val args=InstrumentationRegistry.getArguments()
+        val fault=args.getString("pageFault")?:error("pageFault required")
+        val faultIndex=args.getString("faultIndex")?.toInt()?:1
+        assertTrue(fault in listOf("failed","timeout"))
+        val directory=File(instrumentation.targetContext.getExternalFilesDir(null),"billing-evidence").apply{mkdirs()}
+        fun signal(value:String){File(directory,"recovery-state.txt").writeText(value)}
+        fun command(value:String)=File(directory,"recovery-command.txt").let{it.exists()&&it.readText().trim()==value}
+        lateinit var model:AppModel
+        compose.runOnUiThread{model=ViewModelProvider(compose.activity)[AppModel::class.java]}
+        val billing=model.billing
+        compose.setContent{ShiftroviaTheme{PremiumPanel(model)}}
+        val pages=CopyOnWriteArrayList<PurchaseUpdatesResponse>()
+        try{
+            await("loaded before page fault"){billing.state.value.price!=null&&!billing.state.value.busy}
+            compose.runOnUiThread{
+                PurchasingService.registerListener(instrumentation.targetContext,object:PurchasingListener{
+                    override fun onUserDataResponse(r:UserDataResponse){events+="user:${r.requestStatus}";billing.onUserDataResponse(r)}
+                    override fun onProductDataResponse(r:ProductDataResponse){events+="products:${r.requestStatus}";billing.onProductDataResponse(r)}
+                    override fun onPurchaseResponse(r:PurchaseResponse){billing.onPurchaseResponse(r)}
+                    override fun onPurchaseUpdatesResponse(r:PurchaseUpdatesResponse){pages+=r;events+="captured:${r.requestStatus}"}
+                })
+                billing.restore()
+            }
+            await("actual first page"){pages.size==1}
+            assertTrue(pages[0].hasMore())
+            for(index in 0 until faultIndex-1){
+                compose.runOnUiThread{billing.onPurchaseUpdatesResponse(pages[index])}
+                await("preceding real page"){pages.size>index+1}
+                assertTrue(pages[index+1].hasMore())
+            }
+            if(fault=="failed"){
+                signal("configure-failed");await("host configured FAILED",60000){command("failed")}
+            }
+            compose.runOnUiThread{billing.onPurchaseUpdatesResponse(pages[faultIndex-1])}
+            await("real continuation callback"){pages.size>faultIndex}
+            val delayed=pages[faultIndex]
+            if(fault=="failed"){
+                assertEquals(PurchaseUpdatesResponse.RequestStatus.FAILED,delayed.requestStatus)
+                compose.runOnUiThread{billing.onPurchaseUpdatesResponse(delayed)}
+            }else{
+                assertEquals(PurchaseUpdatesResponse.RequestStatus.SUCCESSFUL,delayed.requestStatus)
+                assertTrue("Unanswered continuation remains busy before deadline",billing.state.value.busy)
+            }
+            await("failed or missing page releases busy and reports error",40000){!billing.state.value.busy&&billing.state.value.error}
+            stages+="$fault-page-$faultIndex-recoverable-error"
+            // A successful metadata refresh does not repair an incomplete purchase history.
+            val before=events.count{it=="user:SUCCESSFUL"}
+            compose.runOnUiThread{billing.load()}
+            await("successful metadata refresh"){events.count{it=="user:SUCCESSFUL"}>before&&!billing.state.value.busy}
+            assertTrue("Metadata refresh must retain the failed restore error",billing.state.value.error)
+            stages+="metadata-refresh-retains-restore-error"
+            if(fault=="failed"){
+                signal("configure-default");await("host restored Default",60000){command("default")}
+            }
+            val retryStart=pages.size
+            compose.runOnUiThread{billing.restore();billing.onPurchaseUpdatesResponse(delayed)}
+            assertTrue("Retry stays busy when a stale failed/late page is replayed",billing.state.value.busy)
+            assertFalse("Consumed old page cannot fail a new restore",billing.state.value.error)
+            val skus=mutableSetOf<String>()
+            var index=retryStart
+            while(true){
+                await("retry actual page $index"){pages.size>index}
+                val page=pages[index]
+                assertEquals(PurchaseUpdatesResponse.RequestStatus.SUCCESSFUL,page.requestStatus)
+                skus+=page.receipts.map{it.sku}
+                events+="retry-page:${index-retryStart}:count:${page.receipts.size}:more:${page.hasMore()}"
+                compose.runOnUiThread{billing.onPurchaseUpdatesResponse(page)}
+                if(!page.hasMore())break
+                index++;check(index-retryStart<20)
+            }
+            await("complete retry and signed proof"){!billing.state.value.busy&&billing.state.value.active}
+            assertFalse(billing.state.value.error)
+            assertEquals("Retry must reset the cursor and recover every fixture",21,skus.count{it.startsWith("com.shiftrovia.pagination.probe.")})
+            stages+="explicit-retry-recovered-full-history"
+        }finally{record()}
+    }
+
+    @Test fun interruptedRestoreScenario(){
+        assertEquals("com.shiftrovia.app.sandbox",BuildConfig.APPLICATION_ID)
+        assertTrue(BuildConfig.RECEIPT_SANDBOX)
+        val phase=InstrumentationRegistry.getArguments().getString("restoreInterruption")?:error("restoreInterruption required")
+        val directory=File(instrumentation.targetContext.getExternalFilesDir(null),"billing-evidence").apply{mkdirs()}
+        lateinit var model:AppModel
+        compose.runOnUiThread{model=ViewModelProvider(compose.activity)[AppModel::class.java]}
+        val billing=model.billing
+        compose.setContent{ShiftroviaTheme{PremiumPanel(model)}}
+        val pages=CopyOnWriteArrayList<PurchaseUpdatesResponse>()
+        try{
+            await("reopened app metadata and idle billing"){billing.state.value.price!=null&&!billing.state.value.busy}
+            compose.runOnUiThread{
+                PurchasingService.registerListener(instrumentation.targetContext,object:PurchasingListener{
+                    override fun onUserDataResponse(r:UserDataResponse){billing.onUserDataResponse(r)}
+                    override fun onProductDataResponse(r:ProductDataResponse){billing.onProductDataResponse(r)}
+                    override fun onPurchaseResponse(r:PurchaseResponse){billing.onPurchaseResponse(r)}
+                    override fun onPurchaseUpdatesResponse(r:PurchaseUpdatesResponse){pages+=r}
+                });billing.restore()
+            }
+            await("actual reset first page"){pages.isNotEmpty()}
+            assertTrue("Real history must have continuation",pages[0].hasMore())
+            if(phase=="pause"){
+                compose.runOnUiThread{billing.onPurchaseUpdatesResponse(pages[0])}
+                await("actual continuation captured before process stop"){pages.size==2}
+                assertTrue(billing.state.value.busy)
+                stages+="real-continuation-held-before-process-stop";record()
+                File(directory,"recovery-state.txt").writeText("process-stop-ready")
+                await("host force-stops only isolated sandbox",60000){false}
+            }else{
+                assertEquals("resume",phase)
+                val skus=mutableSetOf<String>()
+                var index=0
+                while(true){
+                    await("restarted full history page $index"){pages.size>index}
+                    val page=pages[index]
+                    assertEquals(PurchaseUpdatesResponse.RequestStatus.SUCCESSFUL,page.requestStatus)
+                    skus+=page.receipts.map{it.sku}
+                    events+="restarted-page:$index:count:${page.receipts.size}:more:${page.hasMore()}"
+                    compose.runOnUiThread{billing.onPurchaseUpdatesResponse(page)}
+                    if(!page.hasMore())break
+                    index++;check(index<20)
+                }
+                await("restarted restore completes"){!billing.state.value.busy&&billing.state.value.active}
+                assertFalse(billing.state.value.error)
+                assertEquals(21,skus.count{it.startsWith("com.shiftrovia.pagination.probe.")})
+                stages+="process-restart-explicit-restore-recovered-full-history"
+            }
+        }finally{record()}
+    }
+
     @Test fun emptyAndInFlightScenario() {
         assertEquals("com.shiftrovia.app.sandbox", BuildConfig.APPLICATION_ID)
         assertTrue(BuildConfig.RECEIPT_SANDBOX)

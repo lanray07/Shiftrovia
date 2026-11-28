@@ -1,0 +1,42 @@
+[
+  {
+    "event": "fictional-user-3",
+    "monotonic": 18778.562
+  },
+  {
+    "event": "purchase-updates-setting-FAILED",
+    "monotonic": 18810.203
+  },
+  {
+    "event": "purchase-updates-setting-Default",
+    "monotonic": 18816.734
+  },
+  {
+    "event": "purchase-updates-setting-FAILED",
+    "monotonic": 18829.015
+  },
+  {
+    "event": "purchase-updates-setting-Default",
+    "monotonic": 18835.375
+  },
+  {
+    "event": "real-continuation-held-before-isolated-process-stop",
+    "monotonic": 18878.687
+  },
+  {
+    "event": "isolated-process-confirmed-stopped",
+    "monotonic": 18878.968
+  },
+  {
+    "event": "new-process-explicit-reset-restore-passed",
+    "monotonic": 18885.125
+  },
+  {
+    "event": "purchase-updates-setting-Default",
+    "monotonic": 18890.75
+  },
+  {
+    "event": "fictional-user-1",
+    "monotonic": 18895.593
+  }
+]

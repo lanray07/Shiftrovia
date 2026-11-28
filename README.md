@@ -131,3 +131,6 @@ Empty-list and in-flight Fire checks now pass. Superseded verification results c
 
 
 Purchase-update pagination and callback-order checks passed on the Fire. Three real SDK pages (10/10/2 receipts), held continuation pages and a duplicate-page replay are verified. An older active SDK callback reinstating access after a newer empty response was reproduced and fixed using request-ID correlation and operation generations. See [the executed report](deliverables/reports/AMAZON_PAGINATION_ORDERING.md) for regressions, artifacts and remaining gates. Amazon draft updated and verified; conditional submission remains blocked by unfinished commercial release requirements.
+
+
+Fire restore-recovery checks passed. SDK page errors remain visible through metadata reload, and a missing restore-page callback now releases busy state after 30 seconds so the user can retry. Second/final-page failures, late callbacks and full-history recovery after an isolated process stop passed with genuine App Tester responses. See [the recovery report](deliverables/reports/AMAZON_RESTORE_RECOVERY.md). Production release requirements remain open; nothing submitted or published.

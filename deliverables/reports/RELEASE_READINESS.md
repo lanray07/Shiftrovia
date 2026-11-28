@@ -188,3 +188,21 @@ Scoped status PASS; overall commercial release BLOCKED. Actual SDK pages contain
 - [ ] Production SKU/pricing/verifier infrastructure, publisher signing, paid live-store/DevTest/DRM, reviewed translations, final privacy/accessibility listening and broader device approval.
 
 See AMAZON_PAGINATION_ORDERING.md and native-billing-pagination/20261128/EVIDENCE.json. The user's latest conditional submission instruction is recorded: submit only when all required jobs are complete. Open gates prevent submission; no IAP/app submission or publication occurred.
+
+
+## Restore page failures, retries and process interruption
+
+Scoped result PASS; overall commercial release BLOCKED. Seventeen qualified Fire native invocations passed with no skips: six recovery-profile invocations, six earlier race-profile regressions, the original checkout/cache/tamper workflow, two callback-ordering invocations, and forced user-data/purchase-updates failures. A separately recorded force-stop is an intentional interruption, not a passing JUnit case. Two pre-fix failures are retained.
+
+- [x] Actual second and final continuation FAILED responses, error visibility and explicit full-history retries.
+- [x] Metadata reload no longer hides a failed restore's error.
+- [x] Actual withheld continuation callback expires under the production 30-second page deadline; retry is usable and stale callback replay is ignored.
+- [x] Isolated process confirmed stopped mid-restore; fresh process explicitly restores all 22 receipts (21 unique fixture SKUs) across 10/10/2 pages.
+- [x] Previous empty/cancellation in-flight protections, checkout/restore/signed cache/tamper, callback ordering and first-page/user-data failures rechecked.
+- [x] Default and sandbox builds pass; 180 JVM results, 24 Python and 11 Node checks; lint zero errors, 144 warnings and one information finding.
+- [x] Default billing isolation, original routing/fixture/reverse mappings restored, isolated packages removed and primary installed APK unchanged.
+- [x] Amazon draft saved/reloaded, rating/privacy status and no releases verified; existing localized error copy and screenshot layouts remain applicable.
+- [ ] Initial callback loss, device reboot, arbitrary history sizes/orders and broader transport/account/lifecycle stress; continuous reconciliation.
+- [ ] Production verifier/SKU/pricing/signing; paid live-store/DevTest/DRM; approved launch translations, publisher/privacy, TalkBack/listening and broader device approval.
+
+See AMAZON_RESTORE_RECOVERY.md and native-billing-recovery/20261128/EVIDENCE.json. The submit-only-if-all-jobs-complete condition is unmet. No IAP/app submission or publication occurred.

@@ -1,0 +1,9 @@
+				39 text Shiftrovia Premium Sandbox Test
+				41 text Ready to Submit
+				42 button Submit IAP
+					43 text Submit IAP
+				48 text field (settable) Title *, Value: Shiftrovia Premium Sandbox Test, ID: iap_title
+				61 text field (settable) Display Title *, Value: Shiftrovia Premium Sandbox Test, ID: display-title_iap
+				65 text entry area (settable) Test-only Premium entitlement for Shiftrovia sandbox purchase, restore, empty-receipt restore, cancellation during held verification, purchase-update pagination, page failures and retries, interrupted restores, reordered SDK callbacks and SDK failure testing. No real payment. Not submitted or offered for public sale. Production pricing and billing remain disabled.
+					71 button No
+					72 button Yes

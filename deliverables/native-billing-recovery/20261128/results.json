@@ -1,0 +1,26 @@
+[
+  {
+    "scenario": "baseline",
+    "passed": true
+  },
+  {
+    "scenario": "pagination-fixture-preflight",
+    "passed": true
+  },
+  {
+    "scenario": "fail-second",
+    "passed": true
+  },
+  {
+    "scenario": "fail-final",
+    "passed": true
+  },
+  {
+    "scenario": "missing-page",
+    "passed": true
+  },
+  {
+    "scenario": "process-restarted",
+    "passed": true
+  }
+]

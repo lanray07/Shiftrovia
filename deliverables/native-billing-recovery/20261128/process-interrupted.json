@@ -1,0 +1,9 @@
+{
+  "events": [],
+  "stages": [
+    "real-continuation-held-before-process-stop"
+  ],
+  "sku": "com.shiftrovia.premium.sandbox",
+  "applicationId": "com.shiftrovia.app.sandbox",
+  "sandbox": true
+}

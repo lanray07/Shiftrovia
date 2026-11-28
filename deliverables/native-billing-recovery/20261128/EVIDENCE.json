@@ -1,0 +1,225 @@
+{
+  "date": "2026-11-28",
+  "baseCommit": "503f5819055785aac59a4245fae82652f612c72e",
+  "device": {
+    "model": "KFTRWI",
+    "android": "9",
+    "api": 28,
+    "AmazonIAPSDK": "3.0.9",
+    "AppTester": "3.0.200459.0_3080810"
+  },
+  "sourceInputsSha256": {
+    "app/src/main/java/com/shiftrovia/app/billing/AmazonBilling.kt": "5e394ce2d7b47a4c095bfbdd677a0d047dfa6e30eefab144ee68383a6d905491",
+    "app/src/androidTestSandbox/java/com/shiftrovia/app/SandboxBillingTest.kt": "6388472c83d38bf85274ac40c3dfa28ed3780bd394bda1bbe9d42d0cfe833d65",
+    "tools/billing_recovery_scenarios.py": "e8d055f19b790d9eb28e9ce0bac8a3fec23f67cc91e25b10916bb31bf37f318d",
+    "tools/run_billing_sandbox.py": "87af97f1c2d4e2c6898499908ef069fbc5a22fab34e97aa75cddeecad70fb2fc",
+    "tools/billing_ordering_scenarios.py": "b374983196603670101137f1552fac45285e6141ed9feaf88efff7ce0a243a8b",
+    "tools/billing_race_scenarios.py": "c3d482b6d2e4897298fc5409a6827418c8984d0f4e4aaacb617705b8fc323b29",
+    "backend/receipt-verifier/local-sandbox.mjs": "df38ef2b0f80bb14054d977f0a9427ddc6655032565e0602b417fbdbcfe8e2a1",
+    "backend/receipt-verifier/verify.mjs": "e9c27027f65cbf76f1644446e9a0103c28a487b16cf324d8389bfcac69fd8d04",
+    "app/build.gradle.kts": "caf8c7b716825998017353f69067c1e18649d5baa1e2c575856996926cc011d6"
+  },
+  "sandboxBuildOutputsSha256": {
+    "app/build/outputs/apk/sandbox/app-sandbox.apk": "9da48387247b10a9503ad193c3ece090dc6f66e52539ac18351eb8cef97be941",
+    "app/build/outputs/apk/androidTest/sandbox/app-sandbox-androidTest.apk": "73bd656c23965ab26a70fcad42092a98517a1bb60ae2810647851df8b7147298"
+  },
+  "native": {
+    "qualifiedPassingInvocations": 17,
+    "skips": 0,
+    "recoveryProfile": [
+      {
+        "scenario": "baseline",
+        "passed": true
+      },
+      {
+        "scenario": "pagination-fixture-preflight",
+        "passed": true
+      },
+      {
+        "scenario": "fail-second",
+        "passed": true
+      },
+      {
+        "scenario": "fail-final",
+        "passed": true
+      },
+      {
+        "scenario": "missing-page",
+        "passed": true
+      },
+      {
+        "scenario": "process-restarted",
+        "passed": true
+      }
+    ],
+    "raceProfile": [
+      {
+        "phase": "restore-active",
+        "evidence": "01-restore-active",
+        "passed": true
+      },
+      {
+        "phase": "empty",
+        "evidence": "02-empty",
+        "passed": true
+      },
+      {
+        "phase": "restore-active",
+        "evidence": "03-restore-active",
+        "passed": true
+      },
+      {
+        "phase": "empty-inflight",
+        "evidence": "04-empty-inflight",
+        "passed": true
+      },
+      {
+        "phase": "restore-active",
+        "evidence": "05-restore-active",
+        "passed": true
+      },
+      {
+        "phase": "cancel-inflight",
+        "evidence": "06-cancel-inflight",
+        "passed": true
+      }
+    ],
+    "intentionallyInterruptedInvocations": 1,
+    "interruptedInvocationCountedAsPass": false,
+    "beforeFixReproductions": [
+      "Metadata reload clears failed restore error",
+      "Withheld continuation leaves Restore busy beyond 40 seconds"
+    ],
+    "realSDKObjectsUnchanged": true,
+    "actualProviderContinuationFAILED": true,
+    "controlledCallbackWithholding": true,
+    "naturallyObservedNetworkLoss": false,
+    "processConfirmedStopped": true,
+    "explicitRestartRestoreRecoveredAll21FixtureSkus": true,
+    "observedFullHistoryPages": [
+      10,
+      10,
+      2
+    ]
+  },
+  "restorePageCallbackDeadlineMs": 30000,
+  "checkoutDialogDeadlineAdded": false,
+  "automaticBackgroundReconciliationImplemented": false,
+  "jvmResults": {
+    "tests": 180,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "pythonTests": 24,
+  "syntheticNodeTests": 11,
+  "lint": {
+    "Warning": 144,
+    "Information": 1
+  },
+  "restoration": {
+    "sdkRoutingRestored": true,
+    "appTesterFixtureRestored": true,
+    "mainApkUnchangedSha256": "bae64fd30e8cd80384ba556a9a5fe4627980c8ab4de4a7a4ff7e387680cb43b8",
+    "reverseMappingsRestored": true,
+    "isolatedSandboxRemoved": true
+  },
+  "fictionalUser1SettingsVisuallyRestored": true,
+  "productionBillingConfigured": false,
+  "productionPaidStoreVerified": false,
+  "submitted": false,
+  "published": false,
+  "submissionConditionMet": false,
+  "remainingReleaseGates": [
+    "Production verifier/SKU/pricing/signing",
+    "Paid live-store/DevTest/DRM",
+    "Reviewed translations",
+    "Final publisher/privacy review",
+    "TalkBack/spoken-output listening",
+    "Broader device/lifecycle/transport/history QA"
+  ],
+  "rawUserReceiptIdentifiersExported": false,
+  "artifactSha256": {
+    "baseline.json": "f6682a339519ba4327beb2fddbd2404eabdf4863bd046cdee0a78d32829151d4",
+    "baseline.txt": "1b581248c58a40685588f39735efc14e7f0ed3cc9f5d980e54c6d3c363e1dacb",
+    "before-fix-fail-second.json": "5fa145ade53326362518547f553766582229f8ffa49e79be0f61673290a1b106",
+    "before-fix-fail-second.txt": "36251af389cb2b54d7c579e5ad27368421337a21c4bba41055bfa111f6530a8f",
+    "before-fix-missing-page.json": "987d0cbf234a3dd80aadb918ef07da304e35bb76ef16e84a8ad80be944bee9a2",
+    "before-fix-missing-page.txt": "944d4fa44b8648d13a43835b9a9a0e8c08d12e47c8072d3cf1f900fccb4ef09b",
+    "command.txt": "37a8eec1ce19687d132fe29051dca629d164e2c4958ba141d5f4133a33f0688f",
+    "default-build.log": "69d797c3bf9f3c46a3c0c409307286b4ac56092b37ee11b10bb3c35d322c845b",
+    "fail-final.json": "f4bc8f119bea22b3ddaac4ba09563a64e1d9be249555bcd443bc1337966e2ae0",
+    "fail-final.txt": "246e3e50c4db05b28d89dd3cbe6955b70655e82aca1101200d4fb2b3162e5b36",
+    "fail-second.json": "de948e72a2906cc0fc256adea17a27a9621b598e89fae62aec5c31abf6cb6410",
+    "fail-second.txt": "17bdf69b658b8d712f8120a2c67cc2ad0b9b5b790f3de270b38c060b96782039",
+    "happy-rvs.json": "38eb530c779ee26a8861692491c8be83a674153694c25b9fee8a49ee16dfc253",
+    "happy-workflow.json": "08482d3d3c2f28470c3a569c80cd2b0dd54c55ec7fe063eef9e9e24bbb4037f8",
+    "happy-workflow.txt": "ff4d96ce3ba357e4b991eac48bb17e4f0a0fc5aaf7573ff63e65c4477c9de705",
+    "host-order.json": "7d3ee0140da41aa67a95b125ae0c41dfdfca915636c02193789bf4c48c2e7f58",
+    "lint-results-debug.xml": "044c59db99fed73f2252feb0045d13acdeef9851f3cb595035f6f8896ac9b8ae",
+    "missing-page.json": "8945a056199b034a2de86b60644104429adcd2ee5d53a99ff1db91257fb73f38",
+    "missing-page.txt": "21721c57db0f48d2ff3aaed76239c6e4246bb499535ef00fe5944997816651a2",
+    "ordering-baseline.txt": "266e08d1b0db1a1b1eb40542f4d9c2fa063e77171bdc7b1869841d93a2892bdf",
+    "ordering-response.json": "376f03449a8c55f32f1b717ac537e483f778f49708477bce595dd0efeb2f4a27",
+    "ordering-response.txt": "22ece28d43df60e6c8656c152338d98c66e5cc57728b2e56abb48cba875506eb",
+    "ordering-rvs.json": "270a5ec8caad6ab66b2d0deb611a860f6ee0df5c704b002acde13e9c591feb0d",
+    "packaging-isolation.json": "e66d9b77a4b493ada8d698a024494fba5bc64df0406378433d655040b4d304e3",
+    "pagination-fixture-preflight.json": "0b8ffeadc1eeb865e104e53c8a592b7dbeb0c8fc437072862874c7af6c5f1f87",
+    "pagination-fixture-preflight.txt": "e2b52bd10e99b360e2c40091ab6dde26402dfe68634aa8967f1c7fbf05d672ef",
+    "process-interrupted.json": "2503b44771784697bed55035753bf7d34744d69dd169a15ad3e6b93ffb1cefe7",
+    "process-interrupted.txt": "7922a42643cfc83aa5ea0770c0704c1dfc43824505d0142adde9e895127e0b10",
+    "process-restarted.json": "a232bb222a8ef588fa7a16b547ad75a159e36b861d1da54a7bb1acc32252f7a7",
+    "process-restarted.txt": "98842d54285f96fd5a5be3003bb24f630f45baf3f4777cfac3e274d427d97c2c",
+    "race-regressions/01-restore-active.json": "8c69810fce13732ba0269da9ab13b7a272a0022949eda922c9971113bf9ee398",
+    "race-regressions/01-restore-active.txt": "7837a402945d0627be5bcd97fe7d20b7366e488fe12078e2decd7fbfe78c60ac",
+    "race-regressions/02-empty.json": "37cd586ac9ba5cb16b716fcacc648c1a194ff42bccd040529c302076909ac54f",
+    "race-regressions/02-empty.txt": "92be644dde7a721262de090cad23d6194d91274aae70ee73d1253bfecedc65b1",
+    "race-regressions/03-restore-active.json": "923c804cdc1527f2e0b81e10d4dfd884138fe9e3d4a0a0cab6b09891dc60e554",
+    "race-regressions/03-restore-active.txt": "1abc42677a96370ed67cd05deaf6974d15abebb94eb59a14671e6c3fa6cfb176",
+    "race-regressions/04-empty-inflight.json": "4bf00941fc87d5bc15d188941d6777be7cc725dec200ecef82b4922aa96fda08",
+    "race-regressions/04-empty-inflight.txt": "921d4998a350052181b420a116eaed31fe8955db29fdc8c57a0b2ec575ed7338",
+    "race-regressions/05-restore-active.json": "8c69810fce13732ba0269da9ab13b7a272a0022949eda922c9971113bf9ee398",
+    "race-regressions/05-restore-active.txt": "6d019fa5fc7131af44d98385d899fc11a0f01f6fe73ca6335b70d05f11a2c16d",
+    "race-regressions/06-cancel-inflight.json": "3f1758460f6a2546927bebebe183ab9b0d635debce950908dbae235952e82b95",
+    "race-regressions/06-cancel-inflight.txt": "1b33b0aabd1c1a1d6b813c58abe9fc4e5f071b4ce07e82494126da5a36ab8b58",
+    "race-regressions/command.txt": "d29eae1372c396247daf62745d10c3513eb46f9f232b4527e0f5298e5dca5cd0",
+    "race-regressions/host-order.json": "8774a85ffe9c94f853c43dd592de032f19abc42efd5b42399a662cb7366daaca",
+    "race-regressions/results.json": "484d5b9a8d51cacfef79c10b31603cfafff2ce1aa4d196e64acf64ae0b177fdc",
+    "race-regressions/tester-restored.json": "7c50988248cd0294d88fb3b64bf7a4538da8c18ddd95f21118e610c606f270db",
+    "race-rvs.json": "61a440a2174b95fbaa70e297b9be1641a35cd936e1d7c66cb03eed01f368cfa5",
+    "recovery-draft-verified.txt": "5ef67be577caa181df3adf1eaa5f1f224f55b41055eb9aac7ba93cc8ff4bc35e",
+    "recovery-policy-verified.txt": "be616b0fa5f5e4ffe8205def0c1e1e355e1f8de48a4e8439350183f30f7a5659",
+    "recovery-release-verified.txt": "c386c8cf54ad30ab9c7f8fa580f3bae77d25e2eeea89ae5185ba56ed156b2762",
+    "recovery-rvs.json": "788517312568866478ce024f5e769849d6caef55ef3420abe0cab1ed5154663d",
+    "restoration.json": "0e48c43d64ddb7c4b4d8a4e85d05ca5351f2d2bb3790e5dff89bfd107969f1af",
+    "results.json": "530a73d10c02a1299ca9155a467d92ec6f0e7d301217d1c2d85237cca8c96d1a",
+    "sandbox-build.log": "57bb079f073f211c5bcdf373b78ae62d6415dfad09577e49ed20d666a51e4aef",
+    "shiftrovia-0.4.4-recovery-debug.apk": "5d58dc8635b008cd40ecee8adb72d1b5eb826542275e055ff15469afe9f69518",
+    "shiftrovia-0.4.4-recovery-unsigned-release.apk": "c4743b8b78dd38d20bba650e26b5ade75e0774e031c212ac2a324c8b49b92479",
+    "TEST-com.shiftrovia.app.AllowanceCodecTest.xml": "8448007eb9aeb31a51583a4246ba605285dc66edd755ba4761b93aecd22f6936",
+    "TEST-com.shiftrovia.app.DisplayPreferencesTest.xml": "4259d8aae7b73b839b65aa05a96ec024cb4feef3b27fef15f59d7da8a5a78408",
+    "TEST-com.shiftrovia.app.FormatsTest.xml": "f8c8abdd41ee7bb445b71ce1f8d765acdb047a90413cd1e562a2f97e28c90290",
+    "TEST-com.shiftrovia.app.PayContextTest.xml": "69aefa4948f836af494ac4e29f3244a259cfa38549692ca1ee2a299948829613",
+    "TEST-com.shiftrovia.app.ReceiptTokenTest.xml": "11666ab356277818fe916dbacc82daec97e65a23beafad2ad61c3ed03b402534",
+    "TEST-com.shiftrovia.app.SnapshotTest.xml": "7f735cf5e6d362f8403b9c6d141efb5de84a776e1a939eb70e0f280d7937d7cb",
+    "TEST-com.shiftrovia.core.AllowanceEditingTest.xml": "132222f4eda8d2354df065b86e81b992f15ac47a9611124aeb45676a30c5c56f",
+    "TEST-com.shiftrovia.core.AssistantCommandsTest.xml": "a7674d94f3e63e761c735945c7c7e147aa5a6a2168f245fc5c042cb63081977b",
+    "TEST-com.shiftrovia.core.CalendarExportTest.xml": "3c7f3bd38b221fbf3ca36582428a6817103d195fc26aca6b6b1f6c59b12c5fa6",
+    "TEST-com.shiftrovia.core.EncryptedBackupTest.xml": "a594bcb0c998471aab37bec589d5d096dc83efe0b0c4ef7e359c79644b4dd828",
+    "TEST-com.shiftrovia.core.FixedPaymentTest.xml": "bbb4d701c4ef750c172c5ff69c95d507c8d289d4e9b7203f38dcd71d3cbf5b21",
+    "TEST-com.shiftrovia.core.PayCalendarTest.xml": "e1d46ffa120a394ae27427d8fdc4d7a4bcfea05380b5e40f26383484e9bfc7b6",
+    "TEST-com.shiftrovia.core.PayrollTest.xml": "61c28eeabc096d1c6d499d1ea0daca8e7ecfdb92e40a3f6bde647a30ea5f8ee9",
+    "TEST-com.shiftrovia.core.PlanningTest.xml": "5abf99c931c71ca561b5b9debcdbbe64e282d432ff3aa97cc0852588d46a8baa",
+    "TEST-com.shiftrovia.core.ReminderCadenceTest.xml": "3ccb1d65e1238dc8c081eb745cc33ead4c7c07ff8f4f64995fda17f1dfd92aec",
+    "TEST-com.shiftrovia.core.SalaryAssistantTest.xml": "3ead56e6ccdafb167070fafdd44a67392ef14aaff95c4d201702e4982bb8c978",
+    "TEST-com.shiftrovia.core.WorkloadAlertsTest.xml": "04dc099b588d2da2b06102c3987317821f96dbf205dc5b5bbb91a106d903f456",
+    "TEST-com.shiftrovia.core.WorkloadTest.xml": "ddb4d41950d231d96de6caa984c30406ad840b25c41a9c56b85c4b4d43afc8d2",
+    "tester-restored.json": "d68e6ce5ac5a328e3ce1e5b42daa918495ac35d6bd181657b366b329c6003654",
+    "updates-failed.json": "733cbb8512d89bb978ee4d8894fabc98d4a04ef7777cdf8ee243eb86281fdcdf",
+    "updates-failed.txt": "4c1cbf2918db71fa2d167c7d97bfe4c3483b4afc6f37f33869d2cb1007d588db",
+    "updates-settings-restored.json": "829ceb82962385653ddefecc36549f3f0ca97a0f90d580fd3789679c31985cf9",
+    "user-failed.json": "a92573c4b46fc404e1f0e95cdf605d5d9098d1a19a792b8eeeb4d2b79bdd47a0",
+    "user-failed.txt": "30016a95a854aa1ce6fcab0fd9c6fa211a5d0f0f51d2af496910e5fbb60531c9",
+    "user-settings-restored.json": "85e360c6c08cf2b1157d8aabe110644a0dfdaedaec57ee8230b1a3d5b5cc6d82"
+  }
+}

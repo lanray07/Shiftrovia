@@ -1,0 +1,14 @@
+{
+  "events": [
+    "captured:SUCCESSFUL",
+    "captured:FAILED",
+    "products:SUCCESSFUL",
+    "user:SUCCESSFUL"
+  ],
+  "stages": [
+    "failed-page-1-recoverable-error"
+  ],
+  "sku": "com.shiftrovia.premium.sandbox",
+  "applicationId": "com.shiftrovia.app.sandbox",
+  "sandbox": true
+}
