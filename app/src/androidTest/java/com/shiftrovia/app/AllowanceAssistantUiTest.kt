@@ -47,7 +47,7 @@ class AllowanceAssistantUiTest {
             val entries=updated.allowances.filter{it.kind==AllowanceKind.PERCENT_BASE};assertEquals(2,entries.size);assertTrue(entries.all{it.days==setOf(date.dayOfWeek)&&it.startTime==LocalTime.of(22,0)&&it.endTime==LocalTime.MIDNIGHT&&!it.includeOvertime})
             assertEquals(decimal("188.00"),EarningsEngine.calculate(estimate.period,listOf(updated)).gross)
             assertEquals(decimal("175.00"),Codec.readEstimate(runBlocking{db.records().revisions().first().single().estimateJson}).gross)
-            click(R.string.edit);act(compose.onNodeWithTag("allowance:edit:0"));field("allowance_value","99");act(compose.onNodeWithTag("allowance:save"));act(compose.onNodeWithContentDescription(c.getString(R.string.close)))
+            click(R.string.edit);act(compose.onNodeWithTag("allowance:edit:0"));field("allowance_value","99");act(compose.onNodeWithTag("allowance:save"));act(compose.onNodeWithContentDescription(c.getString(R.string.close)).assertIsDisplayed(),false)
             assertEquals(decimal("20"),runBlocking{Codec.readShift(db.records().shifts().first().single().payload)}.allowances.first{it.id=="meal"}.value)
         }}finally{db.close()}
     }

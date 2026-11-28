@@ -59,11 +59,17 @@ class AccessibilityLayoutTest {
     }
     private fun noOverflow(tag:String,scale:Float?=null) {
         val node=compose.onNodeWithTag(tag,useUnmergedTree=true).performScrollTo().assertIsDisplayed()
-        node.performSemanticsAction(SemanticsActions.GetTextLayoutResult) { action ->
-            val results=mutableListOf<TextLayoutResult>();assertTrue(action(results));assertTrue(results.isNotEmpty())
-            results.forEach{assertFalse("Text clipped: $tag",it.hasVisualOverflow);scale?.let { size -> assertEquals(size,it.layoutInput.density.fontScale,0.01f) }}
+        val results=mutableListOf<TextLayoutResult>()
+        node.performSemanticsAction(SemanticsActions.GetTextLayoutResult) { action -> assertTrue(action(results)) }
+        assertTrue(results.isNotEmpty())
+        if(results.any{it.hasVisualOverflow}) {
+            results.forEach { println("LAYOUT_OVERFLOW tag=$tag text=${it.layoutInput.text} size=${it.size} paragraph=${it.multiParagraph.width}x${it.multiParagraph.height} constraints=${it.layoutInput.constraints} fontScale=${it.layoutInput.density.fontScale}") }
+            val root=if(compose.onAllNodes(isDialog()).fetchSemanticsNodes().isEmpty())compose.onRoot()else compose.onNode(isDialog())
+            saveQaCapture(context,"en-GB","22-overflow-"+tag.replace(':','-'),root.captureToImage().asAndroidBitmap())
         }
+        results.forEach { assertFalse("Text clipped: $tag",it.hasVisualOverflow);scale?.let { size -> assertEquals(size,it.layoutInput.density.fontScale,0.01f) } }
     }
+
     private fun reset() {
         shell("settings put system font_scale 1.0");shell("wm size 1920x1200")
         ActivityScenario.launch(MainActivity::class.java).use { scenario ->

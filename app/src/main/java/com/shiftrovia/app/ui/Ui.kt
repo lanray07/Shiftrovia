@@ -86,11 +86,19 @@ private val statusLabels = mapOf(ComparisonStatus.MATCH to R.string.match, Compa
 @Composable fun Toggle(id: Int, value: Boolean, change: (Boolean) -> Unit) { val key=LocalContext.current.resources.getResourceEntryName(id); Row(Modifier.fillMaxWidth().testTag("toggle:$key").toggleable(value=value,role=Role.Checkbox,onValueChange=change).heightIn(min = 48.dp), verticalAlignment = Alignment.CenterVertically) { Checkbox(value, null); Text(tr(id), Modifier.weight(1f)) } }
 @Composable fun PairLine(label: String, value: String,valueTag:String?=null) {
     val scale=LocalDensity.current.fontScale
-    val valueModifier=if(valueTag==null)Modifier else Modifier.testTag(valueTag)
-    BoxWithConstraints(Modifier.fillMaxWidth().semantics(mergeDescendants=true){}) {
+    // Tagged values remain individual nodes, with their label included for assistive services.
+    val valueModifier=if(valueTag==null)Modifier else Modifier.testTag(valueTag).semantics { contentDescription="$label, $value" }
+    val labelModifier=if(valueTag==null)Modifier else Modifier.clearAndSetSemantics{}
+    val group=if(valueTag==null)Modifier.semantics(mergeDescendants=true){} else Modifier
+    BoxWithConstraints(Modifier.fillMaxWidth()) {
         val valueWidth=maxWidth/2
-        if(maxWidth<400.dp || scale>1.3f) Column(verticalArrangement=Arrangement.spacedBy(4.dp)) { Text(label);Text(value,valueModifier,fontWeight=FontWeight.SemiBold) }
-        else Row(Modifier.fillMaxWidth(),horizontalArrangement=Arrangement.spacedBy(16.dp)) { Text(label,Modifier.weight(1f));Text(value,valueModifier.widthIn(max=valueWidth),fontWeight=FontWeight.SemiBold) }
+        if(maxWidth<400.dp || scale>1.3f) Column(group.fillMaxWidth(),verticalArrangement=Arrangement.spacedBy(4.dp)) {
+            Text(label,labelModifier.fillMaxWidth())
+            Text(value,valueModifier.fillMaxWidth(),fontWeight=FontWeight.SemiBold)
+        } else Row(group.fillMaxWidth(),horizontalArrangement=Arrangement.spacedBy(16.dp)) {
+            Text(label,labelModifier.weight(1f))
+            Text(value,valueModifier.widthIn(max=valueWidth),fontWeight=FontWeight.SemiBold)
+        }
     }
 }
 @Composable fun EmployerChoice(state: AppState, selected: String, change: (String) -> Unit) { var expanded by remember { mutableStateOf(false) }; Box { OutlinedButton({ expanded = true }) { Text(state.employers.find { it.id == selected }?.name ?: tr(R.string.employer)) }; DropdownMenu(expanded, { expanded = false }) { state.employers.forEach { e -> DropdownMenuItem({ Text(e.name) }, { change(e.id); expanded = false }) } } } }
