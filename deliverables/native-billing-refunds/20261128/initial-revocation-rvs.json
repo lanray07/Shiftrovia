@@ -1,0 +1,65 @@
+[
+  {
+    "utc": "2026-11-28T19:21:25.308Z",
+    "amazonEnvironment": "sandbox",
+    "amazonStatus": 200,
+    "status": 200,
+    "receiptChecks": {
+      "receiptIdMatches": true,
+      "skuMatches": true,
+      "productType": "ENTITLED",
+      "purchaseDateType": "number",
+      "purchaseDateInteger": true,
+      "purchaseDatePositive": true,
+      "purchaseDateInFuture": false,
+      "cancelDateType": "object",
+      "cancelDateNull": true,
+      "cancelDateInteger": false
+    },
+    "error": null,
+    "signed": true,
+    "active": true
+  },
+  {
+    "utc": "2026-11-28T19:23:10.950Z",
+    "amazonEnvironment": "sandbox",
+    "amazonStatus": 200,
+    "status": 200,
+    "receiptChecks": {
+      "receiptIdMatches": true,
+      "skuMatches": true,
+      "productType": "ENTITLED",
+      "purchaseDateType": "number",
+      "purchaseDateInteger": true,
+      "purchaseDatePositive": true,
+      "purchaseDateInFuture": false,
+      "cancelDateType": "object",
+      "cancelDateNull": true,
+      "cancelDateInteger": false
+    },
+    "error": null,
+    "signed": true,
+    "active": true
+  },
+  {
+    "utc": "2026-11-28T19:23:27.613Z",
+    "amazonEnvironment": "sandbox",
+    "amazonStatus": 200,
+    "status": 200,
+    "receiptChecks": {
+      "receiptIdMatches": true,
+      "skuMatches": true,
+      "productType": "ENTITLED",
+      "purchaseDateType": "number",
+      "purchaseDateInteger": true,
+      "purchaseDatePositive": true,
+      "purchaseDateInFuture": false,
+      "cancelDateType": "object",
+      "cancelDateNull": true,
+      "cancelDateInteger": false
+    },
+    "error": null,
+    "signed": true,
+    "active": true
+  }
+]

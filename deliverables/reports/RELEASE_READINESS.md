@@ -138,3 +138,20 @@ One isolated Fire instrumentation workflow passed all seven checkpoints: actual 
 - [ ] Device refund/revocation, additional provider/SDK failures, production verifier/signing infrastructure and existing release gates.
 
 See AMAZON_BILLING_SANDBOX.md for exact scope, evidence and reproduction. Production billing remains disabled. No binary upload, IAP/app submission, publication or production deployment occurred.
+
+
+## Sandbox cancellation and SDK failure supplement
+
+Ten qualified Fire instrumentation invocations passed with zero skips: nine matrix phases (baseline and recovery restores, five SDK failure cases, learned cancellation and repeated revoked restore) plus the original purchase/cancel/duplicate/restore/cache/tamper workflow. Two actual regressions were reproduced and fixed: product success hiding a failed user response, and active cloud-sandbox assertions reinstating a cancelled SDK receipt. Cancellation is now receipt-scoped and pending verifications retain busy state until complete. Access remains inactive after cancellation, billing reload and another restore.
+
+- [x] Actual SDK FAILED product/user/purchase-updates/purchase and INVALID_SKU purchase responses.
+- [x] Callback-order regression: a later successful product response retains the failed user state.
+- [x] SDK cancellation overrides older active Cloud Sandbox assertions; matching cache removed and repeated restore/reload inactive.
+- [x] Other valid receipts preserved; original positive purchase/restore workflow repeated successfully.
+- [x] Default debug/unsigned release/instrumentation builds, 180 JVM results, 24 Python and 11 synthetic Node checks; lint zero errors, 144 warnings, one information finding.
+- [x] Default billing isolation verified; original routing/JSON/reverse mappings restored; primary APK unchanged; response selectors visually Default.
+- [x] Unpublished test entitlement description updated and reread; no binary upload/submission/publication.
+- [ ] Empty receipt-list device test: cancelled App Tester rows exposed no individual Delete control after refresh. The optional step stopped safely; no Delete All operation or unrelated transaction deletion occurred. Repeated revoked restore passed separately.
+- [ ] Paid production refunds, real-store/DevTest/DRM, cancellation propagation, background reconciliation, deliberate concurrent/pagination stress and existing release gates.
+
+See AMAZON_REFUNDS_FAILURES.md and native-billing-refunds/20261128/EVIDENCE.json. Eight matrix cases were qualified before an optional driver step stopped, then the repeated-revocation and original-workflow invocations passed separately. No fully green single matrix-controller run is claimed. New 0.4.4 debug/unsigned release builds with billing fixes are archived in that evidence directory; historical app artifacts/provenance remain intact. The primary installed app was not replaced. Production billing is disabled.

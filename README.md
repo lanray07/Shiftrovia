@@ -122,3 +122,6 @@ Further Fire network/store verification: seven native tests and 18 Python checks
 
 
 Amazon billing sandbox: a free unpublished test entitlement and the existing app public key are prepared. One actual Fire SDK/App Tester workflow passed purchase, cancellation, duplicate purchase, restore, signed-cache reload and tamper rejection, with three real Amazon RVS Cloud Sandbox verifications. Eleven Node and 21 Python regression checks passed; the bounded clock-skew correction is covered. See [results, isolation and reproduction](deliverables/reports/AMAZON_BILLING_SANDBOX.md). Production billing remains disabled; DevTest/production-store and commercial release gates remain open. Nothing submitted or published.
+
+
+Fire cancellation/failure review found and fixed callback-error masking and cancelled receipts being reactivated by older active sandbox assertions. Cancellation is scoped to its receipt and clears its proof; other valid receipts are preserved. See [device evidence, reproduction and limits](deliverables/reports/AMAZON_REFUNDS_FAILURES.md). Production billing remains disabled; no app or IAP submission/publication occurred.

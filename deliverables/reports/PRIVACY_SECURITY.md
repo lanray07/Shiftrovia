@@ -58,3 +58,8 @@ Seven native cases and 18 Python checks passed. UID accounting, its absent-histo
 ## Developer billing sandbox scope
 
 Actual Fire SDK callbacks and Amazon Cloud Sandbox receipt verification now pass in an isolated test app. Only fictional App Tester identifiers cross the local HTTPS verifier and Amazon sandbox. Local private keys and raw receipts remain ignored; delivery logs contain status flags only. Device routing/fixture restoration and main APK preservation were verified. Production billing remains disabled, no production secret or deployment was used, and live-store/provider retention assessment remains open. See AMAZON_BILLING_SANDBOX.md.
+
+
+## Cancelled sandbox receipts and failure handling
+
+Real SDK/App Tester failure and cancellation cases were exercised using only fictional tester identifiers. Callback errors are retained across response ordering; cancelled receipts cannot regain access from older active cloud-sandbox assertions. Matching proof deletion and repeated inactive reload/restore passed. Other receipts' proofs are not indiscriminately erased. Response selectors, routing and the original JSON fixture were restored; raw receipt trees/screenshots and local private keys stay ignored. The optional empty-receipt-list step stopped safely and is not claimed tested. No real customer records, production secret or paid refund was used. Provider retention, live-store behavior and commercial release gates remain open. See AMAZON_REFUNDS_FAILURES.md.

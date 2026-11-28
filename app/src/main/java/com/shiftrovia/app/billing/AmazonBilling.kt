@@ -21,9 +21,13 @@ class AmazonBilling(private val context:Context,private val scope:CoroutineScope
     private val configured=sku.isNotBlank()&&runCatching{URI(endpoint).scheme=="https"&&URI(endpoint).host!=null}.getOrDefault(false)&&publicPem.isNotBlank()&&runCatching{context.assets.open("AppstoreAuthenticationKey.pem").close()}.isSuccess
     val state=MutableStateFlow(StoreState(configured=configured))
     private val pending=ConcurrentHashMap.newKeySet<String>()
+    private val cancelledReceipts=ConcurrentHashMap.newKeySet<String>()
     private var registered=false
     private var restoreFound=false
+    private var userDataFailed=false
+    private var productDataFailed=false
     fun clearLocalProof(){preferences.edit().clear().apply();state.value=state.value.copy(active=false)}
+    private fun clearCancelledProof(receipt:String){if(preferences.getString("receipt",null)==receipt)clearLocalProof()}
     private fun register():Boolean {
         if(!configured)return false
         return runCatching{if(!registered){PurchasingService.registerListener(context.applicationContext,this);registered=true};true}.getOrElse{state.value=state.value.copy(error=true,busy=false);false}
@@ -32,16 +36,18 @@ class AmazonBilling(private val context:Context,private val scope:CoroutineScope
     fun purchase(){if(!configured||state.value.price==null||!register())return;state.value=state.value.copy(busy=true,error=false);PurchasingService.purchase(sku)}
     fun restore(){if(!register())return;restoreFound=false;state.value=state.value.copy(busy=true,error=false);PurchasingService.getPurchaseUpdates(true)}
     override fun onUserDataResponse(response:UserDataResponse){
-        if(response.requestStatus!=UserDataResponse.RequestStatus.SUCCESSFUL){state.value=state.value.copy(active=false,busy=false,error=true);return}
+        userDataFailed=response.requestStatus!=UserDataResponse.RequestStatus.SUCCESSFUL
+        if(userDataFailed){state.value=state.value.copy(active=false,busy=false,error=true);return}
         val user=response.userData.userId
         val receipt=preferences.getString("receipt",null)
         val payload=preferences.getString("payload",null);val signature=preferences.getString("signature",null)
         val verified=if(receipt!=null&&payload!=null&&signature!=null)ReceiptToken.verify(payload,signature,publicPem,sku,user,receipt,allowSandbox=BuildConfig.RECEIPT_SANDBOX)else null
-        state.value=state.value.copy(active=verified?.active==true)
+        state.value=state.value.copy(active=verified?.active==true,error=productDataFailed)
     }
     override fun onProductDataResponse(response:ProductDataResponse){
         val product=(if(response.requestStatus==ProductDataResponse.RequestStatus.SUCCESSFUL)response.productData[sku]else null)?.takeIf{it.productType==ProductType.ENTITLED}
-        state.value=state.value.copy(price=product?.price,title=product?.title,busy=false,error=product==null)
+        productDataFailed=product==null
+        state.value=state.value.copy(price=product?.price,title=product?.title,busy=pending.isNotEmpty(),error=productDataFailed||userDataFailed)
     }
     override fun onPurchaseResponse(response:PurchaseResponse){
         when(response.requestStatus){
@@ -60,7 +66,7 @@ class AmazonBilling(private val context:Context,private val scope:CoroutineScope
     }
     private fun verify(user:String,receipt:Receipt,fulfill:Boolean){
         if(receipt.sku!=sku||receipt.productType!=ProductType.ENTITLED){state.value=state.value.copy(busy=false,error=true);return}
-        if(receipt.isCanceled)clearLocalProof()
+        if(receipt.isCanceled){cancelledReceipts.add(receipt.receiptId);clearCancelledProof(receipt.receiptId)}
         if(!pending.add(receipt.receiptId))return
         scope.launch{
             try{
@@ -70,11 +76,13 @@ class AmazonBilling(private val context:Context,private val scope:CoroutineScope
                 }
                 val payload=result.getString("payload");val signature=result.getString("signature")
                 val entitlement=ReceiptToken.verify(payload,signature,publicPem,sku,user,receipt.receiptId,allowSandbox=BuildConfig.RECEIPT_SANDBOX)?:error("Receipt not verified")
+                // SDK cancellation wins over an older active RVS claim, including a verification already in flight.
+                if(receipt.receiptId in cancelledReceipts){clearCancelledProof(receipt.receiptId);state.value=state.value.copy(error=false);return@launch}
                 preferences.edit().putString("receipt",receipt.receiptId).putString("payload",payload).putString("signature",signature).apply()
-                state.value=state.value.copy(active=entitlement.active,busy=false,error=false)
+                state.value=state.value.copy(active=entitlement.active,busy=pending.size>1,error=false)
                 val fulfilled=preferences.getStringSet("fulfilled",emptySet())!!.toMutableSet()
                 if(fulfill&&entitlement.active&&fulfilled.add(entitlement.receiptHash)){PurchasingService.notifyFulfillment(receipt.receiptId,FulfillmentResult.FULFILLED);preferences.edit().putStringSet("fulfilled",fulfilled).apply()}
-            }catch(_:Exception){state.value=state.value.copy(busy=false,error=true)}finally{pending.remove(receipt.receiptId)}
+            }catch(_:Exception){state.value=state.value.copy(error=true)}finally{pending.remove(receipt.receiptId);state.value=state.value.copy(busy=pending.isNotEmpty())}
         }
     }
 }

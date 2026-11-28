@@ -58,7 +58,7 @@ Use a fresh directory to replace expired test certificates; the generator refuse
 - [x] Cancel, duplicate purchase, restore, cached proof and tamper rejection on Fire.
 - [x] Default debug/release isolation and local regression checks; see run provenance.
 - [ ] Production-store/DevTest callbacks, DRM and live catalog behavior remain untested.
-- [ ] Refund/revocation and SDK failure statuses beyond those listed require further device scenarios; existing verifier unit tests cover cancellation and HTTP 410.
+- [x] Scoped App Tester cancellation/revocation and SDK FAILED/INVALID_SKU cases are now verified in AMAZON_REFUNDS_FAILURES.md. Paid production refunds, empty receipt-list, concurrent/pagination stress and live-store behavior remain open; existing verifier units cover cancellation and HTTP 410.
 - [ ] Paid commercial product/pricing, production shared secret/signing infrastructure, deployed HTTPS verifier, fulfillment dashboard review and publisher signing remain open.
 - [ ] Existing professional localization, accessibility listening review, provider privacy and broader compatibility gates remain open.
 

@@ -1,0 +1,34 @@
+[
+  {
+    "scenario": "baseline-restore",
+    "passed": true
+  },
+  {
+    "scenario": "product-failed",
+    "passed": true
+  },
+  {
+    "scenario": "user-failed",
+    "passed": true
+  },
+  {
+    "scenario": "updates-failed",
+    "passed": true
+  },
+  {
+    "scenario": "purchase-failed",
+    "passed": true
+  },
+  {
+    "scenario": "invalid-sku",
+    "passed": true
+  },
+  {
+    "scenario": "restore-before-revocation",
+    "passed": true
+  },
+  {
+    "scenario": "revoked",
+    "passed": true
+  }
+]

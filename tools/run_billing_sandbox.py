@@ -4,6 +4,8 @@ import os
 from pathlib import Path
 import subprocess
 import time
+import argparse
+from measure_provider_network import native_run_passed
 
 ROOT = Path(__file__).resolve().parents[1]
 LOCAL = ROOT / ".tools/billing-sandbox"
@@ -16,6 +18,10 @@ def adb(*args, check=True):
 
 
 def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--failure-flows", action="store_true")
+    parser.add_argument("--failure-phase", choices=["product-failed", "user-failed", "updates-failed", "purchase-failed", "invalid-sku", "revocation", "revoked-repeat"])
+    args = parser.parse_args()
     LOCAL.mkdir(parents=True, exist_ok=True)
     assert adb("get-state").stdout.strip() == "device", "One authorized Fire device required"
     assert not adb("shell", "pm", "path", PACKAGE, check=False).stdout.strip(), "Do not replace an existing sandbox install"
@@ -48,11 +54,15 @@ def main():
             installed = True
             adb("install", str(ROOT / "app/build/outputs/apk/androidTest/sandbox/app-sandbox-androidTest.apk"))
             test_installed = True
+            if args.failure_flows or args.failure_phase:
+                from billing_failure_scenarios import run
+                passed = run(adb, LOCAL, PACKAGE, args.failure_phase)
+                return 0 if passed else 1
             result = adb("shell", "am", "instrument", "-w", "-r", "-e", "class",
-                "com.shiftrovia.app.SandboxBillingTest", PACKAGE + ".test/androidx.test.runner.AndroidJUnitRunner", check=False)
+                "com.shiftrovia.app.SandboxBillingTest#sdkPurchaseCancelDuplicateRestoreAndSignedCacheAreRealSandboxFlows", PACKAGE + ".test/androidx.test.runner.AndroidJUnitRunner", check=False)
             (LOCAL / "instrumentation.txt").write_text(result.stdout + result.stderr, encoding="utf8")
             adb("pull", f"/sdcard/Android/data/{PACKAGE}/files/billing-evidence/sdk-flow.json", str(LOCAL / "sdk-flow.json"), check=False)
-            passed = result.returncode == 0 and "OK (1 test)" in result.stdout
+            passed = result.returncode == 0 and native_run_passed(result.stdout, 1)
             print("Sandbox integration: " + ("PASS" if passed else "FAIL; inspect .tools/billing-sandbox/instrumentation.txt"))
             if not passed:
                 print(result.stdout[-7000:])

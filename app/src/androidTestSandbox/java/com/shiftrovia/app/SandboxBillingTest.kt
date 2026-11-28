@@ -88,8 +88,86 @@ class SandboxBillingTest {
             override fun onUserDataResponse(r: UserDataResponse) { events += "user:${r.requestStatus}"; billing.onUserDataResponse(r) }
             override fun onProductDataResponse(r: ProductDataResponse) { events += "products:${r.requestStatus}"; billing.onProductDataResponse(r) }
             override fun onPurchaseResponse(r: PurchaseResponse) { events += "purchase:${r.requestStatus}"; billing.onPurchaseResponse(r) }
-            override fun onPurchaseUpdatesResponse(r: PurchaseUpdatesResponse) { events += "updates:${r.requestStatus}"; billing.onPurchaseUpdatesResponse(r) }
+            override fun onPurchaseUpdatesResponse(r: PurchaseUpdatesResponse) {
+                events += "updates:${r.requestStatus}"
+                if (r.requestStatus == PurchaseUpdatesResponse.RequestStatus.SUCCESSFUL)
+                    events += "cancelled-receipts:${r.receipts.count { it.sku == BuildConfig.AMAZON_SKU && it.isCanceled }}"
+                billing.onPurchaseUpdatesResponse(r)
+            }
         })
+    }
+
+    @Test fun sdkFailureAndRevocationScenario() {
+        assertEquals("com.shiftrovia.app.sandbox", BuildConfig.APPLICATION_ID)
+        assertTrue(BuildConfig.RECEIPT_SANDBOX)
+        val mode = instrumentation.uiAutomation.executeShellCommand("getprop debug.amazon.sandboxmode")
+            .use { android.os.ParcelFileDescriptor.AutoCloseInputStream(it).bufferedReader().readText().trim() }
+        assertEquals("debug", mode)
+        val phase = InstrumentationRegistry.getArguments().getString("billingPhase") ?: error("billingPhase required")
+        lateinit var model: AppModel
+        compose.runOnUiThread { model = ViewModelProvider(compose.activity)[AppModel::class.java] }
+        val billing = model.billing
+        compose.setContent { ShiftroviaTheme { PremiumPanel(model) } }
+        try {
+            await("initial product response") { billing.state.value.price != null || billing.state.value.error }
+            compose.runOnUiThread { observe(billing); billing.load() }
+            val productStatus = if (phase == "product-failed") "FAILED" else "SUCCESSFUL"
+            val userStatus = if (phase == "user-failed") "FAILED" else "SUCCESSFUL"
+            await("both load responses") { events.contains("products:$productStatus") && events.contains("user:$userStatus") }
+            compose.runOnIdle { }
+            // Assert after both callbacks: one successful callback must not erase the other failure.
+            if (phase in listOf("product-failed", "user-failed")) {
+                assertTrue("Load error survives callback ordering", billing.state.value.error)
+                assertFalse(billing.state.value.busy)
+                if (phase == "product-failed") assertNull(billing.state.value.price)
+                else {
+                    assertFalse(billing.state.value.active)
+                    val count = events.count { it == "products:SUCCESSFUL" }
+                    compose.runOnUiThread { PurchasingService.getProductData(setOf(BuildConfig.AMAZON_SKU)) }
+                    await("product success after user failure") { events.count { it == "products:SUCCESSFUL" } > count }
+                    compose.runOnIdle { }
+                    assertTrue("A later product success must retain the failed user state", billing.state.value.error)
+                }
+            } else if (phase in listOf("purchase-failed", "invalid-sku")) {
+                compose.runOnUiThread { billing.clearLocalProof(); billing.purchase() }
+                val expected = if (phase == "invalid-sku") "INVALID_SKU" else "FAILED"
+                await("purchase $expected") { events.contains("purchase:$expected") && !billing.state.value.busy }
+                assertTrue(billing.state.value.error); assertFalse(billing.state.value.active)
+            } else {
+                val previouslyActive = billing.state.value.active
+                compose.runOnUiThread { billing.restore() }
+                if (phase == "updates-failed") {
+                    await("restore FAILED") { events.contains("updates:FAILED") && !billing.state.value.busy }
+                    assertTrue(billing.state.value.error)
+                    assertEquals("Failure cannot invent or erase a still-valid cached proof", previouslyActive, billing.state.value.active)
+                } else if (phase == "restore-active") {
+                    await("baseline restore callback") { events.contains("updates:SUCCESSFUL") && !billing.state.value.busy }
+                    if (!billing.state.value.active) {
+                        compose.runOnUiThread { billing.purchase() }
+                        testerClick("Get Item"); closeTesterConfirmation()
+                        await("baseline actual purchase") { billing.state.value.active && !billing.state.value.busy }
+                        stages += "baseline-created-real-purchase"
+                    }
+                    assertFalse(billing.state.value.error)
+                } else if (phase == "revoked" || phase == "revoked-repeat") {
+                    if (phase == "revoked") assertTrue("Revocation begins with an actual signed active cache", previouslyActive)
+                    else assertFalse("Learned revocation remains inactive", previouslyActive)
+                    await("cancelled receipt reverified") { events.any { it.startsWith("cancelled-receipts:") && it.substringAfter(':').toInt() > 0 } && !billing.state.value.busy && !billing.state.value.active }
+                    assertFalse("Handled SDK cancellation is not a transport error", billing.state.value.error)
+                    assertFalse("Cancelled receipts cannot retain an active signed cache", instrumentation.targetContext.getSharedPreferences("verified_entitlements",0).contains("receipt"))
+                    val scope = CoroutineScope(SupervisorJob() + Dispatchers.Main)
+                    try {
+                        val restarted = AmazonBilling(instrumentation.targetContext, scope)
+                        val count = events.count { it == "user:SUCCESSFUL" }
+                        compose.runOnUiThread { restarted.load(); observe(restarted); restarted.load() }
+                        await("revoked cache after restart") { events.count { it == "user:SUCCESSFUL" } > count && !restarted.state.value.busy }
+                        assertFalse(restarted.state.value.active)
+                        stages += "revoked-proof-cleared-and-reload-inactive"
+                    } finally { scope.cancel() }
+                } else error("Unknown billingPhase")
+            }
+            stages += "$phase:passed"
+        } finally { record() }
     }
 
     @Test fun sdkPurchaseCancelDuplicateRestoreAndSignedCacheAreRealSandboxFlows() {
