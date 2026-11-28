@@ -1,0 +1,7 @@
+11-28 10:04:11.946  5980  6000 I TestRunner: started: comparisonRevisionIsNotOverwrittenByWorkCorrection(com.shiftrovia.app.PersistenceTest)
+11-28 10:04:11.951  1484  3733 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/en-GB/comparison-native.png
+11-28 10:04:11.956   284   284 I Zygote  : Process 5527 exited due to signal 9 (Killed)
+11-28 10:04:11.971   492   535 I libprocessgroup: Successfully killed process cgroup uid 10120 pid 5527 in 45ms
+11-28 10:04:11.978  5371  6248 I XmpUtil : XMP parse: only JPEG file is supported
+11-28 10:04:11.986  1484  3733 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/en-GB/comparison-native.png
+11-28 10:04:11.991  5980  6000 I TestRunner: finished: comparisonRevisionIsNotOverwrittenByWorkCorrection(com.shiftrovia.app.PersistenceTest)

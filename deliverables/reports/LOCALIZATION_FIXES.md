@@ -1,25 +1,33 @@
-# Amazon localization corrections — 0.4.1
+# Amazon localization corrections — 0.4.2
 
 28 November 2026. Development delivery only; do not publish or submit.
 
 ## Corrected scope
 
-166 protected keys per variant across German, French, Spanish, Italian, Dutch, Polish, Brazilian Portuguese, European Portuguese, Swedish and Japanese: 1,660 AI editorial corrections. Six additional Mexican Spanish terms distinguish the payslip and allowances. French/Spanish regional resources inherit corrected wording; India English now has an explicit resource set. The 15 Amazon description locales are covered by these families and English GB/US/AU/IN.
+All 428 interface strings are protected by AI editorial corrections in each of ten non-English Amazon variants: German, French, Spanish, Italian, Dutch, Polish, Brazilian Portuguese, European Portuguese, Swedish and Japanese (4,280 values). Six additional Mexican Spanish overrides distinguish payslips and allowances. French/Spanish regional resources inherit the corrected wording. Explicit English GB/US/AU/IN resources complete coverage of the 15 description locales offered by Amazon.
 
-The corrected text covers comparison headings and directions, gross versus net, unknown values versus zero, the underpayment warning, immutable revisions, currency/rate history, shift planning versus completed work, fixed payments, salary extras, rounding, local speech privacy, destructive deletion, backup/restore, help and allowance/assistant editing. Japanese no longer describes the gross amount as global wages or changes an underpayment warning to overpayment. Audited English payroll terms are absent from all 428 strings in each Amazon non-English resource variant. Brazilian contracheque, Portuguese recibo de vencimento and Mexican recibo de nómina terminology are distinct.
+This pass extends the earlier comparison terminology corrections to salary preparation, contractual payment counts, workload preferences, onboarding, help, privacy, backups, billing, errors, timers, voice instructions and all remaining labels. Japanese formatting-region guidance no longer reverses employment rules and display formatting. Japanese gross/underpayment wording, annual salary versus bank-account payments, unpaid breaks and distinct half-up/half-even rounding labels are protected. ISO input tokens retain YYYY-MM-DD and HH:MM. Long repeated allowance instructions are replaced with concise eligibility guidance. Brazilian contracheque, Portuguese recibo de vencimento and Mexican recibo de nómina remain distinct.
 
-The correction tables live outside the machine cache and are applied after every localization generation. Composed help uses corrected reusable paragraphs and dedicated localized instructions. Canonical technical identifiers (UTC, ISO, PDF, CSV and command option syntax) are deliberately retained.
+Tables live outside the machine cache and are reapplied after localization generation. Every reviewed source string is recorded in amazon-editorial-source.json: new keys or changed English wording require an editorial update. A numeric build-version change is permitted while changes to its release-status meaning still fail validation. Composed help uses corrected reusable paragraphs. Canonical technical identifiers and explicit command-option syntax are retained.
+
+## App-language consistency
+
+Displayed navigation labels are accepted as exact speech commands alongside existing aliases. This fixes cases such as French Paie and Dutch Inkomsten without dropping older commands. It does not establish recognition-provider compatibility.
+
+The multilingual salary test exposed a popup-language mismatch: a French page could open a device-English salary dialog. The app now retains a dedicated selected-language context for its text and regional formatting, and explicitly supplies it inside financial forms and date pickers. The native checks retain localized calculator/close assertions and verify 36,000 / 12 = 3,000 without saving a salary record.
 
 ## Verification and limitations
 
-27 resource configurations each contain 428 strings with valid placeholders. The Amazon regression gate checks 20 default/regional resource sets, protected text and English leakage. Six mutation tests check the historical Japanese meaning errors, English leakage, damaged placeholders, missing/changed resources and Android escaping. These checks run in CI alongside JVM, native and receipt-verifier tests. See RELEASE_READINESS.md and native evidence for the final immutable source/run and counts.
+27 resource configurations each contain 428 strings with valid placeholders. The Amazon gate checks 20 default/regional configurations. Thirteen regression tests cover financial meaning, English payroll leakage, exact protected values, source drift/new keys, version meaning, Android escaping, placeholders, ISO format tokens, repetition, distinct rounding choices and backward-compatible navigation aliases.
 
-This is a targeted editorial correction, not a claim that all 428 strings have professional linguistic approval. Uncorrected machine-generated text, plural forms, speech providers, accessibility/font scaling and regional payroll interpretation still require native-speaker and device review. Translation-preview banners remain visible. No jurisdiction-specific tax, labour-law entitlement or universal device compatibility is implied.
+Final native source/run, executed test totals, build logs and screenshot provenance are recorded in RELEASE_READINESS.md. The capture test exercises salary preparation and repeated setup in all 15 Amazon description locales, retaining three extra QA images per locale alongside the eight store captures.
+
+These are AI editorial corrections, not professional linguistic approval. Native-speaker financial/regional review, plural and grammatical review, speech providers, accessibility/font scaling and physical devices remain unapproved. Non-Amazon preview languages retain machine-generated text requiring further review. Translation-preview banners remain visible. No tax calculation, employment-law entitlement or universal device compatibility is implied.
 
 ## Screenshots and Amazon draft
 
-Regenerated all 24 native locale sessions / 192 compositions from passing final source 4c5d249b8f37674f7be4ea50340137d159f82704, CI run 46128401791. Never relabel older images as current. The screenshot manifest records exact source captures, output hashes and CI run. Fictional GBP/London fixtures illustrate existing records, not local tax support.
+Regenerate from passing native source only. SCREENSHOT_MANIFEST.csv records every source image, composition hash and CI run. Fictional GBP/London fixtures illustrate recorded work, not local tax support. AMAZON_UPLOADS.json records the observed draft replacement and retained-image counts.
 
-Amazon offered 15 description locales but only 11 media locales when checked. Retain Dutch, Polish, European Portuguese and Swedish packages in GitHub even where the portal has no media slot. AMAZON_DRAFT.md records the final observed upload results. No release track, binary upload, content-rating certification, privacy declaration or submission is authorized by this work.
+Amazon offers 15 description locales and 11 media locales in this draft. Dutch, Polish, European Portuguese and Swedish packages remain in GitHub where the portal has no media slot. Required-field Complete badges are not release approval. No binary upload, release submission, publication, content-rating certification or privacy declaration is authorized by this work.
 
-Final result: 180 JVM tests, 23 native tests, 9 receipt-verifier tests and 6 localization mutation tests passed. All 192 compositions passed asset checks. All 11 offered Amazon media locales have eight saved images each (88 total); all 15 description locales show Complete. See AMAZON_UPLOADS.json. No publication or submission occurred.
+Executed result: 180 JVM, 23 native, 9 receipt-verifier and 13 localization regression tests passed. Lint has zero errors, 144 warnings and one informational finding. All 192 compositions passed asset checks. The Amazon draft retains 88 saved images across all 11 offered media locales, with 64 replaced and 24 byte-identical images retained; all 15 description locales show Complete. No publication or submission occurred.

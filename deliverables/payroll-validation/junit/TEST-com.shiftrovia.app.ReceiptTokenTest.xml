@@ -1,13 +1,13 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testsuite name="com.shiftrovia.app.ReceiptTokenTest" tests="7" skipped="0" failures="0" errors="0" timestamp="2026-11-28T08:51:09.144Z" hostname="DESKTOP-MAKK9CA" time="1.78">
+<testsuite name="com.shiftrovia.app.ReceiptTokenTest" tests="7" skipped="0" failures="0" errors="0" timestamp="2026-11-28T10:00:07.089Z" hostname="DESKTOP-MAKK9CA" time="1.745">
   <properties/>
-  <testcase name="wrongUserIsRejected" classname="com.shiftrovia.app.ReceiptTokenTest" time="0.316"/>
-  <testcase name="verifiedActiveReceipt" classname="com.shiftrovia.app.ReceiptTokenTest" time="0.375"/>
-  <testcase name="sandboxIsNotProductionEntitlement" classname="com.shiftrovia.app.ReceiptTokenTest" time="0.253"/>
-  <testcase name="cancellationCannotRemainActive" classname="com.shiftrovia.app.ReceiptTokenTest" time="0.246"/>
-  <testcase name="expiredProofIsNotGranted" classname="com.shiftrovia.app.ReceiptTokenTest" time="0.039"/>
-  <testcase name="wrongSkuIsRejected" classname="com.shiftrovia.app.ReceiptTokenTest" time="0.31"/>
-  <testcase name="alteredPayloadFailsSignature" classname="com.shiftrovia.app.ReceiptTokenTest" time="0.237"/>
+  <testcase name="wrongUserIsRejected" classname="com.shiftrovia.app.ReceiptTokenTest" time="0.392"/>
+  <testcase name="verifiedActiveReceipt" classname="com.shiftrovia.app.ReceiptTokenTest" time="0.219"/>
+  <testcase name="sandboxIsNotProductionEntitlement" classname="com.shiftrovia.app.ReceiptTokenTest" time="0.446"/>
+  <testcase name="cancellationCannotRemainActive" classname="com.shiftrovia.app.ReceiptTokenTest" time="0.222"/>
+  <testcase name="expiredProofIsNotGranted" classname="com.shiftrovia.app.ReceiptTokenTest" time="0.24"/>
+  <testcase name="wrongSkuIsRejected" classname="com.shiftrovia.app.ReceiptTokenTest" time="0.111"/>
+  <testcase name="alteredPayloadFailsSignature" classname="com.shiftrovia.app.ReceiptTokenTest" time="0.113"/>
   <system-out><![CDATA[]]></system-out>
   <system-err><![CDATA[]]></system-err>
 </testsuite>

@@ -212,70 +212,6 @@
     <issue
         id="Typos"
         severity="Warning"
-        message="Repeated word &quot;descuento&quot; in message: possible typo"
-        category="Correctness:Messages"
-        priority="7"
-        summary="Spelling error"
-        explanation="This check looks through the string definitions, and if it finds any words that look like likely misspellings, they are flagged."
-        errorLine1="    &lt;string name=&quot;break_running&quot;>Descuento descuento descuento&lt;/string>"
-        errorLine2="                                           ^">
-        <location
-            file="D:\App Projects\Shiftrovia\app\src\main\res\values-b+es+419\strings.xml"
-            line="75"
-            column="44"/>
-    </issue>
-
-    <issue
-        id="Typos"
-        severity="Warning"
-        message="Repeated word &quot;descuento&quot; in message: possible typo"
-        category="Correctness:Messages"
-        priority="7"
-        summary="Spelling error"
-        explanation="This check looks through the string definitions, and if it finds any words that look like likely misspellings, they are flagged."
-        errorLine1="    &lt;string name=&quot;break_running&quot;>Descuento descuento descuento&lt;/string>"
-        errorLine2="                                           ^">
-        <location
-            file="D:\App Projects\Shiftrovia\app\src\main\res\values-es-rES\strings.xml"
-            line="75"
-            column="44"/>
-    </issue>
-
-    <issue
-        id="Typos"
-        severity="Warning"
-        message="Repeated word &quot;descuento&quot; in message: possible typo"
-        category="Correctness:Messages"
-        priority="7"
-        summary="Spelling error"
-        explanation="This check looks through the string definitions, and if it finds any words that look like likely misspellings, they are flagged."
-        errorLine1="    &lt;string name=&quot;break_running&quot;>Descuento descuento descuento&lt;/string>"
-        errorLine2="                                           ^">
-        <location
-            file="D:\App Projects\Shiftrovia\app\src\main\res\values-es-rMX\strings.xml"
-            line="75"
-            column="44"/>
-    </issue>
-
-    <issue
-        id="Typos"
-        severity="Warning"
-        message="Repeated word &quot;descuento&quot; in message: possible typo"
-        category="Correctness:Messages"
-        priority="7"
-        summary="Spelling error"
-        explanation="This check looks through the string definitions, and if it finds any words that look like likely misspellings, they are flagged."
-        errorLine1="    &lt;string name=&quot;break_running&quot;>Descuento descuento descuento&lt;/string>"
-        errorLine2="                                           ^">
-        <location
-            file="D:\App Projects\Shiftrovia\app\src\main\res\values-es\strings.xml"
-            line="75"
-            column="44"/>
-    </issue>
-
-    <issue
-        id="Typos"
-        severity="Warning"
         message="&quot;itibariyle&quot; is a common misspelling; did you mean &quot;itibarıyla&quot;?"
         category="Correctness:Messages"
         priority="7"
@@ -287,70 +223,6 @@
             file="D:\App Projects\Shiftrovia\app\src\main\res\values-tr\strings.xml"
             line="121"
             column="52"/>
-    </issue>
-
-    <issue
-        id="Typos"
-        severity="Warning"
-        message="&quot;Remplazar&quot; is a common misspelling; did you mean &quot;Reemplazar&quot;?"
-        category="Correctness:Messages"
-        priority="7"
-        summary="Spelling error"
-        explanation="This check looks through the string definitions, and if it finds any words that look like likely misspellings, they are flagged."
-        errorLine1="    &lt;string name=&quot;restore_confirm&quot;>¿Remplazar todos los registros locales?&lt;/string>"
-        errorLine2="                                    ^">
-        <location
-            file="D:\App Projects\Shiftrovia\app\src\main\res\values-b+es+419\strings.xml"
-            line="233"
-            column="37"/>
-    </issue>
-
-    <issue
-        id="Typos"
-        severity="Warning"
-        message="&quot;Remplazar&quot; is a common misspelling; did you mean &quot;Reemplazar&quot;?"
-        category="Correctness:Messages"
-        priority="7"
-        summary="Spelling error"
-        explanation="This check looks through the string definitions, and if it finds any words that look like likely misspellings, they are flagged."
-        errorLine1="    &lt;string name=&quot;restore_confirm&quot;>¿Remplazar todos los registros locales?&lt;/string>"
-        errorLine2="                                    ^">
-        <location
-            file="D:\App Projects\Shiftrovia\app\src\main\res\values-es-rES\strings.xml"
-            line="233"
-            column="37"/>
-    </issue>
-
-    <issue
-        id="Typos"
-        severity="Warning"
-        message="&quot;Remplazar&quot; is a common misspelling; did you mean &quot;Reemplazar&quot;?"
-        category="Correctness:Messages"
-        priority="7"
-        summary="Spelling error"
-        explanation="This check looks through the string definitions, and if it finds any words that look like likely misspellings, they are flagged."
-        errorLine1="    &lt;string name=&quot;restore_confirm&quot;>¿Remplazar todos los registros locales?&lt;/string>"
-        errorLine2="                                    ^">
-        <location
-            file="D:\App Projects\Shiftrovia\app\src\main\res\values-es-rMX\strings.xml"
-            line="233"
-            column="37"/>
-    </issue>
-
-    <issue
-        id="Typos"
-        severity="Warning"
-        message="&quot;Remplazar&quot; is a common misspelling; did you mean &quot;Reemplazar&quot;?"
-        category="Correctness:Messages"
-        priority="7"
-        summary="Spelling error"
-        explanation="This check looks through the string definitions, and if it finds any words that look like likely misspellings, they are flagged."
-        errorLine1="    &lt;string name=&quot;restore_confirm&quot;>¿Remplazar todos los registros locales?&lt;/string>"
-        errorLine2="                                    ^">
-        <location
-            file="D:\App Projects\Shiftrovia\app\src\main\res\values-es\strings.xml"
-            line="233"
-            column="37"/>
     </issue>
 
     <issue
@@ -388,33 +260,33 @@
     <issue
         id="Typos"
         severity="Warning"
-        message="Repeated word &quot;passo&quot; in message: possible typo"
+        message="&quot;in Folge&quot; is a common misspelling; did you mean &quot;infolge&quot;?"
         category="Correctness:Messages"
         priority="7"
         summary="Spelling error"
         explanation="This check looks through the string definitions, and if it finds any words that look like likely misspellings, they are flagged."
-        errorLine1="    &lt;string name=&quot;setup_step&quot;>passo passo %1$d de %2$d&lt;/string>"
-        errorLine2="                              ^">
+        errorLine1="    &lt;string name=&quot;workload_threshold_note&quot;>Deine persönlichen Schwellen sind keine gesetzlichen Grenzwerte. 0 deaktiviert die jeweilige Schwelle. Ruhezeit: 0–10080 Minuten. Arbeitstage in Folge: 0–31. Änderungen gelten nach dem Speichern.&lt;/string>"
+        errorLine2="                                                                                                                                                                                         ^">
         <location
-            file="D:\App Projects\Shiftrovia\app\src\main\res\values-pt-rBR\strings.xml"
-            line="376"
-            column="31"/>
+            file="D:\App Projects\Shiftrovia\app\src\main\res\values-de\strings.xml"
+            line="360"
+            column="186"/>
     </issue>
 
     <issue
         id="Typos"
         severity="Warning"
-        message="Repeated word &quot;passo&quot; in message: possible typo"
+        message="&quot;in Folge&quot; is a common misspelling; did you mean &quot;infolge&quot;?"
         category="Correctness:Messages"
         priority="7"
         summary="Spelling error"
         explanation="This check looks through the string definitions, and if it finds any words that look like likely misspellings, they are flagged."
-        errorLine1="    &lt;string name=&quot;setup_step&quot;>passo passo %1$d de %2$d&lt;/string>"
-        errorLine2="                              ^">
+        errorLine1="    &lt;string name=&quot;workload_days_alert&quot;>Erfasste Arbeitstage in Folge: %1$d&lt;/string>"
+        errorLine2="                                                            ^">
         <location
-            file="D:\App Projects\Shiftrovia\app\src\main\res\values-pt-rPT\strings.xml"
-            line="376"
-            column="31"/>
+            file="D:\App Projects\Shiftrovia\app\src\main\res\values-de\strings.xml"
+            line="371"
+            column="61"/>
     </issue>
 
     <issue
@@ -1301,7 +1173,7 @@
         priority="3"
         summary="Unused resources"
         explanation="Unused resources make applications larger and slow down builds.&#xA;&#xA;&#xA;The unused resource check can ignore tests. If you want to include resources that are only referenced from tests, consider packaging them in a test source set instead.&#xA;&#xA;You can include test sources in the unused resource check by setting the system property lint.unused-resources.include-tests =true, and to exclude them (usually for performance reasons), use lint.unused-resources.exclude-tests =true.&#xA;,"
-        errorLine1="    &lt;string name=&quot;allowance_note&quot;>These optional allowances stack and apply to paid work, including overtime. The percentage uses base pay, excluding the overtime uplift.&lt;/string>"
+        errorLine1="    &lt;string name=&quot;allowance_note&quot;>Optional allowance entries can stack. Each entry controls its days, time window and overtime eligibility. Percentage entries use eligible base pay without the overtime uplift and do not compound on other allowances.&lt;/string>"
         errorLine2="            ~~~~~~~~~~~~~~~~~~~~~">
         <location
             file="D:\App Projects\Shiftrovia\app\src\main\res\values\strings.xml"
@@ -1445,7 +1317,7 @@
         priority="3"
         summary="Unused resources"
         explanation="Unused resources make applications larger and slow down builds.&#xA;&#xA;&#xA;The unused resource check can ignore tests. If you want to include resources that are only referenced from tests, consider packaging them in a test source set instead.&#xA;&#xA;You can include test sources in the unused resource check by setting the system property lint.unused-resources.include-tests =true, and to exclude them (usually for performance reasons), use lint.unused-resources.exclude-tests =true.&#xA;,"
-        errorLine1="    &lt;string name=&quot;assistant_draft_help&quot;>Use one ISO date (YYYY-MM-DD) or an unambiguous local yesterday/today/tomorrow word, plus two 24-hour times: 2026-11-27 09:00–17:00. This local extractor does not understand arbitrary instructions, breaks, pay or employer choices.&lt;/string>"
+        errorLine1="    &lt;string name=&quot;assistant_draft_help&quot;>Use one ISO date (YYYY-MM-DD) or a supported relative-date word and two 24-hour times. Add details as explicit options. Free-form instructions are not interpreted; review every field before Save.&lt;/string>"
         errorLine2="            ~~~~~~~~~~~~~~~~~~~~~~~~~~~">
         <location
             file="D:\App Projects\Shiftrovia\app\src\main\res\values\strings.xml"
@@ -1513,8 +1385,8 @@
         explanation="The &quot;n dash&quot; (\u2013, &amp;#8211;) and the &quot;m dash&quot; (\u2014, &amp;#8212;) characters are used for ranges (n dash) and breaks (m dash). Using these instead of plain hyphens can make text easier to read and your application will look more polished."
         url="https://en.wikipedia.org/wiki/Dash"
         urls="https://en.wikipedia.org/wiki/Dash"
-        errorLine1="    &lt;string name=&quot;time_input_note&quot;>Introduce la fecha, el tiempo y el descuento UTC, por ejemplo 2026-11-27T09:00+00:00. El descuento debe ser válido en la zona horaria elegida, incluidos los días de cambio del reloj.&lt;/string>"
-        errorLine2="                                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        errorLine1="    &lt;string name=&quot;time_input_note&quot;>Introduce fecha, hora y desfase UTC, por ejemplo 2026-11-27T09:00+00:00. El desfase debe ser válido en la zona elegida, incluidos los días de cambio horario.&lt;/string>"
+        errorLine2="                                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
         <location
             file="D:\App Projects\Shiftrovia\app\src\main\res\values-b+es+419\strings.xml"
             line="96"
@@ -1531,8 +1403,8 @@
         explanation="The &quot;n dash&quot; (\u2013, &amp;#8211;) and the &quot;m dash&quot; (\u2014, &amp;#8212;) characters are used for ranges (n dash) and breaks (m dash). Using these instead of plain hyphens can make text easier to read and your application will look more polished."
         url="https://en.wikipedia.org/wiki/Dash"
         urls="https://en.wikipedia.org/wiki/Dash"
-        errorLine1="    &lt;string name=&quot;time_input_note&quot;>Geben Sie Datum, Uhrzeit und UTC-Offset ein, zum Beispiel 2026-11-27T09:00+00:00. Der Offset muss in Ihrer gewählten Zeitzone gültig sein, einschließlich Uhrwechseltage.&lt;/string>"
-        errorLine2="                                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        errorLine1="    &lt;string name=&quot;time_input_note&quot;>Datum, Uhrzeit und UTC-Abweichung eingeben, z. B. 2026-11-27T09:00+00:00. Die Abweichung muss in der gewählten Zeitzone gültig sein, auch an Tagen der Zeitumstellung.&lt;/string>"
+        errorLine2="                                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
         <location
             file="D:\App Projects\Shiftrovia\app\src\main\res\values-de\strings.xml"
             line="96"
@@ -1621,8 +1493,8 @@
         explanation="The &quot;n dash&quot; (\u2013, &amp;#8211;) and the &quot;m dash&quot; (\u2014, &amp;#8212;) characters are used for ranges (n dash) and breaks (m dash). Using these instead of plain hyphens can make text easier to read and your application will look more polished."
         url="https://en.wikipedia.org/wiki/Dash"
         urls="https://en.wikipedia.org/wiki/Dash"
-        errorLine1="    &lt;string name=&quot;time_input_note&quot;>Introduce la fecha, el tiempo y el descuento UTC, por ejemplo 2026-11-27T09:00+00:00. El descuento debe ser válido en la zona horaria elegida, incluidos los días de cambio del reloj.&lt;/string>"
-        errorLine2="                                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        errorLine1="    &lt;string name=&quot;time_input_note&quot;>Introduce fecha, hora y desfase UTC, por ejemplo 2026-11-27T09:00+00:00. El desfase debe ser válido en la zona elegida, incluidos los días de cambio horario.&lt;/string>"
+        errorLine2="                                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
         <location
             file="D:\App Projects\Shiftrovia\app\src\main\res\values-es-rES\strings.xml"
             line="96"
@@ -1639,8 +1511,8 @@
         explanation="The &quot;n dash&quot; (\u2013, &amp;#8211;) and the &quot;m dash&quot; (\u2014, &amp;#8212;) characters are used for ranges (n dash) and breaks (m dash). Using these instead of plain hyphens can make text easier to read and your application will look more polished."
         url="https://en.wikipedia.org/wiki/Dash"
         urls="https://en.wikipedia.org/wiki/Dash"
-        errorLine1="    &lt;string name=&quot;time_input_note&quot;>Introduce la fecha, el tiempo y el descuento UTC, por ejemplo 2026-11-27T09:00+00:00. El descuento debe ser válido en la zona horaria elegida, incluidos los días de cambio del reloj.&lt;/string>"
-        errorLine2="                                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        errorLine1="    &lt;string name=&quot;time_input_note&quot;>Introduce fecha, hora y desfase UTC, por ejemplo 2026-11-27T09:00+00:00. El desfase debe ser válido en la zona elegida, incluidos los días de cambio horario.&lt;/string>"
+        errorLine2="                                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
         <location
             file="D:\App Projects\Shiftrovia\app\src\main\res\values-es-rMX\strings.xml"
             line="96"
@@ -1657,8 +1529,8 @@
         explanation="The &quot;n dash&quot; (\u2013, &amp;#8211;) and the &quot;m dash&quot; (\u2014, &amp;#8212;) characters are used for ranges (n dash) and breaks (m dash). Using these instead of plain hyphens can make text easier to read and your application will look more polished."
         url="https://en.wikipedia.org/wiki/Dash"
         urls="https://en.wikipedia.org/wiki/Dash"
-        errorLine1="    &lt;string name=&quot;time_input_note&quot;>Introduce la fecha, el tiempo y el descuento UTC, por ejemplo 2026-11-27T09:00+00:00. El descuento debe ser válido en la zona horaria elegida, incluidos los días de cambio del reloj.&lt;/string>"
-        errorLine2="                                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        errorLine1="    &lt;string name=&quot;time_input_note&quot;>Introduce fecha, hora y desfase UTC, por ejemplo 2026-11-27T09:00+00:00. El desfase debe ser válido en la zona elegida, incluidos los días de cambio horario.&lt;/string>"
+        errorLine2="                                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
         <location
             file="D:\App Projects\Shiftrovia\app\src\main\res\values-es\strings.xml"
             line="96"
@@ -1675,8 +1547,8 @@
         explanation="The &quot;n dash&quot; (\u2013, &amp;#8211;) and the &quot;m dash&quot; (\u2014, &amp;#8212;) characters are used for ranges (n dash) and breaks (m dash). Using these instead of plain hyphens can make text easier to read and your application will look more polished."
         url="https://en.wikipedia.org/wiki/Dash"
         urls="https://en.wikipedia.org/wiki/Dash"
-        errorLine1="    &lt;string name=&quot;time_input_note&quot;>Entrez la date, l\&apos;heure et l\&apos;offset UTC, par exemple 2026-11-27T09:00+00:00. L\&apos;offset doit être valide dans votre zone de temps choisie, y compris les jours de changement d\&apos;heure.&lt;/string>"
-        errorLine2="                                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        errorLine1="    &lt;string name=&quot;time_input_note&quot;>Saisissez date, heure et décalage UTC, par exemple 2026-11-27T09:00+00:00. Le décalage doit être valide dans le fuseau choisi, y compris les jours de changement d’heure.&lt;/string>"
+        errorLine2="                                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
         <location
             file="D:\App Projects\Shiftrovia\app\src\main\res\values-fr-rCA\strings.xml"
             line="96"
@@ -1693,8 +1565,8 @@
         explanation="The &quot;n dash&quot; (\u2013, &amp;#8211;) and the &quot;m dash&quot; (\u2014, &amp;#8212;) characters are used for ranges (n dash) and breaks (m dash). Using these instead of plain hyphens can make text easier to read and your application will look more polished."
         url="https://en.wikipedia.org/wiki/Dash"
         urls="https://en.wikipedia.org/wiki/Dash"
-        errorLine1="    &lt;string name=&quot;time_input_note&quot;>Entrez la date, l\&apos;heure et l\&apos;offset UTC, par exemple 2026-11-27T09:00+00:00. L\&apos;offset doit être valide dans votre zone de temps choisie, y compris les jours de changement d\&apos;heure.&lt;/string>"
-        errorLine2="                                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        errorLine1="    &lt;string name=&quot;time_input_note&quot;>Saisissez date, heure et décalage UTC, par exemple 2026-11-27T09:00+00:00. Le décalage doit être valide dans le fuseau choisi, y compris les jours de changement d’heure.&lt;/string>"
+        errorLine2="                                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
         <location
             file="D:\App Projects\Shiftrovia\app\src\main\res\values-fr-rFR\strings.xml"
             line="96"
@@ -1711,8 +1583,8 @@
         explanation="The &quot;n dash&quot; (\u2013, &amp;#8211;) and the &quot;m dash&quot; (\u2014, &amp;#8212;) characters are used for ranges (n dash) and breaks (m dash). Using these instead of plain hyphens can make text easier to read and your application will look more polished."
         url="https://en.wikipedia.org/wiki/Dash"
         urls="https://en.wikipedia.org/wiki/Dash"
-        errorLine1="    &lt;string name=&quot;time_input_note&quot;>Entrez la date, l\&apos;heure et l\&apos;offset UTC, par exemple 2026-11-27T09:00+00:00. L\&apos;offset doit être valide dans votre zone de temps choisie, y compris les jours de changement d\&apos;heure.&lt;/string>"
-        errorLine2="                                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        errorLine1="    &lt;string name=&quot;time_input_note&quot;>Saisissez date, heure et décalage UTC, par exemple 2026-11-27T09:00+00:00. Le décalage doit être valide dans le fuseau choisi, y compris les jours de changement d’heure.&lt;/string>"
+        errorLine2="                                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
         <location
             file="D:\App Projects\Shiftrovia\app\src\main\res\values-fr\strings.xml"
             line="96"
@@ -1765,8 +1637,8 @@
         explanation="The &quot;n dash&quot; (\u2013, &amp;#8211;) and the &quot;m dash&quot; (\u2014, &amp;#8212;) characters are used for ranges (n dash) and breaks (m dash). Using these instead of plain hyphens can make text easier to read and your application will look more polished."
         url="https://en.wikipedia.org/wiki/Dash"
         urls="https://en.wikipedia.org/wiki/Dash"
-        errorLine1="    &lt;string name=&quot;time_input_note&quot;>Inserisci la data, l\&apos;ora e l\&apos;offerta UTC, ad esempio 2026-11-27T09:00+00:00. L\&apos;offerta deve essere valida nella zona oraria scelta, compresi i giorni di cambio orario.&lt;/string>"
-        errorLine2="                                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        errorLine1="    &lt;string name=&quot;time_input_note&quot;>Inserisci data, ora e scostamento UTC, ad esempio 2026-11-27T09:00+00:00. Lo scostamento deve essere valido nel fuso scelto, anche nei giorni di cambio dell’ora.&lt;/string>"
+        errorLine2="                                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
         <location
             file="D:\App Projects\Shiftrovia\app\src\main\res\values-it\strings.xml"
             line="96"
@@ -1783,8 +1655,8 @@
         explanation="The &quot;n dash&quot; (\u2013, &amp;#8211;) and the &quot;m dash&quot; (\u2014, &amp;#8212;) characters are used for ranges (n dash) and breaks (m dash). Using these instead of plain hyphens can make text easier to read and your application will look more polished."
         url="https://en.wikipedia.org/wiki/Dash"
         urls="https://en.wikipedia.org/wiki/Dash"
-        errorLine1="    &lt;string name=&quot;time_input_note&quot;>日付、時間、UTCの割引を入力する、例えば2026-11-27T09:00+00:00. 割引は、時計交換日を含む、選択した時間帯で有効でなければなりません。&lt;/string>"
-        errorLine2="                                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        errorLine1="    &lt;string name=&quot;time_input_note&quot;>日付、時刻、UTCオフセットを入力します。例：2026-11-27T09:00+00:00。夏時間の切替日も含め、選んだタイムゾーンで有効なオフセットを指定してください。&lt;/string>"
+        errorLine2="                                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
         <location
             file="D:\App Projects\Shiftrovia\app\src\main\res\values-ja\strings.xml"
             line="96"
@@ -1819,8 +1691,8 @@
         explanation="The &quot;n dash&quot; (\u2013, &amp;#8211;) and the &quot;m dash&quot; (\u2014, &amp;#8212;) characters are used for ranges (n dash) and breaks (m dash). Using these instead of plain hyphens can make text easier to read and your application will look more polished."
         url="https://en.wikipedia.org/wiki/Dash"
         urls="https://en.wikipedia.org/wiki/Dash"
-        errorLine1="    &lt;string name=&quot;time_input_note&quot;>Voer datum, tijd en UTC offset, bijvoorbeeld 2026-11-27T09:00+00:00. De offset moet geldig zijn in uw gekozen tijdzone, inclusief horloge-wisselingdagen.&lt;/string>"
-        errorLine2="                                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        errorLine1="    &lt;string name=&quot;time_input_note&quot;>Voer datum, tijd en UTC-offset in, bijvoorbeeld 2026-11-27T09:00+00:00. De offset moet geldig zijn in je gekozen tijdzone, ook op dagen met een tijdsomstelling.&lt;/string>"
+        errorLine2="                                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
         <location
             file="D:\App Projects\Shiftrovia\app\src\main\res\values-nl\strings.xml"
             line="96"
@@ -1837,8 +1709,8 @@
         explanation="The &quot;n dash&quot; (\u2013, &amp;#8211;) and the &quot;m dash&quot; (\u2014, &amp;#8212;) characters are used for ranges (n dash) and breaks (m dash). Using these instead of plain hyphens can make text easier to read and your application will look more polished."
         url="https://en.wikipedia.org/wiki/Dash"
         urls="https://en.wikipedia.org/wiki/Dash"
-        errorLine1="    &lt;string name=&quot;time_input_note&quot;>Wprowadź datę, godzinę i opłatę UTC, na przykład 2026-11-27T09:00+00:00. Opłata musi być ważna w wybranej strefie czasowej, w tym w dniach wymiany zegara.&lt;/string>"
-        errorLine2="                                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        errorLine1="    &lt;string name=&quot;time_input_note&quot;>Wpisz datę, godzinę i przesunięcie UTC, np. 2026-11-27T09:00+00:00. Przesunięcie musi być poprawne w wybranej strefie, także w dni zmiany czasu.&lt;/string>"
+        errorLine2="                                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
         <location
             file="D:\App Projects\Shiftrovia\app\src\main\res\values-pl\strings.xml"
             line="96"
@@ -1855,8 +1727,8 @@
         explanation="The &quot;n dash&quot; (\u2013, &amp;#8211;) and the &quot;m dash&quot; (\u2014, &amp;#8212;) characters are used for ranges (n dash) and breaks (m dash). Using these instead of plain hyphens can make text easier to read and your application will look more polished."
         url="https://en.wikipedia.org/wiki/Dash"
         urls="https://en.wikipedia.org/wiki/Dash"
-        errorLine1="    &lt;string name=&quot;time_input_note&quot;>Entre data, hora e despesas UTC, por exemplo 2026-11-27T09:00+00:00. O despeso deve ser válido na sua zona horária escolhida, incluindo dias de mudança de hora.&lt;/string>"
-        errorLine2="                                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        errorLine1="    &lt;string name=&quot;time_input_note&quot;>Insira data, hora e deslocamento UTC, por exemplo 2026-11-27T09:00+00:00. O deslocamento deve ser válido no fuso escolhido, inclusive em dias de mudança de horário.&lt;/string>"
+        errorLine2="                                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
         <location
             file="D:\App Projects\Shiftrovia\app\src\main\res\values-pt-rBR\strings.xml"
             line="96"
@@ -1873,8 +1745,8 @@
         explanation="The &quot;n dash&quot; (\u2013, &amp;#8211;) and the &quot;m dash&quot; (\u2014, &amp;#8212;) characters are used for ranges (n dash) and breaks (m dash). Using these instead of plain hyphens can make text easier to read and your application will look more polished."
         url="https://en.wikipedia.org/wiki/Dash"
         urls="https://en.wikipedia.org/wiki/Dash"
-        errorLine1="    &lt;string name=&quot;time_input_note&quot;>Entre data, hora e despesas UTC, por exemplo 2026-11-27T09:00+00:00. O despeso deve ser válido na sua zona horária escolhida, incluindo dias de mudança de hora.&lt;/string>"
-        errorLine2="                                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        errorLine1="    &lt;string name=&quot;time_input_note&quot;>Introduza data, hora e desvio UTC, por exemplo 2026-11-27T09:00+00:00. O desvio deve ser válido no fuso escolhido, incluindo dias de mudança de hora.&lt;/string>"
+        errorLine2="                                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
         <location
             file="D:\App Projects\Shiftrovia\app\src\main\res\values-pt-rPT\strings.xml"
             line="96"
@@ -1891,8 +1763,8 @@
         explanation="The &quot;n dash&quot; (\u2013, &amp;#8211;) and the &quot;m dash&quot; (\u2014, &amp;#8212;) characters are used for ranges (n dash) and breaks (m dash). Using these instead of plain hyphens can make text easier to read and your application will look more polished."
         url="https://en.wikipedia.org/wiki/Dash"
         urls="https://en.wikipedia.org/wiki/Dash"
-        errorLine1="    &lt;string name=&quot;time_input_note&quot;>Ange datum, tid och UTC-avset, till exempel 2026-11-27T09:00+00:00. Avsetet måste vara giltigt i din valda tidszon, inklusive klockan bytesdagar.&lt;/string>"
-        errorLine2="                                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        errorLine1="    &lt;string name=&quot;time_input_note&quot;>Ange datum, tid och UTC-förskjutning, till exempel 2026-11-27T09:00+00:00. Förskjutningen måste vara giltig i vald tidszon, även vid tidsomställning.&lt;/string>"
+        errorLine2="                                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
         <location
             file="D:\App Projects\Shiftrovia\app\src\main\res\values-sv\strings.xml"
             line="96"
@@ -2017,222 +1889,6 @@
         explanation="The &quot;n dash&quot; (\u2013, &amp;#8211;) and the &quot;m dash&quot; (\u2014, &amp;#8212;) characters are used for ranges (n dash) and breaks (m dash). Using these instead of plain hyphens can make text easier to read and your application will look more polished."
         url="https://en.wikipedia.org/wiki/Dash"
         urls="https://en.wikipedia.org/wiki/Dash"
-        errorLine1="    &lt;string name=&quot;assistant_draft_help&quot;>Utilice una fecha ISO (YYYY-MM-DD) o una palabra local sin ambigüedad ayer/hoy/mayo, más dos veces 24 horas: 2026-11-27 09:00–17:00. Este extractor local no entiende instrucciones arbitrarias, pausas, pagos o opciones de empleador.&lt;/string>"
-        errorLine2="                                        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
-        <location
-            file="D:\App Projects\Shiftrovia\app\src\main\res\values-b+es+419\strings.xml"
-            line="346"
-            column="41"/>
-    </issue>
-
-    <issue
-        id="TypographyDashes"
-        severity="Warning"
-        message="Replace &quot;-&quot; with an &quot;en dash&quot; character (–, &amp;#8211;) ?"
-        category="Usability:Typography"
-        priority="5"
-        summary="Hyphen can be replaced with dash"
-        explanation="The &quot;n dash&quot; (\u2013, &amp;#8211;) and the &quot;m dash&quot; (\u2014, &amp;#8212;) characters are used for ranges (n dash) and breaks (m dash). Using these instead of plain hyphens can make text easier to read and your application will look more polished."
-        url="https://en.wikipedia.org/wiki/Dash"
-        urls="https://en.wikipedia.org/wiki/Dash"
-        errorLine1="    &lt;string name=&quot;assistant_draft_help&quot;>Verwenden Sie eine ISO-Date (YYYY-MM-DD) oder ein unzweifelhaftes lokales Wort gestern/today/tomorrow, plus zwei 24-Stunden-Träume: 2026-11-27 09:00–17:00. Dieser lokales Extraktor versteht keine arbiträren Anweisungen, Pausen, Zahlungen oder Arbeitgeber-Wahlungen.&lt;/string>"
-        errorLine2="                                        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
-        <location
-            file="D:\App Projects\Shiftrovia\app\src\main\res\values-de\strings.xml"
-            line="346"
-            column="41"/>
-    </issue>
-
-    <issue
-        id="TypographyDashes"
-        severity="Warning"
-        message="Replace &quot;-&quot; with an &quot;en dash&quot; character (–, &amp;#8211;) ?"
-        category="Usability:Typography"
-        priority="5"
-        summary="Hyphen can be replaced with dash"
-        explanation="The &quot;n dash&quot; (\u2013, &amp;#8211;) and the &quot;m dash&quot; (\u2014, &amp;#8212;) characters are used for ranges (n dash) and breaks (m dash). Using these instead of plain hyphens can make text easier to read and your application will look more polished."
-        url="https://en.wikipedia.org/wiki/Dash"
-        urls="https://en.wikipedia.org/wiki/Dash"
-        errorLine1="    &lt;string name=&quot;assistant_draft_help&quot;>Use one ISO date (YYYY-MM-DD) or an unambiguous local yesterday/today/tomorrow word, plus two 24-hour times: 2026-11-27 09:00–17:00. This local extractor does not understand arbitrary instructions, breaks, pay or employer choices.&lt;/string>"
-        errorLine2="                                        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
-        <location
-            file="D:\App Projects\Shiftrovia\app\src\main\res\values-en-rAU\strings.xml"
-            line="346"
-            column="41"/>
-    </issue>
-
-    <issue
-        id="TypographyDashes"
-        severity="Warning"
-        message="Replace &quot;-&quot; with an &quot;en dash&quot; character (–, &amp;#8211;) ?"
-        category="Usability:Typography"
-        priority="5"
-        summary="Hyphen can be replaced with dash"
-        explanation="The &quot;n dash&quot; (\u2013, &amp;#8211;) and the &quot;m dash&quot; (\u2014, &amp;#8212;) characters are used for ranges (n dash) and breaks (m dash). Using these instead of plain hyphens can make text easier to read and your application will look more polished."
-        url="https://en.wikipedia.org/wiki/Dash"
-        urls="https://en.wikipedia.org/wiki/Dash"
-        errorLine1="    &lt;string name=&quot;assistant_draft_help&quot;>Use one ISO date (YYYY-MM-DD) or an unambiguous local yesterday/today/tomorrow word, plus two 24-hour times: 2026-11-27 09:00–17:00. This local extractor does not understand arbitrary instructions, breaks, pay or employer choices.&lt;/string>"
-        errorLine2="                                        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
-        <location
-            file="D:\App Projects\Shiftrovia\app\src\main\res\values-en-rGB\strings.xml"
-            line="346"
-            column="41"/>
-    </issue>
-
-    <issue
-        id="TypographyDashes"
-        severity="Warning"
-        message="Replace &quot;-&quot; with an &quot;en dash&quot; character (–, &amp;#8211;) ?"
-        category="Usability:Typography"
-        priority="5"
-        summary="Hyphen can be replaced with dash"
-        explanation="The &quot;n dash&quot; (\u2013, &amp;#8211;) and the &quot;m dash&quot; (\u2014, &amp;#8212;) characters are used for ranges (n dash) and breaks (m dash). Using these instead of plain hyphens can make text easier to read and your application will look more polished."
-        url="https://en.wikipedia.org/wiki/Dash"
-        urls="https://en.wikipedia.org/wiki/Dash"
-        errorLine1="    &lt;string name=&quot;assistant_draft_help&quot;>Use one ISO date (YYYY-MM-DD) or an unambiguous local yesterday/today/tomorrow word, plus two 24-hour times: 2026-11-27 09:00–17:00. This local extractor does not understand arbitrary instructions, breaks, pay or employer choices.&lt;/string>"
-        errorLine2="                                        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
-        <location
-            file="D:\App Projects\Shiftrovia\app\src\main\res\values-en-rIN\strings.xml"
-            line="346"
-            column="41"/>
-    </issue>
-
-    <issue
-        id="TypographyDashes"
-        severity="Warning"
-        message="Replace &quot;-&quot; with an &quot;en dash&quot; character (–, &amp;#8211;) ?"
-        category="Usability:Typography"
-        priority="5"
-        summary="Hyphen can be replaced with dash"
-        explanation="The &quot;n dash&quot; (\u2013, &amp;#8211;) and the &quot;m dash&quot; (\u2014, &amp;#8212;) characters are used for ranges (n dash) and breaks (m dash). Using these instead of plain hyphens can make text easier to read and your application will look more polished."
-        url="https://en.wikipedia.org/wiki/Dash"
-        urls="https://en.wikipedia.org/wiki/Dash"
-        errorLine1="    &lt;string name=&quot;assistant_draft_help&quot;>Use one ISO date (YYYY-MM-DD) or an unambiguous local yesterday/today/tomorrow word, plus two 24-hour times: 2026-11-27 09:00–17:00. This local extractor does not understand arbitrary instructions, breaks, pay or employer choices.&lt;/string>"
-        errorLine2="                                        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
-        <location
-            file="D:\App Projects\Shiftrovia\app\src\main\res\values-en-rUS\strings.xml"
-            line="346"
-            column="41"/>
-    </issue>
-
-    <issue
-        id="TypographyDashes"
-        severity="Warning"
-        message="Replace &quot;-&quot; with an &quot;en dash&quot; character (–, &amp;#8211;) ?"
-        category="Usability:Typography"
-        priority="5"
-        summary="Hyphen can be replaced with dash"
-        explanation="The &quot;n dash&quot; (\u2013, &amp;#8211;) and the &quot;m dash&quot; (\u2014, &amp;#8212;) characters are used for ranges (n dash) and breaks (m dash). Using these instead of plain hyphens can make text easier to read and your application will look more polished."
-        url="https://en.wikipedia.org/wiki/Dash"
-        urls="https://en.wikipedia.org/wiki/Dash"
-        errorLine1="    &lt;string name=&quot;assistant_draft_help&quot;>Utilice una fecha ISO (YYYY-MM-DD) o una palabra local sin ambigüedad ayer/hoy/mayo, más dos veces 24 horas: 2026-11-27 09:00–17:00. Este extractor local no entiende instrucciones arbitrarias, pausas, pagos o opciones de empleador.&lt;/string>"
-        errorLine2="                                        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
-        <location
-            file="D:\App Projects\Shiftrovia\app\src\main\res\values-es-rES\strings.xml"
-            line="346"
-            column="41"/>
-    </issue>
-
-    <issue
-        id="TypographyDashes"
-        severity="Warning"
-        message="Replace &quot;-&quot; with an &quot;en dash&quot; character (–, &amp;#8211;) ?"
-        category="Usability:Typography"
-        priority="5"
-        summary="Hyphen can be replaced with dash"
-        explanation="The &quot;n dash&quot; (\u2013, &amp;#8211;) and the &quot;m dash&quot; (\u2014, &amp;#8212;) characters are used for ranges (n dash) and breaks (m dash). Using these instead of plain hyphens can make text easier to read and your application will look more polished."
-        url="https://en.wikipedia.org/wiki/Dash"
-        urls="https://en.wikipedia.org/wiki/Dash"
-        errorLine1="    &lt;string name=&quot;assistant_draft_help&quot;>Utilice una fecha ISO (YYYY-MM-DD) o una palabra local sin ambigüedad ayer/hoy/mayo, más dos veces 24 horas: 2026-11-27 09:00–17:00. Este extractor local no entiende instrucciones arbitrarias, pausas, pagos o opciones de empleador.&lt;/string>"
-        errorLine2="                                        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
-        <location
-            file="D:\App Projects\Shiftrovia\app\src\main\res\values-es-rMX\strings.xml"
-            line="346"
-            column="41"/>
-    </issue>
-
-    <issue
-        id="TypographyDashes"
-        severity="Warning"
-        message="Replace &quot;-&quot; with an &quot;en dash&quot; character (–, &amp;#8211;) ?"
-        category="Usability:Typography"
-        priority="5"
-        summary="Hyphen can be replaced with dash"
-        explanation="The &quot;n dash&quot; (\u2013, &amp;#8211;) and the &quot;m dash&quot; (\u2014, &amp;#8212;) characters are used for ranges (n dash) and breaks (m dash). Using these instead of plain hyphens can make text easier to read and your application will look more polished."
-        url="https://en.wikipedia.org/wiki/Dash"
-        urls="https://en.wikipedia.org/wiki/Dash"
-        errorLine1="    &lt;string name=&quot;assistant_draft_help&quot;>Utilice una fecha ISO (YYYY-MM-DD) o una palabra local sin ambigüedad ayer/hoy/mayo, más dos veces 24 horas: 2026-11-27 09:00–17:00. Este extractor local no entiende instrucciones arbitrarias, pausas, pagos o opciones de empleador.&lt;/string>"
-        errorLine2="                                        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
-        <location
-            file="D:\App Projects\Shiftrovia\app\src\main\res\values-es\strings.xml"
-            line="346"
-            column="41"/>
-    </issue>
-
-    <issue
-        id="TypographyDashes"
-        severity="Warning"
-        message="Replace &quot;-&quot; with an &quot;en dash&quot; character (–, &amp;#8211;) ?"
-        category="Usability:Typography"
-        priority="5"
-        summary="Hyphen can be replaced with dash"
-        explanation="The &quot;n dash&quot; (\u2013, &amp;#8211;) and the &quot;m dash&quot; (\u2014, &amp;#8212;) characters are used for ranges (n dash) and breaks (m dash). Using these instead of plain hyphens can make text easier to read and your application will look more polished."
-        url="https://en.wikipedia.org/wiki/Dash"
-        urls="https://en.wikipedia.org/wiki/Dash"
-        errorLine1="    &lt;string name=&quot;assistant_draft_help&quot;>Utilisez une date ISO (YYYY-MM-DD) ou un mot local sans ambiguïté hier/journée/main, plus deux fois 24 heures: 2026-11-27 09:00-17:00. Cet extracteur local ne comprend pas les instructions arbitraires, les interruptions, les paiements ou les choix de l\&apos;employeur.&lt;/string>"
-        errorLine2="                                        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
-        <location
-            file="D:\App Projects\Shiftrovia\app\src\main\res\values-fr-rCA\strings.xml"
-            line="346"
-            column="41"/>
-    </issue>
-
-    <issue
-        id="TypographyDashes"
-        severity="Warning"
-        message="Replace &quot;-&quot; with an &quot;en dash&quot; character (–, &amp;#8211;) ?"
-        category="Usability:Typography"
-        priority="5"
-        summary="Hyphen can be replaced with dash"
-        explanation="The &quot;n dash&quot; (\u2013, &amp;#8211;) and the &quot;m dash&quot; (\u2014, &amp;#8212;) characters are used for ranges (n dash) and breaks (m dash). Using these instead of plain hyphens can make text easier to read and your application will look more polished."
-        url="https://en.wikipedia.org/wiki/Dash"
-        urls="https://en.wikipedia.org/wiki/Dash"
-        errorLine1="    &lt;string name=&quot;assistant_draft_help&quot;>Utilisez une date ISO (YYYY-MM-DD) ou un mot local sans ambiguïté hier/journée/main, plus deux fois 24 heures: 2026-11-27 09:00-17:00. Cet extracteur local ne comprend pas les instructions arbitraires, les interruptions, les paiements ou les choix de l\&apos;employeur.&lt;/string>"
-        errorLine2="                                        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
-        <location
-            file="D:\App Projects\Shiftrovia\app\src\main\res\values-fr-rFR\strings.xml"
-            line="346"
-            column="41"/>
-    </issue>
-
-    <issue
-        id="TypographyDashes"
-        severity="Warning"
-        message="Replace &quot;-&quot; with an &quot;en dash&quot; character (–, &amp;#8211;) ?"
-        category="Usability:Typography"
-        priority="5"
-        summary="Hyphen can be replaced with dash"
-        explanation="The &quot;n dash&quot; (\u2013, &amp;#8211;) and the &quot;m dash&quot; (\u2014, &amp;#8212;) characters are used for ranges (n dash) and breaks (m dash). Using these instead of plain hyphens can make text easier to read and your application will look more polished."
-        url="https://en.wikipedia.org/wiki/Dash"
-        urls="https://en.wikipedia.org/wiki/Dash"
-        errorLine1="    &lt;string name=&quot;assistant_draft_help&quot;>Utilisez une date ISO (YYYY-MM-DD) ou un mot local sans ambiguïté hier/journée/main, plus deux fois 24 heures: 2026-11-27 09:00-17:00. Cet extracteur local ne comprend pas les instructions arbitraires, les interruptions, les paiements ou les choix de l\&apos;employeur.&lt;/string>"
-        errorLine2="                                        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
-        <location
-            file="D:\App Projects\Shiftrovia\app\src\main\res\values-fr\strings.xml"
-            line="346"
-            column="41"/>
-    </issue>
-
-    <issue
-        id="TypographyDashes"
-        severity="Warning"
-        message="Replace &quot;-&quot; with an &quot;en dash&quot; character (–, &amp;#8211;) ?"
-        category="Usability:Typography"
-        priority="5"
-        summary="Hyphen can be replaced with dash"
-        explanation="The &quot;n dash&quot; (\u2013, &amp;#8211;) and the &quot;m dash&quot; (\u2014, &amp;#8212;) characters are used for ranges (n dash) and breaks (m dash). Using these instead of plain hyphens can make text easier to read and your application will look more polished."
-        url="https://en.wikipedia.org/wiki/Dash"
-        urls="https://en.wikipedia.org/wiki/Dash"
         errorLine1="    &lt;string name=&quot;assistant_draft_help&quot;>एक आईएसओ तारीख (YYYY-MM-DD) या एक अस्पष्ट स्थानीय कल / आज / कल शब्द का उपयोग करें, प्लस दो 24 घंटे के समय: 2026-11-27 09:00-17:00. यह स्थानीय निकालने वाला स्वाभाविक निर्देशों, ब्रेक, भुगतान या नियोक्ता विकल्पों को नहीं समझता है।&lt;/string>"
         errorLine2="                                        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
         <location
@@ -2269,136 +1925,10 @@
         explanation="The &quot;n dash&quot; (\u2013, &amp;#8211;) and the &quot;m dash&quot; (\u2014, &amp;#8212;) characters are used for ranges (n dash) and breaks (m dash). Using these instead of plain hyphens can make text easier to read and your application will look more polished."
         url="https://en.wikipedia.org/wiki/Dash"
         urls="https://en.wikipedia.org/wiki/Dash"
-        errorLine1="    &lt;string name=&quot;assistant_draft_help&quot;>Utilizzare una data ISO (YYYY-MM-DD) o un\&apos;indifferenza locale ieri/oggi/domani, più due volte 24 ore: 2026-11-27 09:00-17:00. Questo estrattore locale non capisce istruzioni arbitrari, interruzioni, pagamenti o scelte di datore di lavoro.&lt;/string>"
-        errorLine2="                                        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
-        <location
-            file="D:\App Projects\Shiftrovia\app\src\main\res\values-it\strings.xml"
-            line="346"
-            column="41"/>
-    </issue>
-
-    <issue
-        id="TypographyDashes"
-        severity="Warning"
-        message="Replace &quot;-&quot; with an &quot;en dash&quot; character (–, &amp;#8211;) ?"
-        category="Usability:Typography"
-        priority="5"
-        summary="Hyphen can be replaced with dash"
-        explanation="The &quot;n dash&quot; (\u2013, &amp;#8211;) and the &quot;m dash&quot; (\u2014, &amp;#8212;) characters are used for ranges (n dash) and breaks (m dash). Using these instead of plain hyphens can make text easier to read and your application will look more polished."
-        url="https://en.wikipedia.org/wiki/Dash"
-        urls="https://en.wikipedia.org/wiki/Dash"
-        errorLine1="    &lt;string name=&quot;assistant_draft_help&quot;>1つのISO日付(YYYY-MM-DD)または無論の地元の昨日/今日の/明日の単語、加えて2回24時間:2026-11-27 09:00–17:00 この地元の抽出者は、任意の指示、休憩、給料、または雇用主の選択を理解していません。&lt;/string>"
-        errorLine2="                                        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
-        <location
-            file="D:\App Projects\Shiftrovia\app\src\main\res\values-ja\strings.xml"
-            line="346"
-            column="41"/>
-    </issue>
-
-    <issue
-        id="TypographyDashes"
-        severity="Warning"
-        message="Replace &quot;-&quot; with an &quot;en dash&quot; character (–, &amp;#8211;) ?"
-        category="Usability:Typography"
-        priority="5"
-        summary="Hyphen can be replaced with dash"
-        explanation="The &quot;n dash&quot; (\u2013, &amp;#8211;) and the &quot;m dash&quot; (\u2014, &amp;#8212;) characters are used for ranges (n dash) and breaks (m dash). Using these instead of plain hyphens can make text easier to read and your application will look more polished."
-        url="https://en.wikipedia.org/wiki/Dash"
-        urls="https://en.wikipedia.org/wiki/Dash"
         errorLine1="    &lt;string name=&quot;assistant_draft_help&quot;>하나의 ISO 날짜 (YYYY-MM-DD) 또는 어제 / 오늘 / 내일의 무관심한 지역 단어를 사용하고, 24 시간 시간 : 2026-11-27 09:00 - 17:00.이 지역 추출기는 자발적인 지침, 휴식, 지불 또는 고용주 선택을 이해하지 못합니다.&lt;/string>"
         errorLine2="                                        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
         <location
             file="D:\App Projects\Shiftrovia\app\src\main\res\values-ko\strings.xml"
-            line="346"
-            column="41"/>
-    </issue>
-
-    <issue
-        id="TypographyDashes"
-        severity="Warning"
-        message="Replace &quot;-&quot; with an &quot;en dash&quot; character (–, &amp;#8211;) ?"
-        category="Usability:Typography"
-        priority="5"
-        summary="Hyphen can be replaced with dash"
-        explanation="The &quot;n dash&quot; (\u2013, &amp;#8211;) and the &quot;m dash&quot; (\u2014, &amp;#8212;) characters are used for ranges (n dash) and breaks (m dash). Using these instead of plain hyphens can make text easier to read and your application will look more polished."
-        url="https://en.wikipedia.org/wiki/Dash"
-        urls="https://en.wikipedia.org/wiki/Dash"
-        errorLine1="    &lt;string name=&quot;assistant_draft_help&quot;>Gebruik één ISO-datum (YYYY-MM-DD) of een onduidelijk lokale woorden gisteren/dag/winter, plus twee 24-uurs: 2026-11-27 09:00-17:00. Deze lokale extractor begrijpt niet arbitrarische instructies, pauzes, betaling of werkgevers keuzes.&lt;/string>"
-        errorLine2="                                        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
-        <location
-            file="D:\App Projects\Shiftrovia\app\src\main\res\values-nl\strings.xml"
-            line="346"
-            column="41"/>
-    </issue>
-
-    <issue
-        id="TypographyDashes"
-        severity="Warning"
-        message="Replace &quot;-&quot; with an &quot;en dash&quot; character (–, &amp;#8211;) ?"
-        category="Usability:Typography"
-        priority="5"
-        summary="Hyphen can be replaced with dash"
-        explanation="The &quot;n dash&quot; (\u2013, &amp;#8211;) and the &quot;m dash&quot; (\u2014, &amp;#8212;) characters are used for ranges (n dash) and breaks (m dash). Using these instead of plain hyphens can make text easier to read and your application will look more polished."
-        url="https://en.wikipedia.org/wiki/Dash"
-        urls="https://en.wikipedia.org/wiki/Dash"
-        errorLine1="    &lt;string name=&quot;assistant_draft_help&quot;>Użyj jednej daty ISO (YYYY-MM-DD) lub niepodległego lokalnego słowa wczoraj / dziś / jutro, plus dwa 24-godzinne razy: 2026-11-27 09:00 - 17:00.&lt;/string>"
-        errorLine2="                                        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
-        <location
-            file="D:\App Projects\Shiftrovia\app\src\main\res\values-pl\strings.xml"
-            line="346"
-            column="41"/>
-    </issue>
-
-    <issue
-        id="TypographyDashes"
-        severity="Warning"
-        message="Replace &quot;-&quot; with an &quot;en dash&quot; character (–, &amp;#8211;) ?"
-        category="Usability:Typography"
-        priority="5"
-        summary="Hyphen can be replaced with dash"
-        explanation="The &quot;n dash&quot; (\u2013, &amp;#8211;) and the &quot;m dash&quot; (\u2014, &amp;#8212;) characters are used for ranges (n dash) and breaks (m dash). Using these instead of plain hyphens can make text easier to read and your application will look more polished."
-        url="https://en.wikipedia.org/wiki/Dash"
-        urls="https://en.wikipedia.org/wiki/Dash"
-        errorLine1="    &lt;string name=&quot;assistant_draft_help&quot;>Use uma data ISO (YYYY-MM-DD) ou uma palavra local sem dúvida ontem/avô/moriz, mais duas vezes 24 horas: 2026-11-27 09:00-17:00. Este extractor local não entende instruções arbitrárias, pausas, pagamentos ou escolhas do empregador.&lt;/string>"
-        errorLine2="                                        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
-        <location
-            file="D:\App Projects\Shiftrovia\app\src\main\res\values-pt-rBR\strings.xml"
-            line="346"
-            column="41"/>
-    </issue>
-
-    <issue
-        id="TypographyDashes"
-        severity="Warning"
-        message="Replace &quot;-&quot; with an &quot;en dash&quot; character (–, &amp;#8211;) ?"
-        category="Usability:Typography"
-        priority="5"
-        summary="Hyphen can be replaced with dash"
-        explanation="The &quot;n dash&quot; (\u2013, &amp;#8211;) and the &quot;m dash&quot; (\u2014, &amp;#8212;) characters are used for ranges (n dash) and breaks (m dash). Using these instead of plain hyphens can make text easier to read and your application will look more polished."
-        url="https://en.wikipedia.org/wiki/Dash"
-        urls="https://en.wikipedia.org/wiki/Dash"
-        errorLine1="    &lt;string name=&quot;assistant_draft_help&quot;>Use uma data ISO (YYYY-MM-DD) ou uma palavra local sem dúvida ontem/avô/moriz, mais duas vezes 24 horas: 2026-11-27 09:00-17:00. Este extractor local não entende instruções arbitrárias, pausas, pagamentos ou escolhas do empregador.&lt;/string>"
-        errorLine2="                                        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
-        <location
-            file="D:\App Projects\Shiftrovia\app\src\main\res\values-pt-rPT\strings.xml"
-            line="346"
-            column="41"/>
-    </issue>
-
-    <issue
-        id="TypographyDashes"
-        severity="Warning"
-        message="Replace &quot;-&quot; with an &quot;en dash&quot; character (–, &amp;#8211;) ?"
-        category="Usability:Typography"
-        priority="5"
-        summary="Hyphen can be replaced with dash"
-        explanation="The &quot;n dash&quot; (\u2013, &amp;#8211;) and the &quot;m dash&quot; (\u2014, &amp;#8212;) characters are used for ranges (n dash) and breaks (m dash). Using these instead of plain hyphens can make text easier to read and your application will look more polished."
-        url="https://en.wikipedia.org/wiki/Dash"
-        urls="https://en.wikipedia.org/wiki/Dash"
-        errorLine1="    &lt;string name=&quot;assistant_draft_help&quot;>Använd en ISO-datum (YYYY-MM-DD) eller ett obestridligt lokalt ord igår/dag/imorgon, plus två 24-timmars gånger: 2026-11-27 09:00–17:00. Denna lokala extraktor förstår inte arbitrariska instruktioner, avbrott, lön eller arbetsgivarval.&lt;/string>"
-        errorLine2="                                        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
-        <location
-            file="D:\App Projects\Shiftrovia\app\src\main\res\values-sv\strings.xml"
             line="346"
             column="41"/>
     </issue>
@@ -2453,24 +1983,6 @@
         errorLine2="                                        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
         <location
             file="D:\App Projects\Shiftrovia\app\src\main\res\values-zh-rTW\strings.xml"
-            line="346"
-            column="41"/>
-    </issue>
-
-    <issue
-        id="TypographyDashes"
-        severity="Warning"
-        message="Replace &quot;-&quot; with an &quot;en dash&quot; character (–, &amp;#8211;) ?"
-        category="Usability:Typography"
-        priority="5"
-        summary="Hyphen can be replaced with dash"
-        explanation="The &quot;n dash&quot; (\u2013, &amp;#8211;) and the &quot;m dash&quot; (\u2014, &amp;#8212;) characters are used for ranges (n dash) and breaks (m dash). Using these instead of plain hyphens can make text easier to read and your application will look more polished."
-        url="https://en.wikipedia.org/wiki/Dash"
-        urls="https://en.wikipedia.org/wiki/Dash"
-        errorLine1="    &lt;string name=&quot;assistant_draft_help&quot;>Use one ISO date (YYYY-MM-DD) or an unambiguous local yesterday/today/tomorrow word, plus two 24-hour times: 2026-11-27 09:00–17:00. This local extractor does not understand arbitrary instructions, breaks, pay or employer choices.&lt;/string>"
-        errorLine2="                                        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
-        <location
-            file="D:\App Projects\Shiftrovia\app\src\main\res\values\strings.xml"
             line="346"
             column="41"/>
     </issue>
@@ -2557,150 +2069,6 @@
         explanation="The &quot;n dash&quot; (\u2013, &amp;#8211;) and the &quot;m dash&quot; (\u2014, &amp;#8212;) characters are used for ranges (n dash) and breaks (m dash). Using these instead of plain hyphens can make text easier to read and your application will look more polished."
         url="https://en.wikipedia.org/wiki/Dash"
         urls="https://en.wikipedia.org/wiki/Dash"
-        errorLine1="    &lt;string name=&quot;workload_daily_hour&quot;>Hora de recuerdos diarias (0-23)&lt;/string>"
-        errorLine2="                                       ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
-        <location
-            file="D:\App Projects\Shiftrovia\app\src\main\res\values-b+es+419\strings.xml"
-            line="363"
-            column="40"/>
-    </issue>
-
-    <issue
-        id="TypographyDashes"
-        severity="Warning"
-        message="Replace &quot;-&quot; with an &quot;en dash&quot; character (–, &amp;#8211;) ?"
-        category="Usability:Typography"
-        priority="5"
-        summary="Hyphen can be replaced with dash"
-        explanation="The &quot;n dash&quot; (\u2013, &amp;#8211;) and the &quot;m dash&quot; (\u2014, &amp;#8212;) characters are used for ranges (n dash) and breaks (m dash). Using these instead of plain hyphens can make text easier to read and your application will look more polished."
-        url="https://en.wikipedia.org/wiki/Dash"
-        urls="https://en.wikipedia.org/wiki/Dash"
-        errorLine1="    &lt;string name=&quot;workload_daily_hour&quot;>Tagliche Erinnerungsstunde (0-23)&lt;/string>"
-        errorLine2="                                       ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
-        <location
-            file="D:\App Projects\Shiftrovia\app\src\main\res\values-de\strings.xml"
-            line="363"
-            column="40"/>
-    </issue>
-
-    <issue
-        id="TypographyDashes"
-        severity="Warning"
-        message="Replace &quot;-&quot; with an &quot;en dash&quot; character (–, &amp;#8211;) ?"
-        category="Usability:Typography"
-        priority="5"
-        summary="Hyphen can be replaced with dash"
-        explanation="The &quot;n dash&quot; (\u2013, &amp;#8211;) and the &quot;m dash&quot; (\u2014, &amp;#8212;) characters are used for ranges (n dash) and breaks (m dash). Using these instead of plain hyphens can make text easier to read and your application will look more polished."
-        url="https://en.wikipedia.org/wiki/Dash"
-        urls="https://en.wikipedia.org/wiki/Dash"
-        errorLine1="    &lt;string name=&quot;workload_daily_hour&quot;>Hora de recuerdos diarias (0-23)&lt;/string>"
-        errorLine2="                                       ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
-        <location
-            file="D:\App Projects\Shiftrovia\app\src\main\res\values-es-rES\strings.xml"
-            line="363"
-            column="40"/>
-    </issue>
-
-    <issue
-        id="TypographyDashes"
-        severity="Warning"
-        message="Replace &quot;-&quot; with an &quot;en dash&quot; character (–, &amp;#8211;) ?"
-        category="Usability:Typography"
-        priority="5"
-        summary="Hyphen can be replaced with dash"
-        explanation="The &quot;n dash&quot; (\u2013, &amp;#8211;) and the &quot;m dash&quot; (\u2014, &amp;#8212;) characters are used for ranges (n dash) and breaks (m dash). Using these instead of plain hyphens can make text easier to read and your application will look more polished."
-        url="https://en.wikipedia.org/wiki/Dash"
-        urls="https://en.wikipedia.org/wiki/Dash"
-        errorLine1="    &lt;string name=&quot;workload_daily_hour&quot;>Hora de recuerdos diarias (0-23)&lt;/string>"
-        errorLine2="                                       ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
-        <location
-            file="D:\App Projects\Shiftrovia\app\src\main\res\values-es-rMX\strings.xml"
-            line="363"
-            column="40"/>
-    </issue>
-
-    <issue
-        id="TypographyDashes"
-        severity="Warning"
-        message="Replace &quot;-&quot; with an &quot;en dash&quot; character (–, &amp;#8211;) ?"
-        category="Usability:Typography"
-        priority="5"
-        summary="Hyphen can be replaced with dash"
-        explanation="The &quot;n dash&quot; (\u2013, &amp;#8211;) and the &quot;m dash&quot; (\u2014, &amp;#8212;) characters are used for ranges (n dash) and breaks (m dash). Using these instead of plain hyphens can make text easier to read and your application will look more polished."
-        url="https://en.wikipedia.org/wiki/Dash"
-        urls="https://en.wikipedia.org/wiki/Dash"
-        errorLine1="    &lt;string name=&quot;workload_daily_hour&quot;>Hora de recuerdos diarias (0-23)&lt;/string>"
-        errorLine2="                                       ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
-        <location
-            file="D:\App Projects\Shiftrovia\app\src\main\res\values-es\strings.xml"
-            line="363"
-            column="40"/>
-    </issue>
-
-    <issue
-        id="TypographyDashes"
-        severity="Warning"
-        message="Replace &quot;-&quot; with an &quot;en dash&quot; character (–, &amp;#8211;) ?"
-        category="Usability:Typography"
-        priority="5"
-        summary="Hyphen can be replaced with dash"
-        explanation="The &quot;n dash&quot; (\u2013, &amp;#8211;) and the &quot;m dash&quot; (\u2014, &amp;#8212;) characters are used for ranges (n dash) and breaks (m dash). Using these instead of plain hyphens can make text easier to read and your application will look more polished."
-        url="https://en.wikipedia.org/wiki/Dash"
-        urls="https://en.wikipedia.org/wiki/Dash"
-        errorLine1="    &lt;string name=&quot;workload_daily_hour&quot;>Horaires de rappel quotidiens (0-23)&lt;/string>"
-        errorLine2="                                       ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
-        <location
-            file="D:\App Projects\Shiftrovia\app\src\main\res\values-fr-rCA\strings.xml"
-            line="363"
-            column="40"/>
-    </issue>
-
-    <issue
-        id="TypographyDashes"
-        severity="Warning"
-        message="Replace &quot;-&quot; with an &quot;en dash&quot; character (–, &amp;#8211;) ?"
-        category="Usability:Typography"
-        priority="5"
-        summary="Hyphen can be replaced with dash"
-        explanation="The &quot;n dash&quot; (\u2013, &amp;#8211;) and the &quot;m dash&quot; (\u2014, &amp;#8212;) characters are used for ranges (n dash) and breaks (m dash). Using these instead of plain hyphens can make text easier to read and your application will look more polished."
-        url="https://en.wikipedia.org/wiki/Dash"
-        urls="https://en.wikipedia.org/wiki/Dash"
-        errorLine1="    &lt;string name=&quot;workload_daily_hour&quot;>Horaires de rappel quotidiens (0-23)&lt;/string>"
-        errorLine2="                                       ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
-        <location
-            file="D:\App Projects\Shiftrovia\app\src\main\res\values-fr-rFR\strings.xml"
-            line="363"
-            column="40"/>
-    </issue>
-
-    <issue
-        id="TypographyDashes"
-        severity="Warning"
-        message="Replace &quot;-&quot; with an &quot;en dash&quot; character (–, &amp;#8211;) ?"
-        category="Usability:Typography"
-        priority="5"
-        summary="Hyphen can be replaced with dash"
-        explanation="The &quot;n dash&quot; (\u2013, &amp;#8211;) and the &quot;m dash&quot; (\u2014, &amp;#8212;) characters are used for ranges (n dash) and breaks (m dash). Using these instead of plain hyphens can make text easier to read and your application will look more polished."
-        url="https://en.wikipedia.org/wiki/Dash"
-        urls="https://en.wikipedia.org/wiki/Dash"
-        errorLine1="    &lt;string name=&quot;workload_daily_hour&quot;>Horaires de rappel quotidiens (0-23)&lt;/string>"
-        errorLine2="                                       ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
-        <location
-            file="D:\App Projects\Shiftrovia\app\src\main\res\values-fr\strings.xml"
-            line="363"
-            column="40"/>
-    </issue>
-
-    <issue
-        id="TypographyDashes"
-        severity="Warning"
-        message="Replace &quot;-&quot; with an &quot;en dash&quot; character (–, &amp;#8211;) ?"
-        category="Usability:Typography"
-        priority="5"
-        summary="Hyphen can be replaced with dash"
-        explanation="The &quot;n dash&quot; (\u2013, &amp;#8211;) and the &quot;m dash&quot; (\u2014, &amp;#8212;) characters are used for ranges (n dash) and breaks (m dash). Using these instead of plain hyphens can make text easier to read and your application will look more polished."
-        url="https://en.wikipedia.org/wiki/Dash"
-        urls="https://en.wikipedia.org/wiki/Dash"
         errorLine1="    &lt;string name=&quot;workload_daily_hour&quot;>दैनिक स्मृति घंटे (0-23)&lt;/string>"
         errorLine2="                                       ~~~~~~~~~~~~~~~~~~~~~~~~">
         <location
@@ -2737,82 +2105,10 @@
         explanation="The &quot;n dash&quot; (\u2013, &amp;#8211;) and the &quot;m dash&quot; (\u2014, &amp;#8212;) characters are used for ranges (n dash) and breaks (m dash). Using these instead of plain hyphens can make text easier to read and your application will look more polished."
         url="https://en.wikipedia.org/wiki/Dash"
         urls="https://en.wikipedia.org/wiki/Dash"
-        errorLine1="    &lt;string name=&quot;workload_daily_hour&quot;>ore di ricordo giornaliere (0-23)&lt;/string>"
-        errorLine2="                                       ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
-        <location
-            file="D:\App Projects\Shiftrovia\app\src\main\res\values-it\strings.xml"
-            line="363"
-            column="40"/>
-    </issue>
-
-    <issue
-        id="TypographyDashes"
-        severity="Warning"
-        message="Replace &quot;-&quot; with an &quot;en dash&quot; character (–, &amp;#8211;) ?"
-        category="Usability:Typography"
-        priority="5"
-        summary="Hyphen can be replaced with dash"
-        explanation="The &quot;n dash&quot; (\u2013, &amp;#8211;) and the &quot;m dash&quot; (\u2014, &amp;#8212;) characters are used for ranges (n dash) and breaks (m dash). Using these instead of plain hyphens can make text easier to read and your application will look more polished."
-        url="https://en.wikipedia.org/wiki/Dash"
-        urls="https://en.wikipedia.org/wiki/Dash"
         errorLine1="    &lt;string name=&quot;workload_daily_hour&quot;>매일 추억 시간 (0-23)&lt;/string>"
         errorLine2="                                       ~~~~~~~~~~~~~~~">
         <location
             file="D:\App Projects\Shiftrovia\app\src\main\res\values-ko\strings.xml"
-            line="363"
-            column="40"/>
-    </issue>
-
-    <issue
-        id="TypographyDashes"
-        severity="Warning"
-        message="Replace &quot;-&quot; with an &quot;en dash&quot; character (–, &amp;#8211;) ?"
-        category="Usability:Typography"
-        priority="5"
-        summary="Hyphen can be replaced with dash"
-        explanation="The &quot;n dash&quot; (\u2013, &amp;#8211;) and the &quot;m dash&quot; (\u2014, &amp;#8212;) characters are used for ranges (n dash) and breaks (m dash). Using these instead of plain hyphens can make text easier to read and your application will look more polished."
-        url="https://en.wikipedia.org/wiki/Dash"
-        urls="https://en.wikipedia.org/wiki/Dash"
-        errorLine1="    &lt;string name=&quot;workload_daily_hour&quot;>Dagelijkse herinnering uur (0-23)&lt;/string>"
-        errorLine2="                                       ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
-        <location
-            file="D:\App Projects\Shiftrovia\app\src\main\res\values-nl\strings.xml"
-            line="363"
-            column="40"/>
-    </issue>
-
-    <issue
-        id="TypographyDashes"
-        severity="Warning"
-        message="Replace &quot;-&quot; with an &quot;en dash&quot; character (–, &amp;#8211;) ?"
-        category="Usability:Typography"
-        priority="5"
-        summary="Hyphen can be replaced with dash"
-        explanation="The &quot;n dash&quot; (\u2013, &amp;#8211;) and the &quot;m dash&quot; (\u2014, &amp;#8212;) characters are used for ranges (n dash) and breaks (m dash). Using these instead of plain hyphens can make text easier to read and your application will look more polished."
-        url="https://en.wikipedia.org/wiki/Dash"
-        urls="https://en.wikipedia.org/wiki/Dash"
-        errorLine1="    &lt;string name=&quot;workload_daily_hour&quot;>Horário de Recordação Diária (0-23)&lt;/string>"
-        errorLine2="                                       ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
-        <location
-            file="D:\App Projects\Shiftrovia\app\src\main\res\values-pt-rBR\strings.xml"
-            line="363"
-            column="40"/>
-    </issue>
-
-    <issue
-        id="TypographyDashes"
-        severity="Warning"
-        message="Replace &quot;-&quot; with an &quot;en dash&quot; character (–, &amp;#8211;) ?"
-        category="Usability:Typography"
-        priority="5"
-        summary="Hyphen can be replaced with dash"
-        explanation="The &quot;n dash&quot; (\u2013, &amp;#8211;) and the &quot;m dash&quot; (\u2014, &amp;#8212;) characters are used for ranges (n dash) and breaks (m dash). Using these instead of plain hyphens can make text easier to read and your application will look more polished."
-        url="https://en.wikipedia.org/wiki/Dash"
-        urls="https://en.wikipedia.org/wiki/Dash"
-        errorLine1="    &lt;string name=&quot;workload_daily_hour&quot;>Horário de Recordação Diária (0-23)&lt;/string>"
-        errorLine2="                                       ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
-        <location
-            file="D:\App Projects\Shiftrovia\app\src\main\res\values-pt-rPT\strings.xml"
             line="363"
             column="40"/>
     </issue>
@@ -2863,150 +2159,6 @@
         explanation="You can replace the string &quot;...&quot; with a dedicated ellipsis character, ellipsis character (\u2026, &amp;#8230;). This can help make the text more readable."
         url="https://en.wikipedia.org/wiki/Ellipsis"
         urls="https://en.wikipedia.org/wiki/Ellipsis"
-        errorLine1="    &lt;string name=&quot;saving&quot;>ahorrar...&lt;/string>"
-        errorLine2="                          ~~~~~~~~~~">
-        <location
-            file="D:\App Projects\Shiftrovia\app\src\main\res\values-b+es+419\strings.xml"
-            line="131"
-            column="27"/>
-    </issue>
-
-    <issue
-        id="TypographyEllipsis"
-        severity="Warning"
-        message="Replace &quot;...&quot; with ellipsis character (…, &amp;#8230;) ?"
-        category="Usability:Typography"
-        priority="5"
-        summary="Ellipsis string can be replaced with ellipsis character"
-        explanation="You can replace the string &quot;...&quot; with a dedicated ellipsis character, ellipsis character (\u2026, &amp;#8230;). This can help make the text more readable."
-        url="https://en.wikipedia.org/wiki/Ellipsis"
-        urls="https://en.wikipedia.org/wiki/Ellipsis"
-        errorLine1="    &lt;string name=&quot;saving&quot;>Sparen...&lt;/string>"
-        errorLine2="                          ~~~~~~~~~">
-        <location
-            file="D:\App Projects\Shiftrovia\app\src\main\res\values-de\strings.xml"
-            line="131"
-            column="27"/>
-    </issue>
-
-    <issue
-        id="TypographyEllipsis"
-        severity="Warning"
-        message="Replace &quot;...&quot; with ellipsis character (…, &amp;#8230;) ?"
-        category="Usability:Typography"
-        priority="5"
-        summary="Ellipsis string can be replaced with ellipsis character"
-        explanation="You can replace the string &quot;...&quot; with a dedicated ellipsis character, ellipsis character (\u2026, &amp;#8230;). This can help make the text more readable."
-        url="https://en.wikipedia.org/wiki/Ellipsis"
-        urls="https://en.wikipedia.org/wiki/Ellipsis"
-        errorLine1="    &lt;string name=&quot;saving&quot;>ahorrar...&lt;/string>"
-        errorLine2="                          ~~~~~~~~~~">
-        <location
-            file="D:\App Projects\Shiftrovia\app\src\main\res\values-es-rES\strings.xml"
-            line="131"
-            column="27"/>
-    </issue>
-
-    <issue
-        id="TypographyEllipsis"
-        severity="Warning"
-        message="Replace &quot;...&quot; with ellipsis character (…, &amp;#8230;) ?"
-        category="Usability:Typography"
-        priority="5"
-        summary="Ellipsis string can be replaced with ellipsis character"
-        explanation="You can replace the string &quot;...&quot; with a dedicated ellipsis character, ellipsis character (\u2026, &amp;#8230;). This can help make the text more readable."
-        url="https://en.wikipedia.org/wiki/Ellipsis"
-        urls="https://en.wikipedia.org/wiki/Ellipsis"
-        errorLine1="    &lt;string name=&quot;saving&quot;>ahorrar...&lt;/string>"
-        errorLine2="                          ~~~~~~~~~~">
-        <location
-            file="D:\App Projects\Shiftrovia\app\src\main\res\values-es-rMX\strings.xml"
-            line="131"
-            column="27"/>
-    </issue>
-
-    <issue
-        id="TypographyEllipsis"
-        severity="Warning"
-        message="Replace &quot;...&quot; with ellipsis character (…, &amp;#8230;) ?"
-        category="Usability:Typography"
-        priority="5"
-        summary="Ellipsis string can be replaced with ellipsis character"
-        explanation="You can replace the string &quot;...&quot; with a dedicated ellipsis character, ellipsis character (\u2026, &amp;#8230;). This can help make the text more readable."
-        url="https://en.wikipedia.org/wiki/Ellipsis"
-        urls="https://en.wikipedia.org/wiki/Ellipsis"
-        errorLine1="    &lt;string name=&quot;saving&quot;>ahorrar...&lt;/string>"
-        errorLine2="                          ~~~~~~~~~~">
-        <location
-            file="D:\App Projects\Shiftrovia\app\src\main\res\values-es\strings.xml"
-            line="131"
-            column="27"/>
-    </issue>
-
-    <issue
-        id="TypographyEllipsis"
-        severity="Warning"
-        message="Replace &quot;...&quot; with ellipsis character (…, &amp;#8230;) ?"
-        category="Usability:Typography"
-        priority="5"
-        summary="Ellipsis string can be replaced with ellipsis character"
-        explanation="You can replace the string &quot;...&quot; with a dedicated ellipsis character, ellipsis character (\u2026, &amp;#8230;). This can help make the text more readable."
-        url="https://en.wikipedia.org/wiki/Ellipsis"
-        urls="https://en.wikipedia.org/wiki/Ellipsis"
-        errorLine1="    &lt;string name=&quot;saving&quot;>Économiser...&lt;/string>"
-        errorLine2="                          ~~~~~~~~~~~~~">
-        <location
-            file="D:\App Projects\Shiftrovia\app\src\main\res\values-fr-rCA\strings.xml"
-            line="131"
-            column="27"/>
-    </issue>
-
-    <issue
-        id="TypographyEllipsis"
-        severity="Warning"
-        message="Replace &quot;...&quot; with ellipsis character (…, &amp;#8230;) ?"
-        category="Usability:Typography"
-        priority="5"
-        summary="Ellipsis string can be replaced with ellipsis character"
-        explanation="You can replace the string &quot;...&quot; with a dedicated ellipsis character, ellipsis character (\u2026, &amp;#8230;). This can help make the text more readable."
-        url="https://en.wikipedia.org/wiki/Ellipsis"
-        urls="https://en.wikipedia.org/wiki/Ellipsis"
-        errorLine1="    &lt;string name=&quot;saving&quot;>Économiser...&lt;/string>"
-        errorLine2="                          ~~~~~~~~~~~~~">
-        <location
-            file="D:\App Projects\Shiftrovia\app\src\main\res\values-fr-rFR\strings.xml"
-            line="131"
-            column="27"/>
-    </issue>
-
-    <issue
-        id="TypographyEllipsis"
-        severity="Warning"
-        message="Replace &quot;...&quot; with ellipsis character (…, &amp;#8230;) ?"
-        category="Usability:Typography"
-        priority="5"
-        summary="Ellipsis string can be replaced with ellipsis character"
-        explanation="You can replace the string &quot;...&quot; with a dedicated ellipsis character, ellipsis character (\u2026, &amp;#8230;). This can help make the text more readable."
-        url="https://en.wikipedia.org/wiki/Ellipsis"
-        urls="https://en.wikipedia.org/wiki/Ellipsis"
-        errorLine1="    &lt;string name=&quot;saving&quot;>Économiser...&lt;/string>"
-        errorLine2="                          ~~~~~~~~~~~~~">
-        <location
-            file="D:\App Projects\Shiftrovia\app\src\main\res\values-fr\strings.xml"
-            line="131"
-            column="27"/>
-    </issue>
-
-    <issue
-        id="TypographyEllipsis"
-        severity="Warning"
-        message="Replace &quot;...&quot; with ellipsis character (…, &amp;#8230;) ?"
-        category="Usability:Typography"
-        priority="5"
-        summary="Ellipsis string can be replaced with ellipsis character"
-        explanation="You can replace the string &quot;...&quot; with a dedicated ellipsis character, ellipsis character (\u2026, &amp;#8230;). This can help make the text more readable."
-        url="https://en.wikipedia.org/wiki/Ellipsis"
-        urls="https://en.wikipedia.org/wiki/Ellipsis"
         errorLine1="    &lt;string name=&quot;saving&quot;>बचत...&lt;/string>"
         errorLine2="                          ~~~~~~">
         <location
@@ -3043,136 +2195,10 @@
         explanation="You can replace the string &quot;...&quot; with a dedicated ellipsis character, ellipsis character (\u2026, &amp;#8230;). This can help make the text more readable."
         url="https://en.wikipedia.org/wiki/Ellipsis"
         urls="https://en.wikipedia.org/wiki/Ellipsis"
-        errorLine1="    &lt;string name=&quot;saving&quot;>Il risparmio...&lt;/string>"
-        errorLine2="                          ~~~~~~~~~~~~~~~">
-        <location
-            file="D:\App Projects\Shiftrovia\app\src\main\res\values-it\strings.xml"
-            line="131"
-            column="27"/>
-    </issue>
-
-    <issue
-        id="TypographyEllipsis"
-        severity="Warning"
-        message="Replace &quot;...&quot; with ellipsis character (…, &amp;#8230;) ?"
-        category="Usability:Typography"
-        priority="5"
-        summary="Ellipsis string can be replaced with ellipsis character"
-        explanation="You can replace the string &quot;...&quot; with a dedicated ellipsis character, ellipsis character (\u2026, &amp;#8230;). This can help make the text more readable."
-        url="https://en.wikipedia.org/wiki/Ellipsis"
-        urls="https://en.wikipedia.org/wiki/Ellipsis"
-        errorLine1="    &lt;string name=&quot;saving&quot;>節約...&lt;/string>"
-        errorLine2="                          ~~~~~">
-        <location
-            file="D:\App Projects\Shiftrovia\app\src\main\res\values-ja\strings.xml"
-            line="131"
-            column="27"/>
-    </issue>
-
-    <issue
-        id="TypographyEllipsis"
-        severity="Warning"
-        message="Replace &quot;...&quot; with ellipsis character (…, &amp;#8230;) ?"
-        category="Usability:Typography"
-        priority="5"
-        summary="Ellipsis string can be replaced with ellipsis character"
-        explanation="You can replace the string &quot;...&quot; with a dedicated ellipsis character, ellipsis character (\u2026, &amp;#8230;). This can help make the text more readable."
-        url="https://en.wikipedia.org/wiki/Ellipsis"
-        urls="https://en.wikipedia.org/wiki/Ellipsis"
         errorLine1="    &lt;string name=&quot;saving&quot;>절약...&lt;/string>"
         errorLine2="                          ~~~~~">
         <location
             file="D:\App Projects\Shiftrovia\app\src\main\res\values-ko\strings.xml"
-            line="131"
-            column="27"/>
-    </issue>
-
-    <issue
-        id="TypographyEllipsis"
-        severity="Warning"
-        message="Replace &quot;...&quot; with ellipsis character (…, &amp;#8230;) ?"
-        category="Usability:Typography"
-        priority="5"
-        summary="Ellipsis string can be replaced with ellipsis character"
-        explanation="You can replace the string &quot;...&quot; with a dedicated ellipsis character, ellipsis character (\u2026, &amp;#8230;). This can help make the text more readable."
-        url="https://en.wikipedia.org/wiki/Ellipsis"
-        urls="https://en.wikipedia.org/wiki/Ellipsis"
-        errorLine1="    &lt;string name=&quot;saving&quot;>besparen...&lt;/string>"
-        errorLine2="                          ~~~~~~~~~~~">
-        <location
-            file="D:\App Projects\Shiftrovia\app\src\main\res\values-nl\strings.xml"
-            line="131"
-            column="27"/>
-    </issue>
-
-    <issue
-        id="TypographyEllipsis"
-        severity="Warning"
-        message="Replace &quot;...&quot; with ellipsis character (…, &amp;#8230;) ?"
-        category="Usability:Typography"
-        priority="5"
-        summary="Ellipsis string can be replaced with ellipsis character"
-        explanation="You can replace the string &quot;...&quot; with a dedicated ellipsis character, ellipsis character (\u2026, &amp;#8230;). This can help make the text more readable."
-        url="https://en.wikipedia.org/wiki/Ellipsis"
-        urls="https://en.wikipedia.org/wiki/Ellipsis"
-        errorLine1="    &lt;string name=&quot;saving&quot;>Oszczędzanie...&lt;/string>"
-        errorLine2="                          ~~~~~~~~~~~~~~~">
-        <location
-            file="D:\App Projects\Shiftrovia\app\src\main\res\values-pl\strings.xml"
-            line="131"
-            column="27"/>
-    </issue>
-
-    <issue
-        id="TypographyEllipsis"
-        severity="Warning"
-        message="Replace &quot;...&quot; with ellipsis character (…, &amp;#8230;) ?"
-        category="Usability:Typography"
-        priority="5"
-        summary="Ellipsis string can be replaced with ellipsis character"
-        explanation="You can replace the string &quot;...&quot; with a dedicated ellipsis character, ellipsis character (\u2026, &amp;#8230;). This can help make the text more readable."
-        url="https://en.wikipedia.org/wiki/Ellipsis"
-        urls="https://en.wikipedia.org/wiki/Ellipsis"
-        errorLine1="    &lt;string name=&quot;saving&quot;>A poupança...&lt;/string>"
-        errorLine2="                          ~~~~~~~~~~~~~">
-        <location
-            file="D:\App Projects\Shiftrovia\app\src\main\res\values-pt-rBR\strings.xml"
-            line="131"
-            column="27"/>
-    </issue>
-
-    <issue
-        id="TypographyEllipsis"
-        severity="Warning"
-        message="Replace &quot;...&quot; with ellipsis character (…, &amp;#8230;) ?"
-        category="Usability:Typography"
-        priority="5"
-        summary="Ellipsis string can be replaced with ellipsis character"
-        explanation="You can replace the string &quot;...&quot; with a dedicated ellipsis character, ellipsis character (\u2026, &amp;#8230;). This can help make the text more readable."
-        url="https://en.wikipedia.org/wiki/Ellipsis"
-        urls="https://en.wikipedia.org/wiki/Ellipsis"
-        errorLine1="    &lt;string name=&quot;saving&quot;>A poupança...&lt;/string>"
-        errorLine2="                          ~~~~~~~~~~~~~">
-        <location
-            file="D:\App Projects\Shiftrovia\app\src\main\res\values-pt-rPT\strings.xml"
-            line="131"
-            column="27"/>
-    </issue>
-
-    <issue
-        id="TypographyEllipsis"
-        severity="Warning"
-        message="Replace &quot;...&quot; with ellipsis character (…, &amp;#8230;) ?"
-        category="Usability:Typography"
-        priority="5"
-        summary="Ellipsis string can be replaced with ellipsis character"
-        explanation="You can replace the string &quot;...&quot; with a dedicated ellipsis character, ellipsis character (\u2026, &amp;#8230;). This can help make the text more readable."
-        url="https://en.wikipedia.org/wiki/Ellipsis"
-        urls="https://en.wikipedia.org/wiki/Ellipsis"
-        errorLine1="    &lt;string name=&quot;saving&quot;>Spara...&lt;/string>"
-        errorLine2="                          ~~~~~~~~">
-        <location
-            file="D:\App Projects\Shiftrovia\app\src\main\res\values-sv\strings.xml"
             line="131"
             column="27"/>
     </issue>
@@ -3419,7 +2445,7 @@
         errorLine2="                              ~~~~~~~~~~~~~~~~~~~~~~~~">
         <location
             file="D:\App Projects\Shiftrovia\app\src\main\java\com\shiftrovia\app\ui\Ui.kt"
-            line="104"
+            line="112"
             column="31"/>
     </issue>
 
@@ -3435,7 +2461,7 @@
         errorLine2="                                                                                                                                                                                                                                                                ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
         <location
             file="D:\App Projects\Shiftrovia\app\src\main\java\com\shiftrovia\app\ui\Ui.kt"
-            line="375"
+            line="383"
             column="257"/>
     </issue>
 

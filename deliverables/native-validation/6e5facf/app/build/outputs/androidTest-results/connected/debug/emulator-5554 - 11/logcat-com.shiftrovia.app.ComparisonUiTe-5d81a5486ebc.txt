@@ -1,0 +1,103 @@
+11-28 10:03:58.852  5980  6000 I TestRunner: started: savedComparisonShowsSeventyPoundReviewAndExportsScreenshot(com.shiftrovia.app.ComparisonUiTest)
+11-28 10:03:58.854  5980  6000 D IdlingRegistry: Registering idling resources: [androidx.compose.ui.test.EspressoLink@47737ba]
+11-28 10:03:58.995  5980  5994 W System  : A resource failed to call release.
+11-28 10:03:58.995  5980  5994 I chatty  : uid=10167(com.shiftrovia.app) FinalizerDaemon identical 1 line
+11-28 10:03:58.995  5980  5994 W System  : A resource failed to call release.
+11-28 10:03:58.995  5980  5994 W System  : A resource failed to call dispose.
+11-28 10:03:59.326  5980  6000 W Settings: Setting always_finish_activities has moved from android.provider.Settings.System to android.provider.Settings.Global, returning read-only value.
+11-28 10:03:59.328   492   527 D EventSequenceValidator: inc AccIntentStartedEvents to 2
+11-28 10:03:59.336   414   414 I perfetto: ing_service_impl.cc:758 Configured tracing session 6, #sources:1, duration:5000 ms, #buffers:1, total buffer size:4096 KB, total sessions:1, uid:1071 session name: ""
+11-28 10:03:59.336   413   413 I perfetto: probes_producer.cc:230  Ftrace setup (target_buf=6)
+11-28 10:03:59.356   413   413 I perfetto: ftrace_procfs.cc:176    enabled ftrace
+11-28 10:03:59.359  5980  5980 D LifecycleMonitor: Lifecycle status change: com.shiftrovia.app.MainActivity@7ed036a in: PRE_ON_CREATE
+11-28 10:03:59.359  5980  5980 V ActivityScenario: Activity lifecycle changed event received but ignored because the reported transition was not ON_CREATE while the last known transition was PRE_ON_CREATE
+11-28 10:03:59.399  5980  5980 D LifecycleMonitor: Lifecycle status change: com.shiftrovia.app.MainActivity@7ed036a in: CREATED
+11-28 10:03:59.399  5980  5980 V ActivityScenario: Update currentActivityStage to CREATED, currentActivity=com.shiftrovia.app.MainActivity@7ed036a
+11-28 10:03:59.399  5980  5980 D LifecycleMonitor: Lifecycle status change: com.shiftrovia.app.MainActivity@7ed036a in: STARTED
+11-28 10:03:59.399  5980  5980 V ActivityScenario: Update currentActivityStage to STARTED, currentActivity=com.shiftrovia.app.MainActivity@7ed036a
+11-28 10:03:59.400  5980  5980 D LifecycleMonitor: Lifecycle status change: com.shiftrovia.app.MainActivity@7ed036a in: RESUMED
+11-28 10:03:59.400  5980  5980 V ActivityScenario: Update currentActivityStage to RESUMED, currentActivity=com.shiftrovia.app.MainActivity@7ed036a
+11-28 10:03:59.462   162   162 I hwservicemanager: getTransport: Cannot find entry android.hardware.graphics.allocator@4.0::IAllocator/default in either framework or device manifest.
+11-28 10:03:59.462   492  2176 W Gralloc4: allocator 3.x is not supported
+11-28 10:03:59.475   492  6210 D HostConnection: HostConnection::get() New Host Connection established 0x766f13963390, tid 6210
+11-28 10:03:59.477   492  6210 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID_EMU_vulkan ANDROID_EMU_deferred_vulkan_commands ANDROID_EMU_vulkan_null_optional_strings ANDROID_EMU_vulkan_create_resources_with_requirements ANDROID_EMU_YUV_Cache ANDROID_EMU_vulkan_ignored_handles ANDROID_EMU_has_shared_slots_host_memory_allocator ANDROID_EMU_vulkan_free_memory_sync ANDROID_EMU_vulkan_shader_float16_int8 ANDROID_EMU_vulkan_async_queue_submit ANDROID_EMU_sync_buffer_data ANDROID_EMU_vulkan_async_qsri ANDROID_EMU_read_color_buffer_dma ANDROID_EMU_hwc_color_transform ANDROID_EMU_hwc_display_power_mode GL_OES_EGL_image_external_essl3 GL_OES_vertex_array_object GL_KHR_texture_compression_astc_ldr ANDROID_EMU_host_side_tracing ANDROID_EMU_gles_max_version_3_0
+11-28 10:03:59.488   492  6210 D EGL_emulation: eglCreateContext: 0x766f03a45ae0: maj 3 min 0 rcv 3
+11-28 10:03:59.489   492  6210 D EGL_emulation: eglMakeCurrent: 0x766f03a45ae0: ver 3 0 (tinfo 0x766ea3a447d0) (first time)
+11-28 10:03:59.492   492  2176 D HostConnection: HostConnection::get() New Host Connection established 0x766f13964590, tid 2176
+11-28 10:03:59.495  5980  5980 I TextToSpeech: Sucessfully bound to com.google.android.tts
+11-28 10:03:59.496  6023  6023 I TTS.GoogleTTSService: Creating Google TTS service, version 22.10.313224691
+11-28 10:03:59.497   492  2176 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID_EMU_vulkan ANDROID_EMU_deferred_vulkan_commands ANDROID_EMU_vulkan_null_optional_strings ANDROID_EMU_vulkan_create_resources_with_requirements ANDROID_EMU_YUV_Cache ANDROID_EMU_vulkan_ignored_handles ANDROID_EMU_has_shared_slots_host_memory_allocator ANDROID_EMU_vulkan_free_memory_sync ANDROID_EMU_vulkan_shader_float16_int8 ANDROID_EMU_vulkan_async_queue_submit ANDROID_EMU_sync_buffer_data ANDROID_EMU_vulkan_async_qsri ANDROID_EMU_read_color_buffer_dma ANDROID_EMU_hwc_color_transform ANDROID_EMU_hwc_display_power_mode GL_OES_EGL_image_external_essl3 GL_OES_vertex_array_object GL_KHR_texture_compression_astc_ldr ANDROID_EMU_host_side_tracing ANDROID_EMU_gles_max_version_3_0
+11-28 10:03:59.510  6023  6023 I TTS.VoiceGenerator: Get absoluteFilePath /data/user_de/0/com.google.android.tts/files/superpacks/en-us/en-us-x-sfg-r19
+11-28 10:03:59.510  6023  6023 I TTS.VoiceGenerator: Get absoluteFilePath /data/user_de/0/com.google.android.tts/files/superpacks/en-us/en-us-x-hol-r19
+11-28 10:03:59.510  6023  6023 I TTS.VoiceGenerator: Get absoluteFilePath null
+11-28 10:03:59.510  6023  6023 I TTS.VoiceGenerator: Get absoluteFilePath /data/user_de/0/com.google.android.tts/files/superpacks/en-us/en-us-x-jmp-r19
+11-28 10:03:59.510  6023  6023 I TTS.VoiceGenerator: Get absoluteFilePath null
+11-28 10:03:59.510  6023  6023 I TTS.VoiceGenerator: Get absoluteFilePath /data/user_de/0/com.google.android.tts/files/superpacks/en-us/en-us-x-iod-r19
+11-28 10:03:59.510  6023  6023 I TTS.VoiceGenerator: Get absoluteFilePath /data/user_de/0/com.google.android.tts/files/superpacks/en-us/en-us-x-iof-r19
+11-28 10:03:59.510  6023  6023 I TTS.VoiceGenerator: Get absoluteFilePath /data/user_de/0/com.google.android.tts/files/superpacks/en-us/en-us-x-ioh-r19
+11-28 10:03:59.510  6023  6023 I TTS.VoiceGenerator: Get absoluteFilePath /data/user_de/0/com.google.android.tts/files/superpacks/en-us/en-us-x-ioj-r19
+11-28 10:03:59.510  6023  6023 I TTS.VoiceGenerator: Get absoluteFilePath /data/user_de/0/com.google.android.tts/files/superpacks/en-us/en-us-x-tme-r19
+11-28 10:03:59.511  6023  6023 I TTS.VoiceGenerator: Get absoluteFilePath /data/user_de/0/com.google.android.tts/files/superpacks/en-us/en-us-x-tpd-r19
+11-28 10:03:59.511  6023  6023 I TTS.VoiceGenerator: Get absoluteFilePath /data/user_de/0/com.google.android.tts/files/superpacks/en-us/en-us-x-afh-r19
+11-28 10:03:59.511  6023  6023 I TTS.VoiceGenerator: Get absoluteFilePath /data/user_de/0/com.google.android.tts/files/superpacks/en-us/en-us-x-fis-r19
+11-28 10:03:59.511  6023  6023 I TTS.VoiceGenerator: Get absoluteFilePath null
+11-28 10:03:59.511  6023  6023 I chatty  : uid=10128(com.google.android.tts) identical 18 lines
+11-28 10:03:59.511  6023  6023 I TTS.VoiceGenerator: Get absoluteFilePath null
+11-28 10:03:59.513  6023  6023 W TTS.Dispatcher: No network voice found, will fall back to local immediately
+11-28 10:03:59.556   492   532 D ArtManagerInternalImpl: /data/misc/iorapd/com.shiftrovia.app/6/com.shiftrovia.app.MainActivity/compiled_traces/compiled_trace.pb doesn't exist
+11-28 10:03:59.558   492   527 D EventSequenceValidator: dec AccIntentStartedEvents to 1
+11-28 10:03:59.585   492   532 I ActivityTaskManager: Displayed com.shiftrovia.app/.MainActivity: +228ms
+11-28 10:03:59.609  5980  5980 I TextToSpeech: Connected to ComponentInfo{com.google.android.tts/com.google.android.tts.service.GoogleTTSService}
+11-28 10:03:59.611  6023  6039 W TTS.Dispatcher: The requested voice is not available for this app identifier
+11-28 10:03:59.611  6023  6039 I TTS.GoogleTTSServiceImp: currentLocale = en-US
+11-28 10:03:59.612  6023  6039 W TTS.Dispatcher: The requested voice is not available for this app identifier
+11-28 10:03:59.619  6023  6039 I TTS.GoogleTTSServiceImp: For default lang en-us is name en-US-language (en-us-x-sfg-server)
+11-28 10:03:59.626  5980  6143 I TextToSpeech: Set up connection to ComponentInfo{com.google.android.tts/com.google.android.tts.service.GoogleTTSService}
+11-28 10:03:59.640  1810  2284 I PBSessionCacheImpl: Deleted sessionId[7962260045179233] from persistence.
+11-28 10:03:59.672  1810  2077 W SearchServiceCore: Abort, client detached.
+11-28 10:03:59.682  5980  5992 I .shiftrovia.ap: Background young concurrent copying GC freed 254764(6750KB) AllocSpace objects, 1(20KB) LOS objects, 29% free, 13MB/18MB, paused 85us total 122.297ms
+11-28 10:03:59.856  5980  5991 I .shiftrovia.ap: Compiler allocated 4728KB to compile com.shiftrovia.core.Estimate com.shiftrovia.core.EarningsEngine.calculate(com.shiftrovia.core.PayPeriod, java.util.List, boolean, com.shiftrovia.core.SalaryPayment)
+11-28 10:04:00.001   708   708 D KeyguardClockSwitch: Updating clock: 1004
+11-28 10:04:00.719  5980  6000 W .shiftrovia.ap: Accessing hidden method Landroid/graphics/HardwareRenderer;->isDrawingEnabled()Z (greylist, reflection, allowed)
+11-28 10:04:00.837  1484  3733 I MediaProvider: Using lower FS for /storage/emulated/0/Pictures/Shiftrovia-QA/en-GB/.pending-1796465040-comparison-native.png
+11-28 10:04:00.943  1484  3733 D MediaProvider: Moving /storage/emulated/0/Pictures/Shiftrovia-QA/en-GB/.pending-1796465040-comparison-native.png to /storage/emulated/0/Pictures/Shiftrovia-QA/en-GB/comparison-native.png
+11-28 10:04:00.959   492   527 D EventSequenceValidator: inc AccIntentStartedEvents to 2
+11-28 10:04:00.960   414   414 I perfetto: ing_service_impl.cc:758 Configured tracing session 7, #sources:1, duration:5000 ms, #buffers:1, total buffer size:4096 KB, total sessions:2, uid:1071 session name: ""
+11-28 10:04:00.960   413   413 I perfetto: probes_producer.cc:230  Ftrace setup (target_buf=7)
+11-28 10:04:00.962  5980  5980 D LifecycleMonitor: Lifecycle status change: com.shiftrovia.app.MainActivity@7ed036a in: PAUSED
+11-28 10:04:00.962  5980  5980 V ActivityScenario: Update currentActivityStage to PAUSED, currentActivity=com.shiftrovia.app.MainActivity@7ed036a
+11-28 10:04:00.998   492   527 D EventSequenceValidator: dec AccIntentStartedEvents to 1
+11-28 10:04:01.181   347   347 E Layer   : [Surface(name=Task=13)/@0x65c5279 - animation-leash#0] No local sync point found
+11-28 10:04:01.181   347   347 I chatty  : uid=1000(system) /system/bin/surfaceflinger identical 1 line
+11-28 10:04:01.181   347   347 E Layer   : [Surface(name=Task=13)/@0x65c5279 - animation-leash#0] No local sync point found
+11-28 10:04:01.182   347   347 E Layer   : [Surface(name=Task=1)/@0x56627a8 - animation-leash#0] No local sync point found
+11-28 10:04:01.182   347   347 I chatty  : uid=1000(system) /system/bin/surfaceflinger identical 1 line
+11-28 10:04:01.182   347   347 E Layer   : [Surface(name=Task=1)/@0x56627a8 - animation-leash#0] No local sync point found
+11-28 10:04:01.187  1810  2077 W ThreadPoolDumper: Queue length for executor EventBus is now 11. Perhaps some tasks are too long, or the pool is too small.
+11-28 10:04:01.196  5980  5980 D LifecycleMonitor: Lifecycle status change: com.shiftrovia.app.MainActivity@7ed036a in: STOPPED
+11-28 10:04:01.196  5980  5980 V ActivityScenario: Update currentActivityStage to STOPPED, currentActivity=com.shiftrovia.app.MainActivity@7ed036a
+11-28 10:04:01.233   347   347 E Layer   : [Surface(name=Task=13)/@0x65c5279 - animation-leash#0] No local sync point found
+11-28 10:04:01.233   347   347 E Layer   : [Surface(name=Task=1)/@0x56627a8 - animation-leash#0] No local sync point found
+11-28 10:04:01.269   347   347 E Layer   : [Surface(name=Task=13)/@0x65c5279 - animation-leash#0] No local sync point found
+11-28 10:04:01.269   347   347 E Layer   : [Surface(name=Task=1)/@0x56627a8 - animation-leash#0] No local sync point found
+11-28 10:04:01.329   492  6133 D HostConnection: HostConnection::get() New Host Connection established 0x766f13966bd0, tid 6133
+11-28 10:04:01.330   347   347 E Layer   : [Surface(name=Task=13)/@0x65c5279 - animation-leash#0] No local sync point found
+11-28 10:04:01.330   347   347 E Layer   : [Surface(name=Task=1)/@0x56627a8 - animation-leash#0] No local sync point found
+11-28 10:04:01.365   492  6133 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID_EMU_vulkan ANDROID_EMU_deferred_vulkan_commands ANDROID_EMU_vulkan_null_optional_strings ANDROID_EMU_vulkan_create_resources_with_requirements ANDROID_EMU_YUV_Cache ANDROID_EMU_vulkan_ignored_handles ANDROID_EMU_has_shared_slots_host_memory_allocator ANDROID_EMU_vulkan_free_memory_sync ANDROID_EMU_vulkan_shader_float16_int8 ANDROID_EMU_vulkan_async_queue_submit ANDROID_EMU_sync_buffer_data ANDROID_EMU_vulkan_async_qsri ANDROID_EMU_read_color_buffer_dma ANDROID_EMU_hwc_color_transform ANDROID_EMU_hwc_display_power_mode GL_OES_EGL_image_external_essl3 GL_OES_vertex_array_object GL_KHR_texture_compression_astc_ldr ANDROID_EMU_host_side_tracing ANDROID_EMU_gles_max_version_3_0
+11-28 10:04:01.366   492  6133 D EGL_emulation: eglCreateContext: 0x766f03a17bf0: maj 3 min 0 rcv 3
+11-28 10:04:01.375  1810  1810 I BgTaskExecutorImpl: Starting EXCLUSIVE background task TNG_MINUS_ONE_SYNC.
+11-28 10:04:01.384   347   347 E Layer   : [Surface(name=Task=13)/@0x65c5279 - animation-leash#0] No local sync point found
+11-28 10:04:01.384   347   347 E Layer   : [Surface(name=Task=1)/@0x56627a8 - animation-leash#0] No local sync point found
+11-28 10:04:01.412   347   347 E Layer   : [Surface(name=Task=13)/@0x65c5279 - animation-leash#0] No local sync point found
+11-28 10:04:01.412   347   347 E Layer   : [Surface(name=Task=1)/@0x56627a8 - animation-leash#0] No local sync point found
+11-28 10:04:01.442  1810  2077 I TngMinusOneSync: Syncing TNG:-1
+11-28 10:04:01.459   492  6133 D EGL_emulation: eglMakeCurrent: 0x766f03a17bf0: ver 3 0 (tinfo 0x766ea3a2a670) (first time)
+11-28 10:04:01.468   708   724 I ndroid.systemu: NativeAlloc concurrent copying GC freed 4060(351KB) AllocSpace objects, 0(0B) LOS objects, 49% free, 7706KB/15MB, paused 17us total 292.421ms
+11-28 10:04:01.480   347   347 E Layer   : [Surface(name=Task=13)/@0x65c5279 - animation-leash#0] No local sync point found
+11-28 10:04:01.480   347   347 E Layer   : [Surface(name=Task=1)/@0x56627a8 - animation-leash#0] No local sync point found
+11-28 10:04:01.509   347   347 E Layer   : [Surface(name=Task=13)/@0x65c5279 - animation-leash#0] No local sync point found
+11-28 10:04:01.509   347   347 E Layer   : [Surface(name=Task=1)/@0x56627a8 - animation-leash#0] No local sync point found
+11-28 10:04:01.590  5980  5980 D LifecycleMonitor: Lifecycle status change: com.shiftrovia.app.MainActivity@7ed036a in: DESTROYED
+11-28 10:04:01.595  5980  5980 V ActivityScenario: Update currentActivityStage to DESTROYED, currentActivity=null
+11-28 10:04:01.617  5980  6000 D IdlingRegistry: Unregistering idling resources: [androidx.compose.ui.test.EspressoLink@47737ba]
+11-28 10:04:01.669  5980  6000 I TestRunner: finished: savedComparisonShowsSeventyPoundReviewAndExportsScreenshot(com.shiftrovia.app.ComparisonUiTest)

@@ -1,0 +1,3 @@
+11-28 10:04:01.877  5980  6000 I TestRunner: started: migrationPreservesExistingEmployerAndCreatesPlanningTables(com.shiftrovia.app.MigrationTest)
+11-28 10:04:01.916   492   502 I system_server: NativeAlloc concurrent copying GC freed 202094(8305KB) AllocSpace objects, 55(1628KB) LOS objects, 49% free, 14MB/29MB, paused 26us total 392.397ms
+11-28 10:04:01.988  5980  6000 I TestRunner: finished: migrationPreservesExistingEmployerAndCreatesPlanningTables(com.shiftrovia.app.MigrationTest)

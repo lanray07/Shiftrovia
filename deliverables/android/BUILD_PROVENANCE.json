@@ -1,12 +1,12 @@
 {
-  "appVersion": "0.4.1",
-  "sourceCommit": "4c5d249b8f37674f7be4ea50340137d159f82704",
-  "collectedAtUtc": "2026-11-28T09:18:31.674849+00:00",
+  "appVersion": "0.4.2",
+  "sourceCommit": "6e5facf199ca03fc6c24b5de35baf8b7340a2398",
+  "collectedAtUtc": "2026-11-28T10:35:09.176115+00:00",
   "jvmTests": 180,
   "jvmFailures": 0,
   "releaseSigning": "unsigned; no publisher signing or submission",
   "nativeEvidence": "See native-validation and store screenshot manifest for separately executed run/source provenance.",
   "nativeTests": 23,
   "nativeFailures": 0,
-  "nativeRun": 46128401791
+  "nativeRun": 46133022230
 }

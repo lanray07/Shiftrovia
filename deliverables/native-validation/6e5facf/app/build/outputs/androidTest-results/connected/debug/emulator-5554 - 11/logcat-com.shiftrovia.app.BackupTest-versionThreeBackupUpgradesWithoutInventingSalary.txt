@@ -1,0 +1,65 @@
+11-28 10:03:53.985  5980  6000 I TestRunner: started: versionThreeBackupUpgradesWithoutInventingSalary(com.shiftrovia.app.BackupTest)
+11-28 10:03:57.898  1776  6166 I Vision  : Requesting optional module download of ocr.
+11-28 10:03:57.898  1776  6166 I Vision  : Checking for download completion for 198385 -- ocr
+11-28 10:03:57.920  1776  3370 I TelephonySpam: TelephonySpamChimeraService - Running Telephony Spam Chimera Service
+11-28 10:03:57.959   284   284 D Zygote  : Forked child process 6167
+11-28 10:03:57.965  6167  6167 W id.gms.unstabl: Unexpected CPU variant for X86 using defaults: x86_64
+11-28 10:03:57.969   393   406 I adbd    : jdwp connection from 6167
+11-28 10:03:57.973  6167  6167 I id.gms.unstabl: The ClassLoaderContext is a special shared library.
+11-28 10:03:57.974  6167  6167 I chatty  : uid=10122 com.google.android.gms.unstable identical 1 line
+11-28 10:03:57.977  6167  6167 I id.gms.unstabl: The ClassLoaderContext is a special shared library.
+11-28 10:03:57.977  6167  6167 D nativeloader: classloader namespace configured for unbundled product apk. library_path=/product/priv-app/PrebuiltGmsCore/lib/x86_64:/product/priv-app/PrebuiltGmsCore/PrebuiltGmsCore.apk!/lib/x86_64:/product/lib64:/system/product/lib64
+11-28 10:03:57.980  6167  6167 D NetworkSecurityConfig: Using Network Security Config from resource network_security_config debugBuild: false
+11-28 10:03:57.981  6167  6167 D NetworkSecurityConfig: Using Network Security Config from resource network_security_config debugBuild: false
+11-28 10:03:57.991  6167  6167 W DynamiteModule: Local module descriptor class for providerinstaller not found.
+11-28 10:03:57.994  6167  6167 W ProviderHelper: Unknown dynamite feature providerinstaller
+11-28 10:03:57.996  6167  6167 I DynamiteModule: Considering local module providerinstaller:0 and remote module providerinstaller:0
+11-28 10:03:57.996  6167  6167 W ProviderInstaller: Failed to load providerinstaller module: No acceptable module found. Local version is 0 and remote version is 0.
+11-28 10:03:57.999  6167  6167 V NativeCrypto: Registering com/google/android/gms/org/conscrypt/NativeCrypto's 286 native methods...
+11-28 10:03:58.005  6167  6167 I ProviderInstaller: Installed default security provider GmsCore_OpenSSL
+11-28 10:03:58.008  6167  6167 I Safeboot: Checking safeboot...
+11-28 10:03:58.009  6167  6167 I Safeboot: Not entering safeboot; wrong process.
+11-28 10:03:58.029  6167  6167 W bdhq    : Primes not initialized, returning default (no-op) Primes instance which will ignore all calls. Please call Primes.initialize(...) before using any Primes API.
+11-28 10:03:58.060  6167  6167 I TetheringManager: registerTetheringEventCallback:com.google.android.gms
+11-28 10:03:58.145  6167  6184 E libc    : Access denied finding property "persist.adb.tls_server.enable"
+11-28 10:03:58.146  6167  6184 E libc    : Access denied finding property "service.adb.tls.port"
+11-28 10:03:58.132  6167  6167 W Binder:6167_2: type=1400 audit(0.0:90): avc: denied { read } for name="u:object_r:system_adbd_prop:s0" dev="tmpfs" ino=8539 scontext=u:r:gmscore_app:s0:c512,c768 tcontext=u:object_r:system_adbd_prop:s0 tclass=file permissive=0 app=com.google.android.gms
+11-28 10:03:58.144  6167  6167 W Binder:6167_2: type=1400 audit(0.0:91): avc: denied { read } for name="u:object_r:adbd_prop:s0" dev="tmpfs" ino=8399 scontext=u:r:gmscore_app:s0:c512,c768 tcontext=u:object_r:adbd_prop:s0 tclass=file permissive=0 app=com.google.android.gms
+11-28 10:03:58.261  1157  2252 W GLSUser : [AppCertManager] Failed to get security token.
+11-28 10:03:58.261  1157  2252 W GLSUser : java.io.IOException: Invalid scope
+11-28 10:03:58.261  1157  2252 W GLSUser : 	at adac.b(:com.google.android.gms@201817023@20.18.17 (040800-311416286):23)
+11-28 10:03:58.261  1157  2252 W GLSUser : 	at adac.a(:com.google.android.gms@201817023@20.18.17 (040800-311416286):18)
+11-28 10:03:58.261  1157  2252 W GLSUser : 	at adac.a(:com.google.android.gms@201817023@20.18.17 (040800-311416286):11)
+11-28 10:03:58.261  1157  2252 W GLSUser : 	at huk.a(:com.google.android.gms@201817023@20.18.17 (040800-311416286):16)
+11-28 10:03:58.261  1157  2252 W GLSUser : 	at hui.a(:com.google.android.gms@201817023@20.18.17 (040800-311416286):41)
+11-28 10:03:58.261  1157  2252 W GLSUser : 	at hud.a(:com.google.android.gms@201817023@20.18.17 (040800-311416286):0)
+11-28 10:03:58.261  1157  2252 W GLSUser : 	at hug.a(:com.google.android.gms@201817023@20.18.17 (040800-311416286):10)
+11-28 10:03:58.261  1157  2252 W GLSUser : 	at fzn.call(:com.google.android.gms@201817023@20.18.17 (040800-311416286):5)
+11-28 10:03:58.261  1157  2252 W GLSUser : 	at java.util.concurrent.FutureTask.run(FutureTask.java:266)
+11-28 10:03:58.261  1157  2252 W GLSUser : 	at sji.b(:com.google.android.gms@201817023@20.18.17 (040800-311416286):12)
+11-28 10:03:58.261  1157  2252 W GLSUser : 	at sji.run(:com.google.android.gms@201817023@20.18.17 (040800-311416286):7)
+11-28 10:03:58.261  1157  2252 W GLSUser : 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1167)
+11-28 10:03:58.261  1157  2252 W GLSUser : 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:641)
+11-28 10:03:58.261  1157  2252 W GLSUser : 	at spj.run(:com.google.android.gms@201817023@20.18.17 (040800-311416286):0)
+11-28 10:03:58.261  1157  2252 W GLSUser : 	at java.lang.Thread.run(Thread.java:923)
+11-28 10:03:58.268  1157  2252 W Conscrypt: Could not set socket write timeout: java.net.SocketException: Socket closed
+11-28 10:03:58.268  1157  2252 W Conscrypt: 	at com.google.android.gms.org.conscrypt.Platform.setSocketWriteTimeout(:com.google.android.gms@201817023@20.18.17 (040800-311416286):2)
+11-28 10:03:58.268  1157  2252 W Conscrypt: 	at com.google.android.gms.org.conscrypt.ConscryptFileDescriptorSocket.setSoWriteTimeout(:com.google.android.gms@201817023@20.18.17 (040800-311416286):0)
+11-28 10:03:58.768  1157  2252 W Conscrypt: Could not set socket write timeout: java.net.SocketException: Socket closed
+11-28 10:03:58.768  1157  2252 W Conscrypt: 	at com.google.android.gms.org.conscrypt.Platform.setSocketWriteTimeout(:com.google.android.gms@201817023@20.18.17 (040800-311416286):2)
+11-28 10:03:58.768  1157  2252 W Conscrypt: 	at com.google.android.gms.org.conscrypt.ConscryptFileDescriptorSocket.setSoWriteTimeout(:com.google.android.gms@201817023@20.18.17 (040800-311416286):0)
+11-28 10:03:58.797  1157  2252 W GLSUser : [AppCertManager] IOException while requesting key:
+11-28 10:03:58.797  1157  2252 W GLSUser : java.io.IOException: Invalid device key response.
+11-28 10:03:58.797  1157  2252 W GLSUser : 	at huk.a(:com.google.android.gms@201817023@20.18.17 (040800-311416286):46)
+11-28 10:03:58.797  1157  2252 W GLSUser : 	at hui.a(:com.google.android.gms@201817023@20.18.17 (040800-311416286):41)
+11-28 10:03:58.797  1157  2252 W GLSUser : 	at hud.a(:com.google.android.gms@201817023@20.18.17 (040800-311416286):0)
+11-28 10:03:58.797  1157  2252 W GLSUser : 	at hug.a(:com.google.android.gms@201817023@20.18.17 (040800-311416286):10)
+11-28 10:03:58.797  1157  2252 W GLSUser : 	at fzn.call(:com.google.android.gms@201817023@20.18.17 (040800-311416286):5)
+11-28 10:03:58.797  1157  2252 W GLSUser : 	at java.util.concurrent.FutureTask.run(FutureTask.java:266)
+11-28 10:03:58.797  1157  2252 W GLSUser : 	at sji.b(:com.google.android.gms@201817023@20.18.17 (040800-311416286):12)
+11-28 10:03:58.797  1157  2252 W GLSUser : 	at sji.run(:com.google.android.gms@201817023@20.18.17 (040800-311416286):7)
+11-28 10:03:58.797  1157  2252 W GLSUser : 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1167)
+11-28 10:03:58.797  1157  2252 W GLSUser : 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:641)
+11-28 10:03:58.797  1157  2252 W GLSUser : 	at spj.run(:com.google.android.gms@201817023@20.18.17 (040800-311416286):0)
+11-28 10:03:58.797  1157  2252 W GLSUser : 	at java.lang.Thread.run(Thread.java:923)
+11-28 10:03:58.851  5980  6000 I TestRunner: finished: versionThreeBackupUpgradesWithoutInventingSalary(com.shiftrovia.app.BackupTest)

@@ -1,0 +1,21 @@
+11-28 10:03:51.420  5980  6000 I TestRunner: started: encryptedRestorePreservesFinancialSnapshotsAndRekeysDocuments(com.shiftrovia.app.BackupTest)
+11-28 10:03:51.444   423   423 I keystore: del USRPKEY_shiftrovia_documents 10167
+11-28 10:03:51.445   423   423 I keystore: del USRSKEY_shiftrovia_documents 10167
+11-28 10:03:51.445   423   423 I keystore: del USRCERT_shiftrovia_documents 10167
+11-28 10:03:51.446   423   423 I keystore: del CACERT_shiftrovia_documents 10167
+11-28 10:03:51.545  1317  1385 I PeriodicStatsRunner: PeriodicStatsRunner.call():180 call()
+11-28 10:03:51.545  1317  1385 I PeriodicStatsRunner: PeriodicStatsRunner.call():184 No submit PeriodicStats since input started.
+11-28 10:03:51.546   492  1562 D WifiNl80211Manager: Scan result ready event
+11-28 10:03:51.546   492  1562 D WifiNative: Scan result ready event
+11-28 10:03:51.832  1317  1385 I PeriodicStatsRunner: PeriodicStatsRunner.call():180 call()
+11-28 10:03:51.832  1317  1385 I PeriodicStatsRunner: PeriodicStatsRunner.call():184 No submit PeriodicStats since input started.
+11-28 10:03:51.952  1317  1385 I PeriodicStatsRunner: PeriodicStatsRunner.call():180 call()
+11-28 10:03:51.952  1317  1385 I PeriodicStatsRunner: PeriodicStatsRunner.call():184 No submit PeriodicStats since input started.
+11-28 10:03:52.662  1317  1385 I PeriodicStatsRunner: PeriodicStatsRunner.call():180 call()
+11-28 10:03:52.662  1317  1385 I PeriodicStatsRunner: PeriodicStatsRunner.call():184 No submit PeriodicStats since input started.
+11-28 10:03:52.742   413   413 I perfetto: probes_producer.cc:329  Producer stop (id=5)
+11-28 10:03:52.743   413   413 I perfetto: ftrace_procfs.cc:183    disabled ftrace
+11-28 10:03:52.744   414   414 I perfetto: ng_service_impl.cc:1948 Tracing session 5 ended, total sessions:0
+11-28 10:03:53.178  1317  1385 I PeriodicStatsRunner: PeriodicStatsRunner.call():180 call()
+11-28 10:03:53.178  1317  1385 I PeriodicStatsRunner: PeriodicStatsRunner.call():184 No submit PeriodicStats since input started.
+11-28 10:03:53.983  5980  6000 I TestRunner: finished: encryptedRestorePreservesFinancialSnapshotsAndRekeysDocuments(com.shiftrovia.app.BackupTest)

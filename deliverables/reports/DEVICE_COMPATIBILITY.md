@@ -6,7 +6,7 @@ Date: 28 November 2026. No physical Fire model is certified.
 
 |---|---|---|
 
-| Native API 30 Android emulator | PASS | GitHub Actions run 46128401791, commit 4c5d249; all 23 instrumented tests passed. KVM, x86_64 google_apis image, tablet window 1920×1200, density 240. Native Compose captures exclude system chrome. |
+| Native API 30 Android emulator | PASS | GitHub Actions run 46133022230, commit 6e5facf; all 23 instrumented tests passed. KVM, x86_64 google_apis image, tablet window 1920×1200, density 240. Native Compose captures exclude system chrome. |
 
 | Payslip entry and correction | PASS | Actual manual form entry, £70 review, corrected match, immutable prior revision. |
 
@@ -41,4 +41,6 @@ Workload/setup extension: configured policy and display choices, real employer/p
 
 Allowance/command extension: full independent allowance editing, duplication/removal, cancelling unsaved edits, historical currency preservation and richer reviewed command saving are covered by the hosted native suite. Store captures now include English India and Mexican Spanish locale sessions; these remain preview assets, not local tax or physical-device certification.
 
-Localization 0.4.1: the hosted native suite passed after the Amazon language corrections and captured all 24 locale sessions. This provides emulator rendering evidence; native-speaker, screen-reader, large-font and physical Fire review remain pending.
+Localization 0.4.2: the hosted native suite passed after the Amazon language corrections and captured all 24 locale sessions. This provides emulator rendering evidence; native-speaker, screen-reader, large-font and physical Fire review remain pending.
+
+The 0.4.2 capture journey also checks the localized salary dialog, annual/payment-count calculation and cancellation, plus repeated setup, in every one of the 15 Amazon description locales. This caught and verifies the selected-app-language/device-language dialog boundary. It retains 45 additional QA images. Exact visible navigation labels are structurally accepted as speech aliases; installed speech-provider behavior remains NOT TESTED.
