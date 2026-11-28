@@ -14,6 +14,7 @@ import org.junit.runner.RunWith
 import com.shiftrovia.app.data.*
 import com.shiftrovia.core.*
 import kotlinx.coroutines.runBlocking
+import kotlinx.coroutines.flow.first
 import java.time.*
 import java.util.Locale
 
@@ -37,6 +38,8 @@ class StoreCaptureTest {
             db.records().savePayConfig(PayConfig("capture",PayFrequency.MONTHLY.name,"2026-01-01","2026-12-01","Europe/London",Allocation.SPLIT.name))
         }
         val locales=listOf("en-GB","en-US","en-AU","en-IN","fr-FR","fr-CA","es-ES","es-419","es-MX","de-DE","it-IT","pt-BR","pt-PT","nl-NL","pl-PL","sv-SE","ar","hi-IN","ja-JP","ko-KR","tr-TR","id-ID","zh-CN","zh-TW")
+        val amazonLocales=setOf("en-GB","en-US","en-AU","en-IN","fr-FR","es-ES","es-MX","de-DE","it-IT","pt-BR","pt-PT","nl-NL","pl-PL","sv-SE","ja-JP")
+        val salaryCount=runBlocking{db.records().salaries().first().size}
         ActivityScenario.launch(MainActivity::class.java).use { scenario ->
             locales.forEach { locale ->
                 scenario.onActivity{ViewModelProvider(it)[AppModel::class.java].locale(locale)}
@@ -59,6 +62,21 @@ class StoreCaptureTest {
                 compose.onNodeWithTag("nav:4").performClick()
                 compose.onNodeWithText(localeContext.getString(R.string.planning_title)).performScrollTo().performClick()
                 align(compose.onNodeWithText(localeContext.getString(R.string.rotating_patterns)));capture("08-planning")
+                if(locale in amazonLocales){
+                    align(compose.onNodeWithText(localeContext.getString(R.string.salary_workflow)));capture("17-salary-guidance")
+                    compose.onNodeWithText(localeContext.getString(R.string.prepare_salary)).performScrollTo().performSemanticsAction(SemanticsActions.OnClick){it()}
+                    compose.onNodeWithTag("field:annual_salary").performScrollTo().performTextReplacement("36000")
+                    compose.onNodeWithTag("field:salary_payment_count").performScrollTo().performTextReplacement("12")
+                    compose.onNodeWithText(localeContext.getString(R.string.calculate_salary)).performScrollTo().performSemanticsAction(SemanticsActions.OnClick){it()}
+                    compose.onNodeWithTag("field:salary_base").assertTextContains("3000.00")
+                    saveQaCapture(context,locale,"18-salary-editor",compose.onNode(isDialog()).captureToImage().asAndroidBitmap())
+                    compose.onNodeWithContentDescription(localeContext.getString(R.string.close)).performScrollTo().performSemanticsAction(SemanticsActions.OnClick){it()}
+                    org.junit.Assert.assertEquals(salaryCount,runBlocking{db.records().salaries().first().size})
+                    compose.onNodeWithTag("nav:4").performClick()
+                    compose.onNodeWithText(localeContext.getString(R.string.setup_title)).performScrollTo().performSemanticsAction(SemanticsActions.OnClick){it()}
+                    compose.onNodeWithTag("setup:step").assertIsDisplayed();capture("19-setup-preferences")
+                    compose.onNodeWithTag("setup:skip").performScrollTo().performSemanticsAction(SemanticsActions.OnClick){it()}
+                }
             }
         }
         db.close()

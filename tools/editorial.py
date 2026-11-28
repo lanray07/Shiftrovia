@@ -11,12 +11,18 @@ import re
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-TABLES = ('amazon-labels.tsv', 'amazon-guidance.tsv')
+TABLES = ('amazon-labels.tsv', 'amazon-guidance.tsv', 'amazon-workflows.tsv')
+SOURCE_BASELINE = 'amazon-editorial-source.json'
 FRAGMENTS = 'amazon-help-fragments.tsv'
 REGIONAL={'es-rMX':{'payslips':'Recibos de nómina','payslip':'Recibo de nómina','allowances':'Percepciones adicionales',
                     'comparison_report':'Comparación del recibo de nómina','payslip_gross':'Salario bruto del recibo de nómina',
                     'add_payslip':'Comparar un recibo de nómina'}}
 PLACEHOLDER = re.compile(r'%\d+\$[ds]')
+
+def validate_source(source, expected):
+    changed=[key for key,value in expected.items() if source.get(key)!=value]
+    if changed:
+        raise ValueError('English source changed; review its protected translations: '+', '.join(changed))
 
 def load_overrides(source):
     result = {}
@@ -36,13 +42,17 @@ def load_overrides(source):
         fragments = list(csv.DictReader(stream, delimiter='|'))
     for locale, values in result.items():
         fragment = {row['key']:row[locale] for row in fragments}
-        assert set(fragment)=={'start','workload','settings'} and all(fragment.values())
+        assert set(fragment)=={'start','workload','settings','pay'} and all(fragment.values())
         def combine(*keys): return '\n\n'.join(values[k] for k in keys)
         values['help_comparison_body']=combine('manual_entry_note','unconfirmed_payslip','gross_not_net','difference_direction','blank_is_unknown','possible_causes','snapshot_notice','review_guidance')
         values['help_start_body']=fragment['start']+'\n\n'+combine('setup_shift_note','local_first')
         values['help_workload_body']=fragment['workload']+'\n\n'+combine('workload_all_jobs','workload_daily_note','workload_note')
         values['help_privacy_body']=combine('privacy_detail','backup_notice','restore_note','voice_privacy')+'\n\n'+fragment['settings']
-        values['help_assistant_body']=combine('assistant_commands_note','assistant_review_note','voice_privacy')
+        values['help_assistant_body']=combine('assistant_commands_note','assistant_options_note','assistant_review_note','voice_privacy','assistant_speech_note')
+        values['help_pay_body']=fragment['pay']+'\n\n'+combine('salary_scope_note','salary_extras_note','salary_missing_period')
+    baseline=json.loads((ROOT/'tools'/SOURCE_BASELINE).read_text(encoding='utf8'))
+    assert set(baseline)==set(next(iter(result.values()))), 'Update the reviewed source baseline for changed correction coverage'
+    validate_source(source,baseline)
     return result
 
 def apply_editorial(source, cache, write_resource, commands):
@@ -62,7 +72,7 @@ def apply_editorial(source, cache, write_resource, commands):
     report = {'method':'AI editorial corrections with deterministic terminology/placeholder checks',
               'professionalReview':'NOT TESTED', 'correctedKeys':{q:len(v) for q,v in overrides.items()},
               'regionalAliases':aliases, 'sourceSha256':hashlib.sha256(json.dumps(source, sort_keys=True, ensure_ascii=False).encode()).hexdigest(),
-              'tableSha256':{name:hashlib.sha256((ROOT/'tools'/name).read_bytes()).hexdigest() for name in (*TABLES, FRAGMENTS)}}
+              'tableSha256':{name:hashlib.sha256((ROOT/'tools'/name).read_bytes()).hexdigest() for name in (*TABLES, FRAGMENTS, SOURCE_BASELINE)}}
     output=ROOT/'deliverables/localization/validation'; output.mkdir(parents=True, exist_ok=True)
     (output/'editorial-corrections.json').write_text(json.dumps(report,ensure_ascii=False,indent=2),encoding='utf8')
     print(f'Applied {sum(map(len,overrides.values()))} persistent corrections across {len(overrides)} language variants')

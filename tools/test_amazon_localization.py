@@ -1,5 +1,7 @@
 import unittest
 from verify_amazon_localization import audit, decode
+from editorial import validate_source
+from localize import navigation_commands
 
 class AmazonLocalizationRegressionTest(unittest.TestCase):
     def test_underpayment_does_not_become_overpayment(self):
@@ -29,5 +31,30 @@ class AmazonLocalizationRegressionTest(unittest.TestCase):
     def test_android_escaping_is_decoded_without_losing_placeholders(self):
         self.assertEqual("L’heure\n%1$s",decode('L’heure\\n%1$s'))
         self.assertEqual("l'heure",decode("l\\'heure"))
+
+    def test_region_guidance_cannot_reverse_formatting_and_employment_rules(self):
+        bad='地域はフォーマットではなく雇用規則に影響します。'
+        self.assertIn('Japanese region meaning regression',audit('ja',{'setup_region_note':bad},{'setup_region_note':'Region affects formatting, not employment rules.'},{}))
+
+    def test_repeated_machine_translation_is_rejected(self):
+        repeated='Il giorno dopo, il giorno dopo, il giorno dopo, '*8
+        self.assertIn('repeated translation:assistant_overnight',audit('it',{'assistant_overnight':repeated},{'assistant_overnight':'End time is next day.'},{}))
+
+    def test_rounding_policies_need_distinct_labels(self):
+        values={'round_half_up':'最も近い値','round_half_even':'最も近い値'}
+        self.assertIn('indistinguishable rounding choices',audit('ja',values,{'round_half_up':'Half up','round_half_even':'Half even'},{}))
+
+    def test_changed_english_meaning_requires_translation_review(self):
+        with self.assertRaisesRegex(ValueError,'English source changed'):
+            validate_source({'x':'Automatically prorated'},{'x':'Never automatically prorated'})
+        validate_source({'x':'Never automatically prorated'},{'x':'Never automatically prorated'})
+
+    def test_visible_navigation_labels_and_legacy_commands_are_both_accepted(self):
+        values={'dashboard':'Dashboard','calendar':'Calendar','earnings':'Earnings','payslips':'Payslips','more':'More',
+                'nav_dashboard':'Home','nav_calendar':'Calendar','nav_earnings':'Earnings','nav_payslips':'Payslips','nav_more':'More'}
+        commands=navigation_commands(values,['dashboard','calendar','earnings','payslips','more'])
+        self.assertEqual(['dashboard','home'],commands[0].split('|'))
+        self.assertEqual(5,len(commands))
+        self.assertEqual('calendar',commands[1])
 
 if __name__=='__main__':unittest.main()

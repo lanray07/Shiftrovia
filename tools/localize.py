@@ -38,10 +38,17 @@ def write_resource(qualifier, values, commands):
     for key, text in values.items():
         safe = escape(text).replace("'", "\\'").replace('"', '\\"').replace("\n", "\\n")
         lines.append(f'    <string name="{key}">{safe}</string>')
+    commands = navigation_commands(values, commands)
     lines.append('    <string-array name="voice_commands">')
     lines += [f'        <item>{escape(s).replace(chr(39), chr(92)+chr(39))}</item>' for s in commands]
     lines += ['    </string-array>', '</resources>']
     (folder / "strings.xml").write_text("\n".join(lines) + "\n", encoding="utf-8")
+
+def navigation_commands(values, commands):
+    """Keep legacy phrases while accepting the exact labels shown in navigation."""
+    keys=['dashboard','calendar','earnings','payslips','more']
+    return ['|'.join(dict.fromkeys(token.strip().casefold() for token in
+            [*commands[i].split('|'),values[NAV_KEYS[i]],values[keys[i]]] if token.strip())) for i in range(5)]
 
 def main():
     parser = argparse.ArgumentParser(); parser.add_argument("--model"); parser.add_argument("--translate", action="store_true"); parser.add_argument('--editorial-only', action='store_true'); args = parser.parse_args()
