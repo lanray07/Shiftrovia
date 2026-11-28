@@ -44,7 +44,7 @@ The public [Amazon localization guide](https://developer.amazon.com/docs/app-sub
 
 ## Outstanding declarations and release gates
 
-The 13-field content-rating questionnaire and user-data collection/transfer declaration are incomplete. Installed speech providers, optional receipt SDK/verifier configuration and export behavior require a final release-specific disclosure review. No child-directed certification was accepted. Public privacy/support documents are development notices and require final publisher review. Commercial SKU/pricing/IAP, reviewed launch languages, Fire hardware/provider compatibility and publisher signing remain pending. No Fire TV compatibility or TV media is declared.
+The 13-field content-rating questionnaire is Complete and the user-data declaration is Saved for review. Installed speech providers, commercial receipt SDK/verifier configuration and export behavior still require final release-specific disclosure review. No child-directed certification was accepted. Public privacy/support documents are development notices and require final publisher review. Commercial SKU/pricing/IAP, reviewed launch languages, Fire hardware/provider compatibility and publisher signing remain pending. No Fire TV compatibility or TV media is declared.
 
 ## Asset validation and upload status
 
@@ -65,3 +65,12 @@ All 15 live description locales now include a localized statement that voice inp
 ## Current bounded network/store supplement
 
 All 15 description locales now additionally state that the speech provider's privacy terms apply to offline voices. Complete descriptions were compared after reload and local preview metadata updated; professional editorial review remains pending. See AMAZON_NETWORK_DESCRIPTION_UPDATES.json. Privacy remains Saved for review, with categories retained conservatively. Seven Fire native tests and 18 Python checks passed; accounting and installed-store permission-boundary findings do not establish authentic SDK callback or retention behaviour. See PROVIDER_NETWORK_STORE.md. No submission or publication occurred.
+
+
+## Unpublished test entitlement and actual SDK sandbox supplement
+
+Created the free test-only entitlement com.shiftrovia.premium.sandbox with English U.S. title/description and original 512px/114px icons. Reload showed Ready to Submit; Submit IAP was not clicked. The existing app public key was downloaded without creating or rotating credentials. App Tester uses a local fixture independent of this unpublished catalog draft.
+
+Actual Fire SDK/App Tester cancellation, purchase, duplicate purchase and restore passed through the production billing code and a local TLS verifier calling real Amazon RVS Cloud Sandbox. Signed-cache reload and tamper rejection also passed. Production commercial billing stays disabled; no production secret was accessed. See AMAZON_BILLING_SANDBOX.md and native-billing-sandbox/20261128/.
+
+The main draft was reread: U.S. description/media Complete, 18+ audience selected, content rating Complete, privacy Saved for review, and existing GitHub URLs retained. Release Tracks explicitly says No releases created. Current General Information language boxes show English and Spanish; no language-support changes were made in this pass and this selection does not replace editorial review. Earlier English-only observations are historical. No store binaries, DevTest, Live App Testing, IAP submission or publication were activated.

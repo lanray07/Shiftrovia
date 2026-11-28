@@ -16,3 +16,15 @@ test('HTTP 410 revokes receipt',async()=>{const result=await verifyReceipt(input
 test('throttling is retryable and never a grant',async()=>{const result=await verifyReceipt(input,env,reply(null,429),1000);assert.equal(result.status,503);assert.equal(result.body.payload,undefined)});
 test('unconfigured service fails closed',async()=>assert.equal((await verifyReceipt(input,{},reply(),1000)).status,503));
 test('malformed request is rejected before contacting Amazon',async()=>assert.equal((await verifyReceipt({},env,()=>{throw Error('must not call')},1000)).status,400));
+test('trusted Amazon purchase date allows at most five minutes of clock skew',async()=>{
+  const result=await verifyReceipt(input,env,reply({...receipt,purchaseDate:301000}),1000);
+  assert.equal(result.status,200);
+  assert.equal(JSON.parse(Buffer.from(result.body.payload,'base64url')).issuedAt,1000);
+});
+test('purchase dates beyond clock tolerance and invalid timestamps stay rejected',async()=>{
+  for(const purchaseDate of [301001,0,-1,1.5,'100']) {
+    const result=await verifyReceipt(input,env,reply({...receipt,purchaseDate}),1000);
+    assert.equal(result.status,403);
+    assert.equal(result.body.signature,undefined);
+  }
+});

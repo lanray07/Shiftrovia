@@ -53,3 +53,8 @@ Six isolated Fire provider/privacy tests passed; see PROVIDER_PRIVACY.md. The de
 ## Bounded provider network/store supplement
 
 Seven native cases and 18 Python checks passed. UID accounting, its absent-history limitations and the installed-store receiver permission boundary are documented in PROVIDER_NETWORK_STORE.md. Authentic SDK callbacks and provider payloads/retention remain unverified. No root/VPN/certificate, device privacy change, real-account lookup or transaction was used. All 15 draft descriptions clarify offline-provider privacy terms; categories remain conservative and Saved for review.
+
+
+## Developer billing sandbox scope
+
+Actual Fire SDK callbacks and Amazon Cloud Sandbox receipt verification now pass in an isolated test app. Only fictional App Tester identifiers cross the local HTTPS verifier and Amazon sandbox. Local private keys and raw receipts remain ignored; delivery logs contain status flags only. Device routing/fixture restoration and main APK preservation were verified. Production billing remains disabled, no production secret or deployment was used, and live-store/provider retention assessment remains open. See AMAZON_BILLING_SANDBOX.md.

@@ -1,0 +1,96 @@
+{
+  "date": "2026-11-28",
+  "baseCommit": "129eaef1fcbbc1a95186e726bc55ffbc1f43cc58",
+  "sourceInputsSha256": {
+    "app/build.gradle.kts": "bfa70f214b5fcacb539730698ceafb7e85ea56c9be521198785b95d1e0450cc2",
+    "app/src/androidTestSandbox/java/com/shiftrovia/app/SandboxBillingTest.kt": "4990ffda268eaf53b80181330e8c0e3c5b019f151fdf7197b70b3cb5f2159775",
+    "app/src/sandbox/AndroidManifest.xml": "53df5b2bcd290f2a296c959bb3e09e4850eb7f23c0f97f832da65e0e6c6c96df",
+    "app/src/sandbox/res/xml/sandbox_network_security_config.xml": "76a1a74776c15a90dbac5836245e79a8af468fe451f205744a395ed2d4caabbb",
+    "app/src/main/java/com/shiftrovia/app/billing/AmazonBilling.kt": "a517fc5f4a5fc6c5b7b7095f88150bbbbf1ee8e30edb9d6462c795b816846427",
+    "app/src/main/java/com/shiftrovia/app/billing/ReceiptToken.kt": "15b6438895e957c0dedd79a206fec39c0da6aa90d89e1b9b977c0edbb539895f",
+    "backend/receipt-verifier/verify.mjs": "e9c27027f65cbf76f1644446e9a0103c28a487b16cf324d8389bfcac69fd8d04",
+    "backend/receipt-verifier/verify.test.mjs": "a3541120b85efad4379d4bb068864b3bad7f6470da6be79f3bf7317379647c77",
+    "backend/receipt-verifier/local-sandbox.mjs": "bf141d3dcff0909caac683732d629251ef5d2c371ffe960ace2296cc81a90ca7",
+    "tools/run_billing_sandbox.py": "b4b61cdd6c4982095e1b4bfae050a5bbb2b45c1c7e1512ae35f4faf6686dea05",
+    "tools/prepare_billing_sandbox.py": "1de6b1666da4350d85c233fdfeeeb5864b9cf1da3962cdf89a1c2509b96ef79a",
+    "tools/verify_billing_isolation.py": "cb8b35c1b589ddc8c8ca826ca3f5b4f1d0403328e752abcfa9a62e8c2f6b0a55",
+    "tools/test_billing_sandbox.py": "26e175f90a3022a89f261006ccb2baf2b907eaa21eb87bb786c993175fbac53e",
+    "requirements-dev.txt": "9ecdeda5f4dac7d5bbb920556dacbeb57d52f0365fe365e0098980bdb24aae9e",
+    ".github/workflows/android.yml": "24f2ea41c63ae3cbcd6eaafc368ab5d89a869c3a331bc370e6a04589010f9e10"
+  },
+  "device": {
+    "model": "KFTRWI",
+    "androidApi": 28,
+    "androidVersion": "9"
+  },
+  "amazonSdk": "3.0.9",
+  "appTester": "3.0.200459.0_3080810",
+  "applicationId": "com.shiftrovia.app.sandbox",
+  "sku": "com.shiftrovia.premium.sandbox",
+  "amazonPublicKeySha256": "4141aac2521ab426bd77afb2b327e39702d18712720041262f76a9dcfd667008",
+  "native": {
+    "tests": 1,
+    "failures": 0,
+    "skipped": 0,
+    "checkpoints": 7,
+    "durationSeconds": 5.01
+  },
+  "rvs": {
+    "environment": "sandbox",
+    "actualAmazonHttp200": 3,
+    "signedActiveAssertions": 3,
+    "fabricatedSdkCallbacks": false
+  },
+  "jvmResults": {
+    "tests": 180,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "pythonTests": 21,
+  "syntheticNodeTests": 11,
+  "lint": {
+    "errors": 0,
+    "warnings": 144,
+    "information": 1
+  },
+  "productionBillingConfigured": false,
+  "productionStoreOrDevTestVerified": false,
+  "storeBinaryUploaded": false,
+  "submitted": false,
+  "published": false,
+  "restoration": {
+    "sdkRoutingRestored": true,
+    "appTesterFixtureRestored": true,
+    "mainApkUnchangedSha256": "bae64fd30e8cd80384ba556a9a5fe4627980c8ab4de4a7a4ff7e387680cb43b8",
+    "reverseMappingsRestored": true,
+    "isolatedSandboxRemoved": true
+  },
+  "artifactSha256": {
+    "app-draft-status.txt": "b43c70ef2ae0c3c2f34b3df827299036276683f7b243e53964362dc552782e1e",
+    "default-build.log": "967917b167184eefb19f6dde2b239089f9671624273d64e224e37b763bf4659c",
+    "iap-draft-verified.txt": "f44ba07bf829cf3cb9649f2bbacc01527335b431dba69a3d113be7e4ee929a81",
+    "initial-clock-skew-rejection.json": "3b65f2c9b717a0c95971aca844e682d449cd2941929073ce9fb3c1f698ac0f0f",
+    "instrumentation.txt": "b8b4af7f8af4133548fad48606610e21d057b8ca7dc0d2dc1d6e85960967b1fd",
+    "packaging-isolation.json": "e66d9b77a4b493ada8d698a024494fba5bc64df0406378433d655040b4d304e3",
+    "python-tests.txt": "95c89dbac20f9864687dd5f79ba5531d81ba93d0e8d2422d30c889068a6566c8",
+    "release-tracks.txt": "efef4575677a155f7fb7676a9f094e6027710278fc63ad2cc3f6f0c4389c1751",
+    "restoration.json": "0e48c43d64ddb7c4b4d8a4e85d05ca5351f2d2bb3790e5dff89bfd107969f1af",
+    "sandbox-build.log": "8adcb52a0c70dc6606231a5147eaa70a554f3f5bfcb121d5e0db057a683e4aa8",
+    "sdk-flow.json": "b7d1e284b8f0722634ad0eb71e5c514e4e521cc684481feff159214bc55469ff",
+    "Shiftrovia-0.4.4-sandbox-androidTest.apk": "62c88c7ca6f82fa87ee0ab7f9c1ac60967800e8a66658b3f54f784f4d5742e05",
+    "Shiftrovia-0.4.4-sandbox.apk": "193d6b1acad4a3c9c088e200c231b572fbd03fd5fe7c4353877047733f5ceb62",
+    "verification-outcomes.json": "b99ecd7b7ef7350786054ac7add18ab8136f9796669f46f69cafbafc621fb34d",
+    "verifier-tests.txt": "2fd4b9e54ee9fb0647c106e9d2aca47680ce1ac202362e57b7d323e2535226fb"
+  },
+  "defaultApks": {
+    "debugSha256": "bae64fd30e8cd80384ba556a9a5fe4627980c8ab4de4a7a4ff7e387680cb43b8",
+    "debugMatchesDeliveredApk": true,
+    "currentUnsignedReleaseSha256": "3e8a2f8841c9ad861d52900bece363dd7674523bf9566624336b520e41433889",
+    "deliveredUnsignedReleaseSha256": "2191de54901f063eecd62dec4d79701862d7b500ba7e0daf9174613296fecf18",
+    "changedReleaseEntries": [
+      "META-INF/version-control-info.textproto"
+    ],
+    "historicalReleaseArtifactPreserved": true
+  }
+}

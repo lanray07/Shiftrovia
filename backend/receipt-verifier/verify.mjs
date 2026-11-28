@@ -1,6 +1,8 @@
 import { createHash, createPrivateKey, sign } from 'node:crypto';
 
 const digest = value => createHash('sha256').update(value).digest('hex');
+// Trusted Amazon receipts and the verifier can differ slightly in wall clock, as can the client.
+const MAX_CLOCK_SKEW_MS = 5 * 60 * 1000;
 export async function verifyReceipt(input, env, fetcher = fetch, now = Date.now()) {
   if (!env.AMAZON_SHARED_SECRET || !env.AMAZON_PREMIUM_SKU || !env.ENTITLEMENT_SIGNING_KEY) return { status: 503, body: { error: 'not_configured' } };
   if (!input || typeof input.userId !== 'string' || typeof input.receiptId !== 'string' || !input.userId.length || !input.receiptId.length || input.userId.length > 512 || input.receiptId.length > 512) return { status: 400, body: { error: 'invalid_request' } };
@@ -12,7 +14,7 @@ export async function verifyReceipt(input, env, fetcher = fetch, now = Date.now(
   if (response.status === 200) {
     let receipt;
     try { receipt = await response.json(); } catch { return { status: 502, body: { error: 'invalid_upstream' } }; }
-    if (receipt.receiptId !== input.receiptId || receipt.productId !== env.AMAZON_PREMIUM_SKU || receipt.productType !== 'ENTITLED' || !Number.isSafeInteger(receipt.purchaseDate) || receipt.purchaseDate <= 0 || receipt.purchaseDate > now || !(receipt.cancelDate === null || Number.isSafeInteger(receipt.cancelDate) && receipt.cancelDate >= 0)) return { status: 403, body: { error: 'receipt_scope' } };
+    if (receipt.receiptId !== input.receiptId || receipt.productId !== env.AMAZON_PREMIUM_SKU || receipt.productType !== 'ENTITLED' || !Number.isSafeInteger(receipt.purchaseDate) || receipt.purchaseDate <= 0 || receipt.purchaseDate > now + MAX_CLOCK_SKEW_MS || !(receipt.cancelDate === null || Number.isSafeInteger(receipt.cancelDate) && receipt.cancelDate >= 0)) return { status: 403, body: { error: 'receipt_scope' } };
     if (!sandbox && (receipt.testTransaction !== false || receipt.betaProduct !== false)) return { status: 403, body: { error: 'test_receipt_in_production' } };
     active = receipt.cancelDate === null;
   } else if (response.status !== 410) {

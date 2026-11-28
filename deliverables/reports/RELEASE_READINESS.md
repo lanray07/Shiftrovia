@@ -6,7 +6,7 @@ Date: 28 November 2026. **Overall release status: BLOCKED.** No app-store public
 
 | Item | Status | Evidence |
 |---|---|---|
-| Final source | PASS | f55b5c55aee4906caa68fafedfce25b2eba3c5cb; final local build/native verification passed. GitHub Actions is disabled for the account; no current hosted-emulator pass is claimed. |
+| Delivered 0.4.4 app baseline | PASS | f55b5c55aee4906caa68fafedfce25b2eba3c5cb; original full-suite app evidence is retained. New sandbox build/test inputs and backend changes are hashed in native-billing-sandbox/20261128/EVIDENCE.json. GitHub Actions is disabled for the account; no current hosted-emulator pass is claimed. |
 | JVM tests | PASS | 180 tests, zero failures/errors. Includes 14 workload-alert, 4 display-preference and 2 pay-zone context cases, 24 salary/assistant cases and exact salary snapshot/continuation persistence, alongside the existing payroll/time/planning/backup/format/receipt suites. |
 | Native tests | PASS | 31 discovered: 29 passed, zero failures/errors, two emulator-only display tests skipped. Physical Fire KFTRWI / Android 9 API 28, native landscape, density 240. Raw XML/logs/captures: native-validation/f55b5c5/. Six accessibility/keyboard cases also passed with VoiceView continuously bound in 23 samples; speech listening review remains pending. |
 | Real salary journey | PASS | Annual 36,000 / 12 prepares 3,000; salary payslip matches without double-counting hourly base. Changing current salary preserves the saved comparison. |
@@ -15,7 +15,7 @@ Date: 28 November 2026. **Overall release status: BLOCKED.** No app-store public
 | Migration and backup | PASS | Room 3→4 retains existing employer/job data. Salary survives encrypted restore; version-3 backup upgrades without inventing salary records. Earlier migrations remain covered. |
 | APK packaging | PASS | Debug, unsigned release and instrumentation APKs built for version 0.4.4 (code 8). See android/BUILD_PROVENANCE.json and current build logs. Older 0.1.0/0.2.0/0.3.0/0.4.0/0.4.1/0.4.2 artifacts are historical. |
 | Android lint | PASS | Zero errors, 144 warnings and one informational finding. Most are translation spelling/typography/plural candidates, with dependency, unused-resource, KTX/naming and icon suggestions. They are retained, not suppressed or treated as editorial approval. |
-| Receipt verifier unit tests | PASS | 9 synthetic Node tests locally; no real Amazon purchase or deployed verifier is implied. |
+| Receipt verifier tests | PASS for scoped sandbox | 11 synthetic Node tests and one real Fire SDK/App Tester workflow with seven checkpoints and three successful Amazon Cloud Sandbox verifications; production-store/DevTest and deployed production verifier remain untested. See AMAZON_BILLING_SANDBOX.md. |
 | Localization regression tests | PASS | 14 Python checks cover all 429 protected keys per Amazon variant, reviewed-source drift, placeholders, technical formats, rounding, repetition and speech aliases. |
 | Localization structure | PASS | 429 strings in each of 27 resource configurations; no missing keys, empty/duplicate entries or placeholder failures. Translation/financial terminology approval remains NOT TESTED. |
 | Screenshots | PASS | Eight actual native compositions per preview locale, 24 locales / 192 PNGs, 2560×1600, source/hash manifest. 45 additional salary-guidance/editor/setup captures cover all 15 Amazon description locales. Other English salary/assistant/setup/workload and Arabic help QA captures are retained. Actual native captures and scoped tests now run on one physical Fire model; human editorial and broad device approval remain pending. |
@@ -48,7 +48,7 @@ See SALARY_ASSISTANT.md for detailed behavior and limits. Existing employer/jobs
 4. **Release packaging — PASS:** android/release/Shiftrovia-0.4.4-release-unsigned.apk. Publisher signing is BLOCKED on the approved owner-controlled signing process.
 5. **Build — PASS:** ./gradlew :core:test :app:testDebugUnitTest :app:assembleDebug :app:assembleRelease :app:assembleDebugAndroidTest :app:lintDebug --console=plain. JDK 17, Gradle 8.13, SDK 35, minSdk 26; local final log: android/build-logs/accessibility-build.log.
 6. **Automated evidence — PASS:** payroll-validation/ has executed JVM JUnit/HTML; native-validation/7d7e1da/ has native JUnit, screenshots and run provenance. node --test backend/receipt-verifier/verify.test.mjs passed in CI.
-7. **Fire hardware — NOT TESTED:** no physical Fire model/OS certified. Hosted emulator testing is PASS; Windows software QEMU remains FAIL before boot with native access violation and firmware virtualization disabled.
+7. **Fire hardware — PASS for documented scoped tests:** physical KFTRWI / Android 9 API 28 runs are recorded in the native, provider, accessibility and billing reports. Broad device/OS certification remains pending. The earlier Windows software-emulator boot failure is historical.
 8. **Hours — PASS:** existing minute/break/overnight/DST/time-zone cases; salary retains separate recorded hours. Full timer/lifecycle/permission hardware review remains NOT TESTED.
 9. **Overtime — PASS:** daily/weekly/period/manual rules, priority, context and double-counting guards; salary extras are explicit. Physical rule-editor QA remains NOT TESTED.
 10. **Allowances/fixed pay/salary — PASS:** deterministic tested calculations and exact snapshots. No contractual/legal entitlement is inferred.
@@ -57,10 +57,10 @@ See SALARY_ASSISTANT.md for detailed behavior and limits. Existing employer/jobs
 13. **Voice — NOT TESTED for device/provider compatibility:** availability/fallback, opt-in dictation and offline-capable TTS selection are implemented. No speech language/device/accent combination is certified.
 14. **Localization — PASS for structure only:** English GB/US/AU/IN; French FR/CA; Spanish ES/Latin America/MX; German; Italian; Portuguese BR/PT; Dutch; Polish; Swedish; Arabic; Hindi; Japanese; Korean; Turkish; Indonesian; Simplified/Traditional Chinese. Financial/editorial/regional, screen-reader approval and large-text coverage beyond the documented matrix remain NOT TESTED; non-English UI is a preview.
 15. **Store assets — PASS for generation:** eight native compositions per preview locale, 24 localized metadata drafts, original icon and hash manifest. Listing approval is NOT TESTED; no submission occurred.
-16. **Amazon purchasing — BLOCKED for commercial execution:** SDK/receipt boundary and deterministic tests exist; approved product, store keys, HTTPS verifier, Amazon sandbox/device verification and final tier rules remain required. No fabricated price or purchase entitlement.
+16. **Amazon purchasing — BLOCKED for commercial execution:** an unpublished test entitlement, existing Amazon public key, isolated HTTPS sandbox verifier and actual Fire App Tester purchase/restore flow are verified. Commercial pricing/SKU, production secret/signing service, DevTest/real-store and final tier review remain required. See AMAZON_BILLING_SANDBOX.md.
 17. **Assistant — PASS for tested deterministic scope:** summaries and saved-component explanations use the financial engine; editable enquiry, rich command review/save and scoped queries passed natively. Arbitrary natural language and provider speech behavior are NOT TESTED/unsupported as described above.
 18. **Privacy/security — PASS for tested controls only:** encrypted documents/backups, tamper/type/password checks, snapshots, receipt validation and explicit clipboard journeys. Full legal, OEM, notification/app-lock/deletion, third-party SDK and physical-device security review remain NOT TESTED. See PRIVACY_SECURITY.md and the development privacy notice.
-19. **Remaining dependencies — BLOCKED:** physical Fire hardware, reviewed launch translations, actual speech providers, publisher/support/privacy details, approved billing configuration and signing key/process.
+19. **Remaining dependencies — BLOCKED:** broader Fire compatibility, reviewed launch translations, remaining speech-provider/privacy review, final publisher declarations, commercial billing configuration and signing key/process.
 20. **Submission readiness — BLOCKED:** this is a development delivery; do not submit or publish.
 
 ## Remaining master-brief work
@@ -119,7 +119,22 @@ Seven isolated native cases passed on the unchanged 0.4.4 app, with zero failure
 
 - [x] Scoped UID accounting, native provider regressions, installed-store permission metadata and rejected unprivileged broadcast.
 - [x] Preserve and verify descriptions, privacy review status and conservative categories.
-- [ ] Authentic store callbacks/DRM and configured billing: blocked by missing approved product and store/verifier configuration.
+- [ ] Production-store/DevTest callbacks and DRM remain blocked by live-product/submission and commercial configuration requirements. App Tester sandbox callbacks are now verified in the supplement below.
 - [ ] Provider network payloads, identifiers, later activity and retention; final publisher review.
 
 See PROVIDER_NETWORK_STORE.md and native-privacy-network/20261128/EVIDENCE.json. No real-account lookup, purchase, privacy-setting change, binary upload or questionnaire/release submission/publication occurred. Earlier six-case/full-suite evidence is retained separately.
+
+
+## Actual Amazon SDK sandbox purchase and restore
+
+One isolated Fire instrumentation workflow passed all seven checkpoints: actual product/user callbacks, checkout cancellation, Amazon-verified signed purchase, ALREADY_PURCHASED handling, explicit restore, cached proof reload and tampered-signature rejection. Three real RVS Cloud Sandbox requests returned 200 and signed active claims. The first run identified slight device/verifier clock skew; the verifier now permits at most five minutes, with greater future dates rejected. Eleven Node tests and 21 Python checks passed. Default debug/release packaging and JVM/lint results are recorded in native-billing-sandbox/20261128/EVIDENCE.json.
+
+- [x] Free test-only entitlement draft saved, icons uploaded, existing public key downloaded; Ready to Submit verified after reload.
+- [x] Actual Amazon SDK/App Tester purchase and restore on Fire, without fabricated callbacks.
+- [x] Local HTTPS verifier with generated public assets isolated to com.shiftrovia.app.sandbox; private keys excluded from Git.
+- [x] Restore original SDK routing/fixture and reverse mappings; remove isolated test apps; main app APK unchanged.
+- [x] Main draft reread: content rating Complete, privacy Saved for review, and Release Tracks says No releases created.
+- [ ] Production-store/DevTest, real paid catalog/pricing and DRM scenarios. DevTest requires live IAP products and was not activated under the no-submit instruction.
+- [ ] Device refund/revocation, additional provider/SDK failures, production verifier/signing infrastructure and existing release gates.
+
+See AMAZON_BILLING_SANDBOX.md for exact scope, evidence and reproduction. Production billing remains disabled. No binary upload, IAP/app submission, publication or production deployment occurred.

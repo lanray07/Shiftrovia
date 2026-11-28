@@ -22,6 +22,7 @@ android {
         buildConfigField("boolean","RECEIPT_SANDBOX","false")
     }
     buildFeatures { compose = true; buildConfig = true }
+    testBuildType = if (providers.gradleProperty("billingSandboxTests").orNull == "true") "sandbox" else "debug"
     sourceSets["androidTest"].assets.srcDir("$projectDir/schemas")
     bundle { language { enableSplit = false } }
     compileOptions { sourceCompatibility = JavaVersion.VERSION_17; targetCompatibility = JavaVersion.VERSION_17 }
@@ -29,6 +30,20 @@ android {
     buildTypes {
         debug { buildConfigField("boolean","RECEIPT_SANDBOX",(providers.gradleProperty("receiptSandbox").orNull?.toBooleanStrictOrNull() ?: false).toString()) }
         release { isMinifyEnabled = false;buildConfigField("boolean","RECEIPT_SANDBOX","false") }
+        create("sandbox") {
+            initWith(getByName("debug"))
+            applicationIdSuffix = ".sandbox"
+            versionNameSuffix = "-sandbox"
+            matchingFallbacks += listOf("debug")
+            buildConfigField("String", "AMAZON_SKU", "\"com.shiftrovia.premium.sandbox\"")
+            buildConfigField("String", "RECEIPT_VERIFIER_URL", "\"https://localhost:8443/verify\"")
+            buildConfigField("boolean", "RECEIPT_SANDBOX", "true")
+        }
+    }
+    // Generated local test keys never enter main/debug/release assets or system trust.
+    providers.gradleProperty("billingSandboxDir").orNull?.let { directory ->
+        sourceSets.getByName("sandbox").assets.srcDir("$directory/assets")
+        sourceSets.getByName("sandbox").res.srcDir("$directory/res")
     }
 }
 ksp { arg("room.schemaLocation", "$projectDir/schemas") }
@@ -53,4 +68,5 @@ dependencies {
     androidTestImplementation(platform("androidx.compose:compose-bom:2024.12.01"))
     androidTestImplementation("androidx.compose.ui:ui-test-junit4")
     debugImplementation("androidx.compose.ui:ui-test-manifest")
+    add("sandboxImplementation", "androidx.compose.ui:ui-test-manifest")
 }

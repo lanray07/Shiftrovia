@@ -1,0 +1,35 @@
+				77 text Shiftrovia - Shift Planner and Pay Tracker
+					52 text App Setup
+					80 heading App Setup, Value: 2
+						81 text App Setup
+					91 text field (settable) App title, Value: Shiftrovia - Shift Planner and Pay Tracker, ID: app-title-id
+					177 checkbox (settable, integer, opacity: 0) Description: English, Value: 1
+					203 checkbox (settable, integer, opacity: 0) Description: Spanish, Value: 1
+					230 text field (settable) Website   (Optional), Value: https://github.com/lanray07/Shiftrovia/blob/main/SUPPORT.md, ID: customer-support-contact-website
+							242 text Complete
+					248 text field (settable) Display title, Value: Shiftrovia - Shift Planner and Pay Tracker, ID: description_display_title
+					260 text entry area (settable) Long description, ID: description_long_descriptionen-US, Value: Shiftrovia helps shift workers keep personal work records and review their pay.
+							283 text Complete
+					359 heading App pricing, Value: 4
+						360 text App pricing
+							363 radio button (settable, integer, opacity: 0) Description: Free, Value: 1
+							366 radio button (settable, integer, opacity: 0) Description: Paid, Value: 0
+					382 text Privacy and Compliance
+					383 heading Target audience, Value: 3
+						384 text Target audience
+					385 text Target audience for your app
+						403 checkbox (settable, integer, opacity: 0) Description: 18+ years of age, Value: 1
+						404 text 18+ years of age
+					408 heading Content rating, Value: 3
+						409 text Content rating
+					415 text Complete
+					421 collectPrivacyLabels
+							426 radio button (settable, integer, opacity: 0) Description: No, Value: 0
+					429 text User Data Privacy Questionnaire
+					430 text Saved for review
+					431 heading Privacy policy URL, Value: 4
+						432 text Privacy policy URL
+					434 text field (settable) Privacy policy URL, Value: https://github.com/lanray07/Shiftrovia/blob/main/PRIVACY.md, ID: content-rating-privacy-policy-url
+							446 radio button (settable, integer, opacity: 0) Description: No, Value: 1
+							457 radio button (settable, integer, opacity: 0) Description: No, Value: 0
+					461 text field (settable) Value: https://github.com/lanray07/Shiftrovia/blob/main/PRIVACY.md#delete-your-data, ID: PLDataDeletion

@@ -109,7 +109,7 @@ Financial accessibility descriptions now carry column names and localized unknow
 
 Final source f55b5c5 passed 180 JVM, 29 native Fire (31 discovered, two emulator-only cases skipped), 14 localization and nine synthetic receipt tests. Six keyboard/accessibility cases were repeated with built-in VoiceView continuously bound and passed; spoken-output listening review and actual TalkBack testing remain pending. The physical run supplies 192 fresh store captures across 24 locales. GitHub Actions is currently disabled for the account, so no new hosted-emulator pass is claimed. Amazon draft now contains all 88 refreshed images across 11 media locales; all downloaded files match local originals by SHA-256. All 15 description and 11 media locales show Complete. No submission/publication occurred.
 
-The localization regression suite now requires `python -m pip install opencc-python-reimplemented==0.1.7`. Traditional Chinese conversion runs at the resource output boundary, including incremental writes.
+Install development Python dependencies with `python -m pip install -r requirements-dev.txt`. Traditional Chinese conversion runs at the resource output boundary, including incremental writes; cryptography supports isolated sandbox test-key generation.
 
 
 Amazon policy draft: adult 18+ audience saved, all 13 content-rating answers Complete, and 39 privacy categories Saved for review and verified after reload. The [policy review](deliverables/reports/AMAZON_POLICY_REVIEW.md) explains the app's local-data and optional-provider boundaries. Publisher/provider approval and remaining release gates are still open. No submission or publication occurred.
@@ -119,3 +119,6 @@ Fire provider privacy checks: six isolated native tests passed on KFTRWI / Andro
 
 
 Further Fire network/store verification: seven native tests and 18 Python checks passed. Bounded UID accounting recorded no byte increase during control, fictional speech/test and post-test windows; absent histories and attribution limits are explicit. The installed store holds the receiver's signature permission, and an unprivileged broadcast was rejected. All 15 draft descriptions now clarify offline-provider privacy terms. [Actual findings and blocked store paths](deliverables/reports/PROVIDER_NETWORK_STORE.md) distinguish these checks from authentic SDK callbacks and retention verification. No submission or publication occurred.
+
+
+Amazon billing sandbox: a free unpublished test entitlement and the existing app public key are prepared. One actual Fire SDK/App Tester workflow passed purchase, cancellation, duplicate purchase, restore, signed-cache reload and tamper rejection, with three real Amazon RVS Cloud Sandbox verifications. Eleven Node and 21 Python regression checks passed; the bounded clock-skew correction is covered. See [results, isolation and reproduction](deliverables/reports/AMAZON_BILLING_SANDBOX.md). Production billing remains disabled; DevTest/production-store and commercial release gates remain open. Nothing submitted or published.
