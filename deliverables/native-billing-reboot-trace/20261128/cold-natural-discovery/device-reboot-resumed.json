@@ -1,0 +1,12 @@
+{
+  "events": [
+    "unsolicited-or-stale-sdk-page-ignored",
+    "retry-sdk-page:1:ms:36372:count:10:more:true:withheld:true:retryAvailable:false"
+  ],
+  "stages": [
+    "signed-cache-revalidated-after-device-reboot"
+  ],
+  "sku": "com.shiftrovia.premium.sandbox",
+  "applicationId": "com.shiftrovia.app.sandbox",
+  "sandbox": true
+}

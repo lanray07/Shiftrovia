@@ -1,0 +1,49 @@
+baseline: PASS
+pagination-fixture-preflight: PASS
+first: FAIL
+INSTRUMENTATION_STATUS: class=com.shiftrovia.app.SandboxBillingTest
+INSTRUMENTATION_STATUS: current=1
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=1
+INSTRUMENTATION_STATUS: stream=
+com.shiftrovia.app.SandboxBillingTest:
+INSTRUMENTATION_STATUS: test=callbackRetryScenario
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.shiftrovia.app.SandboxBillingTest
+INSTRUMENTATION_STATUS: current=1
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=1
+INSTRUMENTATION_STATUS: stack=java.lang.AssertionError: One lost SDK callback must recover without manual action
+	at org.junit.Assert.fail(Assert.java:89)
+	at org.junit.Assert.assertTrue(Assert.java:42)
+	at org.junit.Assert.assertFalse(Assert.java:65)
+	at com.shiftrovia.app.SandboxBillingTest.callbackRetryScenario(SandboxBillingTest.kt:449)
+
+INSTRUMENTATION_STATUS: stream=
+Error in callbackRetryScenario(com.shiftrovia.app.SandboxBillingTest):
+java.lang.AssertionError: One lost SDK callback must recover without manual action
+	at org.junit.Assert.fail(Assert.java:89)
+	at org.junit.Assert.assertTrue(Assert.java:42)
+	at org.junit.Assert.assertFalse(Assert.java:65)
+	at com.shiftrovia.app.SandboxBillingTest.callbackRetryScenario(SandboxBillingTest.kt:449)
+
+INSTRUMENTATION_STATUS: test=callbackRetryScenario
+INSTRUMENTATION_STATUS_CODE: -2
+INSTRUMENTATION_RESULT: stream=
+
+Time: 31.899
+There was 1 failure:
+1) callbackRetryScenario(com.shiftrovia.app.SandboxBillingTest)
+java.lang.AssertionError: One lost SDK callback must recover without manual action
+	at org.junit.Assert.fail(Assert.java:89)
+	at org.junit.Assert.assertTrue(Assert.java:42)
+	at org.junit.Assert.assertFalse(Assert.java:65)
+	at com.shiftrovia.app.SandboxBillingTest.callbackRetryScenario(SandboxBillingTest.kt:449)
+
+FAILURES!!!
+Tests run: 1,  Failures: 1
+
+
+INSTRUMENTATION_CODE: -1
+
+Restored SDK routing, original App Tester fixture and reverse mapping; isolated apps removed

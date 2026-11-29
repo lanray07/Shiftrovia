@@ -1,0 +1,21 @@
+{
+  "events": [
+    "retry-sdk-page:1:ms:90:count:10:more:true:withheld:false:retryAvailable:true",
+    "retry-sdk-page:2:ms:158:count:10:more:true:withheld:false:retryAvailable:true",
+    "retry-sdk-page:3:ms:203:count:2:more:false:withheld:false:retryAvailable:true",
+    "retry-sdk-page:1:ms:98:count:10:more:true:withheld:false:retryAvailable:true",
+    "retry-sdk-page:2:ms:157:count:10:more:true:withheld:true:retryAvailable:true",
+    "retry-sdk-page:3:ms:30243:count:10:more:true:withheld:false:retryAvailable:false",
+    "retry-sdk-page:4:ms:30307:count:10:more:true:withheld:false:retryAvailable:false",
+    "retry-sdk-page:5:ms:30360:count:2:more:false:withheld:false:retryAvailable:false"
+  ],
+  "stages": [
+    "signed-cache-revalidated-after-device-reboot",
+    "initial-cold-history-recovered-before-fault-injection",
+    "automatic-reset-retry-observed",
+    "full-history-and-signed-access-recovered"
+  ],
+  "sku": "com.shiftrovia.premium.sandbox",
+  "applicationId": "com.shiftrovia.app.sandbox",
+  "sandbox": true
+}

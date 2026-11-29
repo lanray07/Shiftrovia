@@ -143,3 +143,6 @@ Product/user callback loss now recovers on the Fire: independent metadata deadli
 
 
 Five real Fire reboots now cover three ordinary cold restores and two intentionally late page replies, including visible Restore recovery. Twenty-one native invocations passed. The original intermittent failure did not recur naturally; its cause remains unproven and production deadlines are unchanged. See [the cold restore investigation](deliverables/reports/AMAZON_COLD_RESTORE.md). Amazon test draft updated and verified; release requirements remain open.
+
+
+Automatic full-history restore retry is implemented and passes its focused genuine-SDK tests, including natural cold recovery and bounded exhaustion. Fifteen qualified native invocations and four complete reboot profiles pass. The next reboot lost USB authorization; final regressions and test-environment cleanup remain pending. See [the exact checkpoint and recovery steps](deliverables/reports/AMAZON_BOUNDED_RESTORE.md). Commercial release is blocked; no submission occurred.

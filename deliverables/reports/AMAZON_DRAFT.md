@@ -119,3 +119,15 @@ See AMAZON_METADATA_CALLBACKS.md and native-billing-metadata/20261128/EVIDENCE.j
 The unpublished free test-entitlement description now includes repeated cold-start restores and late page replies after device reboot. Exact wording and Ready to Submit were confirmed after reload. Release Tracks remains No releases created; audience 18+, rating Complete and privacy Saved for review remain saved with existing GitHub URLs. No consumer assets/privacy answers changed.
 
 See AMAZON_COLD_RESTORE.md and native-billing-cold-start/20261128/EVIDENCE.json. Five hardware reboots and 21 native invocations passed, including two injected expired-reply/visible-retry paths. The original intermittent failure did not recur naturally and its cause remains unproven. Production commercial/signing, paid live-store/DevTest/DRM, approved translations, publisher/privacy/accessibility and broader device gates remain open. No submission, binary upload or publication occurred.
+
+
+## Automatic restore retry draft — authorization checkpoint
+
+The unpublished free test entitlement now names one automatic full-history retry and bounded retry-exhaustion recovery. Exact wording and Ready to Submit were confirmed after reload; main Release Tracks remains No releases created. Audience 18+, rating Complete, privacy Saved for review and existing GitHub URLs remain saved. Consumer app UI/listing text and images are unchanged.
+
+The implementation passes its warm regression and the first final aligned cold profile. The next reboot lost USB debugging authorization, so its post-boot native test did not start; remaining final QA, cleanup verification, artifact packaging and GitHub delivery are pending. The technical cleanup journal and original fixture backup are retained for recovery on the original authorized Fire. No submission/publication occurred; commercial release gates remain open.
+
+
+## 29 November — bounded retry checkpoint verification
+
+Saved test-only retry wording and Ready to Submit rechecked. Audience 18+, rating Complete, privacy Saved for review, GitHub URLs and No releases created remain visible. No customer text, image or privacy-answer changes were needed. The implementation has 15 qualified native passes/four complete final reboot profiles; 34 planned regressions and latest technical cleanup remain pending after USB authorization failed on the next reboot. See AMAZON_BOUNDED_RESTORE.md for exact evidence and recovery steps. Commercial release gates remain open and conditional submission is ineligible. No submission, publication or binary upload occurred.

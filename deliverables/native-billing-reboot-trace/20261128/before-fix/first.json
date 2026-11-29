@@ -1,0 +1,9 @@
+{
+  "events": [
+    "retry-sdk-page:1:count:10:more:true:withheld:true"
+  ],
+  "stages": [],
+  "sku": "com.shiftrovia.premium.sandbox",
+  "applicationId": "com.shiftrovia.app.sandbox",
+  "sandbox": true
+}

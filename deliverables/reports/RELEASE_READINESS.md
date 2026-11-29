@@ -255,3 +255,31 @@ Scoped revalidation PASS; original intermittent cause UNPROVEN; commercial relea
 - [ ] Production verifier/SKU/pricing/signing, paid live-store/DevTest/DRM, approved translations, final publisher/privacy/TalkBack/spoken-output and broader device approval.
 
 See AMAZON_COLD_RESTORE.md and native-billing-cold-start/20261128/EVIDENCE.json. Conditional submission is ineligible; no binary upload, app/IAP submission or publication occurred.
+
+
+## Automatic restore recovery — device authorization checkpoint
+
+Implemented and locally validated: one automatic full-history reset after an outstanding page timeout, with an operation-wide one-retry budget. The old client failed the new genuine-SDK one-loss regression; the corrected warm test and first final aligned cold profile pass. A naturally consumed cold retry exposed a fault-injector precondition error; untouched cold reconciliation and later controlled losses are now separate operations. Debug/sandbox tracing is aligned to 1.2.0, removing the observed AndroidX Test missing-method error; release tracing remains 1.0.0.
+
+- [x] Default/sandbox builds, 180 JVM results, 28 Python checks and 11 verifier checks pass.
+- [x] First final aligned cold profile passes; resumed SDK summary has no exception classes. Earlier red/diagnostic failures are retained separately.
+- [x] Unpublished Amazon test draft saved/reloaded with bounded automatic-retry scope; rating/privacy/no-release status verified.
+- [ ] Remaining 43 planned final native invocations, final artifact/manifest verification and GitHub push. The next reboot lost USB authorization before its post-boot native test started.
+- [ ] Restore the interrupted technical environment from the retained cleanup journal once the original Fire is authorized; review fictional User 1 and Default App Tester settings before resuming.
+- [ ] Production verifier/SKU/pricing/signing, paid live-store/DevTest/DRM, reviewed translations, publisher/privacy/accessibility and broader device approval.
+
+This is an incomplete QA checkpoint, not release approval. Raw SDK logs stay ignored/local. The original fixture backup is preserved and cleanup is explicitly pending. No app/IAP submission, publication or binary upload occurred. The all-required-jobs submission condition is unmet.
+
+
+## 29 November — resumed restore recovery checkpoint
+
+The preceding authorization checkpoint is superseded by this actual progress: the original interrupted environment was restored and User 1/Default settings checked, followed by successful continuation-loss, repeated-loss/manual-retry and ordinary cold recovery profiles. The ordinary run naturally ignored an expired reply and recovered automatically.
+
+- [x] Production bounded retry implemented; 15 qualified native invocations and four final complete reboot profiles pass. Builds, 180 JVM, 28 Python and 11 verifier checks pass; lint zero errors.
+- [x] Scoped cleanup journal and four safety tests added; original prior interruption successfully recovered on 29 November.
+- [x] Amazon draft, saved privacy/rating/URLs and No releases created rechecked.
+- [ ] Latest cold-normal-02 interrupted before its post-boot native invocation by persistent USB authorization failure. Latest cleanup remains pending; original backup/journal preserved locally.
+- [ ] 34 planned current-source native invocations remain, including repeat cold-normal-02 and cold-normal-03 and the remaining page, metadata, ordering, race, purchase and SDK failure matrix. Partial runs are excluded from qualified passing counts.
+- [ ] Production commercial/signing, paid-store/DevTest/DRM, reviewed translations, publisher/privacy, accessibility listening and broader device approval remain open.
+
+See AMAZON_BOUNDED_RESTORE.md and native-billing-reboot-trace/20261128/EVIDENCE.json. This checkpoint does not certify completion or successful latest cleanup. No binary upload, submission or publication occurred.

@@ -55,6 +55,9 @@ dependencies {
     implementation("androidx.compose.material3:material3")
     implementation("androidx.compose.ui:ui-tooling-preview")
     debugImplementation("androidx.compose.ui:ui-tooling")
+    // AndroidX Test calls forceEnableAppTracing, absent from the transitive tracing 1.0.0.
+    debugImplementation("androidx.tracing:tracing:1.2.0")
+    add("sandboxImplementation", "androidx.tracing:tracing:1.2.0")
     implementation("androidx.lifecycle:lifecycle-viewmodel-ktx:2.8.7")
     implementation("androidx.room:room-runtime:2.6.1")
     implementation("androidx.room:room-ktx:2.6.1")

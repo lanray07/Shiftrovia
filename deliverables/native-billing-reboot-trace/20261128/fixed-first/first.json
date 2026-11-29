@@ -1,0 +1,15 @@
+{
+  "events": [
+    "retry-sdk-page:1:count:10:more:true:withheld:true",
+    "retry-sdk-page:2:count:10:more:true:withheld:false",
+    "retry-sdk-page:3:count:10:more:true:withheld:false",
+    "retry-sdk-page:4:count:2:more:false:withheld:false"
+  ],
+  "stages": [
+    "automatic-reset-retry-observed",
+    "full-history-and-signed-access-recovered"
+  ],
+  "sku": "com.shiftrovia.premium.sandbox",
+  "applicationId": "com.shiftrovia.app.sandbox",
+  "sandbox": true
+}

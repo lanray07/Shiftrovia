@@ -15,6 +15,7 @@ import com.shiftrovia.app.billing.AmazonBilling
 import com.shiftrovia.app.ui.PremiumPanel
 import com.shiftrovia.app.ui.ShiftroviaTheme
 import kotlinx.coroutines.*
+import kotlinx.coroutines.flow.collect
 import org.json.JSONArray
 import org.json.JSONObject
 import org.junit.Assert.*
@@ -31,12 +32,14 @@ class SandboxBillingTest {
     private val instrumentation = InstrumentationRegistry.getInstrumentation()
     private val events = CopyOnWriteArrayList<String>()
     private val stages = CopyOnWriteArrayList<String>()
-    private fun record() {
+    @Synchronized private fun record() {
         val context = instrumentation.targetContext
         val directory = File(context.getExternalFilesDir(null), "billing-evidence").apply { check(mkdirs() || isDirectory) }
-        File(directory, "sdk-flow.json").writeText(JSONObject().put("events", JSONArray(events))
+        val temporary=File(directory,"sdk-flow.tmp")
+        temporary.writeText(JSONObject().put("events", JSONArray(events))
             .put("stages", JSONArray(stages)).put("sku", BuildConfig.AMAZON_SKU)
             .put("applicationId", BuildConfig.APPLICATION_ID).put("sandbox", BuildConfig.RECEIPT_SANDBOX).toString(2))
+        check(temporary.renameTo(File(directory,"sdk-flow.json")))
     }
     private fun await(label: String, timeout: Long = 45000, condition: () -> Boolean) {
         val deadline = SystemClock.uptimeMillis() + timeout
@@ -340,7 +343,12 @@ class SandboxBillingTest {
                 assertEquals(PurchaseUpdatesResponse.RequestStatus.SUCCESSFUL,delayed.requestStatus)
                 assertTrue("Unanswered continuation remains busy before deadline",billing.state.value.busy)
             }
-            await("failed or missing page releases busy and reports error",40000){!billing.state.value.busy&&billing.state.value.error}
+            await("failed or missing page releases busy and reports error",if(fault=="timeout")75000 else 40000){!billing.state.value.busy&&billing.state.value.error}
+            if(fault=="timeout"){
+                assertEquals("Withheld responses exhaust exactly one automatic reset retry",faultIndex+2,pages.size)
+                assertNotEquals(delayed.requestId,pages.last().requestId)
+                stages+="one-automatic-reset-before-bounded-error"
+            }
             // The initial-loss journey keeps the client visible. Other cases use App Tester settings in front.
             if(faultIndex==0)compose.onNodeWithText(instrumentation.targetContext.getString(R.string.restore_purchases)).assertIsEnabled()
             stages+="$fault-page-$faultIndex-recoverable-error"
@@ -379,6 +387,95 @@ class SandboxBillingTest {
         }finally{record()}
     }
 
+    @Test fun callbackRetryScenario(){
+        assertEquals("com.shiftrovia.app.sandbox",BuildConfig.APPLICATION_ID)
+        val args=InstrumentationRegistry.getArguments()
+        val loss=args.getString("callbackLoss")?:error("callbackLoss required")
+        assertTrue(loss in listOf("none","first","continuation","twice"))
+        lateinit var model:AppModel
+        compose.runOnUiThread{model=ViewModelProvider(compose.activity)[AppModel::class.java]}
+        val billing=model.billing
+        compose.setContent{ShiftroviaTheme{PremiumPanel(model)}}
+        val held=CopyOnWriteArrayList<PurchaseUpdatesResponse>()
+        val count=java.util.concurrent.atomic.AtomicInteger()
+        val failure=java.util.concurrent.atomic.AtomicReference<Throwable>()
+        val skus=java.util.concurrent.ConcurrentHashMap.newKeySet<String>()
+        var firstSkus:Set<String>?=null
+        var retrySeen=false
+        var manual=false
+        var operationStart=0L
+        var armed=args.getString("coldRequired")!="true"||loss=="none"
+        fun checkFailure(){failure.get()?.let{throw it}}
+        try{
+            await("healthy actual SDK user and signed cache"){billing.state.value.price!=null&&!billing.state.value.busy&&billing.state.value.active}
+            if(args.getString("coldRequired")=="true")stages+="signed-cache-revalidated-after-device-reboot"
+            compose.runOnUiThread{
+                PurchasingService.registerListener(instrumentation.targetContext,object:PurchasingListener{
+                    override fun onUserDataResponse(r:UserDataResponse){billing.onUserDataResponse(r)}
+                    override fun onProductDataResponse(r:ProductDataResponse){billing.onProductDataResponse(r)}
+                    override fun onPurchaseResponse(r:PurchaseResponse){billing.onPurchaseResponse(r)}
+                    override fun onPurchaseUpdatesResponse(r:PurchaseUpdatesResponse){
+                        try{
+                            val current=AmazonBilling::class.java.getDeclaredField("updatesRequest").apply{isAccessible=true}.get(billing)
+                            val budget=AmazonBilling::class.java.getDeclaredField("restoreRetryAvailable").apply{isAccessible=true}.getBoolean(billing)
+                            if(current!=r.requestId.toString()){
+                                events+="unsolicited-or-stale-sdk-page-ignored:ms:${SystemClock.uptimeMillis()-operationStart}:retryAvailable:$budget"
+                                billing.onPurchaseUpdatesResponse(r);record();return
+                            }
+                            assertEquals(PurchaseUpdatesResponse.RequestStatus.SUCCESSFUL,r.requestStatus)
+                            val index=count.incrementAndGet()
+                            val pageSkus=r.receipts.map{it.sku}.toSet()
+                            if(firstSkus==null)firstSkus=pageSkus
+                            val drop=armed&&when(loss){"first"->index==1;"continuation"->index==2;"twice"->index<=2;else->false}
+                            events+="retry-sdk-page:$index:ms:${SystemClock.uptimeMillis()-operationStart}:count:${r.receipts.size}:more:${r.hasMore()}:withheld:$drop:retryAvailable:$budget"
+                            if(drop){held+=r;record();return}
+                            if(held.isNotEmpty()&&!retrySeen){
+                                if(!manual)assertFalse("Automatic retry consumes the operation budget",budget)
+                                assertEquals("Automatic/manual retry must reset to the real first page",firstSkus,pageSkus)
+                                held.forEach{assertNotEquals("Retry must have a fresh SDK request ID",it.requestId,r.requestId)}
+                                val before=billing.state.value
+                                held.forEach{billing.onPurchaseUpdatesResponse(it)}
+                                assertEquals("Expired pages cannot alter the retry",before,billing.state.value)
+                                skus.clear();retrySeen=true
+                                stages+=if(manual)"manual-retry-after-bounded-exhaustion" else "automatic-reset-retry-observed"
+                            }
+                            skus+=pageSkus;billing.onPurchaseUpdatesResponse(r);record()
+                        }catch(t:Throwable){failure.set(t);record()}
+                    }
+                });operationStart=SystemClock.uptimeMillis();billing.restore()
+            }
+            await("first cold/ordinary restore",125000){failure.get()!=null||!billing.state.value.busy}
+            checkFailure()
+            if(!armed){
+                assertFalse("Cold-start recovery must finish before controlled fault injection",billing.state.value.error)
+                assertTrue(billing.state.value.active)
+                assertEquals(21,skus.count{it.startsWith("com.shiftrovia.pagination.probe.")})
+                stages+="initial-cold-history-recovered-before-fault-injection"
+                compose.runOnUiThread{
+                    armed=true;count.set(0);firstSkus=null;skus.clear();held.clear();retrySeen=false
+                    operationStart=SystemClock.uptimeMillis();billing.restore()
+                }
+                await("bounded injected callback recovery",if(loss=="twice")85000 else 125000){failure.get()!=null||!billing.state.value.busy}
+                checkFailure()
+            }
+            if(loss=="twice"){
+                assertEquals("Exactly one automatic retry is allowed",2,held.size)
+                assertTrue(billing.state.value.error)
+                stages+="second-loss-releases-busy-with-error"
+                compose.onNodeWithText(instrumentation.targetContext.getString(R.string.restore_purchases)).assertIsDisplayed().assertIsEnabled()
+                manual=true
+                compose.onNodeWithText(instrumentation.targetContext.getString(R.string.restore_purchases)).performClick()
+                await("explicit Restore after exhausted automatic retry",125000){failure.get()!=null||!billing.state.value.busy}
+                checkFailure()
+            }
+            assertFalse("One lost SDK callback must recover without manual action",billing.state.value.error)
+            assertTrue(billing.state.value.active)
+            assertEquals(21,skus.count{it.startsWith("com.shiftrovia.pagination.probe.")})
+            if(loss!="none")assertTrue(retrySeen)
+            stages+="full-history-and-signed-access-recovered"
+        }finally{record()}
+    }
+
     @Test fun interruptedRestoreScenario(){
         assertEquals("com.shiftrovia.app.sandbox",BuildConfig.APPLICATION_ID)
         assertTrue(BuildConfig.RECEIPT_SANDBOX)
@@ -398,12 +495,21 @@ class SandboxBillingTest {
         fun trace(label:String,page:PurchaseUpdatesResponse){
             val age=starts[page.requestId.toString()]?.let{SystemClock.uptimeMillis()-it}?:-1
             events+="$label:ms:${SystemClock.uptimeMillis()-clockStart}:age:$age:expected:${currentRequest()==page.requestId.toString()}:busy:${billing.state.value.busy}:error:${billing.state.value.error}"
+            record()
         }
         fun deliver(page:PurchaseUpdatesResponse){
             trace("deliver-restart",page)
+            val before=currentRequest()
             billing.onPurchaseUpdatesResponse(page)
+            events+="handled-restart:ms:${SystemClock.uptimeMillis()-clockStart}:consumed:${currentRequest()!=before}:nextPending:${currentRequest()!=null}:busy:${billing.state.value.busy}:error:${billing.state.value.error}"
             if(currentRequest()!=null)markRequest()
+            record()
         }
+        val tracing=CoroutineScope(SupervisorJob()+Dispatchers.Main)
+        tracing.launch{billing.state.collect{value->
+            events+="restart-state:ms:${SystemClock.uptimeMillis()-clockStart}:busy:${value.busy}:error:${value.error}:active:${value.active}:historyPending:${currentRequest()!=null}"
+            record()
+        }}
         try{
             await("reopened app metadata and idle billing"){billing.state.value.price!=null&&!billing.state.value.busy}
             if(phase=="reboot-resume"){
@@ -416,7 +522,7 @@ class SandboxBillingTest {
                     override fun onProductDataResponse(r:ProductDataResponse){billing.onProductDataResponse(r)}
                     override fun onPurchaseResponse(r:PurchaseResponse){billing.onPurchaseResponse(r)}
                     override fun onPurchaseUpdatesResponse(r:PurchaseUpdatesResponse){trace("captured-restart",r);pages+=r}
-                });billing.restore();markRequest()
+                });events+="restore-call-start:ms:${SystemClock.uptimeMillis()-clockStart}";billing.restore();markRequest();record()
             }
             await("actual reset first page"){pages.isNotEmpty()}
             assertTrue("Real history must have continuation",pages[0].hasMore())
@@ -440,7 +546,8 @@ class SandboxBillingTest {
                 var index=0
                 var delayed=false
                 while(true){
-                    await("restarted full history page $index"){pages.size>index}
+                    await("restarted full history page $index"){pages.size>index||(!billing.state.value.busy&&billing.state.value.error)}
+                    assertTrue("Cold restore failed before page $index; inspect live request/state trace",pages.size>index)
                     val page=pages[index]
                     assertEquals(PurchaseUpdatesResponse.RequestStatus.SUCCESSFUL,page.requestStatus)
                     skus+=page.receipts.map{it.sku}
@@ -470,7 +577,11 @@ class SandboxBillingTest {
                 assertEquals(21,skus.count{it.startsWith("com.shiftrovia.pagination.probe.")})
                 stages+=if(phase=="reboot-resume")"device-reboot-explicit-restore-recovered-full-history" else "process-restart-explicit-restore-recovered-full-history"
             }
-        }finally{record()}
+        }finally{
+            tracing.cancel()
+            events+="restart-final:ms:${SystemClock.uptimeMillis()-clockStart}:busy:${billing.state.value.busy}:error:${billing.state.value.error}:active:${billing.state.value.active}:historyPending:${currentRequest()!=null}"
+            record()
+        }
     }
 
     @Test fun emptyAndInFlightScenario() {

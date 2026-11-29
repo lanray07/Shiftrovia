@@ -1,0 +1,11 @@
+					201 text field (settable) Website   (Optional), Value: https://github.com/lanray07/Shiftrovia/blob/main/SUPPORT.md, ID: customer-support-contact-website
+							328 text Complete
+							369 text Complete
+						476 checkbox (settable, integer, opacity: 0) Description: 18+ years of age, Value: 1
+						477 text 18+ years of age
+					481 heading Content rating, Value: 3
+						482 text Content rating
+					488 text Complete
+					491 text Saved for review
+					233 text field (settable) Privacy policy URL, Value: https://github.com/lanray07/Shiftrovia/blob/main/PRIVACY.md, ID: content-rating-privacy-policy-url
+					517 text field (settable) Value: https://github.com/lanray07/Shiftrovia/blob/main/PRIVACY.md#delete-your-data, ID: PLDataDeletion

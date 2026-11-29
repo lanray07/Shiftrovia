@@ -38,6 +38,7 @@ class AmazonBilling(private val context:Context,private val scope:CoroutineScope
     private var updatesRequest:String?=null
     private var updatesTimeout:Job?=null
     private var restoreOpen=false
+    private var restoreRetryAvailable=false
     private var restoreUser:String?=null
     private var operationError=false
     private var sequence=0L
@@ -93,8 +94,8 @@ class AmazonBilling(private val context:Context,private val scope:CoroutineScope
         }
         refreshState()
     }
-    fun purchase(){if(!configured||state.value.price==null||!register())return;proofGeneration++;restoreOpen=false;updatesRequest=null;updatesTimeout?.cancel();updatesTimeout=null;operationError=false;purchaseGeneration=proofGeneration;purchaseSequence=++sequence;purchaseRequest=PurchasingService.purchase(sku).toString();refreshState()}
-    fun restore(){if(!register())return;if(userDataFailed||productDataFailed)load();proofGeneration++;updatesSequence=++sequence;restoreFound=false;restoreUser=null;restoreOpen=true;operationError=false;requestUpdates(true);refreshState()}
+    fun purchase(){if(!configured||state.value.price==null||!register())return;proofGeneration++;restoreOpen=false;restoreRetryAvailable=false;updatesRequest=null;updatesTimeout?.cancel();updatesTimeout=null;operationError=false;purchaseGeneration=proofGeneration;purchaseSequence=++sequence;purchaseRequest=PurchasingService.purchase(sku).toString();refreshState()}
+    fun restore(){if(!register())return;if(userDataFailed||productDataFailed)load();proofGeneration++;updatesSequence=++sequence;restoreFound=false;restoreUser=null;restoreOpen=true;restoreRetryAvailable=true;operationError=false;requestUpdates(true);refreshState()}
     private fun requestUpdates(reset:Boolean){
         updatesTimeout?.cancel()
         val request=PurchasingService.getPurchaseUpdates(reset).toString()
@@ -102,8 +103,16 @@ class AmazonBilling(private val context:Context,private val scope:CoroutineScope
         updatesTimeout=scope.launch{
             delay(30_000)
             if(updatesRequest==request){
-                // A lost SDK callback must not disable Restore indefinitely. Late pages are ignored.
-                updatesRequest=null;restoreOpen=false;proofGeneration++;operationError=true;refreshState()
+                updatesRequest=null;updatesTimeout=null;proofGeneration++
+                if(restoreOpen&&restoreRetryAvailable&&!operationError&&!userDataFailed&&!productDataFailed){
+                    // One lost callback restarts the complete history, never an uncertain cursor.
+                    // The budget belongs to this explicit restore, not to each individual page.
+                    restoreRetryAvailable=false;restoreFound=false;restoreUser=null;updatesSequence=++sequence
+                    requestUpdates(true)
+                }else{
+                    restoreRetryAvailable=false;restoreOpen=false;operationError=true
+                }
+                refreshState()
             }
         }
     }
@@ -143,7 +152,7 @@ class AmazonBilling(private val context:Context,private val scope:CoroutineScope
         if(response.requestId.toString()!=updatesRequest)return
         updatesRequest=null
         updatesTimeout?.cancel();updatesTimeout=null
-        if(response.requestStatus!=PurchaseUpdatesResponse.RequestStatus.SUCCESSFUL){proofGeneration++;restoreOpen=false;operationError=true;refreshState();return}
+        if(response.requestStatus!=PurchaseUpdatesResponse.RequestStatus.SUCCESSFUL){proofGeneration++;restoreOpen=false;restoreRetryAvailable=false;operationError=true;refreshState();return}
         val user=response.userData.userId
         if(restoreUser!=null&&restoreUser!=user){clearLocalProof();restoreOpen=false;operationError=true;refreshState();return}
         restoreUser=user
@@ -153,7 +162,7 @@ class AmazonBilling(private val context:Context,private val scope:CoroutineScope
         receipts.filter{it.isCanceled}.forEach{cancelledReceipts.add(it.receiptId);clearCancelledProof(it.receiptId)}
         receipts.forEach{verify(user,it,false)}
         if(response.hasMore())requestUpdates(false)
-        else {restoreOpen=false;if(!restoreFound)clearLocalProof()}
+        else {restoreOpen=false;restoreRetryAvailable=false;if(!restoreFound)clearLocalProof()}
         refreshState()
     }
     private fun verify(user:String,receipt:Receipt,fulfill:Boolean){

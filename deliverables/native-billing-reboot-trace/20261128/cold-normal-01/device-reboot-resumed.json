@@ -1,0 +1,15 @@
+{
+  "events": [
+    "unsolicited-or-stale-sdk-page-ignored:ms:36269:retryAvailable:false",
+    "retry-sdk-page:1:ms:54413:count:10:more:true:withheld:false:retryAvailable:false",
+    "retry-sdk-page:2:ms:54510:count:10:more:true:withheld:false:retryAvailable:false",
+    "retry-sdk-page:3:ms:54553:count:2:more:false:withheld:false:retryAvailable:false"
+  ],
+  "stages": [
+    "signed-cache-revalidated-after-device-reboot",
+    "full-history-and-signed-access-recovered"
+  ],
+  "sku": "com.shiftrovia.premium.sandbox",
+  "applicationId": "com.shiftrovia.app.sandbox",
+  "sandbox": true
+}

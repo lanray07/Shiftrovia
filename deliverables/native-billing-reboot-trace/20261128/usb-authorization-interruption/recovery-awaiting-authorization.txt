@@ -1,0 +1,12 @@
+Traceback (most recent call last):
+  File "D:\App Projects\Shiftrovia\tools\run_billing_sandbox.py", line 145, in <module>
+    raise SystemExit(main())
+  File "D:\App Projects\Shiftrovia\tools\run_billing_sandbox.py", line 74, in main
+    restore_pending_sandbox()
+  File "D:\App Projects\Shiftrovia\tools\run_billing_sandbox.py", line 27, in restore_pending_sandbox
+    assert adb('get-state').stdout.strip()=='device', 'Authorize the original Fire before cleanup'
+  File "D:\App Projects\Shiftrovia\tools\run_billing_sandbox.py", line 19, in adb
+    return subprocess.run([str(ADB), *args], capture_output=True, text=True, check=check, timeout=300)
+  File "C:\Users\User\AppData\Local\Programs\Python\Python310\lib\subprocess.py", line 526, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['C:\\Users\\User\\AppData\\Local\\Android\\Sdk\\platform-tools\\adb.exe', 'get-state']' returned non-zero exit status 1.

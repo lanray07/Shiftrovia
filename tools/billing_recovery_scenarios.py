@@ -6,9 +6,9 @@ import time
 from measure_provider_network import native_run_passed
 
 
-def run(adb, local, package, only=None, boot=False, metadata=None, cold=None):
+def run(adb, local, package, only=None, boot=False, metadata=None, cold=None, retry=None):
     boot_profile=boot or cold is not None or only in ('initial-loss','device-reboot')
-    output=local/('cold-flows' if cold else 'metadata-flows' if metadata else 'boot-flows' if boot_profile else 'recovery-flows');output.mkdir(exist_ok=True)
+    output=local/('retry-flows' if retry else 'cold-flows' if cold else 'metadata-flows' if metadata else 'boot-flows' if boot_profile else 'recovery-flows');output.mkdir(exist_ok=True)
     tester='com.amazon.sdktestclient'
     results=[];audit=[];child=None;touched=False
     def note(event):
@@ -49,30 +49,46 @@ def run(adb, local, package, only=None, boot=False, metadata=None, cold=None):
             time.sleep(.15)
         raise TimeoutError(label)
     def pull(label):
-        adb('pull',f'/sdcard/Android/data/{package}/files/billing-evidence/sdk-flow.json',str(output/(label+'.json')),check=False)
+        destination=output/(label+'.json')
+        destination.unlink(missing_ok=True)
+        result=adb('pull',f'/sdcard/Android/data/{package}/files/billing-evidence/sdk-flow.json',str(destination),check=False)
+        return result.returncode==0 and destination.is_file()
     def invoke(method,label,extra=(),controlled=False):
         nonlocal child
-        for leaf in ('recovery-state.txt','recovery-command.txt'):
+        sdk_pid=None
+        (output/(label+'-sdk-summary.json')).unlink(missing_ok=True)
+        (output/(label+'-sdk-private.log')).unlink(missing_ok=True)
+        for leaf in ('recovery-state.txt','recovery-command.txt','sdk-flow.json'):
             adb('shell','rm','-f',f'/sdcard/Android/data/{package}/files/billing-evidence/{leaf}')
         args=['shell','am','instrument','-w','-r','-e','class','com.shiftrovia.app.SandboxBillingTest#'+method,*extra,package+'.test/androidx.test.runner.AndroidJUnitRunner']
         with (output/(label+'.txt')).open('w') as log:
             child=subprocess.Popen([str(adb.binary),*args],stdout=log,stderr=log)
             try:
+                if cold:
+                    time.sleep(.8)
+                    candidate=adb('shell','pidof',package,check=False).stdout.strip()
+                    if candidate.isdigit():sdk_pid=candidate
                 if controlled:
                     wait('first successful page held',lambda:state()=='configure-failed')
                     configure('FAILED');command('failed')
                     wait('native failed page and error retained',lambda:state()=='configure-default')
                     configure('Default');command('default')
-                child.wait(timeout=240 if cold else 150)
+                child.wait(timeout=300 if retry or (cold and cold.startswith('retry-')) else 240 if cold else 150)
             except (RuntimeError,TimeoutError,subprocess.TimeoutExpired) as error:
                 note('controller-stopped: '+str(error))
             finally:
                 if child.poll() is None:child.terminate();child.wait(timeout=10)
                 child=None
+        if sdk_pid:
+            # Raw SDK diagnostics stay ignored/local: they can contain fictional receipt identifiers.
+            diagnostic=adb('logcat','-d','-v','brief','--pid='+sdk_pid,check=False)
+            (output/(label+'-sdk-private.log')).write_text(diagnostic.stdout)
+            kinds=sorted(set(re.findall(r'(?:[A-Za-z_]\w*\.)*[A-Z]\w*(?:Exception|Error)\b',diagnostic.stdout)))
+            (output/(label+'-sdk-summary.json')).write_text(json.dumps({'exceptionClasses':kinds,'rawLogExported':False},indent=2))
         text=(output/(label+'.txt')).read_text()
-        pull(label)
-        passed=native_run_passed(text,1)
-        results.append({'scenario':label,'passed':passed})
+        captured=pull(label)
+        passed=native_run_passed(text,1) and captured
+        results.append({'scenario':label,'passed':passed,'freshEvidenceCaptured':captured,'sdkLogStoredLocally':sdk_pid is not None})
         (output/'results.json').write_text(json.dumps(results,indent=2))
         print(label+(': PASS' if passed else ': FAIL'),flush=True)
         if not passed:print(text[-3500:],flush=True)
@@ -102,6 +118,10 @@ def run(adb, local, package, only=None, boot=False, metadata=None, cold=None):
         return passed
     def device_reboot():
         nonlocal child
+        # A pre-resume USB/boot failure must not inherit a previous run's successful artifacts.
+        (output/'device-boot.json').unlink(missing_ok=True)
+        for stale in output.glob('device-reboot-resumed*'):
+            if stale.is_file():stale.unlink()
         def device_hash(path,private=False):
             args=['shell',*(['run-as',package] if private else []),'sha256sum',path]
             digest=adb(*args).stdout.split()[0]
@@ -130,12 +150,13 @@ def run(adb, local, package, only=None, boot=False, metadata=None, cold=None):
                 if child.poll() is None:child.terminate();child.wait(timeout=10)
                 child=None
         # Poll bounded reads rather than an uninterruptible wait-for-device command.
-        deadline=time.monotonic()+300;action=output/'boot-action-required.json'
+        deadline=time.monotonic()+900;action=output/'boot-action-required.json'
         action.unlink(missing_ok=True)
         while time.monotonic()<deadline:
-            status=adb('get-state',check=False).stdout.strip()
+            status_result=adb('get-state',check=False)
+            status=status_result.stdout.strip()
             if status=='device' and adb('shell','getprop','sys.boot_completed',check=False).stdout.strip()=='1':break
-            if status=='unauthorized' and not action.exists():
+            if 'unauthorized' in (status+' '+status_result.stderr).lower() and not action.exists():
                 action.write_text(json.dumps({'action':'approve-usb-debugging'}))
                 print('Fire requires its USB debugging approval after reboot',flush=True)
             time.sleep(2)
@@ -164,12 +185,16 @@ def run(adb, local, package, only=None, boot=False, metadata=None, cold=None):
         (output/'device-boot.json').write_text(json.dumps({'actualKernelBootChanged':True,'bootCompleted':True,'signedCacheBytesPreserved':True,'testerFixtureBytesPreserved':True,'sandboxRoutingReestablished':True,'localVerifierReverseReestablished':True,'rawBootOrReceiptIdsExported':False},indent=2))
         print('Fire boot complete; persisted cache and local test routing verified',flush=True)
         extra=('-e','restoreInterruption','reboot-resume')
+        if cold=='normal' or (cold and cold.startswith('retry-')):
+            loss='none' if cold=='normal' else cold.removeprefix('retry-')
+            return invoke('callbackRetryScenario','device-reboot-resumed',('-e','callbackLoss',loss,'-e','coldRequired','true'))
         if cold:extra+=('-e','coldDelayPage',str({'normal':-1,'late-first':0,'late-continuation':1}[cold]))
         return invoke('interruptedRestoreScenario','device-reboot-resumed',extra)
     try:
         user(3)
         if not invoke('sdkFailureAndRevocationScenario','baseline',('-e','billingPhase','restore-active')):return False
         if not invoke('realPaginationScenario','pagination-fixture-preflight'):return False
+        if retry:return invoke('callbackRetryScenario',retry,('-e','callbackLoss',retry))
         if metadata:
             for case in ('product','user','both','uncached-both','overlap'):
                 if metadata not in ('all',case):continue

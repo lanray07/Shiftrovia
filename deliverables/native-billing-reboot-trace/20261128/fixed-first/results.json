@@ -1,0 +1,17 @@
+[
+  {
+    "scenario": "baseline",
+    "passed": true,
+    "freshEvidenceCaptured": true
+  },
+  {
+    "scenario": "pagination-fixture-preflight",
+    "passed": true,
+    "freshEvidenceCaptured": true
+  },
+  {
+    "scenario": "first",
+    "passed": true,
+    "freshEvidenceCaptured": true
+  }
+]
