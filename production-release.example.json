@@ -1,0 +1,11 @@
+{
+  "schema": 1,
+  "ownerApproved": false,
+  "signingMode": "amazon-managed",
+  "sku": "shiftrovia_premium_lifetime",
+  "verifierUrl": "https://YOUR-APPROVED-HOST/verify",
+  "amazonPublicKey": "AppstoreAuthenticationKey.pem",
+  "verifierPublicKey": "receipt-verifier-public.pem",
+  "amazonPublicKeySha256": "REPLACE_WITH_DER_SPKI_SHA256",
+  "verifierPublicKeySha256": "REPLACE_WITH_DER_SPKI_SHA256"
+}

@@ -1,8 +1,12 @@
 # Shiftrovia 0.4.4 — development delivery
 
-Date: 28 November 2026. **Overall release status: BLOCKED.** No app-store publication, submission, publisher signing or production deployment occurred. Source and delivery files are pushed to https://github.com/lanray07/Shiftrovia.
+Date: 29 November 2026. **Overall release status: BLOCKED.** Cloudflare production verifier deployed and Amazon paid-item draft saved; no app/IAP submission or publication. Amazon-managed upload signing is selected. See [current production billing/signing evidence](PRODUCTION_BILLING_SIGNING.md). Earlier baseline results below remain historical unless superseded here.
 
-## Verified results
+## Latest production preparation
+
+184 JVM, 36 Python and 29 backend tests passed. Four isolated Fire access/TLS checks and three authentic SDK restore checks passed. Approved £4.99 one-time SKU, Free/Premium controls and Cloudflare HTTPS configuration are prepared. Existing owner-key signing was tested locally; keys labelled for other apps are not selected for upload. The candidate uses Amazon-managed signing. Production paid receipt, distribution/DRM, final translations, publisher/privacy and remaining accessibility/device reviews still block submission. [Full evidence and commands](PRODUCTION_BILLING_SIGNING.md).
+
+## Earlier verified baseline results
 
 | Item | Status | Evidence |
 |---|---|---|
@@ -45,7 +49,7 @@ See SALARY_ASSISTANT.md for detailed behavior and limits. Existing employer/jobs
 1. **Features — PASS for the verified scope above.** Other device-only functionality retains separate statuses below.
 2. **Source — PASS:** D:/App Projects/Shiftrovia; app/, core/, optional backend/receipt-verifier/; architecture/setup in README and ARCHITECTURE.md.
 3. **Debug APK — PASS:** android/debug/Shiftrovia-0.4.4-debug.apk; development signature only.
-4. **Release packaging — PASS:** android/release/Shiftrovia-0.4.4-release-unsigned.apk. Publisher signing is BLOCKED on the approved owner-controlled signing process.
+4. **Release packaging — PASS:** android/release/Shiftrovia-0.4.4-release-unsigned.apk. Current upload signing uses Amazon-managed signing; optional owner signing requires an application-appropriate verified identity. See PRODUCTION_BILLING_SIGNING.md.
 5. **Build — PASS:** ./gradlew :core:test :app:testDebugUnitTest :app:assembleDebug :app:assembleRelease :app:assembleDebugAndroidTest :app:lintDebug --console=plain. JDK 17, Gradle 8.13, SDK 35, minSdk 26; local final log: android/build-logs/accessibility-build.log.
 6. **Automated evidence — PASS:** payroll-validation/ has executed JVM JUnit/HTML; native-validation/7d7e1da/ has native JUnit, screenshots and run provenance. node --test backend/receipt-verifier/verify.test.mjs passed in CI.
 7. **Fire hardware — PASS for documented scoped tests:** physical KFTRWI / Android 9 API 28 runs are recorded in the native, provider, accessibility and billing reports. Broad device/OS certification remains pending. The earlier Windows software-emulator boot failure is historical.
@@ -57,10 +61,10 @@ See SALARY_ASSISTANT.md for detailed behavior and limits. Existing employer/jobs
 13. **Voice — NOT TESTED for device/provider compatibility:** availability/fallback, opt-in dictation and offline-capable TTS selection are implemented. No speech language/device/accent combination is certified.
 14. **Localization — PASS for structure only:** English GB/US/AU/IN; French FR/CA; Spanish ES/Latin America/MX; German; Italian; Portuguese BR/PT; Dutch; Polish; Swedish; Arabic; Hindi; Japanese; Korean; Turkish; Indonesian; Simplified/Traditional Chinese. Financial/editorial/regional, screen-reader approval and large-text coverage beyond the documented matrix remain NOT TESTED; non-English UI is a preview.
 15. **Store assets — PASS for generation:** eight native compositions per preview locale, 24 localized metadata drafts, original icon and hash manifest. Listing approval is NOT TESTED; no submission occurred.
-16. **Amazon purchasing — BLOCKED for commercial execution:** an unpublished test entitlement, existing Amazon public key, isolated HTTPS sandbox verifier and actual Fire App Tester purchase/restore flow are verified. Commercial pricing/SKU, production secret/signing service, DevTest/real-store and final tier review remain required. See AMAZON_BILLING_SANDBOX.md.
+16. **Amazon purchasing — BLOCKED for commercial execution:** an unpublished test entitlement, existing Amazon public key, isolated HTTPS sandbox verifier and actual Fire App Tester purchase/restore flow are verified. Pricing/SKU, protected Cloudflare verifier and feature mapping are now prepared. DevTest/real-store execution and remaining reviews still block submission. See PRODUCTION_BILLING_SIGNING.md. See AMAZON_BILLING_SANDBOX.md.
 17. **Assistant — PASS for tested deterministic scope:** summaries and saved-component explanations use the financial engine; editable enquiry, rich command review/save and scoped queries passed natively. Arbitrary natural language and provider speech behavior are NOT TESTED/unsupported as described above.
 18. **Privacy/security — PASS for tested controls only:** encrypted documents/backups, tamper/type/password checks, snapshots, receipt validation and explicit clipboard journeys. Full legal, OEM, notification/app-lock/deletion, third-party SDK and physical-device security review remain NOT TESTED. See PRIVACY_SECURITY.md and the development privacy notice.
-19. **Remaining dependencies — BLOCKED:** broader Fire compatibility, reviewed launch translations, remaining speech-provider/privacy review, final publisher declarations, commercial billing configuration and signing key/process.
+19. **Remaining dependencies — BLOCKED:** broader Fire compatibility, reviewed launch translations, remaining speech-provider/privacy review, final publisher declarations, production distribution/paid-receipt verification and the remaining reviews above.
 20. **Submission readiness — BLOCKED:** this is a development delivery; do not submit or publish.
 
 ## Remaining master-brief work
@@ -316,3 +320,18 @@ This supersedes the earlier startup-readiness checkpoint for the identified init
 - [ ] Production verifier/SKU/pricing/signing, paid live-store/DevTest/DRM, reviewed translations, final publisher/privacy and TalkBack/spoken-output listening.
 
 See AMAZON_STARTUP_READINESS.md and native-billing-startup-readiness/20261129/EVIDENCE.json. The all-required-jobs condition remains unmet. No upload, submission or publication occurred.
+
+
+## Production preparation — 29 November 2026
+
+- [x] Approved one-time £4.99 SKU and Amazon-calculated regional draft prices saved; IAP remains unsubmitted.
+- [x] Free/Premium controls implemented, with existing-record access preserved; core and isolated Fire policy tests pass.
+- [x] Dedicated Cloudflare signer, protected credentials, matching HTTPS public identity, bounded requests and native rate limiter deployed.
+- [x] Actual workerd outbound-fetch failure reproduced and fixed; redirect targets are never followed. Live HTTPS and Fire negative verification pass.
+- [x] Existing owner-key signing tested locally; unrelated app keys excluded from upload selection. Amazon-managed candidate verified, with no sandbox trust or private keys packaged.
+- [x] 184 JVM, 36 Python, 29 backend and seven scoped Fire checks pass. Lint: zero errors, 145 warnings, one information finding. The additional warning is an available tracing update, not a changed dependency.
+- [ ] Amazon draft binary upload: release page returned Server Busy on navigation and retry. No binary upload or submission occurred.
+- [ ] Amazon distribution signature/DRM, authentic production paid receipt and production-test purchase/restore/refund flows.
+- [ ] Final paid-item localization, reviewed launch translations, publisher/privacy, accessibility listening and broader device review.
+
+See PRODUCTION_BILLING_SIGNING.md and production-billing/20261129/EVIDENCE.json. Submission conditions remain unmet.

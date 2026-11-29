@@ -823,6 +823,21 @@ class SandboxBillingTest {
                         stages += "baseline-created-real-purchase"
                     }
                     assertFalse(billing.state.value.error)
+                    // Exercise actual model capabilities using the SDK/RVS-verified proof,
+                    // rather than setting an access flag in a UI fixture.
+                    await("signed proof enables commercial capabilities"){billing.state.value.active&&!billing.state.value.busy}
+                    assertTrue(model.premiumAccess().allows(com.shiftrovia.core.PremiumFeature.MULTIPLE_EMPLOYERS))
+                    compose.runOnUiThread{
+                        model.employer(com.shiftrovia.app.data.EmployerEntity("sdk-policy-one","SDK policy one","GBP","15"))
+                        model.employer(com.shiftrovia.app.data.EmployerEntity("sdk-policy-two","SDK policy two","GBP","20"))
+                    }
+                    await("verified Premium saves both employer profiles"){runBlocking{model.database.records().employerRecords().count{it.id.startsWith("sdk-policy-")}}==2}
+                    val policyStart=java.time.ZonedDateTime.parse("2026-11-01T09:00:00Z")
+                    val policyShift=com.shiftrovia.core.Shift("sdk-policy-shift","sdk-policy-one",policyStart,policyStart.plusHours(9),"GBP",com.shiftrovia.core.decimal("15"),rules=listOf(com.shiftrovia.core.OvertimeRule("sdk-rule",com.shiftrovia.core.Threshold.DAILY,480,com.shiftrovia.core.decimal("1.5"))),allowances=listOf(com.shiftrovia.core.Allowance("sdk-allowance",com.shiftrovia.core.AllowanceKind.FIXED_SHIFT,com.shiftrovia.core.decimal("5"))))
+                    compose.runOnUiThread{model.shift(policyShift)}
+                    await("verified Premium saves automatic overtime and custom allowance"){runBlocking{model.database.records().findShift(policyShift.id)}!=null}
+                    assertFalse(model.error.value)
+                    stages+="real-signed-proof-enables-employers-overtime-and-allowances"
                 } else if (phase == "revoked" || phase == "revoked-repeat") {
                     if (phase == "revoked") assertTrue("Revocation begins with an actual signed active cache", previouslyActive)
                     else assertFalse("Learned revocation remains inactive", previouslyActive)

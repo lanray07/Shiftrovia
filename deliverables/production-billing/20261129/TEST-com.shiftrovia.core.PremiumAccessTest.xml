@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.shiftrovia.core.PremiumAccessTest" tests="4" skipped="0" failures="0" errors="0" timestamp="2026-11-29T11:07:40.048Z" hostname="DESKTOP-MAKK9CA" time="0.005">
+  <properties/>
+  <testcase name="basicPatternsRemainFreeButMixedRotationsAreAdvanced" classname="com.shiftrovia.core.PremiumAccessTest" time="0.001"/>
+  <testcase name="commercialFreeHasOneEmployerAndBasicShiftEditing" classname="com.shiftrovia.core.PremiumAccessTest" time="0.003"/>
+  <testcase name="activePremiumAndNonCommercialBuildsAllowAllCapabilities" classname="com.shiftrovia.core.PremiumAccessTest" time="0.0"/>
+  <testcase name="existingAllowanceAndOvertimeRecordsCanBeCorrectedOrRemovedAfterExpiry" classname="com.shiftrovia.core.PremiumAccessTest" time="0.001"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

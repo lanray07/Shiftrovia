@@ -15,7 +15,8 @@ import java.time.*
 import java.util.UUID
 
 internal fun allowanceKindLabel(kind:AllowanceKind)=when(kind){AllowanceKind.FIXED_SHIFT->R.string.fixed_allowance;AllowanceKind.PER_HOUR->R.string.hourly_allowance;AllowanceKind.PERCENT_BASE->R.string.percentage_allowance}
-@Composable fun AllowanceControls(values:List<Allowance>,change:(List<Allowance>)->Unit) {
+@Composable fun AllowanceControls(values:List<Allowance>,change:(List<Allowance>)->Unit)=AllowanceControls(values,true,change)
+@Composable fun AllowanceControls(values:List<Allowance>,canAdd:Boolean,change:(List<Allowance>)->Unit) {
     val language=locale()
     var open by remember{mutableStateOf(false)};var edited by remember{mutableStateOf<Allowance?>(null)};var remove by remember{mutableStateOf<Allowance?>(null)}
     Panel {
@@ -32,11 +33,12 @@ internal fun allowanceKindLabel(kind:AllowanceKind)=when(kind){AllowanceKind.FIX
             Text(tr(if(a.includeOvertime)R.string.allowance_ot_included else R.string.allowance_ot_excluded))
             ActionGroup {
                 TextButton({edited=a;open=true},modifier=Modifier.testTag("allowance:edit:$index").semantics{contentDescription=editLabel}){Text(tr(R.string.edit),Modifier.clearAndSetSemantics{})}
-                TextButton({change(values+ a.copy(id=UUID.randomUUID().toString()))},modifier=Modifier.testTag("allowance:duplicate:$index").semantics{contentDescription=duplicateLabel}){Text(tr(R.string.duplicate),Modifier.clearAndSetSemantics{})}
+                TextButton(enabled=canAdd,onClick={change(values+ a.copy(id=UUID.randomUUID().toString()))},modifier=Modifier.testTag("allowance:duplicate:$index").semantics{contentDescription=duplicateLabel}){Text(tr(R.string.duplicate),Modifier.clearAndSetSemantics{})}
                 TextButton({remove=a},modifier=Modifier.testTag("allowance:delete:$index").semantics{contentDescription=deleteLabel}){Text(tr(R.string.delete),Modifier.clearAndSetSemantics{})}
             }
         }
-        Button({edited=null;open=true},modifier=Modifier.testTag("allowance:add")){Text(tr(R.string.add_allowance))}
+        Button(enabled=canAdd,onClick={edited=null;open=true},modifier=Modifier.testTag("allowance:add")){Text(tr(R.string.add_allowance))}
+        if(!canAdd)PremiumFeatureNotice(PremiumFeature.CUSTOM_ALLOWANCES)
         Text(tr(R.string.allowance_save_shift_note))
     }
     if(open)AllowanceDialog(edited,{open=false}) { value -> change(if(values.any{it.id==value.id})values.map{if(it.id==value.id)value else it}else values+value);open=false }

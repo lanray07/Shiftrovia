@@ -10,6 +10,7 @@ import com.shiftrovia.app.R
     LaunchedEffect(model){model.billing.load()}
     Panel{
         Text(tr(R.string.premium),style=MaterialTheme.typography.titleLarge)
+        com.shiftrovia.core.PremiumFeature.entries.forEach{feature->Text("• "+tr(featureLabel(feature)))}
         if(!state.configured)Text(tr(R.string.purchase_unavailable))
         else{
             state.title?.let{Text(it)}

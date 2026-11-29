@@ -118,13 +118,14 @@ private val statusLabels = mapOf(ComparisonStatus.MATCH to R.string.match, Compa
 @Composable fun Shiftrovia(model: AppModel) {
     val state by model.state.collectAsState()
     val tag by model.settings.collectAsState()
+    val store by model.billing.state.collectAsState()
     val devicePreferences=deviceOptions()
     val original = LocalContext.current
     LaunchedEffect(Unit){WorkloadReminders.schedule(original)}
     val configuration=Configuration(LocalConfiguration.current)
     val context = remember(original, tag, configuration) { if (tag.isEmpty()) original else original.createConfigurationContext(Configuration(configuration).apply { setLocale(Locale.forLanguageTag(tag)); setLayoutDirection(Locale.forLanguageTag(tag)) }) }
     val activity = remember(original) { generateSequence(original) { (it as? android.content.ContextWrapper)?.baseContext }.filterIsInstance<Activity>().firstOrNull() }
-    CompositionLocalProvider(LocalLanguageContext provides context,LocalConfiguration provides context.resources.configuration,LocalDisplayPreferences provides readDisplay(devicePreferences), LocalHostActivity provides activity, LocalActivityResultRegistryOwner provides checkNotNull(activity as? ActivityResultRegistryOwner), LocalContext provides context, LocalLayoutDirection provides if (context.resources.configuration.layoutDirection == 1) LayoutDirection.Rtl else LayoutDirection.Ltr) {
+    CompositionLocalProvider(LocalPremiumModel provides model,LocalPremiumAccess provides PremiumAccess(BuildConfig.AMAZON_SKU.isNotBlank(),store.active),LocalLanguageContext provides context,LocalConfiguration provides context.resources.configuration,LocalDisplayPreferences provides readDisplay(devicePreferences), LocalHostActivity provides activity, LocalActivityResultRegistryOwner provides checkNotNull(activity as? ActivityResultRegistryOwner), LocalContext provides context, LocalLayoutDirection provides if (context.resources.configuration.layoutDirection == 1) LayoutDirection.Rtl else LayoutDirection.Ltr) {
         ShiftroviaTheme {
             val tabs = listOf(R.string.nav_dashboard, R.string.nav_calendar, R.string.nav_earnings, R.string.nav_payslips, R.string.nav_more)
             val icons = listOf(AppIcons.SpaceDashboard, AppIcons.CalendarMonth, AppIcons.Insights, AppIcons.ReceiptLong, AppIcons.Tune)
@@ -186,7 +187,9 @@ private val statusLabels = mapOf(ComparisonStatus.MATCH to R.string.match, Compa
                     }
                 }
             }
-            if (addEmployer) EmployerDialog(employerEditor, { addEmployer = false; employerEditor = null }) { model.employer(it); addEmployer = false; employerEditor = null }
+            LaunchedEffect(addEmployer,employerEditor,state.employers.size){if(addEmployer&&employerEditor==null&&!model.premiumAccess().canAddEmployer(state.employers.size)){addEmployer=false;model.premiumRequest.value=PremiumFeature.MULTIPLE_EMPLOYERS}}
+            PremiumRequestDialog(model)
+            if (addEmployer && (employerEditor!=null || model.premiumAccess().canAddEmployer(state.employers.size))) EmployerDialog(employerEditor, { addEmployer = false; employerEditor = null }) { model.employer(it); addEmployer = false; employerEditor = null }
             if (addShift && employer.isNotEmpty()) ShiftDialog(state, employer, shiftEditor, { addShift = false; shiftEditor = null; finishingTimer = false }) { if (finishingTimer) model.finishTimer(it) else model.shift(it); addShift = false; shiftEditor = null; finishingTimer = false }
             if (addSlip && employer.isNotEmpty()) PayslipDialog(state, employer, slipEditor, model, { addSlip = false; slipEditor = null }) { detail = it; addSlip = false; slipEditor = null }
             if (confirmDelete != null) AlertDialog(onDismissRequest = { confirmDelete = null }, title = { Text(tr(R.string.delete_shift)) }, text = { Text(tr(R.string.delete_shift_note)) }, confirmButton = { TextButton({ model.deleteShift(confirmDelete!!.id); confirmDelete = null }) { Text(tr(R.string.delete)) } }, dismissButton = { TextButton({ confirmDelete = null }) { Text(tr(R.string.cancel)) } })
@@ -274,7 +277,7 @@ private val statusLabels = mapOf(ComparisonStatus.MATCH to R.string.match, Compa
     var rounding by rememberSaveable{mutableStateOf(java.math.RoundingMode.HALF_UP)};RoundingSelector(rounding){rounding=it}
     val e=PayEngine.calculate(PayPeriod(employer.id,dates.start,dates.endInclusive,state.payZone(employer.id),currency,rounding=rounding),state.shifts.filter{it.currency==currency},state.salaries)
     Panel { Category.entries.forEach { category -> PairLine(tr(when (category) { Category.REGULAR -> R.string.basic_pay; Category.OVERTIME -> R.string.overtime_pay; Category.ALLOWANCE -> R.string.allowances; Category.BONUS -> R.string.bonuses; Category.ADJUSTMENT -> R.string.adjustments }), formatMoney(e.displayTotal(category), currency, locale())) }; HorizontalDivider(); PairLine(tr(R.string.estimated_gross), formatMoney(e.displayGross, currency, locale())); e.issues.forEach { Text(tr(issueLabels.getValue(it))) } }
-    Panel { Text(tr(R.string.calculation_trail), style = MaterialTheme.typography.titleLarge); Text(tr(R.string.rounding_note)); e.lines.forEach { line -> PairLine("${line.shiftId.take(8)} · ${tr(when(line.category) { Category.REGULAR -> R.string.basic_pay; Category.OVERTIME -> R.string.overtime_pay; else -> R.string.allowances })}", formatMoney(if(e.lineAmountKnown(line))e.policy.round(line.exactAmount)else null, currency, locale())) } }
+    if(LocalPremiumAccess.current.allows(PremiumFeature.ANALYTICS)) Panel { Text(tr(R.string.calculation_trail), style = MaterialTheme.typography.titleLarge); Text(tr(R.string.rounding_note)); e.lines.forEach { line -> PairLine("${line.shiftId.take(8)} · ${tr(when(line.category) { Category.REGULAR -> R.string.basic_pay; Category.OVERTIME -> R.string.overtime_pay; else -> R.string.allowances })}", formatMoney(if(e.lineAmountKnown(line))e.policy.round(line.exactAmount)else null, currency, locale())) } }
 }
 
 @Composable fun FormDialog(title: Int, dismiss: () -> Unit, content: @Composable ColumnScope.() -> Unit) {
@@ -346,14 +349,14 @@ private val statusLabels = mapOf(ComparisonStatus.MATCH to R.string.match, Compa
         extraBreaks.forEach { b -> Row { Text(b.start.atZone(ZoneId.of(zone)).format(dateTimeFormatter(FormatStyle.SHORT)), Modifier.weight(1f)); TextButton({ extraBreaks = extraBreaks - b }) { Text(tr(R.string.delete)) } } }
         Action(R.string.add_break) { runCatching { val beginning=OffsetDateTime.parse(breakStart).toInstant(); val length=breakMinutes.toLong(); require(length>0); extraBreaks=extraBreaks+Break(beginning,beginning.plusSeconds(length*60),paid); breakStart=""; breakMinutes="0" }.onFailure { invalid=true } }
         Field(R.string.overtime_minutes, overtime, { overtime = it }); Field(R.string.overtime_multiplier, multiplier, { multiplier = it })
-        AllowanceControls(allowances){allowances=it}
+        AllowanceControls(allowances,canAdd=LocalPremiumAccess.current.allows(PremiumFeature.CUSTOM_ALLOWANCES)){allowances=it}
         Text(tr(R.string.rate_precision))
         Text(tr(R.string.threshold_note)); Text(tr(R.string.band_priority_note))
         rules.forEach { rule -> Row(verticalAlignment=Alignment.CenterVertically) {
             TextButton({ruleEditor=rule;addRule=true},Modifier.weight(1f)){Text("${tr(thresholdLabel(rule.threshold))} · ${rule.afterMinutes} min · ×${rule.multiplier.toPlainString()} · ${rule.priority}")}
             TextButton({rules=rules.filterNot{it.id==rule.id}}){Text(tr(R.string.delete))}
         } }
-        Action(R.string.add_overtime_band){ruleEditor=null;addRule=true}
+        if(LocalPremiumAccess.current.allows(PremiumFeature.OVERTIME_RULES))Action(R.string.add_overtime_band){ruleEditor=null;addRule=true}else PremiumFeatureNotice(PremiumFeature.OVERTIME_RULES)
         if (invalid) InputError()
         Action(R.string.save) {
             runCatching {
@@ -411,7 +414,7 @@ private val statusLabels = mapOf(ComparisonStatus.MATCH to R.string.match, Compa
         val labels = listOf(R.string.regular_hours, R.string.overtime_hours, R.string.basic_pay, R.string.overtime_pay, R.string.allowances, R.string.bonuses, R.string.adjustments, R.string.gross, R.string.deductions, R.string.net)
         labels.forEachIndexed { index, label -> Field(label, values[index], { v -> values = values.toMutableList().apply { this[index] = v } }) }
         Field(R.string.notes, notes, { notes = it }); Toggle(R.string.confirm_payslip, confirmed, { confirmed = it }); Toggle(R.string.complete_breakdown, breakdown, { breakdown = it })
-        OutlinedButton({ picker.launch(arrayOf("application/pdf", "image/jpeg", "image/png")) }) { Text(tr(if (attachment != null || previous?.attachmentId != null) R.string.attachment_selected else R.string.attach_document)) }
+        OutlinedButton({ model.withPremium(PremiumFeature.PAYSLIP_DOCUMENTS){picker.launch(arrayOf("application/pdf", "image/jpeg", "image/png"))} }) { Text(tr(if (attachment != null || previous?.attachmentId != null) R.string.attachment_selected else R.string.attach_document)) }
         Text(tr(R.string.attachment_notice)); if (invalid) InputError()
         Button(enabled = !saving && estimate != null, onClick = {
             val valid = runCatching {
@@ -450,10 +453,10 @@ private val statusLabels = mapOf(ComparisonStatus.MATCH to R.string.match, Compa
     ComparisonValues(result.rows,slip.currency,rowLabels)
     result.unexplainedDifference?.let { PairLine(tr(R.string.unexplained), formatMoney(it, slip.currency, locale)) } }
     Panel { Text(tr(R.string.review_checklist), style = MaterialTheme.typography.titleLarge); result.findings.forEach { Text("• ${tr(findingLabels.getValue(it))}") }; expected.issues.forEach { Text("• ${tr(issueLabels.getValue(it))}") }; Text(tr(R.string.possible_causes)); Text(tr(R.string.no_tax_estimate)) }
-    CalculationTrail(revision,expected)
-    ActionGroup { Action(R.string.new_revision, edit); OutlinedButton({ exportKind = "pdf"; exportConfirm = true }) { Text(tr(R.string.export_pdf)) } }
-    OutlinedButton({ exportKind = "csv"; exportConfirm = true }) { Text(tr(R.string.export_csv)) }
-    EnquiryAction(slip,expected)
+    if(LocalPremiumAccess.current.allows(PremiumFeature.DETAILED_COMPARISON)||org.json.JSONObject(revision.comparisonJson).optBoolean("premiumDetails",true))CalculationTrail(revision,expected) else PremiumFeatureNotice(PremiumFeature.DETAILED_COMPARISON)
+    ActionGroup { Action(R.string.new_revision, edit); OutlinedButton({ if(org.json.JSONObject(revision.comparisonJson).optBoolean("premiumDetails",true)){exportKind = "pdf"; exportConfirm = true}else model.withPremium(PremiumFeature.PDF_TIMESHEETS){exportKind = "pdf"; exportConfirm = true} }) { Text(tr(R.string.export_pdf)) } }
+    OutlinedButton({ if(org.json.JSONObject(revision.comparisonJson).optBoolean("premiumDetails",true)){exportKind = "csv"; exportConfirm = true}else model.withPremium(PremiumFeature.CSV_EXPORT){exportKind = "csv"; exportConfirm = true} }) { Text(tr(R.string.export_csv)) }
+    if(LocalPremiumAccess.current.allows(PremiumFeature.ASSISTANT))EnquiryAction(slip,expected)else PremiumFeatureNotice(PremiumFeature.ASSISTANT)
     if (revision.attachmentId != null) OutlinedButton({ scope.launch { runCatching {
         val (info, bytes) = model.attachment(revision.attachmentId)
         image = if (info.mimeType == "application/pdf") {

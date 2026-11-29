@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.shiftrovia.app.ReceiptTokenTest" tests="7" skipped="0" failures="0" errors="0" timestamp="2026-11-29T11:17:57.370Z" hostname="DESKTOP-MAKK9CA" time="1.291">
+  <properties/>
+  <testcase name="wrongUserIsRejected" classname="com.shiftrovia.app.ReceiptTokenTest" time="0.333"/>
+  <testcase name="verifiedActiveReceipt" classname="com.shiftrovia.app.ReceiptTokenTest" time="0.265"/>
+  <testcase name="sandboxIsNotProductionEntitlement" classname="com.shiftrovia.app.ReceiptTokenTest" time="0.097"/>
+  <testcase name="cancellationCannotRemainActive" classname="com.shiftrovia.app.ReceiptTokenTest" time="0.163"/>
+  <testcase name="expiredProofIsNotGranted" classname="com.shiftrovia.app.ReceiptTokenTest" time="0.145"/>
+  <testcase name="wrongSkuIsRejected" classname="com.shiftrovia.app.ReceiptTokenTest" time="0.227"/>
+  <testcase name="alteredPayloadFailsSignature" classname="com.shiftrovia.app.ReceiptTokenTest" time="0.06"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

@@ -1,11 +1,29 @@
-# Optional Amazon receipt verifier
+# Amazon receipt verifier
 
-This is a native-app billing service, not a website. It has not been deployed. Purchases must stay disabled until the approved product, Amazon app public key, HTTPS endpoint and verification public key are configured and sandbox tests pass.
+Production uses Cloudflare Workers at `https://shiftrovia-receipts.lanraybanks.workers.dev`. Approved SKU: `shiftrovia_premium_lifetime`, one-time £4.99 UK base price. The Amazon item remains an unsubmitted draft. Ordinary Android builds keep billing disabled. See [production evidence and remaining gates](../../deliverables/reports/PRODUCTION_BILLING_SIGNING.md).
 
-Run local deterministic tests with `node --test verify.test.mjs`. Start an authorised configured service with `node server.mjs`. Production requires an HTTPS reverse proxy, restricted inbound traffic, durable/routed rate limiting appropriate to the selected host, monitoring and environment-managed secrets. Do not run this development listener as an unreviewed public deployment.
+`POST /verify` accepts Amazon user/receipt identifiers, calls Amazon RVS, validates SKU/type/environment/cancellation, and returns an RSA-SHA256 seven-day assertion bound to identifier hashes. Work records are never sent. The client checks scope, signature, environment and expiry with a pinned public key. Production rejects sandbox/test/beta receipts. No valid production paid receipt has been tested yet.
 
-`POST /verify` accepts only an Amazon user ID and receipt ID. No payslip, shift, employer or tax records are sent. The service calls Amazon RVS, validates receipt/SKU/type/environment/cancellation and returns an RSA-SHA256 signed seven-day entitlement assertion bound to hashed user and receipt identifiers. Cancellation produces a signed inactive assertion. Signing keys and the Amazon shared secret stay server-side. The client must pin the matching public key, verify signatures and scope, and refresh expired assertions; existing work records must remain readable.
+`/healthz` checks liveness. `/readyz` checks configuration and exposes only public app/environment/SKU/key identity. Readiness cannot certify valid store transactions. See `../../production/release.json`.
 
-Source: [Amazon receipt verification](https://developer.amazon.com/docs/in-app-purchasing/iap-rvs-for-android-apps). No production Amazon transaction or production deployment has been performed. Unit tests use fictional receipts and an ephemeral test key. A separate Fire integration test now uses actual App Tester callbacks and Amazon RVS Cloud Sandbox; see [executed sandbox report](../../deliverables/reports/AMAZON_BILLING_SANDBOX.md). Trusted Amazon purchase dates allow a bounded five-minute clock difference; larger future dates are rejected.
+## Checks
 
-For local sandbox work, use the isolated `sandbox` variant, `tools/prepare_billing_sandbox.py`, and `tools/run_billing_sandbox.py` as documented in that report. `local-sandbox.mjs` binds TLS to loopback only and hardcodes the test SKU and Amazon sandbox; it is not a deployment service. Generated keys and trust remain under ignored `.tools/`, and generated public resources are included only via `billingSandboxDir` in the sandbox source set. Never place sandbox keys or certificates in main assets. Production provisioning still requires approved `amazonSku`, `receiptVerifierUrl` and public verification assets through an owner-reviewed process; private keys/shared secrets stay server-side. Release builds reject sandbox assertions. No production keys or live configuration are provided here.
+```powershell
+npm ci --ignore-scripts
+npm test
+npm run check:worker
+```
+
+Tests cover Node HTTP boundaries, strict configuration, receipt scope/signatures, actual workerd RSA/limiter execution and real workerd outbound fetch against a controlled upstream. Workerd uses manual redirect handling with explicit rejection of every redirect. The account secret in Amazon's URL is never forwarded to a redirect target.
+
+## Secrets and deployment
+
+Keep `AMAZON_SHARED_SECRET`, `ENTITLEMENT_SIGNING_KEY` and `ENTITLEMENT_PUBLIC_KEY_SHA256` in Cloudflare secrets. Optional encrypted PEMs also use `ENTITLEMENT_KEY_PASSPHRASE`. Public variables and bindings belong in `wrangler.jsonc`.
+
+`tools/configure_cloudflare.ps1 -CreateIdentity` creates a dedicated verifier identity in owner-only current-user DPAPI storage and refuses overwrites. `-UploadSecrets` reads protected credentials, validates the public pin and pipes JSON through stdin. No plaintext secret file or secret-bearing command arguments are used. Keep recoverable owner backups outside Git.
+
+Use the existing Cloudflare account and pinned CLI with `npm run deploy`. No paid plan or subscription was created. Review shared free quotas and capacity before launch. The native limiter uses account-identifier hashes; limits are approximate and per Cloudflare location. They are not a strict global abuse/cost cap.
+
+Worker observability is disabled. Application code does not log bodies, receipt/user identifiers or secret-bearing Amazon URLs and has no receipt database. Cloudflare infrastructure practices still apply; see [privacy](../../PRIVACY.md). Never enable URL/exception logging that exposes the upstream secret.
+
+`server.mjs` is an optional controlled Node listener behind appropriate HTTPS ingress. It rejects incomplete/sandbox CLI configuration, validates body/media size and has a bounded per-process limiter, not shared replica state. `local-sandbox.mjs` remains loopback-only with explicit sandbox environment/test keys. Test assets never enter main/release source sets. See [sandbox workflow](../../deliverables/reports/AMAZON_BILLING_SANDBOX.md) and [Amazon RVS](https://developer.amazon.com/docs/in-app-purchasing/iap-rvs-for-android-apps).

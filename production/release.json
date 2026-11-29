@@ -1,0 +1,11 @@
+{
+  "schema": 1,
+  "ownerApproved": true,
+  "signingMode": "amazon-managed",
+  "sku": "shiftrovia_premium_lifetime",
+  "verifierUrl": "https://shiftrovia-receipts.lanraybanks.workers.dev/verify",
+  "amazonPublicKey": "public/AppstoreAuthenticationKey.pem",
+  "verifierPublicKey": "public/receipt-verifier-public.pem",
+  "amazonPublicKeySha256": "a012d120139634a837b686b374e5999145a3bd72cb75ab69d0a366ff471f4537",
+  "verifierPublicKeySha256": "6dac7e8790abed2b98b0e1119b3633584816264c6300df7c07ecef000ef5771a"
+}

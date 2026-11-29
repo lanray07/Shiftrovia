@@ -272,7 +272,7 @@
     <string name="allowance_include_ot">Tillämpa tillägg på övertidsminuter</string>
     <string name="rate_precision">Timlöner behåller angiven precision; totalsummor använder valutans precision.</string>
     <string name="premium_active">Premiumåtkomst verifierad</string>
-    <string name="buy_premium">Lås upp Premium</string>
+    <string name="buy_premium">Lås upp Premium — engångsköp</string>
     <string name="restore_purchases">Återställ köp</string>
     <string name="purchase_error">Butiken eller kvittokontrollen kunde inte slutföra. En betalning kan behöva verifieras. Prova att återställa köp; arbetsuppgifterna finns kvar.</string>
     <string name="overtime_bands">Övertidsnivåer</string>

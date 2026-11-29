@@ -56,6 +56,7 @@ def main():
     adb.binary = ADB
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--failure-flows", action="store_true")
+    parser.add_argument("--premium-access-flows", action="store_true", help="Run isolated commercial feature policy/UI checks; these do not simulate store purchases")
     parser.add_argument("--recover-sandbox", action="store_true", help="Restore a journaled interrupted run on its original authorized Fire; review App Tester user/settings afterwards")
     parser.add_argument("--race-flows", action="store_true")
     parser.add_argument("--ordering-flows", action="store_true")
@@ -109,6 +110,12 @@ def main():
             assert server.poll() is None, "Local verifier did not start; inspect ignored server log"
             adb("install", str(ROOT / "app/build/outputs/apk/sandbox/app-sandbox.apk"))
             adb("install", str(ROOT / "app/build/outputs/apk/androidTest/sandbox/app-sandbox-androidTest.apk"))
+            if args.premium_access_flows:
+                result=adb('shell','am','instrument','-w','-r','-e','class','com.shiftrovia.app.PremiumAccessUiTest',PACKAGE+'.test/androidx.test.runner.AndroidJUnitRunner',check=False)
+                (LOCAL/'premium-access-instrumentation.txt').write_text(result.stdout+result.stderr,encoding='utf8')
+                passed=result.returncode==0 and native_run_passed(result.stdout,4)
+                print('Premium access UI policies: '+('PASS' if passed else 'FAIL'))
+                return 0 if passed else 1
             if args.metadata_loss_flows or args.metadata_loss_case:
                 from billing_recovery_scenarios import run
                 return 0 if run(adb, LOCAL, PACKAGE, metadata=args.metadata_loss_case or 'all') else 1

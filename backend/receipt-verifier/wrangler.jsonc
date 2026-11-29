@@ -1,0 +1,18 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "shiftrovia-receipts",
+  "main": "worker.mjs",
+  "compatibility_date": "2026-11-29",
+  "workers_dev": true,
+  "preview_urls": false,
+  "observability": { "enabled": false },
+  "vars": {
+    "AMAZON_ENVIRONMENT": "production",
+    "AMAZON_PREMIUM_SKU": "shiftrovia_premium_lifetime"
+  },
+  "ratelimits": [{
+    "name": "RECEIPT_LIMITER",
+    "namespace_id": "3847291001",
+    "simple": { "limit": 20, "period": 60 }
+  }]
+}

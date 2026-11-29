@@ -15,7 +15,7 @@ python tools/validate_localization.py
 adb install -r app/build/outputs/apk/debug/app-debug.apk
 ```
 
-The release task builds an **unsigned** artifact. It is not signed for distribution. Use your own release key outside this repository, align and sign using Android build tools, then verify the certificate. Never sign a commercial release with a debug key or another application's key.
+Default release builds are **unsigned and billing-disabled**. The approved production configuration uses Amazon-managed upload signing; Amazon applies its distribution signature to uploaded APKs. Optional local owner signing requires a verified release identity outside Git. Never use a debug key or an unrelated application’s key for a commercial upload. See [production billing and signing](deliverables/reports/PRODUCTION_BILLING_SIGNING.md) for the tested process and remaining release gates.
 
 Instrumentation must run only on an isolated QA installation/device: its fictional UI fixture deletes the target app's records. GitHub Actions runs actual Android API 30 emulator tests using KVM, with native screenshots and JUnit artifacts. Physical Fire hardware is not yet verified. The local Windows software emulator exits with a native access violation; see the device report.
 
@@ -62,7 +62,7 @@ Core records and comparison run offline without an account, advertising or analy
 
 See `deliverables/reports/RELEASE_READINESS.md` for verified artifacts, test results, blockers and outstanding product requirements. Amazon distribution, purchasing, translations and physical Fire compatibility must pass their own release gates before submission. No store publication or submission has been performed.
 
-Optional Amazon purchasing and the undeployed receipt verification service are documented in `backend/receipt-verifier/README.md`. Production receipt secrets and signing keys belong only on the server. No approved product, production verification endpoint or store keys are bundled.
+Optional Amazon purchasing uses the [Cloudflare verifier](backend/receipt-verifier/README.md). Production secret keys remain server-side; only approved public keys enter the explicit release variant. Pricing, public configuration and remaining store checks are recorded in [production billing and signing](deliverables/reports/PRODUCTION_BILLING_SIGNING.md). Default builds remain billing-disabled.
 
 Real native captures are under `deliverables/native-validation/`; composed 2560×1600 previews are under `deliverables/store-assets/screenshots/`, with eight images per locale and a hash manifest. Localized listing drafts are under `deliverables/store-assets/metadata/`. Wording and physical-device review remain required. Regeneration scripts never synthesize app UI.
 

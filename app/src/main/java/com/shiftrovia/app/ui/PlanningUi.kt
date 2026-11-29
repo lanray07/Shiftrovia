@@ -30,7 +30,7 @@ import org.json.JSONObject
     TextButton(back) { Text(tr(R.string.back)) }
     PageTitle(tr(R.string.planning_title), tr(R.string.planning_intro))
     EmployerChoice(state, employer) { employer = it }
-    AssistantPanel(state,employer,model)
+    if(LocalPremiumAccess.current.allows(PremiumFeature.ASSISTANT))AssistantPanel(state,employer,model)else PremiumFeatureNotice(PremiumFeature.ASSISTANT)
     SalaryPanel(state,employer,model)
     Panel {Text(tr(R.string.jobs),style=MaterialTheme.typography.titleLarge);Action(R.string.add_job){addJob=true};state.jobs.filter{it.employerId==employer}.forEach{job->TextButton({jobEditor=job;addJob=true}){Text(job.title+" · "+job.effectiveFrom)}}}
     Panel {
@@ -60,7 +60,7 @@ import org.json.JSONObject
             PairLine(tr(R.string.requested_leave_hours), formatNumber(java.math.BigDecimal(balance.requestedMinutes).divide(java.math.BigDecimal(60), 4, java.math.RoundingMode.HALF_UP), locale()))
         }
         Text(tr(R.string.leave_disclaimer))
-        Row { TextButton({ policy = true }) { Text(tr(R.string.leave_entitlement)) }; TextButton({ addLeave = true }) { Text(tr(R.string.record_leave)) } }
+        Row { TextButton({if(current!=null)policy=true else model.withPremium(PremiumFeature.ADVANCED_LEAVE){policy=true}}) { Text(tr(R.string.leave_entitlement)) }; TextButton({ addLeave = true }) { Text(tr(R.string.record_leave)) } }
         state.planning.leave.filter { it.employerId == employer }.forEach { value ->
             TextButton({ leaveEditor = value; addLeave = true }) { Text("${value.date} · ${formatNumber(java.math.BigDecimal(value.minutes).divide(java.math.BigDecimal(60), 4, java.math.RoundingMode.HALF_UP), locale())} · ${tr(if(value.approved) R.string.leave_approved else R.string.leave_requested)}") }
         }
@@ -97,9 +97,9 @@ import org.json.JSONObject
         if(previous == null) {
             Field(R.string.work_days, on, { on = it; preview = null }); Field(R.string.rest_days, off, { off = it; preview = null })
             Field(R.string.pattern_start_time, start, { start = it; preview = null }, "08:00"); Field(R.string.pattern_duration, minutes, { minutes = it; preview = null })
-            Toggle(R.string.two_days_two_nights, nights, { nights = it; preview = null })
+            Toggle(R.string.two_days_two_nights, nights, { model.withPremium(PremiumFeature.ADVANCED_ROTATIONS){nights = it; preview = null} })
         }
-        Button(onClick={focus.clearFocus();keyboard?.hide();cycleEditor=true},modifier=Modifier.testTag("pattern:edit-cycle")){Text(tr(R.string.edit_cycle))}
+        Button(onClick={model.withPremium(PremiumFeature.ADVANCED_ROTATIONS){focus.clearFocus();keyboard?.hide();cycleEditor=true}},modifier=Modifier.testTag("pattern:edit-cycle")){Text(tr(R.string.edit_cycle))}
         custom?.let{Text(tr(R.string.cycle_day_count).format(locale(),it.size))}
         Text(tr(R.string.pattern_preservation))
         if(invalid) Text(tr(R.string.invalid_input), color=MaterialTheme.colorScheme.error)

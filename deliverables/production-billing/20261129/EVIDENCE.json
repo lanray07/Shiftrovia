@@ -1,0 +1,779 @@
+{
+  "dateUtc": "2026-11-29T11:43:17.117997+00:00",
+  "baseCommit": "cfe247f20709551f2b9ba8bbb4b6e619adc74b47",
+  "dirtyBuild": true,
+  "submissionPerformed": false,
+  "appPublished": false,
+  "amazonBinaryUploaded": false,
+  "amazonUploadBlocker": "Release page returned Server Busy on navigation and retry",
+  "amazonProductDraft": {
+    "sku": "shiftrovia_premium_lifetime",
+    "type": "ENTITLED",
+    "ukBasePrice": "GBP 4.99",
+    "status": "Ready to Submit, not submitted"
+  },
+  "signingMode": "amazon-managed-upload",
+  "ownerKeystoreCreated": false,
+  "otherApplicationKeySelectedForUpload": false,
+  "cloudflare": {
+    "deployed": true,
+    "endpoint": "https://shiftrovia-receipts.lanraybanks.workers.dev/verify",
+    "deploymentVersion": "ef2acd65-dea2-4b65-bd77-0330bb0cfb31",
+    "publicKeySpkiSha256": "6dac7e8790abed2b98b0e1119b3633584816264c6300df7c07ecef000ef5771a",
+    "validProductionPaidReceiptVerified": false,
+    "privateKeysExportedToGit": false
+  },
+  "tests": {
+    "jvm": 184,
+    "python": 36,
+    "backend": 29,
+    "fireAccessAndHttps": 4,
+    "fireAuthenticSdkRestore": 3,
+    "workerdRedirectRegressionOldFailsNewPasses": true,
+    "localizationResourceSets": 27,
+    "localizationKeys": 429,
+    "lintErrors": 0,
+    "lintWarnings": 145,
+    "lintInformation": 1
+  },
+  "nativeApks": {
+    "accessRun": "232c708e2119002cb792bf6f4efc9eb9a60acf06dcd74feec5227682b5c4fcb9",
+    "sdkRun": "232c708e2119002cb792bf6f4efc9eb9a60acf06dcd74feec5227682b5c4fcb9",
+    "instrumentation": "11dc423b79d71a9dab86078d55a23d1e78027db8cee8cf57596e4a663e2e143f"
+  },
+  "restoration": {
+    "sdkRoutingRestored": true,
+    "appTesterFixtureRestored": true,
+    "mainApkUnchangedSha256": "bae64fd30e8cd80384ba556a9a5fe4627980c8ab4de4a7a4ff7e387680cb43b8",
+    "reverseMappingsRestored": true,
+    "isolatedSandboxRemoved": true
+  },
+  "sourceInputs": {
+    "app/build.gradle.kts": {
+      "workingBytesSha256": "82cecd23093090136e5368e04089b8016f1acb7778a5c46ac26aa30f2e646a7f",
+      "normalizedLfSha256": "811a27fff2f1180ddecd6eb992b39c775ff50c34ea1f88252ee3264d340be7d6"
+    },
+    "app/src/androidTestSandbox/java/com/shiftrovia/app/PremiumAccessUiTest.kt": {
+      "workingBytesSha256": "6b0105e871f47973c873224491105754e9eb5e6889a45dd29e1323b1752a76fe",
+      "normalizedLfSha256": "6b0105e871f47973c873224491105754e9eb5e6889a45dd29e1323b1752a76fe"
+    },
+    "app/src/androidTestSandbox/java/com/shiftrovia/app/SandboxBillingTest.kt": {
+      "workingBytesSha256": "cb67f963f5f3b03478437e0fa888303bf77efd0bc69bb9001d270274eae06994",
+      "normalizedLfSha256": "a508febf43465a3b0a75cc7537799d428f1bc77c876a141c3d7db14d8aa2e591"
+    },
+    "app/src/main/AndroidManifest.xml": {
+      "workingBytesSha256": "ebd300c867873d85f64bd88ab5211c36c6030f669740d2918291afa93c4435b7",
+      "normalizedLfSha256": "0c0fa869344eb5ba3c8af980b3c9d4203f45cc349b8d346073f3ea8d34174ecc"
+    },
+    "app/src/main/java/com/shiftrovia/app/AppModel.kt": {
+      "workingBytesSha256": "077d40b40ec4913cb486e90891329144b4e13cd70103671c5a208b871e3fce48",
+      "normalizedLfSha256": "d31aef4df79489de918c809c344854ca4622b5797de842b9cd12dc91a36d265d"
+    },
+    "app/src/main/java/com/shiftrovia/app/billing/AmazonBilling.kt": {
+      "workingBytesSha256": "cde39b916fc474bd6dba9ac6d0421e12c7560763257bb93d1a9feb59c18ab0ab",
+      "normalizedLfSha256": "cde39b916fc474bd6dba9ac6d0421e12c7560763257bb93d1a9feb59c18ab0ab"
+    },
+    "app/src/main/java/com/shiftrovia/app/billing/ReceiptToken.kt": {
+      "workingBytesSha256": "15b6438895e957c0dedd79a206fec39c0da6aa90d89e1b9b977c0edbb539895f",
+      "normalizedLfSha256": "15b6438895e957c0dedd79a206fec39c0da6aa90d89e1b9b977c0edbb539895f"
+    },
+    "app/src/main/java/com/shiftrovia/app/data/BackupStore.kt": {
+      "workingBytesSha256": "bfcf62851ebca83c1dff263e231708db4acc1ffcc3f20091c80a07ceb75f7246",
+      "normalizedLfSha256": "bfcf62851ebca83c1dff263e231708db4acc1ffcc3f20091c80a07ceb75f7246"
+    },
+    "app/src/main/java/com/shiftrovia/app/data/Codec.kt": {
+      "workingBytesSha256": "bcce3c8e5edbe7781afc7818ebf750b2811a93a6bda1c1e0e3202b46304a1d63",
+      "normalizedLfSha256": "b95ac0dd4460eeafd1e6005fe0fd4959389e1db244bef1191779482fed4c36e9"
+    },
+    "app/src/main/java/com/shiftrovia/app/data/Database.kt": {
+      "workingBytesSha256": "9fecdeb138c368e5c9f078124aa2ed8631e1ae84cd65cd571217d607010eb9d4",
+      "normalizedLfSha256": "9fecdeb138c368e5c9f078124aa2ed8631e1ae84cd65cd571217d607010eb9d4"
+    },
+    "app/src/main/java/com/shiftrovia/app/data/DocumentVault.kt": {
+      "workingBytesSha256": "162ab436d80bf702324f7df6a68392cd2cdd3b09037332b3714486463e9dc80e",
+      "normalizedLfSha256": "162ab436d80bf702324f7df6a68392cd2cdd3b09037332b3714486463e9dc80e"
+    },
+    "app/src/main/java/com/shiftrovia/app/data/Jobs.kt": {
+      "workingBytesSha256": "226fd57701815595768fa474258e511924de2521eb7effeddcd4b87c689a4930",
+      "normalizedLfSha256": "226fd57701815595768fa474258e511924de2521eb7effeddcd4b87c689a4930"
+    },
+    "app/src/main/java/com/shiftrovia/app/data/PlanningData.kt": {
+      "workingBytesSha256": "d4450b7c9f16279805be0f423ed9865228774256d04d534d6558c13686ef1724",
+      "normalizedLfSha256": "d4450b7c9f16279805be0f423ed9865228774256d04d534d6558c13686ef1724"
+    },
+    "app/src/main/java/com/shiftrovia/app/data/Salaries.kt": {
+      "workingBytesSha256": "d3e3f772f040609d05a76bdab5812fb86508be9bcf99e31d1157191e9edf1d77",
+      "normalizedLfSha256": "d3e3f772f040609d05a76bdab5812fb86508be9bcf99e31d1157191e9edf1d77"
+    },
+    "app/src/main/java/com/shiftrovia/app/MainActivity.kt": {
+      "workingBytesSha256": "a3f73e8b697517ac27de438fd2c157f7d7d146ce9326682cce0fa5d76b49fc3f",
+      "normalizedLfSha256": "a3f73e8b697517ac27de438fd2c157f7d7d146ce9326682cce0fa5d76b49fc3f"
+    },
+    "app/src/main/java/com/shiftrovia/app/PayContext.kt": {
+      "workingBytesSha256": "163f544cfa269468efeaa9962735aa19947b5cb18c69005a30b81221b2ed2fac",
+      "normalizedLfSha256": "85f8fbb64b176d3566871952d6ad6f6d43e188babc83bafa55c1ddd545f6f194"
+    },
+    "app/src/main/java/com/shiftrovia/app/Reminders.kt": {
+      "workingBytesSha256": "9f24aed4efeb70ad02f4d06825dc20843748ed59a98d8d05896552757b8cc204",
+      "normalizedLfSha256": "9afd142d81b179046947aee44fe2e80182150afb695e79dc9f071d800e20f2de"
+    },
+    "app/src/main/java/com/shiftrovia/app/Reports.kt": {
+      "workingBytesSha256": "67bc965bc66694b6a1de39ce419e0b00b235d1e1869abc72cc56012ad74b259f",
+      "normalizedLfSha256": "67bc965bc66694b6a1de39ce419e0b00b235d1e1869abc72cc56012ad74b259f"
+    },
+    "app/src/main/java/com/shiftrovia/app/ui/AdaptiveUi.kt": {
+      "workingBytesSha256": "6bae1557153af8c3fcd89db0c9eedb338862857c6574b5684482c765660659c5",
+      "normalizedLfSha256": "5c3373c3b13316418dcc82c11d22c57ce7b5f93a1b34d87983d26e58ad02a06c"
+    },
+    "app/src/main/java/com/shiftrovia/app/ui/AllowanceUi.kt": {
+      "workingBytesSha256": "f03a9aa42070d42e8c7994e7236950f228bfe4e0aea4dfb48aa178ed1ac525ad",
+      "normalizedLfSha256": "2d6bd507956377a4f5896cff0b62ac3609fdb85984376fbc3ca42e5b16cf9c1d"
+    },
+    "app/src/main/java/com/shiftrovia/app/ui/AppIcons.kt": {
+      "workingBytesSha256": "afccecf225e5f8c2b1f46e00b0530635712b495cbef7f18f60db9ec7260990e5",
+      "normalizedLfSha256": "440e26c742c639eb8d6e987a751d3f7c1841c7104efa4870277b9c3ddd7d4c30"
+    },
+    "app/src/main/java/com/shiftrovia/app/ui/AssistantUi.kt": {
+      "workingBytesSha256": "e58f048ba53f2099f281678787e87545eafad06e5457d80098e3b1dba67e7504",
+      "normalizedLfSha256": "eb8863fa6b4987418286045b2f732b1c904595dc6eeb083ffe5627ca83c15b41"
+    },
+    "app/src/main/java/com/shiftrovia/app/ui/BackupUi.kt": {
+      "workingBytesSha256": "f3cc0919d8af688ce9a94658edc8511c9a5e9430dd9e056f3fa5c7b5ed8e1f27",
+      "normalizedLfSha256": "8aafcc9d937614f2edd3001202e08722706b4437bdb90c852d75caa2060f49c6"
+    },
+    "app/src/main/java/com/shiftrovia/app/ui/CalculationTrail.kt": {
+      "workingBytesSha256": "b901d6cff726446b9816968979c018669ab0c9379373bb6917a30e709ccb9078",
+      "normalizedLfSha256": "c4d26aaa1240434836253be846209f29061856acf976034a79b42b63a2844e9b"
+    },
+    "app/src/main/java/com/shiftrovia/app/ui/CycleEditor.kt": {
+      "workingBytesSha256": "98ae9647de56445aa314fc04f84454fa9ad57390acc247564e23405dc3dc86c4",
+      "normalizedLfSha256": "33e5beaae9ee0258724c1977db480f431df6c501ca7ebdb1c2709c8fc65f5c95"
+    },
+    "app/src/main/java/com/shiftrovia/app/ui/DateFields.kt": {
+      "workingBytesSha256": "66e83df11d83f37d44d570c90e603268baf676d31eff44f2c8c72d90cbd7cd3f",
+      "normalizedLfSha256": "f12de5059f2ed3d3785ac3a4699460432e5e5a61b4960454f9fa524a76eb8fa0"
+    },
+    "app/src/main/java/com/shiftrovia/app/ui/DeviceLockGate.kt": {
+      "workingBytesSha256": "5aba4d88e70c9f07adfc28b19ecc9eea02ca43a5eb6f16ec789af5f7aa50ffdb",
+      "normalizedLfSha256": "89a2322d3fcc2a2d0049ce3fdb546f2f93e6793823a166bfaed1d1b35c263ed4"
+    },
+    "app/src/main/java/com/shiftrovia/app/ui/DisplayPreferences.kt": {
+      "workingBytesSha256": "1fadb86c5d72c5ae8a34d942b002c74d91cc16f70b83fcdbe02f9115c1e401c3",
+      "normalizedLfSha256": "b7667e41fcd0b2db7dab2f973021253c0e8ebc639a356660dbccb7243bfbd471"
+    },
+    "app/src/main/java/com/shiftrovia/app/ui/EnquiryDraft.kt": {
+      "workingBytesSha256": "ae378239c299dc85e13d27dc03a363387b5fe9f02d7293e452a22f365c817d00",
+      "normalizedLfSha256": "6f7dc83394ee46485f927d394f5057399e2c74033c0a5a5fc8f816130a08c900"
+    },
+    "app/src/main/java/com/shiftrovia/app/ui/Formats.kt": {
+      "workingBytesSha256": "81e91f9c0aa69779862a61b34e2b1955a9bbfe74358c691f4655bdca0f23cf4e",
+      "normalizedLfSha256": "a11fe56a8a5deea5dc3f8d65ddeeb65f8c6d9980c2aa2e3913c3ce308ae5e091"
+    },
+    "app/src/main/java/com/shiftrovia/app/ui/OvertimeBands.kt": {
+      "workingBytesSha256": "52b7533990d2965a727aa6e8d59fcd1ccaaa3cfdae44246da46c0ecc273c6898",
+      "normalizedLfSha256": "d850c2450cb5b304cbdf2d9a0c86167eade32618ad92a9f04af1e7ef6680eec9"
+    },
+    "app/src/main/java/com/shiftrovia/app/ui/PeriodSelector.kt": {
+      "workingBytesSha256": "7ee0215151306f79a64a13f17d3ae2123fe3414ccbdb5b94519ac6dea773390e",
+      "normalizedLfSha256": "5b9c94dd4c8a21bc76867b49ffd3de4de4421cbc9d42fac1310fdc1d7ce5312b"
+    },
+    "app/src/main/java/com/shiftrovia/app/ui/PlanningUi.kt": {
+      "workingBytesSha256": "49b729e08d063f6967ba5128f4b368cee754bba8b32cbde4c4e958d46f63447d",
+      "normalizedLfSha256": "b00a5693ac3b7ac8640e7ae12e591bb5057de8004858d894b7735c6554e01df1"
+    },
+    "app/src/main/java/com/shiftrovia/app/ui/PremiumAccessUi.kt": {
+      "workingBytesSha256": "0c94389016570f4ec9b1cc25b6b9e2980d04a2552fce49616e1a995b6379358c",
+      "normalizedLfSha256": "0c94389016570f4ec9b1cc25b6b9e2980d04a2552fce49616e1a995b6379358c"
+    },
+    "app/src/main/java/com/shiftrovia/app/ui/PremiumUi.kt": {
+      "workingBytesSha256": "896fa1eeb3654269994436cea95a64a423bdb6ef42b1820462883671a2d9b248",
+      "normalizedLfSha256": "603f9312ba48691e43c99ac98fb2ce8e970b34ba56d6c7d29e32b5f7b0ddfef9"
+    },
+    "app/src/main/java/com/shiftrovia/app/ui/PrivacyControls.kt": {
+      "workingBytesSha256": "599f79485d9cc96bae06260c45baed1a03f1d077cb026bb63d7e3b3edb0ec9f4",
+      "normalizedLfSha256": "9a5ed16ec8711b401e31fa6cf6758605bf5a03e2d2c8928e3aec229250f7c9fe"
+    },
+    "app/src/main/java/com/shiftrovia/app/ui/RoundingSelector.kt": {
+      "workingBytesSha256": "bf2635f28bfa6d4bec4500a82ece129a19434896ea951952c5d309819695f307",
+      "normalizedLfSha256": "254f1afe3b9d5964bd78b7d08fef59d65f002b880bea905a39f71bcf95ff160e"
+    },
+    "app/src/main/java/com/shiftrovia/app/ui/SalaryUi.kt": {
+      "workingBytesSha256": "06b675636ee1962b94f4078e62df5af9a6b9e848505dda08bed80318a8dd74d9",
+      "normalizedLfSha256": "0f6dd2d16048e6222c95c184bde5c0d22a58ee58b7abb62b8f94ead83f745b8c"
+    },
+    "app/src/main/java/com/shiftrovia/app/ui/SetupHelpUi.kt": {
+      "workingBytesSha256": "eb2b2c4eaea7c0a3ff81de1bdc755379f08f398fd829e52378437fe61f8ad509",
+      "normalizedLfSha256": "2d495b80c48a37188692d3f2145edb15d8f38a2431051e176abb7ffeee33f4e5"
+    },
+    "app/src/main/java/com/shiftrovia/app/ui/Theme.kt": {
+      "workingBytesSha256": "71af038bff21caa64a828ca476dd762ca0db09d99d93e8c33c30d4fe73b8de48",
+      "normalizedLfSha256": "3dc1d7e182ed0bde28b968dfd5772997e03e255794d15d984995b91e2ce046d0"
+    },
+    "app/src/main/java/com/shiftrovia/app/ui/Timesheets.kt": {
+      "workingBytesSha256": "6baedd6407bb11d4945f18d16d769c93f95f4fbbca872453b2992cd3bb0c8f7d",
+      "normalizedLfSha256": "b70b24db5641883e45816876bc596ca19c0321031f52b4e261102d83f2c17258"
+    },
+    "app/src/main/java/com/shiftrovia/app/ui/Ui.kt": {
+      "workingBytesSha256": "d31326a9c86def89310cbaaabc86b350824017baa7ff1fa78425e0db0f2c0519",
+      "normalizedLfSha256": "d784d765aed98f780ca23d9ccfe9cd42347e1780e80a5325317ed2c10de0c45d"
+    },
+    "app/src/main/java/com/shiftrovia/app/ui/WorkloadAlertsUi.kt": {
+      "workingBytesSha256": "31e0fab3399320c05c19ac578a0ec7f5c1984b3efc5a05a8335a43bf1f7c33ba",
+      "normalizedLfSha256": "d42d252830553111ea365d8e84f064f7dcb87d46d8ce01d118e3b08ee022837b"
+    },
+    "app/src/main/java/com/shiftrovia/app/ui/WorkloadPanel.kt": {
+      "workingBytesSha256": "aa88517e9ee1718bce4e153d622d1162e5517330a269cbe5f8fccf87fc65f89b",
+      "normalizedLfSha256": "3416e48d89e6eec9e555c1f6faf2bb7c1aeb374e05db0caf937035c3e560d09a"
+    },
+    "app/src/main/java/com/shiftrovia/app/Voice.kt": {
+      "workingBytesSha256": "bb6561da61304a06b6a47b49a22987a7fd620a7812c8789968e56bf268fd7fdf",
+      "normalizedLfSha256": "bb6561da61304a06b6a47b49a22987a7fd620a7812c8789968e56bf268fd7fdf"
+    },
+    "app/src/main/java/com/shiftrovia/app/WorkloadReminders.kt": {
+      "workingBytesSha256": "fb4d12e25551f8e1063cd05ffa341ba1278fc6b12e6a14f202c739a7f26400fb",
+      "normalizedLfSha256": "5d5a88d0ef603da7983b70e849409030673a1e46dfaa10c948ae35859702f82d"
+    },
+    "app/src/main/res/drawable/ic_foreground.xml": {
+      "workingBytesSha256": "14679487908c26d393b8253c2cd2eb6b9f4347f44c859678f13f1cd8ec8cb135",
+      "normalizedLfSha256": "14679487908c26d393b8253c2cd2eb6b9f4347f44c859678f13f1cd8ec8cb135"
+    },
+    "app/src/main/res/drawable/ic_monochrome.xml": {
+      "workingBytesSha256": "b5e69404992da1968817ed82d2ae4fb415d415b5161c76e18a3715ef92f9bd2d",
+      "normalizedLfSha256": "b5e69404992da1968817ed82d2ae4fb415d415b5161c76e18a3715ef92f9bd2d"
+    },
+    "app/src/main/res/drawable/ic_shiftrovia.xml": {
+      "workingBytesSha256": "d5b1b3c2a6924ffbbc35c5972b84c2498a55083707a8a45adff214d0adc0b117",
+      "normalizedLfSha256": "d5b1b3c2a6924ffbbc35c5972b84c2498a55083707a8a45adff214d0adc0b117"
+    },
+    "app/src/main/res/drawable-nodpi/onboarding_workers.png": {
+      "workingBytesSha256": "5b19888b61b7acfe330f0b9b37907ac19de22e721d24ba5554193f5848ed1fe9",
+      "normalizedLfSha256": "3cb2d6a40b7dc80d3128f3360503879a4ed9bbd1fecaeed3647d1751d41006f4"
+    },
+    "app/src/main/res/mipmap-anydpi-v26/ic_launcher.xml": {
+      "workingBytesSha256": "7a84111e5699183289f11cd39f2e4f1eb9612ef1f791f698911be036adc905b4",
+      "normalizedLfSha256": "7a84111e5699183289f11cd39f2e4f1eb9612ef1f791f698911be036adc905b4"
+    },
+    "app/src/main/res/mipmap-anydpi-v33/ic_launcher.xml": {
+      "workingBytesSha256": "27a4f18831d1902ae6f2f0556935f2760afe6913bc2a2ad8dd553c1f79380109",
+      "normalizedLfSha256": "27a4f18831d1902ae6f2f0556935f2760afe6913bc2a2ad8dd553c1f79380109"
+    },
+    "app/src/main/res/values/colors.xml": {
+      "workingBytesSha256": "89726ef974bd9dc06626c15be5d38a43164337d828bc9dd379bf7d2ebab753ec",
+      "normalizedLfSha256": "89726ef974bd9dc06626c15be5d38a43164337d828bc9dd379bf7d2ebab753ec"
+    },
+    "app/src/main/res/values/strings.xml": {
+      "workingBytesSha256": "5569d14932fc7e75df5d63230d28107608d8221204316e929d77e1201ff91989",
+      "normalizedLfSha256": "e7c9e83d22ff3f0ae6f3e0785f6cf5c0238ed8c55966400d2fc3a7cb9c0dcad3"
+    },
+    "app/src/main/res/values-ar/strings.xml": {
+      "workingBytesSha256": "4284c1b8b6670d6ef01d3cd78311bc5e3b1bd5c8b67324e21acfdea0da9dfe48",
+      "normalizedLfSha256": "a3461a94eebd1e183cb106fc944ec280da2d57326a58b1c2ae956f592b3e2491"
+    },
+    "app/src/main/res/values-b+es+419/strings.xml": {
+      "workingBytesSha256": "6703040f8a8af14d616f24fb41b018c61227d6dfa0128ad85ca4304c5060b423",
+      "normalizedLfSha256": "160dd9e1993d39057b7ee6374e1781fa8a1fd56f56542275d4e8405e6fea6a7d"
+    },
+    "app/src/main/res/values-de/strings.xml": {
+      "workingBytesSha256": "2a475650121a98a7ca69b0f2285d390dec4bf77757ac993ae547f10ade8c5112",
+      "normalizedLfSha256": "36e40b2164d74abd3a054c8399e080084257c348bcb9310f96a081e0d9ac840a"
+    },
+    "app/src/main/res/values-en-rAU/strings.xml": {
+      "workingBytesSha256": "5569d14932fc7e75df5d63230d28107608d8221204316e929d77e1201ff91989",
+      "normalizedLfSha256": "e7c9e83d22ff3f0ae6f3e0785f6cf5c0238ed8c55966400d2fc3a7cb9c0dcad3"
+    },
+    "app/src/main/res/values-en-rGB/strings.xml": {
+      "workingBytesSha256": "5569d14932fc7e75df5d63230d28107608d8221204316e929d77e1201ff91989",
+      "normalizedLfSha256": "e7c9e83d22ff3f0ae6f3e0785f6cf5c0238ed8c55966400d2fc3a7cb9c0dcad3"
+    },
+    "app/src/main/res/values-en-rIN/strings.xml": {
+      "workingBytesSha256": "5569d14932fc7e75df5d63230d28107608d8221204316e929d77e1201ff91989",
+      "normalizedLfSha256": "e7c9e83d22ff3f0ae6f3e0785f6cf5c0238ed8c55966400d2fc3a7cb9c0dcad3"
+    },
+    "app/src/main/res/values-en-rUS/strings.xml": {
+      "workingBytesSha256": "5569d14932fc7e75df5d63230d28107608d8221204316e929d77e1201ff91989",
+      "normalizedLfSha256": "e7c9e83d22ff3f0ae6f3e0785f6cf5c0238ed8c55966400d2fc3a7cb9c0dcad3"
+    },
+    "app/src/main/res/values-es/strings.xml": {
+      "workingBytesSha256": "033056d2b28d6b80afede809716ea9019306548368f44b6270332e23280eff12",
+      "normalizedLfSha256": "8ce4cc0e0abe1256c4f5403eb923bbade14692f423776d3b1ce334f799049dbc"
+    },
+    "app/src/main/res/values-es-rES/strings.xml": {
+      "workingBytesSha256": "033056d2b28d6b80afede809716ea9019306548368f44b6270332e23280eff12",
+      "normalizedLfSha256": "8ce4cc0e0abe1256c4f5403eb923bbade14692f423776d3b1ce334f799049dbc"
+    },
+    "app/src/main/res/values-es-rMX/strings.xml": {
+      "workingBytesSha256": "20d402b0343e11b86f2653afa8832b2f36cfda617dd401194a6acec23f7651b9",
+      "normalizedLfSha256": "ec89aadbc2e2daa4d5e2090f44dbec8d9882ced2fb4ab040427471c4a5c5c3cc"
+    },
+    "app/src/main/res/values-fr/strings.xml": {
+      "workingBytesSha256": "a49cdfe01932e040c4e62ba99ab274ff0342ec06459e0ab7a2b3846a1b2eacdd",
+      "normalizedLfSha256": "1f923ea77ac0ccf23446ae4eb1db48df70d35ac9836813ef8adf41f92445fa16"
+    },
+    "app/src/main/res/values-fr-rCA/strings.xml": {
+      "workingBytesSha256": "a49cdfe01932e040c4e62ba99ab274ff0342ec06459e0ab7a2b3846a1b2eacdd",
+      "normalizedLfSha256": "1f923ea77ac0ccf23446ae4eb1db48df70d35ac9836813ef8adf41f92445fa16"
+    },
+    "app/src/main/res/values-fr-rFR/strings.xml": {
+      "workingBytesSha256": "a49cdfe01932e040c4e62ba99ab274ff0342ec06459e0ab7a2b3846a1b2eacdd",
+      "normalizedLfSha256": "1f923ea77ac0ccf23446ae4eb1db48df70d35ac9836813ef8adf41f92445fa16"
+    },
+    "app/src/main/res/values-hi/strings.xml": {
+      "workingBytesSha256": "662eb55dba4942389d6b48e043a2a2513e64e70778e41146bd6a5a4bfaacf760",
+      "normalizedLfSha256": "e4057d7f549d28459563be8107190cc2a92a8087ae1cf8f7d048b99710a7d68d"
+    },
+    "app/src/main/res/values-in/strings.xml": {
+      "workingBytesSha256": "f7d6569d8768da5837e6ab97ff2bce9e86c8d710f2377ee26b9b884bb782776e",
+      "normalizedLfSha256": "3376ef57a6667654b8525f6f036232ad512d41cc5c4950b807991a6c8a5443fc"
+    },
+    "app/src/main/res/values-it/strings.xml": {
+      "workingBytesSha256": "9caa59c294c23545b00d6a6e7802f8fa32e977a39ba68a8928bbad66d4bc902c",
+      "normalizedLfSha256": "b46dfe14ca04b1ffcf7d0ed8a74b65616cbd719c8f02065a99ca7eb103f7c45b"
+    },
+    "app/src/main/res/values-ja/strings.xml": {
+      "workingBytesSha256": "0a41cffb815864ffb5e70063916356be67ef465901b527dde82a7c8ce9428175",
+      "normalizedLfSha256": "0b3bcf522dde5ace55cfee94db2034497e0c4eef33431110ac7dbb21e27f9c0e"
+    },
+    "app/src/main/res/values-ko/strings.xml": {
+      "workingBytesSha256": "2ae67d45ba251fd9043ab8f46ee5e5f536ca16f60360d4695e586424d24d163f",
+      "normalizedLfSha256": "99ec5a85c430de2d674162078be5758bc2d290ef4aa9908816983cf48fd0d45b"
+    },
+    "app/src/main/res/values-nl/strings.xml": {
+      "workingBytesSha256": "53f32a57a9500144e377273be9bf23ccac200adca3d8bca36923b40496c02f84",
+      "normalizedLfSha256": "5a6d1fe2e728969cacf4678f6887d42c618a32010f25c89d40132d88a4761614"
+    },
+    "app/src/main/res/values-pl/strings.xml": {
+      "workingBytesSha256": "c3d01214adc8de6718083924b5afdaacecfb37fa9c17ad336f65ecda717edd25",
+      "normalizedLfSha256": "c7a4aa3149649c1689041db42700c3e46d73a8d343dc8d9264fd8fe3fb7da7aa"
+    },
+    "app/src/main/res/values-pt-rBR/strings.xml": {
+      "workingBytesSha256": "186f4a27b2f55089a24e0508e9e9418fa68a7e6cc521ed543a58d25fe3f14e37",
+      "normalizedLfSha256": "55c8a9f62040fd976a3f56600c93c8f34fe5cbf3a65202ffa051a47e81548c90"
+    },
+    "app/src/main/res/values-pt-rPT/strings.xml": {
+      "workingBytesSha256": "df8186996a4f1f08615b440534a5d732c9a4004b9df0ee5797722a955718042b",
+      "normalizedLfSha256": "5ec8587d79686e3e2b8a66606e5dd8ef15e91a82731068e12b3e4941566884a3"
+    },
+    "app/src/main/res/values-sv/strings.xml": {
+      "workingBytesSha256": "ab5aaf60db92ee5d5798320738c454fb126f48ce580268d4f88c9cf838454605",
+      "normalizedLfSha256": "58b100950519b8e10627233f5c33999d517f66d6127bf16f540ed6d90b6bcb86"
+    },
+    "app/src/main/res/values-tr/strings.xml": {
+      "workingBytesSha256": "bd84ee0f78ef82c5f72a26fbfed1f64d0f041f1782bedc26d0ccf81285d7c926",
+      "normalizedLfSha256": "269a0011c1c55b62ffcbf762f748bf501dbc1490034661bdba8d2b9c09c38eb3"
+    },
+    "app/src/main/res/values-zh-rCN/strings.xml": {
+      "workingBytesSha256": "88099be8bafd9e88364997f7eecabda3ca6f196ae11587f64aa1c3c2578c0c76",
+      "normalizedLfSha256": "8c65de4e528666b47559b749237249810632ccda3ba13b917453303ab015f49e"
+    },
+    "app/src/main/res/values-zh-rTW/strings.xml": {
+      "workingBytesSha256": "06576aadac700314f45a74f0972692d0134feb310d6014fdf1bfa76683f13dce",
+      "normalizedLfSha256": "6c115b507a14a768a4954efd3c897211dbc5ffb36129e76b79aa1842026abadf"
+    },
+    "app/src/main/res/xml/backup_rules.xml": {
+      "workingBytesSha256": "6235c99aeedc4702f2738276dfe65a70523cfd7f8796e29f7054b5b332135f2d",
+      "normalizedLfSha256": "6235c99aeedc4702f2738276dfe65a70523cfd7f8796e29f7054b5b332135f2d"
+    },
+    "app/src/main/res/xml/data_extraction_rules.xml": {
+      "workingBytesSha256": "e51425f4a6bc1ca62ee0abd6e4b982f7f7732fb3f3b9a32fc0251b3fc6126d8b",
+      "normalizedLfSha256": "e51425f4a6bc1ca62ee0abd6e4b982f7f7732fb3f3b9a32fc0251b3fc6126d8b"
+    },
+    "app/src/test/java/com/shiftrovia/app/AllowanceCodecTest.kt": {
+      "workingBytesSha256": "da835f4f40b64dc3dca98426c6ebfdbf2fccc3cb672a70dd5a8b917a9d4bd436",
+      "normalizedLfSha256": "34407504490a1b861da26cc2b916bffbeb7a1a839ad45833ca8a46baee8d878b"
+    },
+    "app/src/test/java/com/shiftrovia/app/DisplayPreferencesTest.kt": {
+      "workingBytesSha256": "14b3cf280e898f11187dde12a00948397e3fd9ff83122f88141e68e1d1e47682",
+      "normalizedLfSha256": "458cddb54c457c4496dbaed4420822a8ab17d417e7c010985b149e4a2beb95b2"
+    },
+    "app/src/test/java/com/shiftrovia/app/FormatsTest.kt": {
+      "workingBytesSha256": "505475d33cc57833394d30019a569800286e84e78c7c39ed0f40da8bfc2be6ee",
+      "normalizedLfSha256": "505475d33cc57833394d30019a569800286e84e78c7c39ed0f40da8bfc2be6ee"
+    },
+    "app/src/test/java/com/shiftrovia/app/PayContextTest.kt": {
+      "workingBytesSha256": "93059977caf50f2b03b0a0883a5ec7ef6205217f269b4f7f4769b41259aaf39f",
+      "normalizedLfSha256": "cacd4267e08e9641b30c8826f40f0e84fb04f004e2d100af104e2c6f7b0b3e45"
+    },
+    "app/src/test/java/com/shiftrovia/app/ReceiptTokenTest.kt": {
+      "workingBytesSha256": "e0d6c9be8f2a32ff38c96478066bc077e4a4106bd083075be715a82d08161cd4",
+      "normalizedLfSha256": "e0d6c9be8f2a32ff38c96478066bc077e4a4106bd083075be715a82d08161cd4"
+    },
+    "app/src/test/java/com/shiftrovia/app/SnapshotTest.kt": {
+      "workingBytesSha256": "1a1b33468947f8d891bce1df4432a717652616481666f96bf1646b28d44f0d25",
+      "normalizedLfSha256": "1a1b33468947f8d891bce1df4432a717652616481666f96bf1646b28d44f0d25"
+    },
+    "backend/receipt-verifier/configuration.mjs": {
+      "workingBytesSha256": "ecd01c2f7c0bd75700bdfbe4a144a01abafa6c34ba0eabe4895b342aa5a8ceff",
+      "normalizedLfSha256": "ecd01c2f7c0bd75700bdfbe4a144a01abafa6c34ba0eabe4895b342aa5a8ceff"
+    },
+    "backend/receipt-verifier/package-lock.json": {
+      "workingBytesSha256": "174851db4130ea84cb081205686f103f0db92eb207cd246e8c1a6a3b7767e940",
+      "normalizedLfSha256": "174851db4130ea84cb081205686f103f0db92eb207cd246e8c1a6a3b7767e940"
+    },
+    "backend/receipt-verifier/package.json": {
+      "workingBytesSha256": "65707fcc3eea75be8a3c48da07f9b220f87fd96712f8e8852d218fc29a7fe84b",
+      "normalizedLfSha256": "65707fcc3eea75be8a3c48da07f9b220f87fd96712f8e8852d218fc29a7fe84b"
+    },
+    "backend/receipt-verifier/server.mjs": {
+      "workingBytesSha256": "d531696ad5c38a0249c4934a2a80bde6399e0c0ef92d9582405cb271790f9698",
+      "normalizedLfSha256": "d531696ad5c38a0249c4934a2a80bde6399e0c0ef92d9582405cb271790f9698"
+    },
+    "backend/receipt-verifier/verify.mjs": {
+      "workingBytesSha256": "77de892a2e98bc1b53c031b13b8256930e391df09a004893ac330f21dcbc37c9",
+      "normalizedLfSha256": "77de892a2e98bc1b53c031b13b8256930e391df09a004893ac330f21dcbc37c9"
+    },
+    "backend/receipt-verifier/worker.mjs": {
+      "workingBytesSha256": "824894ef0851ec39d2cb2ab2e05b25ae1e7824502102136637a74b2f9bc118d9",
+      "normalizedLfSha256": "824894ef0851ec39d2cb2ab2e05b25ae1e7824502102136637a74b2f9bc118d9"
+    },
+    "backend/receipt-verifier/wrangler.jsonc": {
+      "workingBytesSha256": "08d6b0300412a3ed2b87f50ea9757f496af7d8a761a4ae4f8aaad5e1b8770eb7",
+      "normalizedLfSha256": "08d6b0300412a3ed2b87f50ea9757f496af7d8a761a4ae4f8aaad5e1b8770eb7"
+    },
+    "core/build.gradle.kts": {
+      "workingBytesSha256": "30f7368ef285d24a8cd1d217c302df0472896112c193d793a9da07410134ea21",
+      "normalizedLfSha256": "30f7368ef285d24a8cd1d217c302df0472896112c193d793a9da07410134ea21"
+    },
+    "core/src/main/kotlin/com/shiftrovia/core/AssistantCommands.kt": {
+      "workingBytesSha256": "19db53e5cad1368a9f807a2756218e14c905dc5d04bd92c601b3b1ba79d65467",
+      "normalizedLfSha256": "9a5b130cdaae4db792f2006559fd35744fc0703101028297f84d13c17f79f88b"
+    },
+    "core/src/main/kotlin/com/shiftrovia/core/CalendarExport.kt": {
+      "workingBytesSha256": "fd0a3d85d780742b7ce59a8d40b7611dd5a726a4aa764b604799de6ee769b1a5",
+      "normalizedLfSha256": "fd0a3d85d780742b7ce59a8d40b7611dd5a726a4aa764b604799de6ee769b1a5"
+    },
+    "core/src/main/kotlin/com/shiftrovia/core/ComparisonEngine.kt": {
+      "workingBytesSha256": "58edcb0497877218d76abcfead674d8cad8a5d2ec80e68383b999e6f66c5fad3",
+      "normalizedLfSha256": "c0a3f7cc3e35f99687c327138a274bb1389c5fd6cb0a68cd1e95a36c5f04bc81"
+    },
+    "core/src/main/kotlin/com/shiftrovia/core/EarningsEngine.kt": {
+      "workingBytesSha256": "e1994b6655279882d37f3824494a93cb41045ea6c404ba4a0138d8d3bca76ee6",
+      "normalizedLfSha256": "e1994b6655279882d37f3824494a93cb41045ea6c404ba4a0138d8d3bca76ee6"
+    },
+    "core/src/main/kotlin/com/shiftrovia/core/EncryptedBackup.kt": {
+      "workingBytesSha256": "0814f086a35ce07aa215475144e3455ca2c1234b3d132e261a86a7ad840f88a6",
+      "normalizedLfSha256": "0814f086a35ce07aa215475144e3455ca2c1234b3d132e261a86a7ad840f88a6"
+    },
+    "core/src/main/kotlin/com/shiftrovia/core/LocalAssistant.kt": {
+      "workingBytesSha256": "3aa7fe94fd77190767ad0384bfd7d5cd45f1fd33708718490663e511d9c3557b",
+      "normalizedLfSha256": "19f7c395f13190a2819c7bb9801811144e4777c4aceecbb4ac14e15ca3751ffe"
+    },
+    "core/src/main/kotlin/com/shiftrovia/core/Models.kt": {
+      "workingBytesSha256": "38c064dc284edde4540b7b2c3ef15a97d8f84dd261e9cf9d4a015ceec7ee380b",
+      "normalizedLfSha256": "903fe2532b3e91bcd3128d9aa43054e64ddfba28ee3df3894d44f7e0003a7be2"
+    },
+    "core/src/main/kotlin/com/shiftrovia/core/PayCalendar.kt": {
+      "workingBytesSha256": "e12fd8e21841a36851c4e47f9890f7cd0ed7d4a1dd49ade3b3c07ca1c833e5f5",
+      "normalizedLfSha256": "e12fd8e21841a36851c4e47f9890f7cd0ed7d4a1dd49ade3b3c07ca1c833e5f5"
+    },
+    "core/src/main/kotlin/com/shiftrovia/core/Planning.kt": {
+      "workingBytesSha256": "f9679700ad833e591baea7a8d43578721a30dff18506f673c1acf47a5f9b9d88",
+      "normalizedLfSha256": "f9679700ad833e591baea7a8d43578721a30dff18506f673c1acf47a5f9b9d88"
+    },
+    "core/src/main/kotlin/com/shiftrovia/core/PremiumAccess.kt": {
+      "workingBytesSha256": "325a12740c754b8af053dcfde757ae2aee0bcacfa135ec8fee20e4215f92c7c6",
+      "normalizedLfSha256": "325a12740c754b8af053dcfde757ae2aee0bcacfa135ec8fee20e4215f92c7c6"
+    },
+    "core/src/main/kotlin/com/shiftrovia/core/Salary.kt": {
+      "workingBytesSha256": "df2b0e0627da148e70aa40ccb406a57bd0f24f4d7c825a983a698d0b6dd12849",
+      "normalizedLfSha256": "df2b0e0627da148e70aa40ccb406a57bd0f24f4d7c825a983a698d0b6dd12849"
+    },
+    "core/src/main/kotlin/com/shiftrovia/core/Workload.kt": {
+      "workingBytesSha256": "5df575fc741b2101a59c3986335ada03e048c2213168871253050cabda39bdec",
+      "normalizedLfSha256": "5df575fc741b2101a59c3986335ada03e048c2213168871253050cabda39bdec"
+    },
+    "core/src/main/kotlin/com/shiftrovia/core/WorkloadAlerts.kt": {
+      "workingBytesSha256": "4648a726d0e402e52a4565d378bec00f442575041a3f6a86f78f1f7f7d999a4a",
+      "normalizedLfSha256": "6aaf318e2a0249ba80276869a456c0e536fbc5df54e7c4bca1abba83c25f89e6"
+    },
+    "core/src/test/kotlin/com/shiftrovia/core/AllowanceEditingTest.kt": {
+      "workingBytesSha256": "8f38603f959ef7cd58d35b96b869dcedbae955bdf79e0b98850f9e636ff43da2",
+      "normalizedLfSha256": "0961f1a8050dfd7d23d3ca9081d71cebad57116612cf504872fc10f312550bab"
+    },
+    "core/src/test/kotlin/com/shiftrovia/core/AssistantCommandsTest.kt": {
+      "workingBytesSha256": "fe98d8c760199406f8a44e22aefdc3001cab109999bfd9f41bc2f0ac4b7db9d6",
+      "normalizedLfSha256": "932645bc6316d0fee65fd76f56ae2182e3aeff782960a063563555d0b5bdcae1"
+    },
+    "core/src/test/kotlin/com/shiftrovia/core/CalendarExportTest.kt": {
+      "workingBytesSha256": "6c70b07a2f1234b533777cc06557c3ec747bcdfb33ea6fa5d0e1e3496e2d9996",
+      "normalizedLfSha256": "6c70b07a2f1234b533777cc06557c3ec747bcdfb33ea6fa5d0e1e3496e2d9996"
+    },
+    "core/src/test/kotlin/com/shiftrovia/core/EncryptedBackupTest.kt": {
+      "workingBytesSha256": "b2f31b3b12d09cd38535ead3e133c0f1211581aef6f09d72db2a9287f85ec13d",
+      "normalizedLfSha256": "b2f31b3b12d09cd38535ead3e133c0f1211581aef6f09d72db2a9287f85ec13d"
+    },
+    "core/src/test/kotlin/com/shiftrovia/core/FixedPaymentTest.kt": {
+      "workingBytesSha256": "53d2583ebe23da3de9dd5e42d2b3e928e11bce3ca7f6247607ccde08a945cb8a",
+      "normalizedLfSha256": "53d2583ebe23da3de9dd5e42d2b3e928e11bce3ca7f6247607ccde08a945cb8a"
+    },
+    "core/src/test/kotlin/com/shiftrovia/core/PayCalendarTest.kt": {
+      "workingBytesSha256": "fbf329ede14e1c0fa812ca726d0ba9bdb2d8b6d1c8ff9c1f7f0132b8aef0f48d",
+      "normalizedLfSha256": "fbf329ede14e1c0fa812ca726d0ba9bdb2d8b6d1c8ff9c1f7f0132b8aef0f48d"
+    },
+    "core/src/test/kotlin/com/shiftrovia/core/PayrollTest.kt": {
+      "workingBytesSha256": "8eeaa6ae7c36587e1eb267a19db362b3d6168938142ce31b34aea95e19601847",
+      "normalizedLfSha256": "8eeaa6ae7c36587e1eb267a19db362b3d6168938142ce31b34aea95e19601847"
+    },
+    "core/src/test/kotlin/com/shiftrovia/core/PlanningTest.kt": {
+      "workingBytesSha256": "7754dfec7ca773447aa03fa7c8ff6d8974a803da418c63ac5cedfe0f66b581db",
+      "normalizedLfSha256": "7754dfec7ca773447aa03fa7c8ff6d8974a803da418c63ac5cedfe0f66b581db"
+    },
+    "core/src/test/kotlin/com/shiftrovia/core/PremiumAccessTest.kt": {
+      "workingBytesSha256": "acdeab88121bf773701966b1b998d2c8ba1a8cefb43496c45c484c7217e1d96f",
+      "normalizedLfSha256": "acdeab88121bf773701966b1b998d2c8ba1a8cefb43496c45c484c7217e1d96f"
+    },
+    "core/src/test/kotlin/com/shiftrovia/core/ReminderCadenceTest.kt": {
+      "workingBytesSha256": "920507fe366e74aa223001dcbddc1a42535cfa9398256c75f8d612a39e22cf92",
+      "normalizedLfSha256": "920507fe366e74aa223001dcbddc1a42535cfa9398256c75f8d612a39e22cf92"
+    },
+    "core/src/test/kotlin/com/shiftrovia/core/SalaryAssistantTest.kt": {
+      "workingBytesSha256": "c3da7b41baf71758cdad32d385c7b84a457ec6a6abce622fa3fb318559234b97",
+      "normalizedLfSha256": "c3da7b41baf71758cdad32d385c7b84a457ec6a6abce622fa3fb318559234b97"
+    },
+    "core/src/test/kotlin/com/shiftrovia/core/WorkloadAlertsTest.kt": {
+      "workingBytesSha256": "9004de481654d1dc2dae94ccfa6961f28502e5938c6ba7c3970567a16916ade9",
+      "normalizedLfSha256": "53f9bb5eea26ccc8427ee009fa62d074bf2318a45ff901f7a77e1dbb80fd95c3"
+    },
+    "core/src/test/kotlin/com/shiftrovia/core/WorkloadTest.kt": {
+      "workingBytesSha256": "56b4898571769cb5a19081db45225a01505da0befe2f1ae58a82445ac2d7c8a8",
+      "normalizedLfSha256": "56b4898571769cb5a19081db45225a01505da0befe2f1ae58a82445ac2d7c8a8"
+    },
+    "production/release.json": {
+      "workingBytesSha256": "019d116176f051649f33ea335260a9b6bd8db387a547a2b0d03ad134ad3e39c3",
+      "normalizedLfSha256": "082cbdd3228fa51e4fbfde26d85bbbe690f15254e8c2bf939dea7106519d126d"
+    },
+    "tools/build_owner_release.ps1": {
+      "workingBytesSha256": "8879e61129553b881efa76376671964c10dc68d0d4caeb10f0c944934daadac7",
+      "normalizedLfSha256": "8879e61129553b881efa76376671964c10dc68d0d4caeb10f0c944934daadac7"
+    },
+    "tools/configure_cloudflare.ps1": {
+      "workingBytesSha256": "993ebf939bf9f12ba4dac3440d442c9a44964f3b88d13ea43acdc8984cf3f21e",
+      "normalizedLfSha256": "993ebf939bf9f12ba4dac3440d442c9a44964f3b88d13ea43acdc8984cf3f21e"
+    },
+    "tools/production_release.py": {
+      "workingBytesSha256": "8bf503f92c17042ca3f6d718fe6649341d3249207e893bc4f7c7d07f0ae8ee9c",
+      "normalizedLfSha256": "8bf503f92c17042ca3f6d718fe6649341d3249207e893bc4f7c7d07f0ae8ee9c"
+    }
+  },
+  "artifacts": {
+    "deliverables/production-billing/20261129/amazon-upload-build.txt": {
+      "sha256": "1e7c7af13cec9feae8397918120cec6636967036fcd642654e3ccd911a2307e3",
+      "bytes": 4259
+    },
+    "deliverables/production-billing/20261129/amazon-upload-verification.json": {
+      "sha256": "85dfdb99e0bd3d0a226f7a4bc37d0f4a3b69ebf54b983a1ef38af19f79d50342",
+      "bytes": 462
+    },
+    "deliverables/production-billing/20261129/android-test-build.txt": {
+      "sha256": "1be8ba799bf2b311f5fcfe00730f87214505fc31ee652a7c5445cdacd58c42b9",
+      "bytes": 6334
+    },
+    "deliverables/production-billing/20261129/cloudflare-deployment.txt": {
+      "sha256": "32128082ceddfc20a8d44e99890c3322fa05c236ab78d68eac6033787b0660e4",
+      "bytes": 800
+    },
+    "deliverables/production-billing/20261129/fire-premium-access.txt": {
+      "sha256": "133a4c77776992910add9ca3e3748c39ce673bd23d98dd9bbed34469f23eb8df",
+      "bytes": 2886
+    },
+    "deliverables/production-billing/20261129/fire-premium-red-run.txt": {
+      "sha256": "2419b4f56aff4e5f42c1db0d1c8f56274891e9c5d2bbb47de9b0395d66c160d3",
+      "bytes": 128
+    },
+    "deliverables/production-billing/20261129/fire-premium-restoration.json": {
+      "sha256": "0e48c43d64ddb7c4b4d8a4e85d05ca5351f2d2bb3790e5dff89bfd107969f1af",
+      "bytes": 239
+    },
+    "deliverables/production-billing/20261129/fire-premium-run.txt": {
+      "sha256": "e67c8e228e2244d3387f462c612f91021b5b2387f4cb1811db1a6c7c8fb382e0",
+      "bytes": 128
+    },
+    "deliverables/production-billing/20261129/https-green.json": {
+      "sha256": "4043682974362bf962c0b5ff6c9b6fd14de6ad3c4528dda72126688d820ee815",
+      "bytes": 623
+    },
+    "deliverables/production-billing/20261129/https-red.json": {
+      "sha256": "d447662100d1b58c8f875e106d90f41ac989fe64a1d1eb5e861872cc626807b8",
+      "bytes": 625
+    },
+    "deliverables/production-billing/20261129/instrumentation-build.txt": {
+      "sha256": "322493f6c5ff14c51b70e8ec2becd0572be21548a2fedae26c184d01f988337d",
+      "bytes": 3467
+    },
+    "deliverables/production-billing/20261129/jvm-lint-checks.txt": {
+      "sha256": "1ff286b488f4d17f8f1269d971da329affda54fad5f9f1fa1c62a3b3c2950fe6",
+      "bytes": 2488
+    },
+    "deliverables/production-billing/20261129/lint-results-debug.xml": {
+      "sha256": "1f2d645433a744e2f5ca76886c33f8956c45674c3686eff06b2c3e20d991ddd2",
+      "bytes": 196005
+    },
+    "deliverables/production-billing/20261129/localization-validation.txt": {
+      "sha256": "54b595c1822a8c60925c3b81edce593b70290129d8be8d88e9f3b7a063433faf",
+      "bytes": 48
+    },
+    "deliverables/production-billing/20261129/node-tests.txt": {
+      "sha256": "a50d18691afa7e351f823fe18fd9a86241f26fb76e1f856096ae8375db963857",
+      "bytes": 2539
+    },
+    "deliverables/production-billing/20261129/owner-signing-disabled-billing.json": {
+      "sha256": "102ccb0e6776dcf4d5fcc0d2f69af12f101f8334c1509ea657099b795ad3bb78",
+      "bytes": 508
+    },
+    "deliverables/production-billing/20261129/python-tests.txt": {
+      "sha256": "6a7d7c451bf07de1808fc60414c0bc9c1d7d6483e5b4e9926893641202d48a7f",
+      "bytes": 140
+    },
+    "deliverables/production-billing/20261129/rvs-invalid-receipt-preflight.json": {
+      "sha256": "858b115112b22110662514a7f9b5d5d4a3ef8ceddda5941f606375eef8574890",
+      "bytes": 94
+    },
+    "deliverables/production-billing/20261129/sdk-capability-build.txt": {
+      "sha256": "d92df6f77f4f3432c26e436df64229c4b564153ac9b0e59c5901ea49b8f7ce33",
+      "bytes": 4432
+    },
+    "deliverables/production-billing/20261129/sdk-restoration.json": {
+      "sha256": "0e48c43d64ddb7c4b4d8a4e85d05ca5351f2d2bb3790e5dff89bfd107969f1af",
+      "bytes": 239
+    },
+    "deliverables/production-billing/20261129/sdk-restore-baseline.json": {
+      "sha256": "6e9e269b3791d9b899ed681070abccef800fb92f36616e7ae218695d21e64e0f",
+      "bytes": 559
+    },
+    "deliverables/production-billing/20261129/sdk-restore-baseline.txt": {
+      "sha256": "96cb144d403d20378bcfd7e4edebcada8dbdc1a99dc963f0c114af1b331f5284",
+      "bytes": 762
+    },
+    "deliverables/production-billing/20261129/sdk-restore-first.json": {
+      "sha256": "13b2c0fdf8cac0cc181bcace3b3329845f57e7539ecd2b93cc17f7f2cb27ad74",
+      "bytes": 1090
+    },
+    "deliverables/production-billing/20261129/sdk-restore-first.txt": {
+      "sha256": "f56178f68e03096875787234dec9863e42611fbd4f544e5df8676d7260d20bfc",
+      "bytes": 743
+    },
+    "deliverables/production-billing/20261129/sdk-restore-host-order.json": {
+      "sha256": "2866794280277dafbac9b47b0801e8e06902d3a989b83c54bad9b68587145260",
+      "bytes": 149
+    },
+    "deliverables/production-billing/20261129/sdk-restore-pagination-fixture-preflight.json": {
+      "sha256": "0b8ffeadc1eeb865e104e53c8a592b7dbeb0c8fc437072862874c7af6c5f1f87",
+      "bytes": 444
+    },
+    "deliverables/production-billing/20261129/sdk-restore-pagination-fixture-preflight.txt": {
+      "sha256": "5234232469e701ac993c09037f5df99a897b493cc4a2ab76c09fd90aed4a81d8",
+      "bytes": 744
+    },
+    "deliverables/production-billing/20261129/sdk-restore-results.json": {
+      "sha256": "169e7e6302181e142bdc724092260f47200aa4d35540f0e4bf560550d75f8dc0",
+      "bytes": 413
+    },
+    "deliverables/production-billing/20261129/sdk-restore-run.txt": {
+      "sha256": "be5a27ab2fb7495f811913659c0c90cd272b7f40b8e4e13a36dfb46ad175a31a",
+      "bytes": 159
+    },
+    "deliverables/production-billing/20261129/sdk-restore-tester-restored.json": {
+      "sha256": "b222492b7646862e1ba23e6cb969ed7efbe347d6c8c014fe57fed5d686ee7185",
+      "bytes": 67
+    },
+    "deliverables/production-billing/20261129/shiftrovia-0.4.4-amazon-upload-unsigned.apk": {
+      "sha256": "6839ae15b0d414ebc17077c5f34a9aa484aa4080b041f810f5e68de0aa0f3410",
+      "bytes": 11102440
+    },
+    "deliverables/production-billing/20261129/shiftrovia-0.4.4-isolated-test.apk": {
+      "sha256": "232c708e2119002cb792bf6f4efc9eb9a60acf06dcd74feec5227682b5c4fcb9",
+      "bytes": 14677327
+    },
+    "deliverables/production-billing/20261129/shiftrovia-0.4.4-isolated-tests.apk": {
+      "sha256": "11dc423b79d71a9dab86078d55a23d1e78027db8cee8cf57596e4a663e2e143f",
+      "bytes": 1521089
+    },
+    "deliverables/production-billing/20261129/TEST-com.shiftrovia.app.AllowanceCodecTest.xml": {
+      "sha256": "c38479e6962b57166a0e04304459b5cb8c76b6e88d6d705fe44f6831f000f75c",
+      "bytes": 590
+    },
+    "deliverables/production-billing/20261129/TEST-com.shiftrovia.app.DisplayPreferencesTest.xml": {
+      "sha256": "bd15f8c581f485db4259e8da7e32d1a137eb9eb6c50551be5f93789ec7402079",
+      "bytes": 840
+    },
+    "deliverables/production-billing/20261129/TEST-com.shiftrovia.app.FormatsTest.xml": {
+      "sha256": "3d62053b73977a5e8f4d57710a934fa13e0d00f164b510524356e92f9abaecd2",
+      "bytes": 995
+    },
+    "deliverables/production-billing/20261129/TEST-com.shiftrovia.app.PayContextTest.xml": {
+      "sha256": "dcb3d67127e1f3a22edc38c67f55280f5c994c005df0acfe33c9cafa2d1ef65e",
+      "bytes": 580
+    },
+    "deliverables/production-billing/20261129/TEST-com.shiftrovia.app.ReceiptTokenTest.xml": {
+      "sha256": "26755a504412bb60483268c2e6394a7e925743d1c7c1a17c60b0229aac80ec7d",
+      "bytes": 1092
+    },
+    "deliverables/production-billing/20261129/TEST-com.shiftrovia.app.SnapshotTest.xml": {
+      "sha256": "3f49b95fff1cb4fd4ef88a81c849d8dd90925c28f8d4c4e94b504408cbf5816b",
+      "bytes": 1564
+    },
+    "deliverables/production-billing/20261129/TEST-com.shiftrovia.core.AllowanceEditingTest.xml": {
+      "sha256": "9ffa7fadf176f2176ad0e91386eac6a6be8c319d62547c18d4a23f1354f96af9",
+      "bytes": 950
+    },
+    "deliverables/production-billing/20261129/TEST-com.shiftrovia.core.AssistantCommandsTest.xml": {
+      "sha256": "54cc005100c6b6fc126fdffb024518572928b64d5872444a6f4040f2bc23465a",
+      "bytes": 2076
+    },
+    "deliverables/production-billing/20261129/TEST-com.shiftrovia.core.CalendarExportTest.xml": {
+      "sha256": "c5936e1476594fa625622a31fdcaa92d25a300556f1016a2bae2570dce9959fd",
+      "bytes": 563
+    },
+    "deliverables/production-billing/20261129/TEST-com.shiftrovia.core.EncryptedBackupTest.xml": {
+      "sha256": "5d749e203d03da4b83e9e0ebe0f31336adde7f728ec87416832d0345fe1f93d6",
+      "bytes": 1017
+    },
+    "deliverables/production-billing/20261129/TEST-com.shiftrovia.core.FixedPaymentTest.xml": {
+      "sha256": "c6181e775698340bcd7c76c672144aab7733c0a98e905f980103aa9425862fb5",
+      "bytes": 1322
+    },
+    "deliverables/production-billing/20261129/TEST-com.shiftrovia.core.PayCalendarTest.xml": {
+      "sha256": "b3847bbdef654762cf1a1f2100f965b665bd9b30f23ed07ce627a8ab5299db2e",
+      "bytes": 755
+    },
+    "deliverables/production-billing/20261129/TEST-com.shiftrovia.core.PayrollTest.xml": {
+      "sha256": "ff7a02be3816b30de578b5445c35533861d6feb53e9cd8bbb28a7560d2a714c1",
+      "bytes": 6521
+    },
+    "deliverables/production-billing/20261129/TEST-com.shiftrovia.core.PlanningTest.xml": {
+      "sha256": "b0674ddc308180ec23346f5c121ab13774e0124d5f8488e09d759a81558403de",
+      "bytes": 1134
+    },
+    "deliverables/production-billing/20261129/TEST-com.shiftrovia.core.PremiumAccessTest.xml": {
+      "sha256": "19780fe88bc5bd258112348714c1814200a9669ce79ae9bfc3dc878961ef7e80",
+      "bytes": 899
+    },
+    "deliverables/production-billing/20261129/TEST-com.shiftrovia.core.ReminderCadenceTest.xml": {
+      "sha256": "27955ab3ca401a7783aabf61f0578f0ee67d52925ffb3c688a7cf54e2a6d58e6",
+      "bytes": 728
+    },
+    "deliverables/production-billing/20261129/TEST-com.shiftrovia.core.SalaryAssistantTest.xml": {
+      "sha256": "2e18adb94cf3d9a7eae223b88ef9aa4600918f2d4792562de5ec91846310e4d6",
+      "bytes": 3347
+    },
+    "deliverables/production-billing/20261129/TEST-com.shiftrovia.core.WorkloadAlertsTest.xml": {
+      "sha256": "240ddc7f91571fe343a6cb1a689d6b14df15a88d1d67bfb05fb0006ac0eddcc4",
+      "bytes": 1956
+    },
+    "deliverables/production-billing/20261129/TEST-com.shiftrovia.core.WorkloadTest.xml": {
+      "sha256": "10a034911fbaf63af9c0c468b0cc7b015f238029dc8626be39063c34a5de5beb",
+      "bytes": 685
+    },
+    "deliverables/production-billing/20261129/worker-local-fixture-diagnostic.txt": {
+      "sha256": "690671bc49c20130301b15bef86a8f6de43eaed09ac33296e20e1d9ca9602764",
+      "bytes": 1290
+    },
+    "deliverables/production-billing/20261129/worker-outbound-green.txt": {
+      "sha256": "30590f98b2eaeea02a6da34a714fc201b053e8e608e503b75c630021a81914bc",
+      "bytes": 312
+    },
+    "deliverables/production-billing/20261129/worker-outbound-red.txt": {
+      "sha256": "5a859823cd1b82e0581db3b4ac2590bc3385197ba64714ccf66f4e4d6222ab57",
+      "bytes": 1069
+    }
+  }
+}

@@ -19,6 +19,9 @@ data class TimerEntity(@PrimaryKey val id: Int = 1, val employerId: String, val 
 
 @Dao
 interface RecordsDao {
+    @Query("SELECT * FROM employers") suspend fun employerRecords():List<EmployerEntity>
+    @Query("SELECT * FROM patterns") suspend fun patternRecords():List<PatternEntity>
+    @Query("SELECT * FROM leave_policies") suspend fun policyRecords():List<LeavePolicy>
     @Query("SELECT * FROM salary_payments ORDER BY id") fun salaries():Flow<List<SalaryEntity>>
     @Query("SELECT * FROM salary_payments") suspend fun salaryRecords():List<SalaryEntity>
     @Upsert suspend fun saveSalary(value:SalaryEntity)

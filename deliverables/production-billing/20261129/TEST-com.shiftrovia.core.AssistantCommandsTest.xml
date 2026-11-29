@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.shiftrovia.core.AssistantCommandsTest" tests="14" skipped="0" failures="0" errors="0" timestamp="2026-11-29T11:07:32.294Z" hostname="DESKTOP-MAKK9CA" time="0.168">
+  <properties/>
+  <testcase name="duplicateOptionsAndUnknownClausesRejected" classname="com.shiftrovia.core.AssistantCommandsTest" time="0.078"/>
+  <testcase name="unspecifiedRateIsNotInvented" classname="com.shiftrovia.core.AssistantCommandsTest" time="0.003"/>
+  <testcase name="richerDraftProducesExactRecordedPayAfterExplicitCompletion" classname="com.shiftrovia.core.AssistantCommandsTest" time="0.019"/>
+  <testcase name="canonicalQueriesAndLocalizedQueriesAreTyped" classname="com.shiftrovia.core.AssistantCommandsTest" time="0.008"/>
+  <testcase name="overtimeCannotExceedPaidDuration" classname="com.shiftrovia.core.AssistantCommandsTest" time="0.004"/>
+  <testcase name="queryWithExtraInstructionsDoesNotExecute" classname="com.shiftrovia.core.AssistantCommandsTest" time="0.0"/>
+  <testcase name="invalidBreaksRejected" classname="com.shiftrovia.core.AssistantCommandsTest" time="0.007"/>
+  <testcase name="invalidMoneyAndMultiplierRejected" classname="com.shiftrovia.core.AssistantCommandsTest" time="0.005"/>
+  <testcase name="paidAndUnpaidBreaksRemainSeparate" classname="com.shiftrovia.core.AssistantCommandsTest" time="0.002"/>
+  <testcase name="ambiguousDstBreakRequiresCorrection" classname="com.shiftrovia.core.AssistantCommandsTest" time="0.018"/>
+  <testcase name="overlappingBreaksRejected" classname="com.shiftrovia.core.AssistantCommandsTest" time="0.003"/>
+  <testcase name="explicitEmployerAndZoneAreReviewable" classname="com.shiftrovia.core.AssistantCommandsTest" time="0.003"/>
+  <testcase name="adjacentBreaksAreValid" classname="com.shiftrovia.core.AssistantCommandsTest" time="0.001"/>
+  <testcase name="nextShiftSummaryRespectsCurrency" classname="com.shiftrovia.core.AssistantCommandsTest" time="0.011"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

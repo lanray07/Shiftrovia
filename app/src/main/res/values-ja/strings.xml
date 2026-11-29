@@ -272,7 +272,7 @@
     <string name="allowance_include_ot">時間外勤務の分数にも手当を適用</string>
     <string name="rate_precision">時給は入力した桁数を保持します。給与の合計は、その通貨の桁数に合わせます。</string>
     <string name="premium_active">プレミアムの利用権を確認済み</string>
-    <string name="buy_premium">プレミアムを有効にする</string>
+    <string name="buy_premium">プレミアムを買い切りで有効化</string>
     <string name="restore_purchases">購入情報を復元</string>
     <string name="purchase_error">ストアの処理または購入レシートの検証を完了できませんでした。支払いの確認がまだ必要な場合があります。購入情報の復元をお試しください。勤務記録は引き続き利用できます。</string>
     <string name="overtime_bands">時間外勤務の段階ルール</string>

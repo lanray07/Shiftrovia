@@ -1,0 +1,15 @@
+{
+  "name": "shiftrovia-receipt-verifier",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test *.test.mjs",
+    "dev": "wrangler dev",
+    "check:worker": "wrangler deploy --dry-run",
+    "deploy": "wrangler deploy"
+  },
+  "devDependencies": {
+    "miniflare": "5.20261127.1-beta",
+    "wrangler": "4.169.1"
+  }
+}

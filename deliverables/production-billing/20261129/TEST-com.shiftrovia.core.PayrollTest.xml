@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.shiftrovia.core.PayrollTest" tests="59" skipped="0" failures="0" errors="0" timestamp="2026-11-29T11:07:38.488Z" hostname="DESKTOP-MAKK9CA" time="1.438">
+  <properties/>
+  <testcase name="unpaidOverridesOverlappingPaidBreak" classname="com.shiftrovia.core.PayrollTest" time="0.023"/>
+  <testcase name="partialMinutesNotRoundedPrematurely" classname="com.shiftrovia.core.PayrollTest" time="0.002"/>
+  <testcase name="negativeRateRejected" classname="com.shiftrovia.core.PayrollTest" time="0.0"/>
+  <testcase name="effectiveRatePreservesPast" classname="com.shiftrovia.core.PayrollTest" time="0.002"/>
+  <testcase name="requiredSeventyPoundDifference" classname="com.shiftrovia.core.PayrollTest" time="0.441"/>
+  <testcase name="bonusIsNotAssumedExpected" classname="com.shiftrovia.core.PayrollTest" time="0.013"/>
+  <testcase name="unpaidBreak" classname="com.shiftrovia.core.PayrollTest" time="0.009"/>
+  <testcase name="knownAllowanceSurvivesMissingRate" classname="com.shiftrovia.core.PayrollTest" time="0.004"/>
+  <testcase name="weeklyThresholdIncludesWorkBeforePeriodStart" classname="com.shiftrovia.core.PayrollTest" time="0.049"/>
+  <testcase name="springForwardContractual" classname="com.shiftrovia.core.PayrollTest" time="0.022"/>
+  <testcase name="endAtMidnightBelongsToPriorDay" classname="com.shiftrovia.core.PayrollTest" time="0.034"/>
+  <testcase name="offsettingComponentsStillRequireReview" classname="com.shiftrovia.core.PayrollTest" time="0.021"/>
+  <testcase name="weeklyOvertimeUsesPriorDays" classname="com.shiftrovia.core.PayrollTest" time="0.111"/>
+  <testcase name="springForwardElapsed" classname="com.shiftrovia.core.PayrollTest" time="0.023"/>
+  <testcase name="allowanceCanExcludeOvertime" classname="com.shiftrovia.core.PayrollTest" time="0.016"/>
+  <testcase name="autumnElapsed" classname="com.shiftrovia.core.PayrollTest" time="0.011"/>
+  <testcase name="additionalOvertimeNotDoubleCounted" classname="com.shiftrovia.core.PayrollTest" time="0.088"/>
+  <testcase name="missingRateIsIncomplete" classname="com.shiftrovia.core.PayrollTest" time="0.003"/>
+  <testcase name="weeklyContextMustBeConfirmed" classname="com.shiftrovia.core.PayrollTest" time="0.009"/>
+  <testcase name="wrongCurrencyBlocked" classname="com.shiftrovia.core.PayrollTest" time="0.008"/>
+  <testcase name="scheduledIsNotWorked" classname="com.shiftrovia.core.PayrollTest" time="0.0"/>
+  <testcase name="aboveEstimateIsNegativeDifference" classname="com.shiftrovia.core.PayrollTest" time="0.024"/>
+  <testcase name="unconfirmedSlipIsNotTrusted" classname="com.shiftrovia.core.PayrollTest" time="0.005"/>
+  <testcase name="invalidBreakRejected" classname="com.shiftrovia.core.PayrollTest" time="0.001"/>
+  <testcase name="wrongPeriodBlocked" classname="com.shiftrovia.core.PayrollTest" time="0.005"/>
+  <testcase name="negativeAdjustmentsAllowed" classname="com.shiftrovia.core.PayrollTest" time="0.013"/>
+  <testcase name="jpyPrecision" classname="com.shiftrovia.core.PayrollTest" time="0.006"/>
+  <testcase name="sameCurrencyEmployersRemainSeparated" classname="com.shiftrovia.core.PayrollTest" time="0.097"/>
+  <testcase name="regularPay" classname="com.shiftrovia.core.PayrollTest" time="0.012"/>
+  <testcase name="kwdPrecision" classname="com.shiftrovia.core.PayrollTest" time="0.004"/>
+  <testcase name="deductionsAreRecordedOnly" classname="com.shiftrovia.core.PayrollTest" time="0.009"/>
+  <testcase name="percentageAllowance" classname="com.shiftrovia.core.PayrollTest" time="0.025"/>
+  <testcase name="sameGrossWithMissingRateIsIncomplete" classname="com.shiftrovia.core.PayrollTest" time="0.003"/>
+  <testcase name="wrongEmployerBlocked" classname="com.shiftrovia.core.PayrollTest" time="0.006"/>
+  <testcase name="extremeExponentRejected" classname="com.shiftrovia.core.PayrollTest" time="0.0"/>
+  <testcase name="currencyCannotBeMixed" classname="com.shiftrovia.core.PayrollTest" time="0.011"/>
+  <testcase name="hoursMismatchIndependentOfPay" classname="com.shiftrovia.core.PayrollTest" time="0.006"/>
+  <testcase name="overlappingWorkNeedsReview" classname="com.shiftrovia.core.PayrollTest" time="0.019"/>
+  <testcase name="netReconciliationFlag" classname="com.shiftrovia.core.PayrollTest" time="0.019"/>
+  <testcase name="boundaryStartAllocation" classname="com.shiftrovia.core.PayrollTest" time="0.027"/>
+  <testcase name="fixedAllowance" classname="com.shiftrovia.core.PayrollTest" time="0.006"/>
+  <testcase name="cancelledDoesNotCount" classname="com.shiftrovia.core.PayrollTest" time="0.001"/>
+  <testcase name="allowanceWindowAcrossMidnight" classname="com.shiftrovia.core.PayrollTest" time="0.011"/>
+  <testcase name="boundaryEndAllocation" classname="com.shiftrovia.core.PayrollTest" time="0.011"/>
+  <testcase name="payPeriodSplitAndFixedAllowanceDoesNotDuplicate" classname="com.shiftrovia.core.PayrollTest" time="0.007"/>
+  <testcase name="excessiveDecimalPrecisionRejected" classname="com.shiftrovia.core.PayrollTest" time="0.0"/>
+  <testcase name="missingBreakdownIsNotFullMatch" classname="com.shiftrovia.core.PayrollTest" time="0.005"/>
+  <testcase name="paidBreakRemainsPaid" classname="com.shiftrovia.core.PayrollTest" time="0.006"/>
+  <testcase name="componentsNeedReconciliation" classname="com.shiftrovia.core.PayrollTest" time="0.029"/>
+  <testcase name="comparisonIsDeterministic" classname="com.shiftrovia.core.PayrollTest" time="0.027"/>
+  <testcase name="netNeverReplacesGross" classname="com.shiftrovia.core.PayrollTest" time="0.006"/>
+  <testcase name="autumnContractual" classname="com.shiftrovia.core.PayrollTest" time="0.008"/>
+  <testcase name="negativeHoursRejected" classname="com.shiftrovia.core.PayrollTest" time="0.001"/>
+  <testcase name="overlappingUnpaidBreaksAreUnioned" classname="com.shiftrovia.core.PayrollTest" time="0.008"/>
+  <testcase name="overtimeCannotExceedPaidWork" classname="com.shiftrovia.core.PayrollTest" time="0.002"/>
+  <testcase name="currencyPrecisionValidated" classname="com.shiftrovia.core.PayrollTest" time="0.0"/>
+  <testcase name="duplicateShiftRejected" classname="com.shiftrovia.core.PayrollTest" time="0.0"/>
+  <testcase name="overlappingOvertimeRulesChoosePriority" classname="com.shiftrovia.core.PayrollTest" time="0.012"/>
+  <testcase name="exactMatch" classname="com.shiftrovia.core.PayrollTest" time="0.004"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

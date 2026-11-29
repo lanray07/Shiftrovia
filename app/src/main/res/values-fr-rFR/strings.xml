@@ -272,7 +272,7 @@
     <string name="allowance_include_ot">Appliquer les majorations aux minutes supplémentaires</string>
     <string name="rate_precision">Les taux gardent leur précision saisie ; les totaux utilisent celle de la devise.</string>
     <string name="premium_active">Accès Premium vérifié</string>
-    <string name="buy_premium">Débloquer Premium</string>
+    <string name="buy_premium">Débloquer Premium — achat unique</string>
     <string name="restore_purchases">Restaurer les achats</string>
     <string name="purchase_error">L’achat ou la vérification du reçu n’a pas abouti. Un paiement peut encore devoir être vérifié. Essayez de restaurer les achats ; vos données restent disponibles.</string>
     <string name="overtime_bands">Tranches d’heures supplémentaires</string>

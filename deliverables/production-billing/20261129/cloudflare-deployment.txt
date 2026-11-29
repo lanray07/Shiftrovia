@@ -1,0 +1,19 @@
+
+> deploy
+> wrangler deploy
+
+
+ ⛅️ wrangler 4.169.1
+────────────────────
+Total Upload: 7.76 KiB / gzip: 2.59 KiB
+Worker Startup Time: 5 ms
+Your Worker has access to the following bindings:
+Binding                                                     Resource                  
+env.RECEIPT_LIMITER (20 requests/60s)                       Rate Limit                
+env.AMAZON_ENVIRONMENT ("production")                       Environment Variable      
+env.AMAZON_PREMIUM_SKU ("shiftrovia_premium_lifetime")      Environment Variable      
+
+Uploaded shiftrovia-receipts (5.25 sec)
+Deployed shiftrovia-receipts triggers (2.03 sec)
+  https://shiftrovia-receipts.lanraybanks.workers.dev
+Current Version ID: ef2acd65-dea2-4b65-bd77-0330bb0cfb31

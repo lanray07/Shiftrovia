@@ -1,9 +1,9 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { generateKeyPairSync, verify } from 'node:crypto';
+import { generateKeyPairSync, verify, createHash } from 'node:crypto';
 import { verifyReceipt } from './verify.mjs';
 const keys=generateKeyPairSync('rsa',{modulusLength:2048});
-const env={AMAZON_SHARED_SECRET:'fixture-only-not-a-secret',AMAZON_PREMIUM_SKU:'fixture.premium',ENTITLEMENT_SIGNING_KEY:keys.privateKey.export({type:'pkcs8',format:'pem'})};
+const env={AMAZON_ENVIRONMENT:'production',AMAZON_SHARED_SECRET:'fixture-only-not-a-secret',AMAZON_PREMIUM_SKU:'fixture.premium',ENTITLEMENT_SIGNING_KEY:keys.privateKey.export({type:'pkcs8',format:'pem'}),ENTITLEMENT_PUBLIC_KEY_SHA256:createHash('sha256').update(keys.publicKey.export({type:'spki',format:'der'})).digest('hex')};
 const input={userId:'fictional-user',receiptId:'fictional-receipt'};
 const receipt={receiptId:input.receiptId,productId:env.AMAZON_PREMIUM_SKU,productType:'ENTITLED',purchaseDate:100,cancelDate:null,testTransaction:false,betaProduct:false};
 const reply=(data=receipt,status=200)=>async()=>new Response(status===200?JSON.stringify(data):'',{status});

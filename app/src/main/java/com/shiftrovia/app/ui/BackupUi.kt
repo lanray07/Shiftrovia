@@ -27,7 +27,7 @@ import kotlinx.coroutines.withContext
         Text(tr(R.string.backup_notice))
         OutlinedTextField(password,{password=it;error=false;success=false},label={Text(tr(R.string.backup_password))},visualTransformation=PasswordVisualTransformation(),keyboardOptions=KeyboardOptions(keyboardType=KeyboardType.Password),singleLine=true,modifier=Modifier.fillMaxWidth())
         OutlinedTextField(repeat,{repeat=it;error=false},label={Text(tr(R.string.backup_password_repeat))},visualTransformation=PasswordVisualTransformation(),keyboardOptions=KeyboardOptions(keyboardType=KeyboardType.Password),singleLine=true,modifier=Modifier.fillMaxWidth())
-        Button(onClick={export.launch("Shiftrovia-encrypted-backup.shiftrovia")},enabled=!busy&&password.length>=12&&password==repeat){Text(tr(R.string.backup_export))}
+        Button(onClick={model.withPremium(com.shiftrovia.core.PremiumFeature.ENCRYPTED_BACKUP){export.launch("Shiftrovia-encrypted-backup.shiftrovia")}},enabled=!busy&&password.length>=12&&password==repeat){Text(tr(R.string.backup_export))}
         OutlinedButton(onClick={confirm=true},enabled=!busy&&password.length>=12){Text(tr(R.string.backup_restore))}
         if(busy)CircularProgressIndicator()
         if(success)Text(tr(R.string.backup_success))
