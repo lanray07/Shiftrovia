@@ -1,0 +1,20 @@
+[
+  {
+    "scenario": "baseline",
+    "passed": true,
+    "freshEvidenceCaptured": true,
+    "sdkLogStoredLocally": true
+  },
+  {
+    "scenario": "pagination-fixture-preflight",
+    "passed": true,
+    "freshEvidenceCaptured": true,
+    "sdkLogStoredLocally": true
+  },
+  {
+    "scenario": "device-reboot-resumed",
+    "passed": false,
+    "freshEvidenceCaptured": true,
+    "sdkLogStoredLocally": true
+  }
+]

@@ -1,0 +1,38 @@
+[
+  {
+    "scenario": "baseline",
+    "passed": true,
+    "freshEvidenceCaptured": true,
+    "sdkLogStoredLocally": false
+  },
+  {
+    "scenario": "pagination-fixture-preflight",
+    "passed": true,
+    "freshEvidenceCaptured": true,
+    "sdkLogStoredLocally": false
+  },
+  {
+    "scenario": "fail-second",
+    "passed": true,
+    "freshEvidenceCaptured": true,
+    "sdkLogStoredLocally": false
+  },
+  {
+    "scenario": "fail-final",
+    "passed": true,
+    "freshEvidenceCaptured": true,
+    "sdkLogStoredLocally": false
+  },
+  {
+    "scenario": "missing-page",
+    "passed": true,
+    "freshEvidenceCaptured": true,
+    "sdkLogStoredLocally": false
+  },
+  {
+    "scenario": "process-restarted",
+    "passed": true,
+    "freshEvidenceCaptured": true,
+    "sdkLogStoredLocally": false
+  }
+]

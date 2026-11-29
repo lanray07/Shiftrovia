@@ -406,6 +406,14 @@ class SandboxBillingTest {
         var operationStart=0L
         var armed=args.getString("coldRequired")!="true"||loss=="none"
         fun checkFailure(){failure.get()?.let{throw it}}
+        val startup=SystemClock.uptimeMillis()
+        val tracing=CoroutineScope(SupervisorJob()+Dispatchers.Main)
+        fun flag(name:String)=AmazonBilling::class.java.getDeclaredField(name).apply{isAccessible=true}.get(billing)!=null
+        fun failed(name:String)=AmazonBilling::class.java.getDeclaredField(name).apply{isAccessible=true}.getBoolean(billing)
+        tracing.launch{billing.state.collect{value->
+            events+="retry-state:ms:${SystemClock.uptimeMillis()-startup}:busy:${value.busy}:error:${value.error}:active:${value.active}:price:${value.price!=null}:userPending:${flag("userRequest")}:productPending:${flag("productRequest")}:userFailed:${failed("userDataFailed")}:productFailed:${failed("productDataFailed")}:operationFailed:${failed("operationError") }"
+            record()
+        }}
         try{
             await("healthy actual SDK user and signed cache"){billing.state.value.price!=null&&!billing.state.value.busy&&billing.state.value.active}
             if(args.getString("coldRequired")=="true")stages+="signed-cache-revalidated-after-device-reboot"
@@ -473,7 +481,7 @@ class SandboxBillingTest {
             assertEquals(21,skus.count{it.startsWith("com.shiftrovia.pagination.probe.")})
             if(loss!="none")assertTrue(retrySeen)
             stages+="full-history-and-signed-access-recovered"
-        }finally{record()}
+        }finally{tracing.cancel();record()}
     }
 
     @Test fun interruptedRestoreScenario(){

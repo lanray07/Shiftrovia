@@ -10,5 +10,11 @@
     "passed": true,
     "freshEvidenceCaptured": true,
     "sdkLogStoredLocally": true
+  },
+  {
+    "scenario": "device-reboot-resumed",
+    "passed": true,
+    "freshEvidenceCaptured": true,
+    "sdkLogStoredLocally": true
   }
 ]

@@ -1,0 +1,44 @@
+[
+  {
+    "scenario": "baseline",
+    "passed": true,
+    "freshEvidenceCaptured": true,
+    "sdkLogStoredLocally": false
+  },
+  {
+    "scenario": "pagination-fixture-preflight",
+    "passed": true,
+    "freshEvidenceCaptured": true,
+    "sdkLogStoredLocally": false
+  },
+  {
+    "scenario": "product",
+    "passed": true,
+    "freshEvidenceCaptured": true,
+    "sdkLogStoredLocally": false
+  },
+  {
+    "scenario": "user",
+    "passed": true,
+    "freshEvidenceCaptured": true,
+    "sdkLogStoredLocally": false
+  },
+  {
+    "scenario": "both",
+    "passed": true,
+    "freshEvidenceCaptured": true,
+    "sdkLogStoredLocally": false
+  },
+  {
+    "scenario": "uncached-both",
+    "passed": true,
+    "freshEvidenceCaptured": true,
+    "sdkLogStoredLocally": false
+  },
+  {
+    "scenario": "overlap",
+    "passed": true,
+    "freshEvidenceCaptured": true,
+    "sdkLogStoredLocally": false
+  }
+]

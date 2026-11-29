@@ -1,7 +1,6 @@
 {
   "startedDate": "2026-11-28",
-  "checkpointUtc": "2026-11-29T05:02:16.600970+00:00",
-  "status": "incomplete-device-authorization-blocked",
+  "completedUtc": "2026-11-29T09:12:46.280505+00:00",
   "baseCommit": "000f73c00ccb4e1867b9d5127d653a302e385cbf",
   "device": {
     "model": "KFTRWI",
@@ -13,7 +12,7 @@
   },
   "sourceInputsSha256": {
     "app/src/main/java/com/shiftrovia/app/billing/AmazonBilling.kt": "2a31cc5168aa3eea1f719c8068c0dbd104b791be46561d1a5646cc87d0de61f2",
-    "app/src/androidTestSandbox/java/com/shiftrovia/app/SandboxBillingTest.kt": "76d269f046ab79cbec6cde21f1e1bcc3e872df09f18fc48e147d5f5306ee0df7",
+    "app/src/androidTestSandbox/java/com/shiftrovia/app/SandboxBillingTest.kt": "621989a9a1f3dcd368bc61b8153333b6b9f3468e45b49b0e616dc3b1b864607f",
     "tools/billing_recovery_scenarios.py": "4afc1c6f6b8e710f10af98c7b1f1641fefbd8b8512ec8dd98296d5ab3abc8feb",
     "tools/run_billing_sandbox.py": "cf6c5c8d1de374f782ed36a0ea291455479b3d993ff77ef6d7fe943b9fd9054c",
     "tools/test_sandbox_recovery.py": "1114d3970bef3990d7e438c2dc7150a8a04725ceaad8379395eda4a45c74302a",
@@ -23,10 +22,10 @@
   },
   "sandboxBuildOutputsSha256": {
     "app/build/outputs/apk/sandbox/app-sandbox.apk": "b003a5f1df72e24fef67c74a0488a203bfda981351c0ccb36828daf74e30d04e",
-    "app/build/outputs/apk/androidTest/sandbox/app-sandbox-androidTest.apk": "d9c4a7a1125030352bdfac86c9b169e1d0cfe9e159ace7d332ceb6d2fb131718"
+    "app/build/outputs/apk/androidTest/sandbox/app-sandbox-androidTest.apk": "d230f16bded242fa8b88a0b4c7c6de668fb87b8bda46be17d0b449d99258a95d"
   },
   "native": {
-    "qualifiedPassingInvocations": 15,
+    "qualifiedPassingInvocations": 49,
     "qualifiedLogs": [
       "fixed-first/baseline.txt",
       "fixed-first/pagination-fixture-preflight.txt",
@@ -42,7 +41,41 @@
       "cold-twice/device-reboot-resumed.txt",
       "cold-normal-01/baseline.txt",
       "cold-normal-01/pagination-fixture-preflight.txt",
-      "cold-normal-01/device-reboot-resumed.txt"
+      "cold-normal-01/device-reboot-resumed.txt",
+      "cold-normal-02/baseline.txt",
+      "cold-normal-02/pagination-fixture-preflight.txt",
+      "cold-normal-02/device-reboot-resumed.txt",
+      "cold-normal-03/baseline.txt",
+      "cold-normal-03/pagination-fixture-preflight.txt",
+      "cold-normal-03/device-reboot-resumed.txt",
+      "page-regressions/baseline.txt",
+      "page-regressions/pagination-fixture-preflight.txt",
+      "page-regressions/fail-second.txt",
+      "page-regressions/fail-final.txt",
+      "page-regressions/missing-page.txt",
+      "page-regressions/process-restarted.txt",
+      "initial-loss-regression/baseline.txt",
+      "initial-loss-regression/pagination-fixture-preflight.txt",
+      "initial-loss-regression/initial-loss.txt",
+      "metadata-regressions/baseline.txt",
+      "metadata-regressions/pagination-fixture-preflight.txt",
+      "metadata-regressions/product.txt",
+      "metadata-regressions/user.txt",
+      "metadata-regressions/both.txt",
+      "metadata-regressions/uncached-both.txt",
+      "metadata-regressions/overlap.txt",
+      "ordering-regressions/baseline.txt",
+      "ordering-regressions/out-of-order.txt",
+      "race-regressions/01-restore-active.txt",
+      "race-regressions/02-empty.txt",
+      "race-regressions/03-restore-active.txt",
+      "race-regressions/04-empty-inflight.txt",
+      "race-regressions/05-restore-active.txt",
+      "race-regressions/06-cancel-inflight.txt",
+      "happy-workflow/instrumentation.txt",
+      "user-failed/user-failed.txt",
+      "product-failed/product-failed.txt",
+      "updates-failed/updates-failed.txt"
     ],
     "profiles": {
       "fixed-first": [
@@ -141,6 +174,148 @@
           "freshEvidenceCaptured": true,
           "sdkLogStoredLocally": true
         }
+      ],
+      "cold-normal-02": [
+        {
+          "scenario": "baseline",
+          "passed": true,
+          "freshEvidenceCaptured": true,
+          "sdkLogStoredLocally": true
+        },
+        {
+          "scenario": "pagination-fixture-preflight",
+          "passed": true,
+          "freshEvidenceCaptured": true,
+          "sdkLogStoredLocally": true
+        },
+        {
+          "scenario": "device-reboot-resumed",
+          "passed": true,
+          "freshEvidenceCaptured": true,
+          "sdkLogStoredLocally": true
+        }
+      ],
+      "cold-normal-03": [
+        {
+          "scenario": "baseline",
+          "passed": true,
+          "freshEvidenceCaptured": true,
+          "sdkLogStoredLocally": true
+        },
+        {
+          "scenario": "pagination-fixture-preflight",
+          "passed": true,
+          "freshEvidenceCaptured": true,
+          "sdkLogStoredLocally": true
+        },
+        {
+          "scenario": "device-reboot-resumed",
+          "passed": true,
+          "freshEvidenceCaptured": true,
+          "sdkLogStoredLocally": true
+        }
+      ],
+      "page-regressions": [
+        {
+          "scenario": "baseline",
+          "passed": true,
+          "freshEvidenceCaptured": true,
+          "sdkLogStoredLocally": false
+        },
+        {
+          "scenario": "pagination-fixture-preflight",
+          "passed": true,
+          "freshEvidenceCaptured": true,
+          "sdkLogStoredLocally": false
+        },
+        {
+          "scenario": "fail-second",
+          "passed": true,
+          "freshEvidenceCaptured": true,
+          "sdkLogStoredLocally": false
+        },
+        {
+          "scenario": "fail-final",
+          "passed": true,
+          "freshEvidenceCaptured": true,
+          "sdkLogStoredLocally": false
+        },
+        {
+          "scenario": "missing-page",
+          "passed": true,
+          "freshEvidenceCaptured": true,
+          "sdkLogStoredLocally": false
+        },
+        {
+          "scenario": "process-restarted",
+          "passed": true,
+          "freshEvidenceCaptured": true,
+          "sdkLogStoredLocally": false
+        }
+      ],
+      "initial-loss-regression": [
+        {
+          "scenario": "baseline",
+          "passed": true,
+          "freshEvidenceCaptured": true,
+          "sdkLogStoredLocally": false
+        },
+        {
+          "scenario": "pagination-fixture-preflight",
+          "passed": true,
+          "freshEvidenceCaptured": true,
+          "sdkLogStoredLocally": false
+        },
+        {
+          "scenario": "initial-loss",
+          "passed": true,
+          "freshEvidenceCaptured": true,
+          "sdkLogStoredLocally": false
+        }
+      ],
+      "metadata-regressions": [
+        {
+          "scenario": "baseline",
+          "passed": true,
+          "freshEvidenceCaptured": true,
+          "sdkLogStoredLocally": false
+        },
+        {
+          "scenario": "pagination-fixture-preflight",
+          "passed": true,
+          "freshEvidenceCaptured": true,
+          "sdkLogStoredLocally": false
+        },
+        {
+          "scenario": "product",
+          "passed": true,
+          "freshEvidenceCaptured": true,
+          "sdkLogStoredLocally": false
+        },
+        {
+          "scenario": "user",
+          "passed": true,
+          "freshEvidenceCaptured": true,
+          "sdkLogStoredLocally": false
+        },
+        {
+          "scenario": "both",
+          "passed": true,
+          "freshEvidenceCaptured": true,
+          "sdkLogStoredLocally": false
+        },
+        {
+          "scenario": "uncached-both",
+          "passed": true,
+          "freshEvidenceCaptured": true,
+          "sdkLogStoredLocally": false
+        },
+        {
+          "scenario": "overlap",
+          "passed": true,
+          "freshEvidenceCaptured": true,
+          "sdkLogStoredLocally": false
+        }
       ]
     },
     "coldResults": {
@@ -221,19 +396,157 @@
         "sku": "com.shiftrovia.premium.sandbox",
         "applicationId": "com.shiftrovia.app.sandbox",
         "sandbox": true
+      },
+      "cold-normal-02": {
+        "events": [
+          "unsolicited-or-stale-sdk-page-ignored:ms:36225:retryAvailable:false",
+          "retry-sdk-page:1:ms:36305:count:10:more:true:withheld:false:retryAvailable:false",
+          "retry-sdk-page:2:ms:36366:count:10:more:true:withheld:false:retryAvailable:false",
+          "retry-sdk-page:3:ms:36416:count:2:more:false:withheld:false:retryAvailable:false"
+        ],
+        "stages": [
+          "signed-cache-revalidated-after-device-reboot",
+          "full-history-and-signed-access-recovered"
+        ],
+        "sku": "com.shiftrovia.premium.sandbox",
+        "applicationId": "com.shiftrovia.app.sandbox",
+        "sandbox": true
+      },
+      "cold-normal-03": {
+        "events": [
+          "retry-state:ms:2:busy:true:error:false:active:false:price:false:userPending:true:productPending:true:userFailed:false:productFailed:false:operationFailed:false",
+          "retry-state:ms:26498:busy:true:error:false:active:false:price:true:userPending:true:productPending:false:userFailed:false:productFailed:false:operationFailed:false",
+          "retry-state:ms:26521:busy:false:error:false:active:true:price:true:userPending:false:productPending:false:userFailed:false:productFailed:false:operationFailed:false",
+          "retry-state:ms:26580:busy:true:error:false:active:true:price:true:userPending:false:productPending:false:userFailed:false:productFailed:false:operationFailed:false",
+          "unsolicited-or-stale-sdk-page-ignored:ms:31492:retryAvailable:false",
+          "retry-sdk-page:1:ms:58803:count:10:more:true:withheld:false:retryAvailable:false",
+          "retry-sdk-page:2:ms:86044:count:10:more:true:withheld:false:retryAvailable:false",
+          "retry-sdk-page:3:ms:86115:count:2:more:false:withheld:false:retryAvailable:false",
+          "retry-state:ms:112690:busy:false:error:false:active:true:price:true:userPending:false:productPending:false:userFailed:false:productFailed:false:operationFailed:false"
+        ],
+        "stages": [
+          "signed-cache-revalidated-after-device-reboot",
+          "full-history-and-signed-access-recovered"
+        ],
+        "sku": "com.shiftrovia.premium.sandbox",
+        "applicationId": "com.shiftrovia.app.sandbox",
+        "sandbox": true
       }
     },
-    "completedFinalPhysicalReboots": 4,
-    "remainingPlannedInvocations": 34,
-    "plannedTotalInvocations": 49,
-    "provenance": "Three fixed-first warm invocations precede extra diagnostics and test-variant tracing alignment. Twelve use the final aligned artifacts. Production billing logic is identical across these fifteen. Diagnostic and partial profiles are excluded.",
-    "partialColdNormal02": "Two pre-boot invocations pass. USB authorization did not return within 900 seconds; no post-boot native invocation ran. Cleanup is pending. This incomplete profile is excluded from the fifteen qualified passes.",
-    "ordinaryColdAutomaticRetryObserved": true,
+    "skips": 0,
+    "ordinaryColdAutomaticRetryObserved": [
+      "cold-normal-01",
+      "cold-normal-02",
+      "cold-normal-03"
+    ],
+    "finalBillingSourceSameAcrossQualifiedRuns": true,
+    "provenance": "All 49 use identical production billing logic. Three warm invocations precede test tracing alignment; 46 use aligned tracing 1.2.0. Eighteen invocations precede added startup-state diagnostics; the final 31 use the latest test APK. Per-profile inputs record the exact hashes. The red reproduction, double-loss injector error, initial readiness failure and interrupted authorization profiles are retained separately and excluded from the passing count.",
+    "qualifiedPhysicalRebootProfiles": 6,
+    "additionalStartupReadinessFailureReboots": 1,
+    "authorizationInterruptedBootProfiles": 2,
+    "additionalPreFixTraceReboots": 2,
+    "additionalPreAlignmentReboots": 2,
     "historicalFailureUniqueCauseEstablished": false,
+    "naturalDeadlineCrossingCaptured": true,
+    "initialStartupReadinessFailureUnresolved": true,
+    "naturalObservation": "A current first reply was not accepted before the 30-second watchdog. The retry callback at 36,372 ms had retryAvailable=false. The original fault injector then dropped this retry, unintentionally creating a second loss. The diagnostic failure documents exhausted retry budget, not failure to retry.",
+    "faultInjectionPlacement": "Final cold fault profiles first complete an untouched cold restore, then inject losses in a separate operation; they do not stack a synthetic loss on an already-used natural retry.",
     "automaticRestartBudgetPerExplicitRestore": 1,
     "outstandingPageDeadlineMs": 30000,
-    "receiptVerificationBypassed": false
+    "restartResetsHistory": true,
+    "repeatedLossEndsWithRecoverableError": true,
+    "expectedInterruptedRunsCountedAsPass": false,
+    "receiptVerificationBypassed": false,
+    "fixtureSkus": 21,
+    "usualHistoryPages": [
+      10,
+      10,
+      2
+    ]
   },
+  "instrumentation": {
+    "beforeTracing": "1.0.0",
+    "alignedDebugSandboxTracing": "1.2.0",
+    "releaseTracingUnchanged": true,
+    "finalSdkSummaries": {
+      "cold-first/baseline-sdk-summary.json": {
+        "exceptionClasses": [],
+        "rawLogExported": false
+      },
+      "cold-first/pagination-fixture-preflight-sdk-summary.json": {
+        "exceptionClasses": [],
+        "rawLogExported": false
+      },
+      "cold-first/device-reboot-resumed-sdk-summary.json": {
+        "exceptionClasses": [],
+        "rawLogExported": false
+      },
+      "cold-continuation/device-reboot-resumed-sdk-summary.json": {
+        "exceptionClasses": [],
+        "rawLogExported": false
+      },
+      "cold-continuation/baseline-sdk-summary.json": {
+        "exceptionClasses": [],
+        "rawLogExported": false
+      },
+      "cold-continuation/pagination-fixture-preflight-sdk-summary.json": {
+        "exceptionClasses": [],
+        "rawLogExported": false
+      },
+      "cold-twice/baseline-sdk-summary.json": {
+        "exceptionClasses": [],
+        "rawLogExported": false
+      },
+      "cold-twice/pagination-fixture-preflight-sdk-summary.json": {
+        "exceptionClasses": [],
+        "rawLogExported": false
+      },
+      "cold-twice/device-reboot-resumed-sdk-summary.json": {
+        "exceptionClasses": [],
+        "rawLogExported": false
+      },
+      "cold-normal-01/baseline-sdk-summary.json": {
+        "exceptionClasses": [],
+        "rawLogExported": false
+      },
+      "cold-normal-01/pagination-fixture-preflight-sdk-summary.json": {
+        "exceptionClasses": [],
+        "rawLogExported": false
+      },
+      "cold-normal-01/device-reboot-resumed-sdk-summary.json": {
+        "exceptionClasses": [],
+        "rawLogExported": false
+      },
+      "cold-normal-02/baseline-sdk-summary.json": {
+        "exceptionClasses": [],
+        "rawLogExported": false
+      },
+      "cold-normal-02/pagination-fixture-preflight-sdk-summary.json": {
+        "exceptionClasses": [],
+        "rawLogExported": false
+      },
+      "cold-normal-02/device-reboot-resumed-sdk-summary.json": {
+        "exceptionClasses": [],
+        "rawLogExported": false
+      },
+      "cold-normal-03/baseline-sdk-summary.json": {
+        "exceptionClasses": [],
+        "rawLogExported": false
+      },
+      "cold-normal-03/pagination-fixture-preflight-sdk-summary.json": {
+        "exceptionClasses": [],
+        "rawLogExported": false
+      },
+      "cold-normal-03/device-reboot-resumed-sdk-summary.json": {
+        "exceptionClasses": [],
+        "rawLogExported": false
+      }
+    },
+    "rawSdkLogsExported": false,
+    "uniqueHistoricalTransportCauseNotClaimed": true
+  },
+  "interruptedTechnicalCleanupRecoveredOn": "2026-11-29",
+  "journalCleanupSafetyTests": 4,
   "jvmResults": {
     "tests": 180,
     "failures": 0,
@@ -247,18 +560,20 @@
     "Information": 1
   },
   "restoration": {
-    "restorationPending": true
+    "sdkRoutingRestored": true,
+    "appTesterFixtureRestored": true,
+    "mainApkUnchangedSha256": "bae64fd30e8cd80384ba556a9a5fe4627980c8ab4de4a7a4ff7e387680cb43b8",
+    "reverseMappingsRestored": true,
+    "isolatedSandboxRemoved": true
   },
-  "earlierInterruptionRecoveredOn": "2026-11-29",
-  "latestInterruptionRecovered": false,
-  "journalCleanupSafetyTests": 4,
+  "fictionalUser1AndDefaultSettingsVisuallyVerified": true,
   "productionBillingConfigured": false,
   "productionPaidStoreVerified": false,
   "submitted": false,
   "published": false,
   "submissionConditionMet": false,
   "remainingReleaseGates": [
-    "Finish current-source Fire regression matrix and restore test environment",
+    "Investigate the separately retained initial startup-readiness timeout",
     "Production verifier/SKU/pricing/signing",
     "Paid live-store/DevTest/DRM",
     "Reviewed launch translations",
@@ -267,7 +582,6 @@
     "Broader device/account/transport/lifecycle approval"
   ],
   "rawUserReceiptBootIdsExported": false,
-  "rawSdkLogsExported": false,
   "artifactSha256": {
     "before-fix/baseline.json": "f6682a339519ba4327beb2fddbd2404eabdf4863bd046cdee0a78d32829151d4",
     "before-fix/baseline.txt": "de678a89d7c278f0ea64031d7b02fab62f6f849f0894c3b585d919a613ca00c1",
@@ -375,19 +689,59 @@
     "cold-normal-01/tester-restored.json": "b222492b7646862e1ba23e6cb969ed7efbe347d6c8c014fe57fed5d686ee7185",
     "cold-normal-02/baseline-sdk-summary.json": "9fe06d2619b6c0cd4741e0ab8b3240cfafe775b760e62174e3de0b60e8dd6306",
     "cold-normal-02/baseline.json": "f6682a339519ba4327beb2fddbd2404eabdf4863bd046cdee0a78d32829151d4",
-    "cold-normal-02/baseline.txt": "40098f58d2af819ceab6f43845882ebdcf512413dc5f6588e7c77c7e231a88b6",
+    "cold-normal-02/baseline.txt": "49087dcc5a49915afcc9a319db3dc59bb91894b2345f7ddf081e2b945b64583e",
     "cold-normal-02/boot-action-required.json": "8f209036b05d0e71df165c158a628b57400fec797aa74ba314876a001b609528",
-    "cold-normal-02/device-reboot-interrupted.json": "299b8fbd8ccdc689f36ba88b70d0c7e1c8f9c50bee6647011392798f245b744f",
+    "cold-normal-02/device-boot.json": "da83154ae3213d8e2ed335d99cf42276fdd812643305a36774c01d9ac564f095",
+    "cold-normal-02/device-reboot-interrupted.json": "09faaa5f0c82ae13a93c8dde930711835b207e73a96631a08d6a8c54b60f9270",
     "cold-normal-02/device-reboot-interrupted.txt": "9708796d1f5e2d445460fa58b10e020ae59cbc5d8dc402b5a16dd227751f42d4",
-    "cold-normal-02/host-order.json": "7e91f72c304621bd26c2f0e68becb9b899eea1ff241bd341a6648d9e7e65996a",
+    "cold-normal-02/device-reboot-resumed-sdk-summary.json": "9fe06d2619b6c0cd4741e0ab8b3240cfafe775b760e62174e3de0b60e8dd6306",
+    "cold-normal-02/device-reboot-resumed.json": "d48f2746e8e4d738e5b748cd0e361acd695d12ac01cb7eca556a79412ece30dc",
+    "cold-normal-02/device-reboot-resumed.txt": "8c405dc5bc48e40a78f5d309527714252aa8d6a0ca174a1abec5e69f1db87649",
+    "cold-normal-02/host-order.json": "6eecd65aad5331b815636a13feca95d1ff5512b7d89de1725e6a94494625a645",
     "cold-normal-02/inputs.json": "75fad65b198a7e4b9a13e8fc782f6085d97307583e2599bd7d8d03fdac12121a",
     "cold-normal-02/pagination-fixture-preflight-sdk-summary.json": "9fe06d2619b6c0cd4741e0ab8b3240cfafe775b760e62174e3de0b60e8dd6306",
     "cold-normal-02/pagination-fixture-preflight.json": "0b8ffeadc1eeb865e104e53c8a592b7dbeb0c8fc437072862874c7af6c5f1f87",
-    "cold-normal-02/pagination-fixture-preflight.txt": "acfcf840e5451d76f9cc9069c61f3fb444ff18410a0fcb2fbae78ca6d71af638",
-    "cold-normal-02/restoration.json": "f55b7c09febd2ea9c0ea3757eba695556e422d7ca5afd0e789a8e42b82df6b5f",
-    "cold-normal-02/results.json": "2ff8f2ecd7a3c93009260d0381871dd16afe82f1ee2a64b0bdc31b0da3b7b812",
-    "cold-normal-02/rvs.json": "4ee7e79bcc1fb7b9887819be14b878f9d5adde065f8e7d2dde3eab4befdc24e8",
+    "cold-normal-02/pagination-fixture-preflight.txt": "aabce680487b371d5c92958527654416868d81c07ebfaf68b6aa679d1868d28a",
+    "cold-normal-02/restoration.json": "0e48c43d64ddb7c4b4d8a4e85d05ca5351f2d2bb3790e5dff89bfd107969f1af",
+    "cold-normal-02/results.json": "a92479a381ddb62bf6697df5e167c04ce4d87daac1664283d12c31ac796dd07a",
+    "cold-normal-02/rvs.json": "ff701b28878d770b9f3784bdfbb146ae6d9af836db245a43d368b252854ecafe",
     "cold-normal-02/tester-restored.json": "b222492b7646862e1ba23e6cb969ed7efbe347d6c8c014fe57fed5d686ee7185",
+    "cold-normal-03/baseline-sdk-summary.json": "9fe06d2619b6c0cd4741e0ab8b3240cfafe775b760e62174e3de0b60e8dd6306",
+    "cold-normal-03/baseline.json": "f6682a339519ba4327beb2fddbd2404eabdf4863bd046cdee0a78d32829151d4",
+    "cold-normal-03/baseline.txt": "9c4eca060ddd7491fcb64ecb9c7b5be294431641acc65bc17d3d37e5fb023ca5",
+    "cold-normal-03/device-boot.json": "da83154ae3213d8e2ed335d99cf42276fdd812643305a36774c01d9ac564f095",
+    "cold-normal-03/device-reboot-interrupted.json": "5255766ef21c6bb3164ce604843dd98b56161448de92c88ad793c687373ee808",
+    "cold-normal-03/device-reboot-interrupted.txt": "9708796d1f5e2d445460fa58b10e020ae59cbc5d8dc402b5a16dd227751f42d4",
+    "cold-normal-03/device-reboot-resumed-sdk-summary.json": "9fe06d2619b6c0cd4741e0ab8b3240cfafe775b760e62174e3de0b60e8dd6306",
+    "cold-normal-03/device-reboot-resumed.json": "0feb23d36d32b145529ad43c253e456e1e15c007356f1122608a74706f788ea6",
+    "cold-normal-03/device-reboot-resumed.txt": "9a108de4f2e7a7cbc2f53bdd471152f0689d502789e517d524d8c0f119c076b4",
+    "cold-normal-03/host-order.json": "950648b1c976ab50f3b1def8cbe8eb219eada6611aa51aa1144fc672e7a6e1db",
+    "cold-normal-03/inputs.json": "a6d69a454c95da7470af6430716c235e4551c526b5b2ac464c96cac56d018524",
+    "cold-normal-03/pagination-fixture-preflight-sdk-summary.json": "9fe06d2619b6c0cd4741e0ab8b3240cfafe775b760e62174e3de0b60e8dd6306",
+    "cold-normal-03/pagination-fixture-preflight.json": "0b8ffeadc1eeb865e104e53c8a592b7dbeb0c8fc437072862874c7af6c5f1f87",
+    "cold-normal-03/pagination-fixture-preflight.txt": "56bc48a58b0bea48148f37c288cc199e36f221c39ff805d1d7252ffd15c6be1a",
+    "cold-normal-03/restoration.json": "0e48c43d64ddb7c4b4d8a4e85d05ca5351f2d2bb3790e5dff89bfd107969f1af",
+    "cold-normal-03/results.json": "a92479a381ddb62bf6697df5e167c04ce4d87daac1664283d12c31ac796dd07a",
+    "cold-normal-03/rvs.json": "9736ba5b6f95b88deff8cf46a05a9d741c858d72eb28b3eade8a77842717a063",
+    "cold-normal-03/tester-restored.json": "b222492b7646862e1ba23e6cb969ed7efbe347d6c8c014fe57fed5d686ee7185",
+    "cold-startup-readiness-failure/baseline-sdk-summary.json": "9fe06d2619b6c0cd4741e0ab8b3240cfafe775b760e62174e3de0b60e8dd6306",
+    "cold-startup-readiness-failure/baseline.json": "f6682a339519ba4327beb2fddbd2404eabdf4863bd046cdee0a78d32829151d4",
+    "cold-startup-readiness-failure/baseline.txt": "cf67c97206dfcb145818c36a2124ba0cd0132c9d30d7ae899192a6ad58bf3f8e",
+    "cold-startup-readiness-failure/device-boot.json": "da83154ae3213d8e2ed335d99cf42276fdd812643305a36774c01d9ac564f095",
+    "cold-startup-readiness-failure/device-reboot-interrupted.json": "c5a5bd985136fea6c8409aa2079235c9cc59a85e3173a21478f19e027e6c062c",
+    "cold-startup-readiness-failure/device-reboot-interrupted.txt": "9708796d1f5e2d445460fa58b10e020ae59cbc5d8dc402b5a16dd227751f42d4",
+    "cold-startup-readiness-failure/device-reboot-resumed-sdk-summary.json": "65d9edd8e10014e515baac13405bdfb00c4777e6ed4f0798e9e2975663d5bd31",
+    "cold-startup-readiness-failure/device-reboot-resumed.json": "a7823537c1585ee3202363dcb0db8aea86ac7424517bc61643c0379729bfaca6",
+    "cold-startup-readiness-failure/device-reboot-resumed.txt": "f0eeb373be8d307109d206564857b9b63523624a1fb23d9b8641a23b6e7de6d5",
+    "cold-startup-readiness-failure/host-order.json": "3393412abfaa27fb676f3cbb1540c4931153081821181b89a5ae720b6fce43ec",
+    "cold-startup-readiness-failure/inputs.json": "75fad65b198a7e4b9a13e8fc782f6085d97307583e2599bd7d8d03fdac12121a",
+    "cold-startup-readiness-failure/pagination-fixture-preflight-sdk-summary.json": "9fe06d2619b6c0cd4741e0ab8b3240cfafe775b760e62174e3de0b60e8dd6306",
+    "cold-startup-readiness-failure/pagination-fixture-preflight.json": "0b8ffeadc1eeb865e104e53c8a592b7dbeb0c8fc437072862874c7af6c5f1f87",
+    "cold-startup-readiness-failure/pagination-fixture-preflight.txt": "1edbbfe4b0c1e904a191f1ba6d4f702362ea7f65801600d32ad72c3e11fe721c",
+    "cold-startup-readiness-failure/restoration.json": "0e48c43d64ddb7c4b4d8a4e85d05ca5351f2d2bb3790e5dff89bfd107969f1af",
+    "cold-startup-readiness-failure/results.json": "0403961e82665f48f8b52729e45ff341506d5fb632da7526f0374769c9da5f98",
+    "cold-startup-readiness-failure/rvs.json": "e70e74061323dac73a47e2e1aa1a38e993ec5d80613b85c2140c17f47edc644d",
+    "cold-startup-readiness-failure/tester-restored.json": "b222492b7646862e1ba23e6cb969ed7efbe347d6c8c014fe57fed5d686ee7185",
     "cold-twice/baseline-sdk-summary.json": "9fe06d2619b6c0cd4741e0ab8b3240cfafe775b760e62174e3de0b60e8dd6306",
     "cold-twice/baseline.json": "f6682a339519ba4327beb2fddbd2404eabdf4863bd046cdee0a78d32829151d4",
     "cold-twice/baseline.txt": "07d74b7d8512d393cc59da70a2bc65a72af845c67dd21f478d3c5384dee9b117",
@@ -406,8 +760,10 @@
     "cold-twice/results.json": "a92479a381ddb62bf6697df5e167c04ce4d87daac1664283d12c31ac796dd07a",
     "cold-twice/rvs.json": "66348b7d65f3499801166deaebfd44cad9fa486d852360cbac31d2f8ebbe7495",
     "cold-twice/tester-restored.json": "b222492b7646862e1ba23e6cb969ed7efbe347d6c8c014fe57fed5d686ee7185",
+    "console-review-20261129.json": "27ab953a5611f56c791b90924248bdcdc0e66488cb5e13df9fee387c3d1c90b2",
     "default-build.log": "a859fb30286e2e6af233561d044c0c2931dd3700453d5057266353dc73beca9c",
     "draft-verified.txt": "b799d285071ff79bfeceb5d1dc9f37aff5870988aa57253fd96cb105097afde6",
+    "final-restoration-review.json": "21a3f64ad007ff654df0a4dba5379be77e6be9239d3083ef6a50e08497a9679a",
     "first-fixed-build.log": "0de1275044ef3c08e23e567f84816a68f6186973bda472bd518296b42f86ab54",
     "fixed-first/baseline.json": "f6682a339519ba4327beb2fddbd2404eabdf4863bd046cdee0a78d32829151d4",
     "fixed-first/baseline.txt": "fc6e8309198baa92436e7e70819536a92b57af8424297782a76465277d8a8586",
@@ -421,17 +777,110 @@
     "fixed-first/results.json": "d3697ecf00f1ff48adc099aa66bbf459eb0720614df611e11c681646b070c2eb",
     "fixed-first/rvs.json": "04f12c5e6bc7110618ef16bdf1152239bb8a5cbac22b8bcb6709cc474e3c801c",
     "fixed-first/tester-restored.json": "b222492b7646862e1ba23e6cb969ed7efbe347d6c8c014fe57fed5d686ee7185",
+    "happy-workflow/inputs.json": "a6d69a454c95da7470af6430716c235e4551c526b5b2ac464c96cac56d018524",
+    "happy-workflow/instrumentation.txt": "e31e4489eae93f21f5bc2c751b95a49f2a4991ea568a321e0f2e917c3732cbb9",
+    "happy-workflow/restoration.json": "0e48c43d64ddb7c4b4d8a4e85d05ca5351f2d2bb3790e5dff89bfd107969f1af",
+    "happy-workflow/rvs.json": "e7c3c224856c465046dd03403325636aaeca17ca8fae303d3f83db1420060f90",
+    "happy-workflow/sdk-flow.json": "40ca3ab9c65d42380abad4342a01e352dd3e7cd3e1c14cd1def3e6200fc2d302",
+    "initial-loss-regression/baseline.json": "f6682a339519ba4327beb2fddbd2404eabdf4863bd046cdee0a78d32829151d4",
+    "initial-loss-regression/baseline.txt": "03f5f8cb08f8337bf65b130d8fc1c710871b6034bcb4233221055a33fedd612b",
+    "initial-loss-regression/host-order.json": "27d2755a4e2fc4f79a7cff90afc382644765cd05a90437cafbb884069c066106",
+    "initial-loss-regression/initial-loss.json": "95045b8f3ce7b8323e67a9bba8d9c5d2e1561a49509b4ec6fa855be918a5b8a9",
+    "initial-loss-regression/initial-loss.txt": "0f7b179cc84409674f634132575cfba2f63e0e49a47ce5c97bb8ef40ed126994",
+    "initial-loss-regression/inputs.json": "a6d69a454c95da7470af6430716c235e4551c526b5b2ac464c96cac56d018524",
+    "initial-loss-regression/pagination-fixture-preflight.json": "0b8ffeadc1eeb865e104e53c8a592b7dbeb0c8fc437072862874c7af6c5f1f87",
+    "initial-loss-regression/pagination-fixture-preflight.txt": "7abffb7b1927cfd38856be8e7cd4105b8105ada0139b120fd97081725a1a07d2",
+    "initial-loss-regression/restoration.json": "0e48c43d64ddb7c4b4d8a4e85d05ca5351f2d2bb3790e5dff89bfd107969f1af",
+    "initial-loss-regression/results.json": "1de2d6a359e2939cfd2b7e3a35e5e884fbac0aad3b48ac7152e08cb73e878811",
+    "initial-loss-regression/rvs.json": "d75fba1d5248e7c3be8ea40da2a70da66f922bb634ba4bcc884c0c40284fdcd3",
+    "initial-loss-regression/tester-restored.json": "b222492b7646862e1ba23e6cb969ed7efbe347d6c8c014fe57fed5d686ee7185",
     "lint-results-debug.xml": "0085b4d3052d75aff6ed77d03bbe49726e0751e510585dfa42e82e8d7c3c7d19",
+    "metadata-regressions/baseline.json": "f6682a339519ba4327beb2fddbd2404eabdf4863bd046cdee0a78d32829151d4",
+    "metadata-regressions/baseline.txt": "6ab2f33cf7a72e0edf8cbfc53ba1007af8576afc38690709ccc8a2ca5e599826",
+    "metadata-regressions/both.json": "6cbc73a5a650a649da636250a3c4ed0571a4cbed99ac45c78e1581932e16bd80",
+    "metadata-regressions/both.txt": "263971af8cfc82c6a6444fb05829c4e9cbd8d1b41680e25f25493ec71f1bfd9b",
+    "metadata-regressions/host-order.json": "30f8cfaf14258f7acacfb5afb226be9a10fdc5f6696b56994aa172dbdd97ebb1",
+    "metadata-regressions/inputs.json": "a6d69a454c95da7470af6430716c235e4551c526b5b2ac464c96cac56d018524",
+    "metadata-regressions/overlap.json": "3ecbe6b5d82484c0631c535fec01fc86a90842fb2c65ec57810121eed081e5e1",
+    "metadata-regressions/overlap.txt": "88f0ae601e9cbaea1bc60c249a9fe6276a3ef22a16da0405400f6707ccb62e04",
+    "metadata-regressions/pagination-fixture-preflight.json": "0b8ffeadc1eeb865e104e53c8a592b7dbeb0c8fc437072862874c7af6c5f1f87",
+    "metadata-regressions/pagination-fixture-preflight.txt": "6dbaddf80f507e5e3bcd550bd4ac44d8062475a992fec12facd4b1653919cfa3",
+    "metadata-regressions/product.json": "80dc78186854304a107172484d5c4d63af14b3b2ba3b1c53f461e58fa5118218",
+    "metadata-regressions/product.txt": "c8ed8401920fca5923de0df47ff93c6ba1e57f72613c56fea79b4c6882c97fbf",
+    "metadata-regressions/restoration.json": "0e48c43d64ddb7c4b4d8a4e85d05ca5351f2d2bb3790e5dff89bfd107969f1af",
+    "metadata-regressions/results.json": "8f087fe2eed2494b5cb8cc21566dc07bcfbd5b24ed232407b3b32740d6276d65",
+    "metadata-regressions/rvs.json": "dc8f975c087c1c60b5dd05ec8f898d8aebf4d697e7078ce4f93d6cc96f8a2258",
+    "metadata-regressions/tester-restored.json": "b222492b7646862e1ba23e6cb969ed7efbe347d6c8c014fe57fed5d686ee7185",
+    "metadata-regressions/uncached-both.json": "467ceae2d7e3d597dd4097386c1dbf179ab4ca320dcda13d8ae49f051a9b91bc",
+    "metadata-regressions/uncached-both.txt": "514f40714c822ff00a36a346653944665de0eb1e997b9cbaed6500554d6bd11d",
+    "metadata-regressions/user.json": "0d4f243ce5fa7d1089fdd3f8699fa0bee4a85b64e2d267d5b6d35a93402958c8",
+    "metadata-regressions/user.txt": "3c3ffd426550858fd813a767b2f44fa893b35f46add9455d723c514040866ec4",
     "node-tests.log": "ec20390001d12a56a1d271197d77abc412c95d9f8e485b6c6aef06d5ad1d31af",
+    "ordering-regressions/baseline.txt": "19c60c2c6ae99042f5ad1ca1955ccbd00b472d26ac62c339a369d1999613cc37",
+    "ordering-regressions/inputs.json": "a6d69a454c95da7470af6430716c235e4551c526b5b2ac464c96cac56d018524",
+    "ordering-regressions/out-of-order.json": "7803f09f43cbfdfe05f735dc7abd4406d5ab1583e54c733643944255e2199e24",
+    "ordering-regressions/out-of-order.txt": "f08d559d80b1dc3f0aadd05cd2c12ef030c1eca323194b804656b9dc562e8239",
+    "ordering-regressions/restoration.json": "0e48c43d64ddb7c4b4d8a4e85d05ca5351f2d2bb3790e5dff89bfd107969f1af",
+    "ordering-regressions/rvs.json": "1c1ade0d674fdb3fa9a82b8a3c0ecc37426d1ccd10ff5f1946001e7d704cc700",
     "packaging-isolation.json": "e66d9b77a4b493ada8d698a024494fba5bc64df0406378433d655040b4d304e3",
+    "page-regressions/baseline.json": "f6682a339519ba4327beb2fddbd2404eabdf4863bd046cdee0a78d32829151d4",
+    "page-regressions/baseline.txt": "28e90f2484c21efdba44b8d35236d7fe5a42a33d7cd2becfcf4622a3c7d737cd",
+    "page-regressions/command.txt": "37a8eec1ce19687d132fe29051dca629d164e2c4958ba141d5f4133a33f0688f",
+    "page-regressions/fail-final.json": "f4bc8f119bea22b3ddaac4ba09563a64e1d9be249555bcd443bc1337966e2ae0",
+    "page-regressions/fail-final.txt": "027ff502a4f33f35211c4a40cc4ec9de9ebbf4d106c537d178994f5fe5544683",
+    "page-regressions/fail-second.json": "de948e72a2906cc0fc256adea17a27a9621b598e89fae62aec5c31abf6cb6410",
+    "page-regressions/fail-second.txt": "ced0ee30efd6c073fe97ceefa4b87c0e3c24ad6d0437a1b2f2754c6fd107fe01",
+    "page-regressions/host-order.json": "0f9a3c71e44489fb9db818476e9792161bf49135c0c070d41b254f0cc4597a79",
+    "page-regressions/inputs.json": "a6d69a454c95da7470af6430716c235e4551c526b5b2ac464c96cac56d018524",
+    "page-regressions/missing-page.json": "a822f07694207acf96500d14c5600a07e61a9aad326d6e55a1f3565180195784",
+    "page-regressions/missing-page.txt": "2cbfea194e3d517cdb506363d71a52cd8bdd0136efd2a66a2f79b3fbab60c247",
+    "page-regressions/pagination-fixture-preflight.json": "0b8ffeadc1eeb865e104e53c8a592b7dbeb0c8fc437072862874c7af6c5f1f87",
+    "page-regressions/pagination-fixture-preflight.txt": "b4b83a1b7349bfdc5ec44d6c658b88c33c76ee5c21a799f6d5253e19b76c6c96",
+    "page-regressions/process-interrupted.json": "124af1991d020e17e4bf1b4bdde78b0361accac6da16b6a47bada6343e3526a7",
+    "page-regressions/process-interrupted.txt": "7922a42643cfc83aa5ea0770c0704c1dfc43824505d0142adde9e895127e0b10",
+    "page-regressions/process-restarted.json": "f13e33854187cd9f186c21050bd440e33f3fc5f7796b15d15edb4bcc5162cebd",
+    "page-regressions/process-restarted.txt": "db9ad5913c8bd40068917e293fc5113880a1e34ce6b8dc23245cf27842301a2a",
+    "page-regressions/restoration.json": "0e48c43d64ddb7c4b4d8a4e85d05ca5351f2d2bb3790e5dff89bfd107969f1af",
+    "page-regressions/results.json": "e13fa83fd192b4f7cb561e233992dbbaf5c546d68c0c309a084301bb17a8d607",
+    "page-regressions/rvs.json": "00225a6e8080f4e7eb3457b2a80ee950670ef93285670ead3033f06f5ce2411c",
+    "page-regressions/tester-restored.json": "d68e6ce5ac5a328e3ce1e5b42daa918495ac35d6bd181657b366b329c6003654",
     "policy-verified.txt": "ec79593d61df9f4f0400872e89cc0a8166489c21fb4fc631d124607988467340",
+    "product-failed/inputs.json": "a6d69a454c95da7470af6430716c235e4551c526b5b2ac464c96cac56d018524",
+    "product-failed/product-failed.json": "ce929a90c4c27014189f3fe319c679bf2870fcd7189a5f4b4b7b03ef7af43149",
+    "product-failed/product-failed.txt": "9e386efc9c369495cda429121471dfd44649b72f26cc6140c77f04b3bfb04f8d",
+    "product-failed/restoration.json": "0e48c43d64ddb7c4b4d8a4e85d05ca5351f2d2bb3790e5dff89bfd107969f1af",
+    "product-failed/results.json": "db34a874b51c27f830f1088b948f82155c7f1e9e4f20648eb1e55f1ff5382227",
+    "product-failed/rvs.json": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "product-failed/settings-restored.json": "9fb98a2bae507110b71fb0196f7854fd99b3b12303e26ccdab346148887530f5",
     "python-tests.log": "b88965d2db32d2d4ad92203a5db57e21506ea56d4ca13aa81e6e534c8b6a74f8",
+    "race-regressions/01-restore-active.json": "2cfe90fbd734cfce6b8d8fd105478febdbd405ea04f6f867c7489b5c09bf2ef7",
+    "race-regressions/01-restore-active.txt": "7dfc5555d256c08f63e84e10266b1042d953eb56a3d6c6940dd9c6d2f1f8de72",
+    "race-regressions/02-empty.json": "37cd586ac9ba5cb16b716fcacc648c1a194ff42bccd040529c302076909ac54f",
+    "race-regressions/02-empty.txt": "e1eaa686bdbd79b01ec5ef8af787b045f88d976ad0dee40818a6191e51d8d6c1",
+    "race-regressions/03-restore-active.json": "923c804cdc1527f2e0b81e10d4dfd884138fe9e3d4a0a0cab6b09891dc60e554",
+    "race-regressions/03-restore-active.txt": "1abc42677a96370ed67cd05deaf6974d15abebb94eb59a14671e6c3fa6cfb176",
+    "race-regressions/04-empty-inflight.json": "4bf00941fc87d5bc15d188941d6777be7cc725dec200ecef82b4922aa96fda08",
+    "race-regressions/04-empty-inflight.txt": "7c9cfe92c80a021ccc06ff7f10f4f325844b816ac0a2c277afa9a93504114f81",
+    "race-regressions/05-restore-active.json": "2cfe90fbd734cfce6b8d8fd105478febdbd405ea04f6f867c7489b5c09bf2ef7",
+    "race-regressions/05-restore-active.txt": "8379df80b486d7efd775dde20d387010b5010e9ab188f8d58634535cdfcf5639",
+    "race-regressions/06-cancel-inflight.json": "c270b463075a58899322d8dca81a23d8ffc6d268d3513702848c70cca79d8da6",
+    "race-regressions/06-cancel-inflight.txt": "2fda8c28b8b450dddbb210fc2faac7504f4e26ec5b4b7fb54a7eaa55b68d4b47",
+    "race-regressions/command.txt": "d29eae1372c396247daf62745d10c3513eb46f9f232b4527e0f5298e5dca5cd0",
+    "race-regressions/host-order.json": "ac1232cc7e48bb7e23b8035420beeed8ce3ef25dedae556408084703152ba0e4",
+    "race-regressions/inputs.json": "a6d69a454c95da7470af6430716c235e4551c526b5b2ac464c96cac56d018524",
+    "race-regressions/restoration.json": "0e48c43d64ddb7c4b4d8a4e85d05ca5351f2d2bb3790e5dff89bfd107969f1af",
+    "race-regressions/results.json": "484d5b9a8d51cacfef79c10b31603cfafff2ce1aa4d196e64acf64ae0b177fdc",
+    "race-regressions/rvs.json": "f114a9c28ffeb79d5861215a0b60b36ac0ffa94bcc5cb4c3fc9f0cb88e52d828",
+    "race-regressions/tester-restored.json": "7c50988248cd0294d88fb3b64bf7a4538da8c18ddd95f21118e610c606f270db",
     "red-test-build.log": "d2386669d67d5a852ce2f4a98079f0e0070eff6d1a6a4ac46a0d458d2b5ca9ce",
     "release-verified.txt": "913c1c54fe721f62984d8700e2813fc936b360c5ae190f42640a34ef624c483c",
-    "restoration.json": "f55b7c09febd2ea9c0ea3757eba695556e422d7ca5afd0e789a8e42b82df6b5f",
+    "restoration.json": "0e48c43d64ddb7c4b4d8a4e85d05ca5351f2d2bb3790e5dff89bfd107969f1af",
     "sandbox-build.log": "463eb32007a2e4101cacb46e09fb17f400186652fb255c6ff5a92d090c2924ff",
     "shiftrovia-0.4.4-bounded-restore-debug.apk": "06a79547743eca30072dd79dca5638ea95244ac1436f93e3c17f641729fcca10",
     "shiftrovia-0.4.4-bounded-restore-unsigned-release.apk": "c4f82ecc730f2ebcb34759efd38ebbe33dedec208842042616dfaf1c419dc3a7",
+    "shiftrovia-0.4.4-local-test-sandbox-instrumentation.apk": "d230f16bded242fa8b88a0b4c7c6de668fb87b8bda46be17d0b449d99258a95d",
+    "shiftrovia-0.4.4-local-test-sandbox.apk": "b003a5f1df72e24fef67c74a0488a203bfda981351c0ccb36828daf74e30d04e",
+    "startup-diagnostic-build.log": "94634dfc3c9bf99b1f01253597d611b5aa1ba6413b11fabbc1f77fab1d7fd5f9",
     "TEST-com.shiftrovia.app.AllowanceCodecTest.xml": "0303d5ab77ffb24e433dab00790aeb805c8cb4774994d9b6c48173b22320c3e4",
     "TEST-com.shiftrovia.app.DisplayPreferencesTest.xml": "05bcd584170f92144b370e4e6f34e55a6797e6b1811a22eac0708888efd9172c",
     "TEST-com.shiftrovia.app.FormatsTest.xml": "44b55b49c2adbf2089fc8c30021cbe4c0ea2df2ea1aac38e52bf24fc1a921736",
@@ -486,6 +935,13 @@
     "tracing-after.log": "4e0362db684bfdf8f4a13ce2c3ebe2f02e29d96ab96f40b5747b0ca6c79d44a6",
     "tracing-before.log": "00c3fbd900170df55b560bcd95496a6ebd32799aa9cc304c4e3fc64ddab97824",
     "tracing-release.log": "764f1c64c2e1763c7ae8263414b7f5adb496353e3ccf87a57e8294305a7852f0",
+    "updates-failed/inputs.json": "a6d69a454c95da7470af6430716c235e4551c526b5b2ac464c96cac56d018524",
+    "updates-failed/restoration.json": "0e48c43d64ddb7c4b4d8a4e85d05ca5351f2d2bb3790e5dff89bfd107969f1af",
+    "updates-failed/results.json": "5bdda90a97549cde84f01a77c2112a1d36e455154502ca1a20f96a86532c49c4",
+    "updates-failed/rvs.json": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "updates-failed/settings-restored.json": "829ceb82962385653ddefecc36549f3f0ca97a0f90d580fd3789679c31985cf9",
+    "updates-failed/updates-failed.json": "733cbb8512d89bb978ee4d8894fabc98d4a04ef7777cdf8ee243eb86281fdcdf",
+    "updates-failed/updates-failed.txt": "4c1cbf2918db71fa2d167c7d97bfe4c3483b4afc6f37f33869d2cb1007d588db",
     "usb-authorization-interruption/baseline-sdk-summary.json": "9fe06d2619b6c0cd4741e0ab8b3240cfafe775b760e62174e3de0b60e8dd6306",
     "usb-authorization-interruption/baseline.json": "f6682a339519ba4327beb2fddbd2404eabdf4863bd046cdee0a78d32829151d4",
     "usb-authorization-interruption/baseline.txt": "162c487befb59af7ce19a16ed417e6362e05aa83d19ce2ea43dbbb6d8d849973",
@@ -499,6 +955,29 @@
     "usb-authorization-interruption/recovery-after-authorization.json": "059fe8ce5b83bfec04ca85c664d12e09c902bee9851f29d9aa8b29c0adfb4cf3",
     "usb-authorization-interruption/recovery-awaiting-authorization.txt": "9e9b495d7a11c4c59ad98af270629e5871c553ae89049433167b2109da979fc5",
     "usb-authorization-interruption/restoration.json": "f55b7c09febd2ea9c0ea3757eba695556e422d7ca5afd0e789a8e42b82df6b5f",
-    "usb-authorization-interruption/results.json": "2ff8f2ecd7a3c93009260d0381871dd16afe82f1ee2a64b0bdc31b0da3b7b812"
+    "usb-authorization-interruption/results.json": "2ff8f2ecd7a3c93009260d0381871dd16afe82f1ee2a64b0bdc31b0da3b7b812",
+    "usb-authorization-interruption-02/baseline-sdk-summary.json": "9fe06d2619b6c0cd4741e0ab8b3240cfafe775b760e62174e3de0b60e8dd6306",
+    "usb-authorization-interruption-02/baseline.json": "f6682a339519ba4327beb2fddbd2404eabdf4863bd046cdee0a78d32829151d4",
+    "usb-authorization-interruption-02/baseline.txt": "40098f58d2af819ceab6f43845882ebdcf512413dc5f6588e7c77c7e231a88b6",
+    "usb-authorization-interruption-02/boot-action-required.json": "8f209036b05d0e71df165c158a628b57400fec797aa74ba314876a001b609528",
+    "usb-authorization-interruption-02/device-reboot-interrupted.json": "299b8fbd8ccdc689f36ba88b70d0c7e1c8f9c50bee6647011392798f245b744f",
+    "usb-authorization-interruption-02/device-reboot-interrupted.txt": "9708796d1f5e2d445460fa58b10e020ae59cbc5d8dc402b5a16dd227751f42d4",
+    "usb-authorization-interruption-02/host-order.json": "7e91f72c304621bd26c2f0e68becb9b899eea1ff241bd341a6648d9e7e65996a",
+    "usb-authorization-interruption-02/inputs.json": "75fad65b198a7e4b9a13e8fc782f6085d97307583e2599bd7d8d03fdac12121a",
+    "usb-authorization-interruption-02/pagination-fixture-preflight-sdk-summary.json": "9fe06d2619b6c0cd4741e0ab8b3240cfafe775b760e62174e3de0b60e8dd6306",
+    "usb-authorization-interruption-02/pagination-fixture-preflight.json": "0b8ffeadc1eeb865e104e53c8a592b7dbeb0c8fc437072862874c7af6c5f1f87",
+    "usb-authorization-interruption-02/pagination-fixture-preflight.txt": "acfcf840e5451d76f9cc9069c61f3fb444ff18410a0fcb2fbae78ca6d71af638",
+    "usb-authorization-interruption-02/recovery-after-authorization.json": "d38e3e6808dc96557e1802c1e1544d20c433aef92113ae5d6988ce12f211e0e1",
+    "usb-authorization-interruption-02/restoration.json": "f55b7c09febd2ea9c0ea3757eba695556e422d7ca5afd0e789a8e42b82df6b5f",
+    "usb-authorization-interruption-02/results.json": "2ff8f2ecd7a3c93009260d0381871dd16afe82f1ee2a64b0bdc31b0da3b7b812",
+    "usb-authorization-interruption-02/rvs.json": "4ee7e79bcc1fb7b9887819be14b878f9d5adde065f8e7d2dde3eab4befdc24e8",
+    "usb-authorization-interruption-02/tester-restored.json": "b222492b7646862e1ba23e6cb969ed7efbe347d6c8c014fe57fed5d686ee7185",
+    "user-failed/inputs.json": "a6d69a454c95da7470af6430716c235e4551c526b5b2ac464c96cac56d018524",
+    "user-failed/restoration.json": "0e48c43d64ddb7c4b4d8a4e85d05ca5351f2d2bb3790e5dff89bfd107969f1af",
+    "user-failed/results.json": "4ee397c572153f5b6bc04a270001723d73c4335d251eac8b5446518dc27a6b13",
+    "user-failed/rvs.json": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "user-failed/settings-restored.json": "85e360c6c08cf2b1157d8aabe110644a0dfdaedaec57ee8230b1a3d5b5cc6d82",
+    "user-failed/user-failed.json": "a92573c4b46fc404e1f0e95cdf605d5d9098d1a19a792b8eeeb4d2b79bdd47a0",
+    "user-failed/user-failed.txt": "57998a013e7803044dec4633cc69a07ee4aa6b856b585934f9287015c194d61f"
   }
 }

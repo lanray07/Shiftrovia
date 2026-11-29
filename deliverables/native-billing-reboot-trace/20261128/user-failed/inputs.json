@@ -1,0 +1,8 @@
+{
+  "app/src/main/java/com/shiftrovia/app/billing/AmazonBilling.kt": "2a31cc5168aa3eea1f719c8068c0dbd104b791be46561d1a5646cc87d0de61f2",
+  "app/src/androidTestSandbox/java/com/shiftrovia/app/SandboxBillingTest.kt": "621989a9a1f3dcd368bc61b8153333b6b9f3468e45b49b0e616dc3b1b864607f",
+  "tools/billing_recovery_scenarios.py": "4afc1c6f6b8e710f10af98c7b1f1641fefbd8b8512ec8dd98296d5ab3abc8feb",
+  "tools/run_billing_sandbox.py": "cf6c5c8d1de374f782ed36a0ea291455479b3d993ff77ef6d7fe943b9fd9054c",
+  "app/build/outputs/apk/sandbox/app-sandbox.apk": "b003a5f1df72e24fef67c74a0488a203bfda981351c0ccb36828daf74e30d04e",
+  "app/build/outputs/apk/androidTest/sandbox/app-sandbox-androidTest.apk": "d230f16bded242fa8b88a0b4c7c6de668fb87b8bda46be17d0b449d99258a95d"
+}

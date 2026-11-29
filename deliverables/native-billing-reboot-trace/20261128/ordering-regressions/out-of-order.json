@@ -1,0 +1,13 @@
+{
+  "events": [
+    "held:SUCCESSFUL:count:8:more:false",
+    "held:SUCCESSFUL:count:0:more:false"
+  ],
+  "stages": [
+    "newer-real-empty-response-applied",
+    "older-real-active-response-ignored"
+  ],
+  "sku": "com.shiftrovia.premium.sandbox",
+  "applicationId": "com.shiftrovia.app.sandbox",
+  "sandbox": true
+}

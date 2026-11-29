@@ -131,3 +131,10 @@ The implementation passes its warm regression and the first final aligned cold p
 ## 29 November — bounded retry checkpoint verification
 
 Saved test-only retry wording and Ready to Submit rechecked. Audience 18+, rating Complete, privacy Saved for review, GitHub URLs and No releases created remain visible. No customer text, image or privacy-answer changes were needed. The implementation has 15 qualified native passes/four complete final reboot profiles; 34 planned regressions and latest technical cleanup remain pending after USB authorization failed on the next reboot. See AMAZON_BOUNDED_RESTORE.md for exact evidence and recovery steps. Commercial release gates remain open and conditional submission is ineligible. No submission, publication or binary upload occurred.
+
+
+## Bounded automatic restore recovery
+
+The unpublished free test entitlement now includes one automatic full-history retry and bounded retry-exhaustion recovery. Reload confirmed the exact text and Ready to Submit; Release Tracks remains No releases created. Audience 18+, rating Complete, privacy Saved for review and existing GitHub URLs remain saved. No customer-facing text, screenshots, permissions or privacy data categories changed.
+
+See AMAZON_BOUNDED_RESTORE.md and native-billing-reboot-trace/20261128/EVIDENCE.json. The old client fails the new one-loss test; the correction passes warm/cold retry and exhaustion cases. 49 qualified native invocations and six cold reboot profiles pass, with a separately failed initial startup-readiness attempt and diagnostic failures retained. The startup observation remains an open release gate. Production billing/signing, paid-store/DevTest/DRM, approved translations, final publisher/privacy/accessibility and broader device gates remain open. No binary upload, submission or publication occurred.

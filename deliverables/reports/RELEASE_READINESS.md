@@ -283,3 +283,21 @@ The preceding authorization checkpoint is superseded by this actual progress: th
 - [ ] Production commercial/signing, paid-store/DevTest/DRM, reviewed translations, publisher/privacy, accessibility listening and broader device approval remain open.
 
 See AMAZON_BOUNDED_RESTORE.md and native-billing-reboot-trace/20261128/EVIDENCE.json. This checkpoint does not certify completion or successful latest cleanup. No binary upload, submission or publication occurred.
+
+
+## Bounded restore recovery completed
+
+This supersedes the earlier authorization checkpoints: all 34 remaining planned invocations now have qualified passing runs, and final technical cleanup is complete. The separate initial startup-readiness failure below remains unresolved.
+
+The tested callback-loss recovery gap is closed. One outstanding page timeout restarts the entire history once with a fresh request and verification generation; a second loss ends with a recoverable error. The retry budget belongs to the explicit Restore operation and cannot reset at every page. Each outstanding request retains its 30-second deadline.
+
+- [x] Red genuine-SDK test recorded against the old client; the corrected client automatically recovers all fixture records and signed access.
+- [x] Natural cold deadline crossing captured; a test-injector error that stacked a synthetic loss on an already-used retry is corrected by separating cold reconciliation and controlled fault operations.
+- [x] Six cold reboot profiles and 49 qualified native invocations pass; first/continuation loss, exhausted budget and visible manual recovery, initial/continuation page exhaustion, failures, metadata, ordering, empty/in-flight cancellation and full purchase/cache/tamper regressions pass.
+- [x] AndroidX Test missing-method mismatch fixed in debug/sandbox tracing, release dependency unchanged; fresh atomic native evidence required and raw SDK logs kept local.
+- [x] Builds, 180 JVM results, 28 Python and 11 verifier checks pass; lint zero errors. Updated debug/unsigned-release artifacts and isolation evidence archived.
+- [x] Amazon test draft saved/reloaded, no-release/rating/privacy state verified; original test settings/routing restored, sandbox removed and primary APK unchanged.
+- [ ] Investigate the separately retained initial startup-readiness failure: one post-boot healthy-user/cache precondition timed out; a diagnostic repeat passed with metadata arriving at about 26.5 seconds. Its unique cause remains unresolved.
+- [ ] Production verifier/SKU/pricing/signing, paid live-store/DevTest/DRM, approved translations, final publisher/privacy/TalkBack/spoken-output review and broader device approval.
+
+The unique cause of the sparse historical event remains a forensic limitation; it is not presented as proven. Current missing-callback behavior is now explicitly handled and tested. Offline/abrupt-power-loss, arbitrary histories and broader account/transport/lifecycle stress remain unverified. See AMAZON_BOUNDED_RESTORE.md and native-billing-reboot-trace/20261128/EVIDENCE.json. The all-required-jobs submission condition remains unmet; no submission or publication occurred.

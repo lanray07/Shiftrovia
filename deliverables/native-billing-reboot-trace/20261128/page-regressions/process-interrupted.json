@@ -1,0 +1,19 @@
+{
+  "events": [
+    "restart-state:ms:1110:busy:false:error:false:active:true:historyPending:false",
+    "restore-call-start:ms:1114",
+    "restart-request:ms:1124",
+    "restart-state:ms:1127:busy:true:error:false:active:true:historyPending:true",
+    "captured-restart:ms:1191:age:67:expected:true:busy:true:error:false",
+    "deliver-restart:ms:1228:age:104:expected:true:busy:true:error:false",
+    "handled-restart:ms:1280:consumed:true:nextPending:true:busy:true:error:false",
+    "restart-request:ms:1281",
+    "captured-restart:ms:1345:age:64:expected:true:busy:true:error:false"
+  ],
+  "stages": [
+    "real-continuation-held-before-process-stop"
+  ],
+  "sku": "com.shiftrovia.premium.sandbox",
+  "applicationId": "com.shiftrovia.app.sandbox",
+  "sandbox": true
+}

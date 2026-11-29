@@ -1,0 +1,35 @@
+{
+  "events": [
+    "products:SUCCESSFUL",
+    "user:SUCCESSFUL",
+    "purchase:FAILED",
+    "purchase:SUCCESSFUL",
+    "purchase:ALREADY_PURCHASED",
+    "updates:SUCCESSFUL",
+    "receipt-count:9:more:false",
+    "cancelled-receipts:8",
+    "updates:SUCCESSFUL",
+    "receipt-count:9:more:false",
+    "cancelled-receipts:8",
+    "products:SUCCESSFUL",
+    "user:SUCCESSFUL",
+    "products:SUCCESSFUL",
+    "user:SUCCESSFUL",
+    "products:SUCCESSFUL",
+    "user:SUCCESSFUL",
+    "products:SUCCESSFUL",
+    "user:SUCCESSFUL"
+  ],
+  "stages": [
+    "product-loaded",
+    "checkout-cancelled-no-entitlement",
+    "purchase-rvs-signed-active",
+    "duplicate-already-purchased",
+    "restore-from-store-active",
+    "cached-proof-revalidated-with-sdk-user",
+    "tampered-proof-rejected"
+  ],
+  "sku": "com.shiftrovia.premium.sandbox",
+  "applicationId": "com.shiftrovia.app.sandbox",
+  "sandbox": true
+}

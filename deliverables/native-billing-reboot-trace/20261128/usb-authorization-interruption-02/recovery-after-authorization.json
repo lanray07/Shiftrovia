@@ -1,0 +1,14 @@
+{
+  "recoveredUtc": "2026-11-29T08:44:29.182708+00:00",
+  "technicalRestoration": {
+    "sdkRoutingRestored": true,
+    "appTesterFixtureRestored": true,
+    "mainApkUnchangedSha256": "bae64fd30e8cd80384ba556a9a5fe4627980c8ab4de4a7a4ff7e387680cb43b8",
+    "reverseMappingsRestored": true,
+    "isolatedSandboxRemoved": true
+  },
+  "originalUser1Selected": true,
+  "allIapResponsesVisuallyDefault": true,
+  "postBootNativeTestRan": false,
+  "excludedFromQualifiedPassCount": true
+}
