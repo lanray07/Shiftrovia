@@ -2,9 +2,11 @@
 
 Date: 29 November 2026. **Overall release status: BLOCKED.** Cloudflare production verifier deployed and Amazon paid-item draft saved; no app/IAP submission or publication. Amazon-managed upload signing is selected. See [current production billing/signing evidence](PRODUCTION_BILLING_SIGNING.md). Earlier baseline results below remain historical unless superseded here.
 
-## Latest Amazon draft ingestion
+## Latest release-blocker validation
 
-The verification challenge is resolved. The unsigned production candidate was uploaded, parsed and retained after reload. All 12 offered IAP locales and 24 icon previews are saved and verified. Four fresh live HTTPS rejection checks pass. The console download is the original unsigned upload, not an Amazon-signed distribution artifact. Production purchase/restore and distribution signing remain unverified. The owner explicitly chose **Keep app and IAP unsubmitted**, leaving Amazon DevTest's live-IAP prerequisite unmet. Target API/device warnings, export declaration, reviewer-instruction persistence and final reviews remain open. See [current ingestion checklist](AMAZON_DRAFT_INGESTION.md). Earlier retry checkpoints below are historical and superseded for console access/upload status.
+A real Fire deletion defect was reproduced and fixed: posted shift/pay notifications remained after local deletion, and alarm cancellation relied on UI state. The fixed path cancels posted reminders and reads persisted alarm identities before erasing records. All 12 scoped native deletion/reminder/backup/persistence cases pass. App unit tests: 31 executed and passed; unchanged core: 153 passing results reused (UP-TO-DATE). Python 36, backend 29 and four fresh live HTTPS rejection cases pass. Lint has zero errors, 145 warnings and one informational finding. Primary Fire APK/routing/reverse mappings are preserved and isolated packages removed.
+
+Release is still BLOCKED. The owner instruction is **Keep app and IAP unsubmitted**. Production purchase/restore and Amazon distribution signing remain unverified. [Current checklist and specific owner actions](RELEASE_BLOCKERS.md); [raw scoped evidence](../release-blocker-validation/20261129/EVIDENCE.json). Earlier upload/retry checkpoints are historical. Production candidate rebuild/draft replacement status is recorded in the current evidence; no store submission may be inferred from packaging or upload.
 
 ## Latest production preparation
 

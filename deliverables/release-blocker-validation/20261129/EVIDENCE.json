@@ -1,0 +1,107 @@
+{
+  "schema": 1,
+  "recordedAtUtc": "2026-11-29T17:33:43.229320+00:00",
+  "baselineCommit": "dfef375f3f46a04dddd403cd0b96bac5e54a03b4",
+  "sourceChanges": [
+    "AppModel.erase uses persisted IDs before erasure",
+    "Reminders.clearPosted removes shift/payday/timesheet notifications"
+  ],
+  "sourceHashes": "tested-source-hashes.json",
+  "native": {
+    "red": {
+      "expectedFailure": "Deletion removes posted shift, pay and workload notifications",
+      "tests": 1,
+      "failures": 1,
+      "fixturePreparationFailuresExcluded": 2
+    },
+    "green": {
+      "tests": 12,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "seconds": 30.369,
+      "device": "KFTRWI",
+      "api": 28,
+      "package": "com.shiftrovia.app.sandbox",
+      "uiConfirmationCancelFlowTested": false
+    }
+  },
+  "jvm": {
+    "core": {
+      "tests": 153,
+      "failures": 0,
+      "task": "UP-TO-DATE; reused unchanged core results"
+    },
+    "app": {
+      "tests": 31,
+      "failures": 0,
+      "task": "testDebugUnitTest executed"
+    }
+  },
+  "python": {
+    "tests": 36,
+    "failures": 0
+  },
+  "backend": {
+    "tests": 29,
+    "failures": 0,
+    "skipped": 0
+  },
+  "lint": {
+    "errors": 0,
+    "warnings": 145,
+    "information": 1
+  },
+  "liveHttps": {
+    "rejectionCasesPassed": 4,
+    "validPaidReceiptVerified": false
+  },
+  "screenshots": {
+    "regenerated": false,
+    "reason": "No layout, visible text, navigation or screenshot journey changed; deletion notification/alarm cleanup only."
+  },
+  "draftReplacementVerified": true,
+  "productionPurchaseVerified": false,
+  "productionRestoreVerified": false,
+  "amazonDistributionSignatureVerified": false,
+  "appSubmitted": false,
+  "iapSubmitted": false,
+  "ownerInstruction": "Keep app and IAP unsubmitted",
+  "productionCandidate": {
+    "file": "shiftrovia-0.4.4-deletion-fix-amazon-upload-unsigned.apk",
+    "sha256": "ecc051fb4e650b3461aae91b37da1216c58eb5d1781b33d0231e3c4376abd4f9",
+    "unsigned": true,
+    "packageVerified": true,
+    "publicKeysAndPinsVerified": true,
+    "billingConfigured": true,
+    "sandboxTrustPresent": false,
+    "zipAlignmentPassed": true,
+    "amazonDistributionSignatureVerified": false
+  },
+  "draftPersistedAfterReload": true,
+  "draftDownloadSha256": "ecc051fb4e650b3461aae91b37da1216c58eb5d1781b33d0231e3c4376abd4f9",
+  "draftDownloadMatchesCandidate": true,
+  "draftDownloadAmazonResigned": false,
+  "reviewerInstructionsPersisted": false,
+  "reviewerInstructionsNativePasteRetry": true,
+  "exportComplianceAccepted": false,
+  "supportedDeviceSelectionChanged": false,
+  "amazonManifest": {
+    "package": "com.shiftrovia.app",
+    "versionName": "0.4.4",
+    "versionCode": 8,
+    "minSdk": 26,
+    "targetSdk": 35,
+    "permissions": [
+      "android.permission.INTERNET",
+      "android.permission.POST_NOTIFICATIONS",
+      "android.permission.RECEIVE_BOOT_COMPLETED",
+      "android.permission.RECORD_AUDIO"
+    ],
+    "drmApplied": false,
+    "fireTabletsSelected": 12,
+    "fireTvSelected": 0,
+    "automotiveSelected": 0,
+    "targetApiWarningRetained": true
+  }
+}

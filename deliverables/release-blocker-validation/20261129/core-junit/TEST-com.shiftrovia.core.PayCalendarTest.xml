@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.shiftrovia.core.PayCalendarTest" tests="4" skipped="0" failures="0" errors="0" timestamp="2026-11-29T11:07:38.389Z" hostname="DESKTOP-MAKK9CA" time="0.05">
+  <properties/>
+  <testcase name="fortnightIncludesDayBeforeAnchor" classname="com.shiftrovia.core.PayCalendarTest" time="0.042"/>
+  <testcase name="monthEndAnchorDoesNotDrift" classname="com.shiftrovia.core.PayCalendarTest" time="0.006"/>
+  <testcase name="leapMonthBoundary" classname="com.shiftrovia.core.PayCalendarTest" time="0.0"/>
+  <testcase name="monthlyMidmonth" classname="com.shiftrovia.core.PayCalendarTest" time="0.001"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

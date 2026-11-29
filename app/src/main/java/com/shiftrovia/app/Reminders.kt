@@ -32,6 +32,10 @@ object Reminders {
     fun cancel(context:Context,id:String){context.getSystemService(AlarmManager::class.java).cancel(alarmIntent(context,id))}
     private fun payIntent(context:Context,id:String,kind:String)=PendingIntent.getBroadcast(context,0,Intent(context,ShiftReminderReceiver::class.java).setAction("com.shiftrovia.REMIND").setData(android.net.Uri.parse("shiftrovia://$kind/$id")).putExtra("kind",kind).putExtra("employer",id),PendingIntent.FLAG_UPDATE_CURRENT or PendingIntent.FLAG_IMMUTABLE)
     fun cancelPay(context:Context,id:String){listOf("payday","timesheet").forEach{context.getSystemService(AlarmManager::class.java).cancel(payIntent(context,id,it))}}
+    fun clearPosted(context:Context){
+        val manager=context.getSystemService(NotificationManager::class.java)
+        listOf("shift","payday","timesheet").forEach{manager.cancel(701+it.hashCode())}
+    }
     fun schedulePay(context:Context,value:PayConfig):Boolean=runCatching{
         cancelPay(context,value.employerId)
         if(!enabled(context))return@runCatching

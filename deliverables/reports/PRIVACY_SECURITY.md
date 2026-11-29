@@ -1,5 +1,15 @@
 # Privacy and security implementation review
 
+## Current scoped update — 29 November 2026
+
+A reproduced deletion defect is fixed: shift/pay notification cleanup now runs and alarm cancellation reads database identities before erasure. Twelve isolated native deletion/reminder/backup/persistence cases pass, including cleared document files/key and local cached proof. Full confirmation/cancel UI, device credential/lifecycle, provider retention and legal review remain open. No primary records or store purchases were changed. See [current evidence and owner actions](RELEASE_BLOCKERS.md).
+
+Production public keys/SKU and the Cloudflare HTTPS verifier are now configured; four fresh non-granting HTTPS rejection checks pass. Actual production paid receipt, purchase/restore and Amazon distribution signing remain unverified. Earlier statements below about an undeployed server or absent production configuration describe historical checkpoints, not current configuration.
+
+## Historical implementation review
+
+The table and supplements below retain earlier scoped observations. Use the current report above for later configuration and test status.
+
 This is an implementation report, not a legal compliance certification or penetration test.
 
 | Control | Status | Evidence / limits |

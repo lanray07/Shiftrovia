@@ -110,6 +110,18 @@ class AppModel(app: Application) : AndroidViewModel(app) {
         }
     }
     fun clearTimer() = run { dao.clearTimer() }
-    fun erase() = run { WorkloadReminders.clear(getApplication()); state.value.shifts.forEach{Reminders.cancel(getApplication(),it.id)};state.value.planning.pay.forEach{Reminders.cancelPay(getApplication(),it.employerId)}; database.withTransaction { dao.eraseRecords() }; withContext(Dispatchers.IO) { vault.erase() };billing.clearLocalProof() }
+    fun erase() = run {
+        val app=getApplication<Application>()
+        WorkloadReminders.clear(app)
+        // Query persisted identities: the UI state can be empty or no longer subscribed.
+        database.withTransaction {
+            dao.shiftIds().forEach{Reminders.cancel(app,it)}
+            dao.payConfigs().first().forEach{Reminders.cancelPay(app,it.employerId)}
+            dao.eraseRecords()
+        }
+        Reminders.clearPosted(app)
+        withContext(Dispatchers.IO) { vault.erase() }
+        billing.clearLocalProof()
+    }
     override fun onCleared() { database.close() }
 }

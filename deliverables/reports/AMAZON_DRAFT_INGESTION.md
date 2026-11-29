@@ -1,5 +1,7 @@
 # Amazon draft ingestion — 29 November 2026
 
+Latest checkpoint: [release blocker fixes and owner actions](RELEASE_BLOCKERS.md). The deletion fix and candidate replacement status supersede the earlier binary/source checkpoint below. App and IAP remain unsubmitted.
+
 **Draft upload complete; release BLOCKED. App and IAP remain unsubmitted.** The owner explicitly declined IAP-only submission for testing. No purchase, tester/certificate registration, export attestation or submission occurred. [Recorded evidence](../amazon-draft-upload/20261129/EVIDENCE.json).
 
 ## Saved and verified
