@@ -1,0 +1,20 @@
+[
+  {
+    "scenario": "baseline",
+    "passed": true,
+    "freshEvidenceCaptured": true,
+    "sdkLogStoredLocally": false
+  },
+  {
+    "scenario": "pagination-fixture-preflight",
+    "passed": true,
+    "freshEvidenceCaptured": true,
+    "sdkLogStoredLocally": false
+  },
+  {
+    "scenario": "product",
+    "passed": true,
+    "freshEvidenceCaptured": true,
+    "sdkLogStoredLocally": false
+  }
+]

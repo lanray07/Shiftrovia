@@ -1,0 +1,11 @@
+{
+  "capturedUtc": "2026-11-29T09:30:14.201516+00:00",
+  "sha256": {
+    "app/src/main/java/com/shiftrovia/app/billing/AmazonBilling.kt": "2a31cc5168aa3eea1f719c8068c0dbd104b791be46561d1a5646cc87d0de61f2",
+    "app/src/androidTestSandbox/java/com/shiftrovia/app/SandboxBillingTest.kt": "64112b6eed74fbfbb9525b22403b46d0b30a2e5f0b0e2961b7259ee93eca00f4",
+    "tools/billing_recovery_scenarios.py": "7d20a75f796a587e9c76e559628cadfb868a5c26b53345f58a0e4c2bfb4eae0b",
+    "tools/run_billing_sandbox.py": "9140c16bb1f443226bc4139498c9bd088056cbac2d7e7965fe78d4e99cf10393",
+    "app/build/outputs/apk/sandbox/app-sandbox.apk": "b003a5f1df72e24fef67c74a0488a203bfda981351c0ccb36828daf74e30d04e",
+    "app/build/outputs/apk/androidTest/sandbox/app-sandbox-androidTest.apk": "3caef8a8ae7c98a9a30a740856838f70d47c29f41bb6feb81a8e3b6f302aba1e"
+  }
+}

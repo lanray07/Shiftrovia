@@ -1,0 +1,54 @@
+[
+  {
+    "event": "fictional-user-1-selected",
+    "monotonic": 67338.921
+  },
+  {
+    "event": "fictional-user-2-selected",
+    "monotonic": 67351.078
+  },
+  {
+    "event": "fictional-user-2-selected",
+    "monotonic": 67361.937
+  },
+  {
+    "event": "empty-inflight:real-response-held",
+    "monotonic": 67374.296
+  },
+  {
+    "event": "empty-inflight:store-state-changed",
+    "monotonic": 67406.765
+  },
+  {
+    "event": "empty-inflight:SDK-change-observed-before-release",
+    "monotonic": 67409.796
+  },
+  {
+    "event": "empty-inflight:real-response-released",
+    "monotonic": 67409.828
+  },
+  {
+    "event": "fictional-user-1-selected",
+    "monotonic": 67417.39
+  },
+  {
+    "event": "cancel-inflight:real-response-held",
+    "monotonic": 67430.234
+  },
+  {
+    "event": "cancel-inflight:store-state-changed",
+    "monotonic": 67457.5
+  },
+  {
+    "event": "cancel-inflight:SDK-change-observed-before-release",
+    "monotonic": 67460.328
+  },
+  {
+    "event": "cancel-inflight:real-response-released",
+    "monotonic": 67460.343
+  },
+  {
+    "event": "fictional-user-1-selected",
+    "monotonic": 67468.062
+  }
+]

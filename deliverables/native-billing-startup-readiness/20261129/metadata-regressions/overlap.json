@@ -1,0 +1,14 @@
+{
+  "events": [
+    "product:SUCCESSFUL",
+    "user:SUCCESSFUL",
+    "product:SUCCESSFUL",
+    "user:SUCCESSFUL"
+  ],
+  "stages": [
+    "superseded-metadata-deadlines-and-late-callbacks-ignored"
+  ],
+  "sku": "com.shiftrovia.premium.sandbox",
+  "applicationId": "com.shiftrovia.app.sandbox",
+  "sandbox": true
+}

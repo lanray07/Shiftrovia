@@ -1,0 +1,16 @@
+{
+  "events": [
+    "genuine-page:0:count:10:more:true:premium:1",
+    "products:SUCCESSFUL",
+    "user:SUCCESSFUL",
+    "genuine-page:1:count:10:more:true:premium:0",
+    "genuine-page:2:count:2:more:false:premium:0"
+  ],
+  "stages": [
+    "21-real-free-entitlement-fixtures",
+    "real-pagination-and-duplicate-replay-passed"
+  ],
+  "sku": "com.shiftrovia.premium.sandbox",
+  "applicationId": "com.shiftrovia.app.sandbox",
+  "sandbox": true
+}

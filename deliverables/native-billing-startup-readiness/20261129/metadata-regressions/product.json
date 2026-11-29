@@ -1,0 +1,18 @@
+{
+  "events": [
+    "product:SUCCESSFUL",
+    "user:SUCCESSFUL",
+    "product:SUCCESSFUL",
+    "user:SUCCESSFUL",
+    "updates:SUCCESSFUL",
+    "updates:SUCCESSFUL",
+    "updates:SUCCESSFUL"
+  ],
+  "stages": [
+    "product-callback-timeout-recoverable",
+    "restore-button-retries-metadata-and-revalidates-signed-access"
+  ],
+  "sku": "com.shiftrovia.premium.sandbox",
+  "applicationId": "com.shiftrovia.app.sandbox",
+  "sandbox": true
+}

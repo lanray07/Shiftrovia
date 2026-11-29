@@ -6,9 +6,9 @@ import time
 from measure_provider_network import native_run_passed
 
 
-def run(adb, local, package, only=None, boot=False, metadata=None, cold=None, retry=None):
+def run(adb, local, package, only=None, boot=False, metadata=None, cold=None, retry=None, startup=None):
     boot_profile=boot or cold is not None or only in ('initial-loss','device-reboot')
-    output=local/('retry-flows' if retry else 'cold-flows' if cold else 'metadata-flows' if metadata else 'boot-flows' if boot_profile else 'recovery-flows');output.mkdir(exist_ok=True)
+    output=local/('startup-flows' if startup else 'retry-flows' if retry else 'cold-flows' if cold else 'metadata-flows' if metadata else 'boot-flows' if boot_profile else 'recovery-flows');output.mkdir(exist_ok=True)
     tester='com.amazon.sdktestclient'
     results=[];audit=[];child=None;touched=False
     def note(event):
@@ -194,6 +194,7 @@ def run(adb, local, package, only=None, boot=False, metadata=None, cold=None, re
         user(3)
         if not invoke('sdkFailureAndRevocationScenario','baseline',('-e','billingPhase','restore-active')):return False
         if not invoke('realPaginationScenario','pagination-fixture-preflight'):return False
+        if startup:return invoke('startupReadinessScenario',startup,('-e','startupLoss',startup))
         if retry:return invoke('callbackRetryScenario',retry,('-e','callbackLoss',retry))
         if metadata:
             for case in ('product','user','both','uncached-both','overlap'):

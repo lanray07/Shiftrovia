@@ -1,0 +1,19 @@
+{
+  "events": [
+    "retry-state:ms:2:busy:true:error:false:active:false:price:false:userPending:true:productPending:true:userFailed:false:productFailed:false:operationFailed:false",
+    "retry-state:ms:27331:busy:true:error:false:active:false:price:true:userPending:true:productPending:false:userFailed:false:productFailed:false:operationFailed:false",
+    "retry-state:ms:27360:busy:false:error:false:active:true:price:true:userPending:false:productPending:false:userFailed:false:productFailed:false:operationFailed:false",
+    "retry-state:ms:27381:busy:true:error:false:active:true:price:true:userPending:false:productPending:false:userFailed:false:productFailed:false:operationFailed:false",
+    "retry-sdk-page:1:ms:19346:count:10:more:true:withheld:false:retryAvailable:true",
+    "retry-sdk-page:2:ms:37631:count:10:more:true:withheld:false:retryAvailable:true",
+    "retry-sdk-page:3:ms:55791:count:2:more:false:withheld:false:retryAvailable:true",
+    "retry-state:ms:83176:busy:false:error:false:active:true:price:true:userPending:false:productPending:false:userFailed:false:productFailed:false:operationFailed:false"
+  ],
+  "stages": [
+    "signed-cache-revalidated-after-device-reboot",
+    "full-history-and-signed-access-recovered"
+  ],
+  "sku": "com.shiftrovia.premium.sandbox",
+  "applicationId": "com.shiftrovia.app.sandbox",
+  "sandbox": true
+}

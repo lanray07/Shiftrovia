@@ -1,0 +1,13 @@
+{
+  "events": [
+    "startup-state:ms:2:busy:false:error:false:active:false:price:false:userPending:false:productPending:false",
+    "startup-state:ms:799:busy:true:error:false:active:false:price:false:userPending:true:productPending:true",
+    "startup-product:1:ms:878:held:true",
+    "startup-user:1:ms:887:held:true",
+    "startup-state:ms:30702:busy:false:error:true:active:false:price:false:userPending:false:productPending:false"
+  ],
+  "stages": [],
+  "sku": "com.shiftrovia.premium.sandbox",
+  "applicationId": "com.shiftrovia.app.sandbox",
+  "sandbox": true
+}

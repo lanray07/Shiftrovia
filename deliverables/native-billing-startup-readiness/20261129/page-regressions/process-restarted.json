@@ -1,0 +1,30 @@
+{
+  "events": [
+    "restart-state:ms:1102:busy:false:error:false:active:true:historyPending:false",
+    "restore-call-start:ms:1105",
+    "restart-request:ms:1114",
+    "restart-state:ms:1118:busy:true:error:false:active:true:historyPending:true",
+    "captured-restart:ms:1183:age:69:expected:true:busy:true:error:false",
+    "restarted-page:0:count:10:more:true",
+    "deliver-restart:ms:1219:age:105:expected:true:busy:true:error:false",
+    "handled-restart:ms:1247:consumed:true:nextPending:true:busy:true:error:false",
+    "restart-request:ms:1247",
+    "captured-restart:ms:1329:age:82:expected:true:busy:true:error:false",
+    "restarted-page:1:count:10:more:true",
+    "deliver-restart:ms:1353:age:106:expected:true:busy:true:error:false",
+    "handled-restart:ms:1365:consumed:true:nextPending:true:busy:true:error:false",
+    "restart-request:ms:1366",
+    "captured-restart:ms:1406:age:40:expected:true:busy:true:error:false",
+    "restarted-page:2:count:2:more:false",
+    "deliver-restart:ms:1469:age:103:expected:true:busy:true:error:false",
+    "handled-restart:ms:1476:consumed:true:nextPending:false:busy:true:error:false",
+    "restart-state:ms:1636:busy:false:error:false:active:true:historyPending:false",
+    "restart-final:ms:1685:busy:false:error:false:active:true:historyPending:false"
+  ],
+  "stages": [
+    "process-restart-explicit-restore-recovered-full-history"
+  ],
+  "sku": "com.shiftrovia.premium.sandbox",
+  "applicationId": "com.shiftrovia.app.sandbox",
+  "sandbox": true
+}

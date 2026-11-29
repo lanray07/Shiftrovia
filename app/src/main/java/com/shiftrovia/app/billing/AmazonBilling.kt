@@ -33,6 +33,7 @@ class AmazonBilling(private val context:Context,private val scope:CoroutineScope
     private var productRequest:String?=null
     private var userTimeout:Job?=null
     private var productTimeout:Job?=null
+    private var initialMetadataRetryAvailable=true
     private var purchaseRequest:String?=null
     private var purchaseGeneration=0L
     private var updatesRequest:String?=null
@@ -58,13 +59,21 @@ class AmazonBilling(private val context:Context,private val scope:CoroutineScope
             // A newer authoritative store response supersedes an older failed/missing user lookup.
             userRequest=null;userTimeout?.cancel();userTimeout=null;userDataFailed=false
         }
-        currentUser=user;identitySequence=maxOf(identitySequence,authority);return true
+        currentUser=user;identitySequence=maxOf(identitySequence,authority);finishInitialMetadata();return true
     }
     fun clearLocalProof(){proofGeneration++;preferences.edit().clear().apply();state.value=state.value.copy(active=false)}
     private fun clearCancelledProof(receipt:String){if(preferences.getString("receipt",null)==receipt)clearLocalProof()}
     private fun register():Boolean {
         if(!configured)return false
         return runCatching{if(!registered){PurchasingService.registerListener(context.applicationContext,this);registered=true};true}.getOrElse{state.value=state.value.copy(error=true,busy=false);false}
+    }
+    private fun finishInitialMetadata(){if(userRequest==null&&productRequest==null)initialMetadataRetryAvailable=false}
+    private fun retryInitialMetadata():Boolean{
+        if(!initialMetadataRetryAvailable||userDataFailed||productDataFailed||operationError||restoreOpen||purchaseRequest!=null)return false
+        // The first load gets one complete retry; explicit reloads and SDK failures do not renew it.
+        initialMetadataRetryAvailable=false
+        load()
+        return true
     }
     // Metadata success cannot repair an incomplete purchase/restore operation.
     fun load(){
@@ -75,6 +84,8 @@ class AmazonBilling(private val context:Context,private val scope:CoroutineScope
         productTimeout=scope.launch{
             delay(30_000)
             if(productRequest==product){
+                if(retryInitialMetadata())return@launch
+                initialMetadataRetryAvailable=false
                 productRequest=null;productTimeout=null;productDataFailed=true
                 state.value=state.value.copy(price=null,title=null);refreshState()
             }
@@ -87,6 +98,8 @@ class AmazonBilling(private val context:Context,private val scope:CoroutineScope
         userTimeout=scope.launch{
             delay(30_000)
             if(userRequest==user){
+                if(retryInitialMetadata())return@launch
+                initialMetadataRetryAvailable=false
                 userRequest=null;userTimeout=null
                 if(authority>=identitySequence){userDataFailed=true;proofGeneration++;state.value=state.value.copy(active=false)}
                 refreshState()
@@ -94,8 +107,8 @@ class AmazonBilling(private val context:Context,private val scope:CoroutineScope
         }
         refreshState()
     }
-    fun purchase(){if(!configured||state.value.price==null||!register())return;proofGeneration++;restoreOpen=false;restoreRetryAvailable=false;updatesRequest=null;updatesTimeout?.cancel();updatesTimeout=null;operationError=false;purchaseGeneration=proofGeneration;purchaseSequence=++sequence;purchaseRequest=PurchasingService.purchase(sku).toString();refreshState()}
-    fun restore(){if(!register())return;if(userDataFailed||productDataFailed)load();proofGeneration++;updatesSequence=++sequence;restoreFound=false;restoreUser=null;restoreOpen=true;restoreRetryAvailable=true;operationError=false;requestUpdates(true);refreshState()}
+    fun purchase(){if(!configured||state.value.price==null||!register())return;initialMetadataRetryAvailable=false;proofGeneration++;restoreOpen=false;restoreRetryAvailable=false;updatesRequest=null;updatesTimeout?.cancel();updatesTimeout=null;operationError=false;purchaseGeneration=proofGeneration;purchaseSequence=++sequence;purchaseRequest=PurchasingService.purchase(sku).toString();refreshState()}
+    fun restore(){if(!register())return;initialMetadataRetryAvailable=false;if(userDataFailed||productDataFailed)load();proofGeneration++;updatesSequence=++sequence;restoreFound=false;restoreUser=null;restoreOpen=true;restoreRetryAvailable=true;operationError=false;requestUpdates(true);refreshState()}
     private fun requestUpdates(reset:Boolean){
         updatesTimeout?.cancel()
         val request=PurchasingService.getPurchaseUpdates(reset).toString()
@@ -120,9 +133,9 @@ class AmazonBilling(private val context:Context,private val scope:CoroutineScope
         if(response.requestId.toString()!=userRequest)return
         userRequest=null
         userTimeout?.cancel();userTimeout=null
-        if(userSequence<identitySequence){refreshState();return}
+        if(userSequence<identitySequence){finishInitialMetadata();refreshState();return}
         userDataFailed=response.requestStatus!=UserDataResponse.RequestStatus.SUCCESSFUL
-        if(userDataFailed){proofGeneration++;state.value=state.value.copy(active=false);refreshState();return}
+        if(userDataFailed){initialMetadataRetryAvailable=false;proofGeneration++;state.value=state.value.copy(active=false);refreshState();return}
         val user=response.userData.userId
         if(!storeUser(user,userSequence)){refreshState();return}
         val receipt=preferences.getString("receipt",null)
@@ -136,6 +149,8 @@ class AmazonBilling(private val context:Context,private val scope:CoroutineScope
         productTimeout?.cancel();productTimeout=null
         val product=(if(response.requestStatus==ProductDataResponse.RequestStatus.SUCCESSFUL)response.productData[sku]else null)?.takeIf{it.productType==ProductType.ENTITLED}
         productDataFailed=product==null
+        if(productDataFailed)initialMetadataRetryAvailable=false
+        finishInitialMetadata()
         state.value=state.value.copy(price=product?.price,title=product?.title);refreshState()
     }
     override fun onPurchaseResponse(response:PurchaseResponse){

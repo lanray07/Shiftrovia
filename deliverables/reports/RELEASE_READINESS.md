@@ -301,3 +301,18 @@ The tested callback-loss recovery gap is closed. One outstanding page timeout re
 - [ ] Production verifier/SKU/pricing/signing, paid live-store/DevTest/DRM, approved translations, final publisher/privacy/TalkBack/spoken-output review and broader device approval.
 
 The unique cause of the sparse historical event remains a forensic limitation; it is not presented as proven. Current missing-callback behavior is now explicitly handled and tested. Offline/abrupt-power-loss, arbitrary histories and broader account/transport/lifecycle stress remain unverified. See AMAZON_BOUNDED_RESTORE.md and native-billing-reboot-trace/20261128/EVIDENCE.json. The all-required-jobs submission condition remains unmet; no submission or publication occurred.
+
+
+## 29 November — bounded initial SDK readiness recovery
+
+This supersedes the earlier startup-readiness checkpoint for the identified initial metadata timeout gap; the sparse historical event is retained without claiming a unique attribution.
+
+- [x] Genuine initial SDK callback regression fails on old billing and passes with one bounded, shared initial metadata reload. Fresh request IDs and expired-response guards verified.
+- [x] Product/user/both loss, exhausted budget with visible Restore, and uncached proof behavior pass; metadata alone cannot grant access. Later manual loads and explicit SDK failures do not gain automatic retry loops.
+- [x] 61 qualified native invocations and three actual fixed-build cold profiles pass with a frozen production APK and recorded instrumentation revisions. Later metadata/history, page failures, ordering, process interruption, in-flight cancellation/deletion, purchase/cache/tamper and SDK failure regressions pass.
+- [x] Builds, 180 JVM, 28 Python and 11 verifier checks pass; lint zero errors and packaging isolation verified. Scoped technical cleanup complete; User 1/Default settings visually checked and primary APK unchanged.
+- [x] Unpublished Amazon test draft saved/reloaded with bounded initial-metadata scope; rating/privacy/GitHub URLs and no-release status verified.
+- [ ] Broader device/account/provider/transport/lifecycle approval, including the uniquely unattributed sparse historical startup failure and offline/abrupt-power-loss cases.
+- [ ] Production verifier/SKU/pricing/signing, paid live-store/DevTest/DRM, reviewed translations, final publisher/privacy and TalkBack/spoken-output listening.
+
+See AMAZON_STARTUP_READINESS.md and native-billing-startup-readiness/20261129/EVIDENCE.json. The all-required-jobs condition remains unmet. No upload, submission or publication occurred.

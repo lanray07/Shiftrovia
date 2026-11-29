@@ -387,6 +387,96 @@ class SandboxBillingTest {
         }finally{record()}
     }
 
+    @Test fun startupReadinessScenario(){
+        assertEquals("com.shiftrovia.app.sandbox",BuildConfig.APPLICATION_ID)
+        val loss=InstrumentationRegistry.getArguments().getString("startupLoss")?:error("startupLoss required")
+        assertTrue(loss in listOf("product","user","both","twice","uncached-both"))
+        lateinit var model:AppModel
+        compose.runOnUiThread{model=ViewModelProvider(compose.activity)[AppModel::class.java]}
+        val billing=model.billing
+        val prefs=instrumentation.targetContext.getSharedPreferences("verified_entitlements",0)
+        if(loss=="uncached-both")compose.runOnUiThread{billing.clearLocalProof()}
+        else assertTrue("The real preflight must leave signed cached proof",prefs.contains("receipt"))
+        val products=CopyOnWriteArrayList<ProductDataResponse>()
+        val users=CopyOnWriteArrayList<UserDataResponse>()
+        val heldProducts=CopyOnWriteArrayList<ProductDataResponse>()
+        val heldUsers=CopyOnWriteArrayList<UserDataResponse>()
+        val failure=java.util.concurrent.atomic.AtomicReference<Throwable>()
+        var manual=false
+        fun current(name:String)=AmazonBilling::class.java.getDeclaredField(name).apply{isAccessible=true}.get(billing) as String?
+        val started=SystemClock.uptimeMillis()
+        val tracing=CoroutineScope(SupervisorJob()+Dispatchers.Main)
+        tracing.launch{billing.state.collect{value->
+            events+="startup-state:ms:${SystemClock.uptimeMillis()-started}:busy:${value.busy}:error:${value.error}:active:${value.active}:price:${value.price!=null}:userPending:${current("userRequest")!=null}:productPending:${current("productRequest")!=null}"
+            record()
+        }}
+        try{
+            compose.runOnUiThread{
+                // Register the actual SDK before wrapping listener delivery; PremiumPanel issues the first load.
+                assertEquals(true,AmazonBilling::class.java.getDeclaredMethod("register").apply{isAccessible=true}.invoke(billing))
+                PurchasingService.registerListener(instrumentation.targetContext,object:PurchasingListener{
+                    override fun onProductDataResponse(r:ProductDataResponse){try{
+                        if(current("productRequest")!=r.requestId.toString()){billing.onProductDataResponse(r);return}
+                        assertEquals(ProductDataResponse.RequestStatus.SUCCESSFUL,r.requestStatus)
+                        products+=r
+                        val hold= !manual&&loss!="user"&&products.size<=if(loss=="twice")2 else 1
+                        events+="startup-product:${products.size}:ms:${SystemClock.uptimeMillis()-started}:held:$hold"
+                        if(hold)heldProducts+=r else billing.onProductDataResponse(r)
+                        record()
+                    }catch(t:Throwable){failure.set(t)}}
+                    override fun onUserDataResponse(r:UserDataResponse){try{
+                        if(current("userRequest")!=r.requestId.toString()){billing.onUserDataResponse(r);return}
+                        assertEquals(UserDataResponse.RequestStatus.SUCCESSFUL,r.requestStatus)
+                        users+=r
+                        val hold= !manual&&loss!="product"&&users.size<=if(loss=="twice")2 else 1
+                        events+="startup-user:${users.size}:ms:${SystemClock.uptimeMillis()-started}:held:$hold"
+                        if(hold)heldUsers+=r else billing.onUserDataResponse(r)
+                        record()
+                    }catch(t:Throwable){failure.set(t)}}
+                    override fun onPurchaseResponse(r:PurchaseResponse){billing.onPurchaseResponse(r)}
+                    override fun onPurchaseUpdatesResponse(r:PurchaseUpdatesResponse){billing.onPurchaseUpdatesResponse(r)}
+                })
+            }
+            compose.setContent{ShiftroviaTheme{PremiumPanel(model)}}
+            await("genuine initial SDK callbacks captured"){failure.get()!=null||products.isNotEmpty()&&users.isNotEmpty()}
+            failure.get()?.let{throw it}
+            if(loss=="twice"){
+                await("bounded initial metadata exhaustion",75000){failure.get()!=null||!billing.state.value.busy&&billing.state.value.error}
+                failure.get()?.let{throw it}
+                assertEquals("One initial retry, never an endless loop",2,heldProducts.size)
+                assertEquals(2,heldUsers.size)
+                assertFalse(billing.state.value.active)
+                assertNull(billing.state.value.price)
+                stages+="initial-metadata-retry-exhausted-with-visible-error"
+            }else{
+                await("bounded initial metadata resolution",75000){failure.get()!=null||!billing.state.value.busy}
+                failure.get()?.let{throw it}
+                assertFalse("Initial metadata callback loss must recover without manual action",billing.state.value.error)
+                assertNotNull(billing.state.value.price)
+                assertEquals("Retry reloads both metadata requests",2,products.size)
+                assertEquals(2,users.size)
+                assertEquals(loss!="uncached-both",billing.state.value.active)
+                stages+="initial-metadata-automatically-recovered"
+            }
+            assertNotEquals(products[0].requestId,products[1].requestId)
+            assertNotEquals(users[0].requestId,users[1].requestId)
+            val accepted=billing.state.value
+            compose.runOnUiThread{
+                heldProducts.forEach{billing.onProductDataResponse(it)}
+                heldUsers.forEach{billing.onUserDataResponse(it)}
+            }
+            assertEquals("Expired initial metadata cannot alter accepted state",accepted,billing.state.value)
+            stages+="late-initial-callbacks-ignored"
+            if(loss=="twice"||loss=="uncached-both"){
+                manual=true
+                compose.onNodeWithText(instrumentation.targetContext.getString(R.string.restore_purchases)).assertIsDisplayed().assertIsEnabled().performClick()
+                await("visible Restore recovers genuine signed history",125000){!billing.state.value.busy&&billing.state.value.active&&billing.state.value.price!=null}
+                assertFalse(billing.state.value.error)
+                stages+="visible-restore-recovered-signed-access"
+            }
+        }finally{tracing.cancel();record()}
+    }
+
     @Test fun callbackRetryScenario(){
         assertEquals("com.shiftrovia.app.sandbox",BuildConfig.APPLICATION_ID)
         val args=InstrumentationRegistry.getArguments()
@@ -414,8 +504,23 @@ class SandboxBillingTest {
             events+="retry-state:ms:${SystemClock.uptimeMillis()-startup}:busy:${value.busy}:error:${value.error}:active:${value.active}:price:${value.price!=null}:userPending:${flag("userRequest")}:productPending:${flag("productRequest")}:userFailed:${failed("userDataFailed")}:productFailed:${failed("productDataFailed")}:operationFailed:${failed("operationError") }"
             record()
         }}
+        var initiallyReady=false
+        tracing.launch{
+            fun request(name:String)=AmazonBilling::class.java.getDeclaredField(name).apply{isAccessible=true}.get(billing) as String?
+            var priorUser=request("userRequest");var priorProduct=request("productRequest")
+            while(isActive&&!initiallyReady){
+                delay(50)
+                val user=request("userRequest");val product=request("productRequest")
+                if(priorUser!=null&&user!=null&&priorUser!=user||priorProduct!=null&&product!=null&&priorProduct!=product){
+                    events+="initial-metadata-requests-replaced:ms:${SystemClock.uptimeMillis()-startup}"
+                    stages+="initial-metadata-retry-requested";record()
+                }
+                priorUser=user;priorProduct=product
+            }
+        }
         try{
-            await("healthy actual SDK user and signed cache"){billing.state.value.price!=null&&!billing.state.value.busy&&billing.state.value.active}
+            await("healthy actual SDK user and signed cache after bounded initial metadata retry",75000){billing.state.value.price!=null&&!billing.state.value.busy&&billing.state.value.active}
+            initiallyReady=true
             if(args.getString("coldRequired")=="true")stages+="signed-cache-revalidated-after-device-reboot"
             compose.runOnUiThread{
                 PurchasingService.registerListener(instrumentation.targetContext,object:PurchasingListener{
@@ -454,6 +559,22 @@ class SandboxBillingTest {
             }
             await("first cold/ordinary restore",125000){failure.get()!=null||!billing.state.value.busy}
             checkFailure()
+            if(loss=="none"&&args.getString("coldRequired")=="true"&&billing.state.value.error&&count.get()==0){
+                // With no current pages delivered, two missing history replies must end in a usable fallback.
+                assertTrue(SystemClock.uptimeMillis()-operationStart>=60000)
+                assertTrue(billing.state.value.active)
+                assertFalse(failed("userDataFailed"));assertFalse(failed("productDataFailed"))
+                assertTrue(failed("operationError"))
+                assertFalse(failed("restoreOpen"));assertFalse(failed("restoreRetryAvailable"))
+                assertFalse(flag("updatesRequest"))
+                stages+="natural-history-two-deadlines-with-visible-error"
+                manual=true;operationStart=SystemClock.uptimeMillis()
+                compose.onNodeWithText(instrumentation.targetContext.getString(R.string.restore_purchases)).assertIsDisplayed().assertIsEnabled().performClick()
+                await("visible Restore after natural initial history exhaustion",125000){failure.get()!=null||!billing.state.value.busy}
+                checkFailure()
+                assertFalse(billing.state.value.error)
+                stages+="visible-restore-after-natural-history-exhaustion"
+            }
             if(!armed){
                 assertFalse("Cold-start recovery must finish before controlled fault injection",billing.state.value.error)
                 assertTrue(billing.state.value.active)

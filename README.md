@@ -148,3 +148,6 @@ Five real Fire reboots now cover three ordinary cold restores and two intentiona
 
 
 Restore recovery now has a tested production fix: one missing SDK history callback automatically restarts the complete history once. Repeated loss ends with a usable error and Restore action. The red regression, natural cold deadline crossing, test-injector correction and final 49 qualified passing native invocations are documented in [the bounded recovery report](deliverables/reports/AMAZON_BOUNDED_RESTORE.md). Six cold profiles pass. A separate initial startup-readiness timeout remains preserved and unresolved; Amazon draft verified. Commercial release requirements remain open.
+
+
+Initial SDK metadata now gets one bounded automatic retry before the existing error/Restore fallback. A new genuine-SDK regression fails on the old client and passes on the correction; 61 qualified native invocations and three fixed-build cold reboot profiles pass. See [startup readiness recovery](deliverables/reports/AMAZON_STARTUP_READINESS.md). The exact sparse historical event remains unattributed; broader device/provider and commercial release requirements remain open. Test environment restored, Amazon draft verified, no submission occurred.

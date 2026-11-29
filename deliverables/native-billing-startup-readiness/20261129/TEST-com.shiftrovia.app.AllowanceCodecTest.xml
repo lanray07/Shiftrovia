@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.shiftrovia.app.AllowanceCodecTest" tests="2" skipped="0" failures="0" errors="0" timestamp="2026-11-29T09:34:31.573Z" hostname="DESKTOP-MAKK9CA" time="0.236">
+  <properties/>
+  <testcase name="independentEntriesAndLabelsRoundTripExactly" classname="com.shiftrovia.app.AllowanceCodecTest" time="0.232"/>
+  <testcase name="olderSnapshotsWithoutLabelsRemainReadable" classname="com.shiftrovia.app.AllowanceCodecTest" time="0.003"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.shiftrovia.app.DisplayPreferencesTest" tests="4" skipped="0" failures="0" errors="0" timestamp="2026-11-29T09:34:31.815Z" hostname="DESKTOP-MAKK9CA" time="0.04">
+  <properties/>
+  <testcase name="regionChangesFormattingWithoutChangingLanguage" classname="com.shiftrovia.app.DisplayPreferencesTest" time="0.016"/>
+  <testcase name="deviceClockAndTwelveHourChoices" classname="com.shiftrovia.app.DisplayPreferencesTest" time="0.012"/>
+  <testcase name="isoDateAndTwentyFourHourAreExplicit" classname="com.shiftrovia.app.DisplayPreferencesTest" time="0.0"/>
+  <testcase name="invalidRegionCurrencyAndClockFail" classname="com.shiftrovia.app.DisplayPreferencesTest" time="0.009"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

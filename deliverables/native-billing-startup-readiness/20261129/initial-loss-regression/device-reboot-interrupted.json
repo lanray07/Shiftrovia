@@ -1,0 +1,13 @@
+{
+  "events": [
+    "captured-restart:ms:1200:expected:true:busy:true:error:false",
+    "captured-restart:ms:1316:expected:true:busy:true:error:false"
+  ],
+  "stages": [
+    "signed-cache-flushed-before-device-reboot",
+    "real-continuation-held-before-device-reboot"
+  ],
+  "sku": "com.shiftrovia.premium.sandbox",
+  "applicationId": "com.shiftrovia.app.sandbox",
+  "sandbox": true
+}

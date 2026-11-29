@@ -1,0 +1,23 @@
+{
+  "events": [
+    "captured:SUCCESSFUL",
+    "captured:SUCCESSFUL",
+    "products:SUCCESSFUL",
+    "user:SUCCESSFUL",
+    "captured:SUCCESSFUL",
+    "retry-page:0:count:10:more:true",
+    "captured:SUCCESSFUL",
+    "retry-page:1:count:10:more:true",
+    "captured:SUCCESSFUL",
+    "retry-page:2:count:2:more:false"
+  ],
+  "stages": [
+    "one-automatic-reset-before-bounded-error",
+    "timeout-page-0-recoverable-error",
+    "metadata-refresh-retains-restore-error",
+    "explicit-retry-recovered-full-history"
+  ],
+  "sku": "com.shiftrovia.premium.sandbox",
+  "applicationId": "com.shiftrovia.app.sandbox",
+  "sandbox": true
+}

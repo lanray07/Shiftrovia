@@ -1,0 +1,18 @@
+{
+  "events": [
+    "retry-state:ms:1:busy:true:error:false:active:false:price:false:userPending:true:productPending:true:userFailed:false:productFailed:false:operationFailed:false",
+    "initial-metadata-requests-replaced:ms:29598",
+    "retry-state:ms:45283:busy:true:error:false:active:false:price:true:userPending:true:productPending:false:userFailed:false:productFailed:false:operationFailed:false",
+    "retry-state:ms:45311:busy:false:error:false:active:true:price:true:userPending:false:productPending:false:userFailed:false:productFailed:false:operationFailed:false",
+    "retry-state:ms:45328:busy:true:error:false:active:true:price:true:userPending:false:productPending:false:userFailed:false:productFailed:false:operationFailed:false",
+    "unsolicited-or-stale-sdk-page-ignored:ms:36445:retryAvailable:false",
+    "retry-state:ms:105376:busy:false:error:true:active:true:price:true:userPending:false:productPending:false:userFailed:false:productFailed:false:operationFailed:true"
+  ],
+  "stages": [
+    "initial-metadata-retry-requested",
+    "signed-cache-revalidated-after-device-reboot"
+  ],
+  "sku": "com.shiftrovia.premium.sandbox",
+  "applicationId": "com.shiftrovia.app.sandbox",
+  "sandbox": true
+}

@@ -64,6 +64,7 @@ def main():
     parser.add_argument("--boot-recovery-flows", action="store_true")
     parser.add_argument("--cold-restore-case", choices=["normal", "late-first", "late-continuation", "retry-none", "retry-first", "retry-continuation", "retry-twice"])
     parser.add_argument("--restore-retry-case", choices=["none", "first", "continuation", "twice"])
+    parser.add_argument("--startup-readiness-case", choices=["product", "user", "both", "twice", "uncached-both"])
     parser.add_argument("--metadata-loss-flows", action="store_true")
     parser.add_argument("--metadata-loss-case", choices=["product","user","both","uncached-both","overlap"])
     parser.add_argument("--page-recovery-case", choices=["fail-second", "fail-final", "missing-page", "process-restart", "initial-loss", "device-reboot"])
@@ -90,7 +91,7 @@ def main():
         'fixtureExisted':existed,'fixtureSha256':hashlib.sha256(original.read_bytes()).hexdigest() if existed else None,'mainSha256':main_hash}
     fixture = json.loads(original.read_text(encoding="utf-8-sig")) if existed else {}
     fixture.update(json.loads((LOCAL / "generated/amazon.sdktester.json").read_text()))
-    if args.pagination_flows or args.page_recovery_flows or args.boot_recovery_flows or args.page_recovery_case or args.cold_restore_case or args.restore_retry_case or args.metadata_loss_flows or args.metadata_loss_case:
+    if args.pagination_flows or args.page_recovery_flows or args.boot_recovery_flows or args.page_recovery_case or args.cold_restore_case or args.restore_retry_case or args.startup_readiness_case or args.metadata_loss_flows or args.metadata_loss_case:
         fixture.update({f"com.shiftrovia.pagination.probe.{i:02d}":{"itemType":"ENTITLED","price":0.0,"title":f"Pagination fixture {i}","description":"Local test only; no real payment."} for i in range(21)})
     merged = LOCAL / "run-merged.json"
     merged.write_text(json.dumps(fixture), encoding="utf8")
@@ -111,9 +112,9 @@ def main():
             if args.metadata_loss_flows or args.metadata_loss_case:
                 from billing_recovery_scenarios import run
                 return 0 if run(adb, LOCAL, PACKAGE, metadata=args.metadata_loss_case or 'all') else 1
-            if args.page_recovery_flows or args.boot_recovery_flows or args.page_recovery_case or args.cold_restore_case or args.restore_retry_case:
+            if args.page_recovery_flows or args.boot_recovery_flows or args.page_recovery_case or args.cold_restore_case or args.restore_retry_case or args.startup_readiness_case:
                 from billing_recovery_scenarios import run
-                return 0 if run(adb, LOCAL, PACKAGE, args.page_recovery_case, args.boot_recovery_flows, cold=args.cold_restore_case, retry=args.restore_retry_case) else 1
+                return 0 if run(adb, LOCAL, PACKAGE, args.page_recovery_case, args.boot_recovery_flows, cold=args.cold_restore_case, retry=args.restore_retry_case, startup=args.startup_readiness_case) else 1
             if args.ordering_flows or args.pagination_flows:
                 from billing_ordering_scenarios import run
                 return 0 if run(adb, LOCAL, PACKAGE, args.pagination_flows) else 1

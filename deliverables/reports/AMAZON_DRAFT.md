@@ -138,3 +138,10 @@ Saved test-only retry wording and Ready to Submit rechecked. Audience 18+, ratin
 The unpublished free test entitlement now includes one automatic full-history retry and bounded retry-exhaustion recovery. Reload confirmed the exact text and Ready to Submit; Release Tracks remains No releases created. Audience 18+, rating Complete, privacy Saved for review and existing GitHub URLs remain saved. No customer-facing text, screenshots, permissions or privacy data categories changed.
 
 See AMAZON_BOUNDED_RESTORE.md and native-billing-reboot-trace/20261128/EVIDENCE.json. The old client fails the new one-loss test; the correction passes warm/cold retry and exhaustion cases. 49 qualified native invocations and six cold reboot profiles pass, with a separately failed initial startup-readiness attempt and diagnostic failures retained. The startup observation remains an open release gate. Production billing/signing, paid-store/DevTest/DRM, approved translations, final publisher/privacy/accessibility and broader device gates remain open. No binary upload, submission or publication occurred.
+
+
+## 29 November — initial metadata readiness retry
+
+The unpublished free test entitlement now names one bounded initial-metadata retry alongside bounded history recovery. Saved text and Ready to Submit were verified after reload. Main No releases created, audience 18+, rating Complete, privacy Saved for review and existing GitHub URLs remain saved. Consumer metadata, assets and privacy answers are unchanged.
+
+The old client fails the new initial-loss regression; the corrected client passes 61 qualified native invocations and three fixed-build cold profiles. Technical cleanup is complete. See AMAZON_STARTUP_READINESS.md for exact bounds and the retained historical attribution limitation. Commercial and broader device/provider approval remain open; no binary upload, submission or publication occurred.

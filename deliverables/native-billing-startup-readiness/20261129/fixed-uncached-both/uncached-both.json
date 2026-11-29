@@ -1,0 +1,22 @@
+{
+  "events": [
+    "startup-state:ms:4:busy:false:error:false:active:false:price:false:userPending:false:productPending:false",
+    "startup-state:ms:825:busy:true:error:false:active:false:price:false:userPending:true:productPending:true",
+    "startup-product:1:ms:909:held:true",
+    "startup-user:1:ms:915:held:true",
+    "startup-product:2:ms:30743:held:false",
+    "startup-state:ms:30757:busy:true:error:false:active:false:price:true:userPending:true:productPending:false",
+    "startup-user:2:ms:30766:held:false",
+    "startup-state:ms:30775:busy:false:error:false:active:false:price:true:userPending:false:productPending:false",
+    "startup-state:ms:31158:busy:true:error:false:active:false:price:true:userPending:false:productPending:false",
+    "startup-state:ms:31638:busy:false:error:false:active:true:price:true:userPending:false:productPending:false"
+  ],
+  "stages": [
+    "initial-metadata-automatically-recovered",
+    "late-initial-callbacks-ignored",
+    "visible-restore-recovered-signed-access"
+  ],
+  "sku": "com.shiftrovia.premium.sandbox",
+  "applicationId": "com.shiftrovia.app.sandbox",
+  "sandbox": true
+}

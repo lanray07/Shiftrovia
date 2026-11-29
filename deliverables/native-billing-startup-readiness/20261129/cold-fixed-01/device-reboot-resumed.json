@@ -1,0 +1,17 @@
+{
+  "events": [
+    "retry-state:ms:2:busy:false:error:false:active:true:price:true:userPending:false:productPending:false:userFailed:false:productFailed:false:operationFailed:false",
+    "retry-state:ms:28:busy:true:error:false:active:true:price:true:userPending:false:productPending:false:userFailed:false:productFailed:false:operationFailed:false",
+    "retry-sdk-page:1:ms:97:count:10:more:true:withheld:false:retryAvailable:true",
+    "retry-sdk-page:2:ms:175:count:10:more:true:withheld:false:retryAvailable:true",
+    "retry-sdk-page:3:ms:219:count:2:more:false:withheld:false:retryAvailable:true",
+    "retry-state:ms:319:busy:false:error:false:active:true:price:true:userPending:false:productPending:false:userFailed:false:productFailed:false:operationFailed:false"
+  ],
+  "stages": [
+    "signed-cache-revalidated-after-device-reboot",
+    "full-history-and-signed-access-recovered"
+  ],
+  "sku": "com.shiftrovia.premium.sandbox",
+  "applicationId": "com.shiftrovia.app.sandbox",
+  "sandbox": true
+}

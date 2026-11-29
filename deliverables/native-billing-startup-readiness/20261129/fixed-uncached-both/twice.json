@@ -1,0 +1,25 @@
+{
+  "events": [
+    "startup-state:ms:2:busy:false:error:false:active:false:price:false:userPending:false:productPending:false",
+    "startup-state:ms:793:busy:true:error:false:active:false:price:false:userPending:true:productPending:true",
+    "startup-product:1:ms:872:held:true",
+    "startup-user:1:ms:878:held:true",
+    "startup-product:2:ms:30722:held:true",
+    "startup-user:2:ms:30728:held:true",
+    "startup-state:ms:60742:busy:false:error:true:active:false:price:false:userPending:false:productPending:false",
+    "startup-state:ms:61192:busy:true:error:true:active:false:price:false:userPending:true:productPending:true",
+    "startup-product:3:ms:61206:held:false",
+    "startup-state:ms:61211:busy:true:error:true:active:false:price:true:userPending:true:productPending:false",
+    "startup-user:3:ms:61218:held:false",
+    "startup-state:ms:61246:busy:true:error:false:active:true:price:true:userPending:false:productPending:false",
+    "startup-state:ms:61876:busy:false:error:false:active:true:price:true:userPending:false:productPending:false"
+  ],
+  "stages": [
+    "initial-metadata-retry-exhausted-with-visible-error",
+    "late-initial-callbacks-ignored",
+    "visible-restore-recovered-signed-access"
+  ],
+  "sku": "com.shiftrovia.premium.sandbox",
+  "applicationId": "com.shiftrovia.app.sandbox",
+  "sandbox": true
+}
