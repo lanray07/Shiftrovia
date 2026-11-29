@@ -2,9 +2,9 @@
 
 Date: 29 November 2026. **Overall release status: BLOCKED.** Cloudflare production verifier deployed and Amazon paid-item draft saved; no app/IAP submission or publication. Amazon-managed upload signing is selected. See [current production billing/signing evidence](PRODUCTION_BILLING_SIGNING.md). Earlier baseline results below remain historical unless superseded here.
 
-## Latest Amazon retry
+## Latest Amazon draft ingestion
 
-Draft access is blocked by Amazon’s verification challenge: the Server Busy recovery form posts to `/errors_page/validateCaptcha`. No upload or submission occurred. The unchanged candidate passes package/public-key/configuration and ZIP alignment checks, and all four live HTTPS negative checks pass. Production purchase/restore and Amazon signing/DRM remain NOT VERIFIED. Amazon DevTest also requires submitted/live IAP items, so the unsubmitted paid item is a separate prerequisite under the current hold-submission instruction. See [production store retry](PRODUCTION_STORE_VALIDATION.md).
+The verification challenge is resolved. The unsigned production candidate was uploaded, parsed and retained after reload. All 12 offered IAP locales and 24 icon previews are saved and verified. Four fresh live HTTPS rejection checks pass. The console download is the original unsigned upload, not an Amazon-signed distribution artifact. Production purchase/restore and distribution signing remain unverified. The owner explicitly chose **Keep app and IAP unsubmitted**, leaving Amazon DevTest's live-IAP prerequisite unmet. Target API/device warnings, export declaration, reviewer-instruction persistence and final reviews remain open. See [current ingestion checklist](AMAZON_DRAFT_INGESTION.md). Earlier retry checkpoints below are historical and superseded for console access/upload status.
 
 ## Latest production preparation
 

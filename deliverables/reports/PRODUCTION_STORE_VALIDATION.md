@@ -1,5 +1,7 @@
 # Production store validation retry — 29 November 2026
 
+Latest update: [successful draft ingestion](AMAZON_DRAFT_INGESTION.md) supersedes earlier access/upload and IAP-localization blockers. App and IAP remain unsubmitted by explicit owner instruction. Production paid receipt/restore and distribution signing are still unverified. Historical results below are retained.
+
 **BLOCKED; no app or IAP submitted.** This retry did not obtain an Amazon-processed APK or execute a production purchase/restore. Evidence: [production-store-validation/20261129](../production-store-validation/20261129/EVIDENCE.json).
 
 ## Amazon draft access

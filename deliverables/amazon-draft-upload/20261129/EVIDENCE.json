@@ -1,0 +1,278 @@
+{
+  "schema": 1,
+  "recordedAtUtc": "2026-11-29T17:17:58.365618+00:00",
+  "sourceCommit": "bfeeddedd42157302c7e151c040661ac5b2f8d4d",
+  "appSourceChanged": false,
+  "ownerInstruction": "Keep app and IAP unsubmitted",
+  "submitted": false,
+  "published": false,
+  "upload": {
+    "persistedAfterReload": true,
+    "apkSha256": "6839ae15b0d414ebc17077c5f34a9aa484aa4080b041f810f5e68de0aa0f3410",
+    "bytes": 11102440,
+    "package": "com.shiftrovia.app",
+    "versionName": "0.4.4",
+    "versionCode": 8,
+    "minSdk": 26,
+    "targetSdk": 35,
+    "drmApplied": false,
+    "selectedFireTablets": 12,
+    "totalFireTablets": 40,
+    "selectedFireTv": 0,
+    "selectedAutomotive": 0,
+    "minimumTargetApiWarning": true,
+    "disabledNewTabletCodes": [
+      "ATROUWI",
+      "ATROWI",
+      "ATSPUWI",
+      "ATTQUWI",
+      "ATSPWI",
+      "ATTQWI"
+    ]
+  },
+  "reviewerInstructions": {
+    "preparedFile": "reviewer-instructions-prepared.txt",
+    "persistedToDraft": false
+  },
+  "exportComplianceAccepted": false,
+  "certificateRegisteredForDevTest": false,
+  "amazonDistributionSignatureVerified": false,
+  "productionPurchaseExecuted": false,
+  "productionRestoreExecuted": false,
+  "paidReceiptVerified": false,
+  "iap": {
+    "sku": "shiftrovia_premium_lifetime",
+    "basePrice": {
+      "currency": "GBP",
+      "amount": "4.99"
+    },
+    "status": "Ready to Submit; unsubmitted",
+    "verifiedAfterReload": true,
+    "locales": [
+      {
+        "locale": "de_DE",
+        "amazonLabel": "German",
+        "titleMatches": true,
+        "descriptionMatches": true,
+        "previewDimensions": [
+          [
+            512,
+            512
+          ],
+          [
+            114,
+            114
+          ]
+        ]
+      },
+      {
+        "locale": "en_AU",
+        "amazonLabel": "English (Australia)",
+        "titleMatches": true,
+        "descriptionMatches": true,
+        "previewDimensions": [
+          [
+            512,
+            512
+          ],
+          [
+            114,
+            114
+          ]
+        ]
+      },
+      {
+        "locale": "en_GB",
+        "amazonLabel": "English (U.K.)",
+        "titleMatches": true,
+        "descriptionMatches": true,
+        "previewDimensions": [
+          [
+            512,
+            512
+          ],
+          [
+            114,
+            114
+          ]
+        ]
+      },
+      {
+        "locale": "en_IN",
+        "amazonLabel": "English (India)",
+        "titleMatches": true,
+        "descriptionMatches": true,
+        "previewDimensions": [
+          [
+            512,
+            512
+          ],
+          [
+            114,
+            114
+          ]
+        ]
+      },
+      {
+        "locale": "en_US",
+        "amazonLabel": "English (U.S.)",
+        "titleMatches": true,
+        "descriptionMatches": true,
+        "previewDimensions": [
+          [
+            512,
+            512
+          ],
+          [
+            114,
+            114
+          ]
+        ]
+      },
+      {
+        "locale": "es_ES",
+        "amazonLabel": "Spanish",
+        "titleMatches": true,
+        "descriptionMatches": true,
+        "previewDimensions": [
+          [
+            512,
+            512
+          ],
+          [
+            114,
+            114
+          ]
+        ]
+      },
+      {
+        "locale": "es_MX",
+        "amazonLabel": "Spanish (Mexico)",
+        "titleMatches": true,
+        "descriptionMatches": true,
+        "previewDimensions": [
+          [
+            512,
+            512
+          ],
+          [
+            114,
+            114
+          ]
+        ]
+      },
+      {
+        "locale": "fr_FR",
+        "amazonLabel": "French",
+        "titleMatches": true,
+        "descriptionMatches": true,
+        "previewDimensions": [
+          [
+            512,
+            512
+          ],
+          [
+            114,
+            114
+          ]
+        ]
+      },
+      {
+        "locale": "it_IT",
+        "amazonLabel": "Italian",
+        "titleMatches": true,
+        "descriptionMatches": true,
+        "previewDimensions": [
+          [
+            512,
+            512
+          ],
+          [
+            114,
+            114
+          ]
+        ]
+      },
+      {
+        "locale": "ja_JP",
+        "amazonLabel": "Japanese",
+        "titleMatches": true,
+        "descriptionMatches": true,
+        "previewDimensions": [
+          [
+            512,
+            512
+          ],
+          [
+            114,
+            114
+          ]
+        ]
+      },
+      {
+        "locale": "pt_BR",
+        "amazonLabel": "Portuguese (Brazil)",
+        "titleMatches": true,
+        "descriptionMatches": true,
+        "previewDimensions": [
+          [
+            512,
+            512
+          ],
+          [
+            114,
+            114
+          ]
+        ]
+      },
+      {
+        "locale": "zh_CN",
+        "amazonLabel": "Chinese (Simplified)",
+        "titleMatches": true,
+        "descriptionMatches": true,
+        "previewDimensions": [
+          [
+            512,
+            512
+          ],
+          [
+            114,
+            114
+          ]
+        ]
+      }
+    ],
+    "icons": [
+      {
+        "path": "deliverables/brand-assets/icons/shiftrovia-amazon-512.png",
+        "dimensions": [
+          512,
+          512
+        ],
+        "mode": "RGBA",
+        "sha256": "1a759dbb01b40155e952df871d41c312446f7fa3832ffc190bea8e686819fad3"
+      },
+      {
+        "path": "deliverables/brand-assets/icons/shiftrovia-amazon-114.png",
+        "dimensions": [
+          114,
+          114
+        ],
+        "mode": "RGBA",
+        "sha256": "3307b96e8a604b4c25d01cadca06e043f205c7a1fca33a1d46865f2875226bdc"
+      }
+    ],
+    "retainedPreviewCount": 24,
+    "remoteIconByteHashesVerified": false,
+    "translationReview": "AI editorial, not professional certification"
+  },
+  "remaining": [
+    "Live IAP prerequisite intentionally unmet under owner instruction",
+    "DevTest certificate/tester registration",
+    "Amazon-distributed signed artifact verification",
+    "Production-service purchase, restore and failure flows",
+    "Target API warning and supported-device selection review",
+    "Export declaration and reviewer instructions persistence",
+    "Final language, publisher/privacy, accessibility and device reviews"
+  ]
+}

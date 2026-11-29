@@ -1,0 +1,10 @@
+{
+  "schema": 1,
+  "package": "com.shiftrovia.app",
+  "certificateSha256": "8e35b165d5a1dc14c10820cee25ed2c24e9c543ceb2f059b9f5bc93baa672297",
+  "source": "Amazon Developer Console > Release Details > Appstore Certificate Hashes",
+  "observedAtUtc": "2026-11-29T17:15:18.511990+00:00",
+  "scope": "Amazon distribution certificate for owner account; not the receipt-verifier SPKI key or an Android test signing identity",
+  "amazonDistributedApkVerified": false,
+  "draftDownloadIsOriginalUnsignedUpload": true
+}

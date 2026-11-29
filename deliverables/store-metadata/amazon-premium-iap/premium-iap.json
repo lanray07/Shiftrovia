@@ -1,0 +1,76 @@
+{
+  "sku": "shiftrovia_premium_lifetime",
+  "type": "ENTITLED",
+  "basePrice": {
+    "currency": "GBP",
+    "amount": "4.99"
+  },
+  "status": "unsubmitted draft",
+  "translationReview": "AI editorial, not professional certification",
+  "icons": {
+    "large": "deliverables/brand-assets/icons/shiftrovia-amazon-512.png",
+    "small": "deliverables/brand-assets/icons/shiftrovia-amazon-114.png"
+  },
+  "locales": {
+    "de_DE": {
+      "amazonLabel": "German",
+      "displayTitle": "Shiftrovia Premium",
+      "description": "Einmaliger Premium-Kauf für mehrere Arbeitgeber, erweiterte Schichtzyklen und Überstundenregeln, eigene Zulagen, detaillierte Abrechnungsvergleiche, Dokumentanhänge, lokale Assistenzfunktionen, Urlaubsplanung, PDF-Stundenzettel, CSV-Exporte und verschlüsselte Sicherungen. Grundlegende Schichtplanung und Abrechnungsvergleiche bleiben kostenlos. Käufe lassen sich mit demselben Amazon-Konto wiederherstellen. Gespeicherte Daten bleiben zugänglich. Sprachfunktionen hängen von Gerät und Sprache ab."
+    },
+    "en_AU": {
+      "amazonLabel": "English (Australia)",
+      "displayTitle": "Shiftrovia Premium",
+      "description": "One-time Premium access for multiple employers, advanced rotations and overtime rules, custom allowances, detailed payslip comparison trails, document attachments, local assistant tools, annual-leave planning, PDF timesheets, CSV exports and encrypted backups. Basic shift planning and payslip comparison stay free. Restore purchases with the same Amazon account. Existing saved records remain accessible. Voice availability depends on the device and language."
+    },
+    "en_GB": {
+      "amazonLabel": "English (U.K.)",
+      "displayTitle": "Shiftrovia Premium",
+      "description": "One-time Premium access for multiple employers, advanced rotations and overtime rules, custom allowances, detailed payslip comparison trails, document attachments, local assistant tools, annual-leave planning, PDF timesheets, CSV exports and encrypted backups. Basic shift planning and payslip comparison stay free. Restore purchases with the same Amazon account. Existing saved records remain accessible. Voice availability depends on the device and language."
+    },
+    "en_IN": {
+      "amazonLabel": "English (India)",
+      "displayTitle": "Shiftrovia Premium",
+      "description": "One-time Premium access for multiple employers, advanced rotations and overtime rules, custom allowances, detailed payslip comparison trails, document attachments, local assistant tools, annual-leave planning, PDF timesheets, CSV exports and encrypted backups. Basic shift planning and payslip comparison stay free. Restore purchases with the same Amazon account. Existing saved records remain accessible. Voice availability depends on the device and language."
+    },
+    "en_US": {
+      "amazonLabel": "English (U.S.)",
+      "displayTitle": "Shiftrovia Premium",
+      "description": "One-time Premium access for multiple employers, advanced rotations and overtime rules, custom allowances, detailed payslip comparison trails, document attachments, local assistant tools, annual-leave planning, PDF timesheets, CSV exports and encrypted backups. Basic shift planning and payslip comparison stay free. Restore purchases with the same Amazon account. Existing saved records remain accessible. Voice availability depends on the device and language."
+    },
+    "es_ES": {
+      "amazonLabel": "Spanish",
+      "displayTitle": "Shiftrovia Premium",
+      "description": "Compra única de Premium para varios empleadores, rotaciones y reglas de horas extra avanzadas, complementos personalizados, detalles del cálculo al comparar nóminas, documentos adjuntos, asistente local, planificación de vacaciones, partes de horas en PDF, exportación CSV y copias cifradas. La planificación y comparación básicas siguen siendo gratuitas. Restaura las compras con la misma cuenta de Amazon. Los registros guardados siguen accesibles. Las funciones de voz dependen del dispositivo y del idioma."
+    },
+    "es_MX": {
+      "amazonLabel": "Spanish (Mexico)",
+      "displayTitle": "Shiftrovia Premium",
+      "description": "Compra única de Premium para varios empleadores, rotaciones y reglas de horas extra avanzadas, percepciones adicionales personalizadas, detalles del cálculo al comparar recibos de nómina, documentos adjuntos, asistente local, planificación de vacaciones, reportes de horas en PDF, exportación CSV y copias cifradas. La planificación y comparación básicas siguen siendo gratuitas. Restaura las compras con la misma cuenta de Amazon. Los registros guardados siguen accesibles. Las funciones de voz dependen del dispositivo y del idioma."
+    },
+    "fr_FR": {
+      "amazonLabel": "French",
+      "displayTitle": "Shiftrovia Premium",
+      "description": "Achat unique de Premium pour plusieurs employeurs, rotations et règles d’heures supplémentaires avancées, primes personnalisées, détail des calculs de comparaison des bulletins de paie, pièces jointes, assistant local, planification des congés, feuilles de temps PDF, exports CSV et sauvegardes chiffrées. La planification et la comparaison de base restent gratuites. Restaurez vos achats avec le même compte Amazon. Vos données enregistrées restent accessibles. Les fonctions vocales dépendent de l’appareil et de la langue."
+    },
+    "it_IT": {
+      "amazonLabel": "Italian",
+      "displayTitle": "Shiftrovia Premium",
+      "description": "Acquisto unico di Premium per più datori di lavoro, rotazioni e regole degli straordinari avanzate, indennità personalizzate, dettagli dei calcoli nel confronto delle buste paga, allegati, assistente locale, pianificazione delle ferie, fogli ore PDF, esportazioni CSV e backup cifrati. La pianificazione e il confronto di base restano gratuiti. Ripristina gli acquisti con lo stesso account Amazon. I dati salvati restano accessibili. Le funzioni vocali dipendono dal dispositivo e dalla lingua."
+    },
+    "ja_JP": {
+      "amazonLabel": "Japanese",
+      "displayTitle": "Shiftrovia Premium",
+      "description": "プレミアムは買い切りです。複数の勤務先、高度な勤務ローテーションと残業ルール、独自の手当、給与明細の比較計算の詳細、書類の添付、端末内アシスタント、休暇管理、PDF勤務表、CSV出力、暗号化バックアップが利用できます。基本的なシフト管理と給与明細の比較は無料です。同じAmazonアカウントで購入を復元できます。保存済みの記録には引き続きアクセスできます。音声機能の利用可否は端末と言語によって異なります。"
+    },
+    "pt_BR": {
+      "amazonLabel": "Portuguese (Brazil)",
+      "displayTitle": "Shiftrovia Premium",
+      "description": "Compra única do Premium para vários empregadores, escalas e regras de horas extras avançadas, adicionais personalizados, detalhes dos cálculos na comparação de contracheques, documentos anexos, assistente local, planejamento de férias, folhas de ponto em PDF, exportação CSV e backups criptografados. O planejamento e a comparação básicos continuam gratuitos. Restaure as compras com a mesma conta Amazon. Os registros salvos continuam acessíveis. As funções de voz dependem do dispositivo e do idioma."
+    },
+    "zh_CN": {
+      "amazonLabel": "Chinese (Simplified)",
+      "displayTitle": "Shiftrovia Premium",
+      "description": "高级版采用一次性购买，支持多个雇主、高级轮班与加班规则、自定义津贴、工资单核对的计算明细、文档附件、本地助手、年假规划、PDF工时表、CSV导出和加密备份。基础排班与工资单核对仍可免费使用。使用同一亚马逊账户可恢复购买。已保存的记录仍可访问。语音功能是否可用取决于设备和语言。"
+    }
+  }
+}
