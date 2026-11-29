@@ -1,0 +1,59 @@
+{
+  "checkedAtUtc": "2026-11-29T11:53:09.957713+00:00",
+  "sourceCommit": "81d5dff0fd8eb14fb46bc6bada506be2c5a4d9d8",
+  "appSourceChanged": false,
+  "uploadAttempt": {
+    "page": "https://developer.amazon.com/apps-and-games/console/app/amzn1.devportal.mobileapp.ad21ad4c983e4dccbbe540eff91ce065/release-tracks",
+    "reloaded": true,
+    "observed": "Console shell remained loading; Console home returned Server Busy",
+    "recoveryFormAction": "/errors_page/validateCaptcha",
+    "hiddenFieldNamesOnly": [
+      "amzn",
+      "amzn-r",
+      "field-keywords"
+    ],
+    "challengeValuesExported": false,
+    "captchaSolvedByAgent": false,
+    "binaryUploaded": false
+  },
+  "productionFlowGates": {
+    "purchase": "NOT RUN: CAPTCHA blocks console; DevTest requires IAP submitted/live",
+    "restore": "NOT RUN: no production-test distribution/receipt",
+    "amazonDistributedSignature": "NOT VERIFIED: no Amazon-processed APK obtained",
+    "iapSubmitted": false,
+    "appSubmitted": false,
+    "iapOnlySubmissionExceptionAuthorized": false
+  },
+  "documentation": {
+    "devTestPrerequisites": "https://developer.amazon.com/docs/app-testing/get-started-appstore-devtest-iap",
+    "apkAlignment": "https://developer.android.com/tools/zipalign"
+  },
+  "checks": {
+    "apkPackagePinsAndConfiguration": "PASS",
+    "apkZipAlignment": "PASS",
+    "productionHttpsNegativeCases": 4,
+    "validPaidReceiptVerified": false,
+    "fireConnected": true,
+    "primaryApkUnchangedSha256": "bae64fd30e8cd80384ba556a9a5fe4627980c8ab4de4a7a4ff7e387680cb43b8",
+    "deviceTestRunPerformed": false,
+    "isolatedPackagesInstalled": false
+  },
+  "artifacts": {
+    "live-https.json": {
+      "bytes": 623,
+      "sha256": "4043682974362bf962c0b5ff6c9b6fd14de6ad3c4528dda72126688d820ee815"
+    },
+    "live-https.txt": {
+      "bytes": 623,
+      "sha256": "4043682974362bf962c0b5ff6c9b6fd14de6ad3c4528dda72126688d820ee815"
+    },
+    "upload-inspection.json": {
+      "bytes": 495,
+      "sha256": "404af0be088c0de4e860f86608ee143fa85b3eb1bb90e7c44e47b59236be4b1f"
+    },
+    "zipalign.txt": {
+      "bytes": 8023,
+      "sha256": "e871b19920a0183fe21c3d4737a1fecaebcfc3b61d249bc7810916961848cd55"
+    }
+  }
+}

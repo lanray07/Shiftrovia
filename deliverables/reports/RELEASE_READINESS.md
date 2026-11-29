@@ -2,6 +2,10 @@
 
 Date: 29 November 2026. **Overall release status: BLOCKED.** Cloudflare production verifier deployed and Amazon paid-item draft saved; no app/IAP submission or publication. Amazon-managed upload signing is selected. See [current production billing/signing evidence](PRODUCTION_BILLING_SIGNING.md). Earlier baseline results below remain historical unless superseded here.
 
+## Latest Amazon retry
+
+Draft access is blocked by Amazon’s verification challenge: the Server Busy recovery form posts to `/errors_page/validateCaptcha`. No upload or submission occurred. The unchanged candidate passes package/public-key/configuration and ZIP alignment checks, and all four live HTTPS negative checks pass. Production purchase/restore and Amazon signing/DRM remain NOT VERIFIED. Amazon DevTest also requires submitted/live IAP items, so the unsubmitted paid item is a separate prerequisite under the current hold-submission instruction. See [production store retry](PRODUCTION_STORE_VALIDATION.md).
+
 ## Latest production preparation
 
 184 JVM, 36 Python and 29 backend tests passed. Four isolated Fire access/TLS checks and three authentic SDK restore checks passed. Approved £4.99 one-time SKU, Free/Premium controls and Cloudflare HTTPS configuration are prepared. Existing owner-key signing was tested locally; keys labelled for other apps are not selected for upload. The candidate uses Amazon-managed signing. Production paid receipt, distribution/DRM, final translations, publisher/privacy and remaining accessibility/device reviews still block submission. [Full evidence and commands](PRODUCTION_BILLING_SIGNING.md).
@@ -335,3 +339,14 @@ See AMAZON_STARTUP_READINESS.md and native-billing-startup-readiness/20261129/EV
 - [ ] Final paid-item localization, reviewed launch translations, publisher/privacy, accessibility listening and broader device review.
 
 See PRODUCTION_BILLING_SIGNING.md and production-billing/20261129/EVIDENCE.json. Submission conditions remain unmet.
+
+
+## Production store retry — 29 November 2026
+
+- [x] Rechecked candidate identity/public pins and ZIP alignment without changing it; four live HTTPS rejection checks pass.
+- [x] Identified the Server Busy recovery as an Amazon CAPTCHA; recorded no challenge secrets.
+- [ ] Owner verification required before draft upload can continue.
+- [ ] DevTest live-IAP prerequisite: paid item remains unsubmitted; no IAP-only submission exception assumed.
+- [ ] Production purchase/restore, Amazon signing/DRM and remaining final release reviews.
+
+See PRODUCTION_STORE_VALIDATION.md. No app/IAP submission or production transaction occurred.

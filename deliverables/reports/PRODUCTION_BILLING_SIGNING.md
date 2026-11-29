@@ -58,3 +58,8 @@ Amazon draft binary upload was attempted through the existing console workflow, 
 2. Complete paid-item localization, reviewed launch translations, publisher declarations, vendor/privacy review, outstanding VoiceView listening/TalkBack and broader device checks from RELEASE_READINESS.md.
 3. Review capacity/abuse controls and recoverable secret ownership. No paid Cloudflare plan was created; quotas are shared across the owner's Workers. Approximate per-account limits are not a strict global abuse cap.
 4. Review the exact Amazon-processed candidate and matching assets/metadata. Submit only after every required gate passes.
+
+
+## Subsequent draft retry
+
+The next retry identified the Server Busy recovery form as an Amazon CAPTCHA, not merely a service outage. Candidate alignment and four live HTTPS rejection checks pass. Production purchase/restore and Amazon signing remain blocked by console access and the DevTest live-IAP prerequisite. See [retry evidence and required sequence](PRODUCTION_STORE_VALIDATION.md). No submission occurred.
