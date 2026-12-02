@@ -112,11 +112,16 @@
   "screenshots": {
     "finalApi36Captures": 18,
     "layoutRepeatCaptures": 13,
-    "physicalFireCaptures": 8,
+    "physicalFireCaptures": 4,
     "normalStorePostersIntegrityChecked": 192,
     "normalStoreLocales": 24,
     "normalStorePostersRegeneratedThisCheckpoint": false,
-    "editorialApproval": false
+    "editorialApproval": false,
+    "physicalFireCaptureFilesStored": 8,
+    "physicalFireUniqueImages": 4,
+    "duplicatePhysicalCaptureFilesAreByteIdentical": true,
+    "finalPhysicalCaptureDirectory": "fire-captures/android16-snapshot-fixed",
+    "earlierRepeatedPhysicalCaptureDirectory": "fire-captures/en-GB"
   },
   "production": {
     "package": "com.shiftrovia.app",
