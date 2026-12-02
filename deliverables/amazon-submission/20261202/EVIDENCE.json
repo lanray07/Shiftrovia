@@ -1,0 +1,64 @@
+{
+  "date": "2026-12-02",
+  "appStatusObserved": "Submitted",
+  "iapStatusObserved": "Approved",
+  "iapSku": "shiftrovia_premium_lifetime",
+  "basePriceGBP": "4.99",
+  "version": "0.4.4",
+  "versionCode": 8,
+  "releaseId": "amzn1.devportal.apprelease.f5a1f0ff226f4d7e95b34c8ed767a782",
+  "candidateSha256": "47d1e59568220cdf94947210d804840978aabd2d9762d6eb14135fb34d007f96",
+  "observationMethod": "Authenticated Amazon console UI via built-in browser; release-tracks Submitted row and IAP dashboard Approved row",
+  "userAuthorization": "finish up and submit",
+  "exportDeclarationConfirmedByOwnerAtActionTime": true,
+  "rolloutPercentage": 100,
+  "publishingDateSpecified": false,
+  "reviewerInstructionsCharacters": 927,
+  "reviewerInstructionsSavedIndicatorObserved": true,
+  "freshChecks": [
+    {
+      "command": [
+        "python",
+        "tools/production_release.py",
+        "preflight",
+        "--config",
+        "production/release.json"
+      ],
+      "exitCode": 0,
+      "output": "public-preflight.txt"
+    },
+    {
+      "command": [
+        "python",
+        "tools/check_production_verifier.py",
+        "--config",
+        "production/release.json",
+        "--output",
+        "D:\\App Projects\\Shiftrovia\\deliverables\\amazon-submission\\20261202\\https-rejection-checks.json"
+      ],
+      "exitCode": 0,
+      "output": "https-check-command.txt"
+    },
+    {
+      "command": [
+        "python",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "tools",
+        "-p",
+        "test_production_release.py"
+      ],
+      "exitCode": 0,
+      "output": "release-tool-tests.txt"
+    }
+  ],
+  "productionPaidReceiptVerified": false,
+  "amazonDistributedSigningVerified": false,
+  "newSigningKeyCreated": false,
+  "devTestRegistered": false,
+  "testersAdded": false,
+  "primaryFireAppModified": false,
+  "allAcceptanceCriteriaComplete": false
+}

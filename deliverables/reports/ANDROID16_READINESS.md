@@ -1,5 +1,7 @@
 # Android 16 runtime validation — 2 December 2026
 
+> **Current status — 2 December 2026:** App **Submitted**; commercial Premium IAP **Approved**. The owner authorized submission and separately confirmed the export declaration. Earlier hold/unsubmitted statements below are historical. Production purchase/restore and Amazon-distributed signing remain unverified. See [submission record and remaining work](AMAZON_SUBMISSION.md).
+
 **The emulator boot blocker is resolved. The commercial release remains BLOCKED; app and IAP stay unsubmitted.** [Exact artifacts, results and source fingerprints](../android16-runtime/20261202/EVIDENCE.json).
 
 ## Implemented and reproduced

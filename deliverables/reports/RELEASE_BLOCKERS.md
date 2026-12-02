@@ -1,5 +1,7 @@
 # Remaining release blockers — 2 December 2026
 
+> **Current status — 2 December 2026:** App **Submitted**; commercial Premium IAP **Approved**. The owner authorized submission and separately confirmed the export declaration. Earlier hold/unsubmitted statements below are historical. Production purchase/restore and Amazon-distributed signing remain unverified. See [submission record and remaining work](AMAZON_SUBMISSION.md).
+
 Latest checkpoint — 2 December 2026: [Android 16 runtime validation](ANDROID16_READINESS.md). WHPX boots API 36; notification, dialog/IME and dashboard snapshot defects are fixed. 33 Android 16 and 25 Fire checks pass, with 3 fresh authentic SDK sandbox restore checks and a clean layout repeat. Compile/target SDK are now 36 (min 26). The saved Amazon download matches the candidate and its API warning is gone. App and IAP remain unsubmitted. Earlier checkpoints below are historical.
 
 **BLOCKED. Keep both app and IAP unsubmitted.** The latest owner instruction is unchanged. This checkpoint resolves scoped Android 16 boot, notification and dialog defects; it does not certify production purchases, Amazon distribution signing, legal declarations or all device/language combinations.

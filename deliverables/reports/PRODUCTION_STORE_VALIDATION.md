@@ -1,5 +1,7 @@
 # Production store validation retry — 29 November 2026
 
+> **Current status — 2 December 2026:** App **Submitted**; commercial Premium IAP **Approved**. The owner authorized submission and separately confirmed the export declaration. Earlier hold/unsubmitted statements below are historical. Production purchase/restore and Amazon-distributed signing remain unverified. See [submission record and remaining work](AMAZON_SUBMISSION.md).
+
 Latest checkpoint: [release blocker fixes and owner actions](RELEASE_BLOCKERS.md). The deletion fix and candidate replacement status supersede the earlier binary/source checkpoint below. App and IAP remain unsubmitted.
 
 Latest update: [successful draft ingestion](AMAZON_DRAFT_INGESTION.md) supersedes earlier access/upload and IAP-localization blockers. App and IAP remain unsubmitted by explicit owner instruction. Production paid receipt/restore and distribution signing are still unverified. Historical results below are retained.

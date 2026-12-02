@@ -1,0 +1,31 @@
+{
+  "httpsReadinessVerified": true,
+  "checks": [
+    {
+      "case": "invalid_receipt",
+      "status": 403,
+      "error": "receipt_not_verified",
+      "passed": true
+    },
+    {
+      "case": "malformed_json",
+      "status": 400,
+      "error": "invalid_request",
+      "passed": true
+    },
+    {
+      "case": "wrong_media",
+      "status": 415,
+      "error": "json_required",
+      "passed": true
+    },
+    {
+      "case": "oversized",
+      "status": 413,
+      "error": "request_too_large",
+      "passed": true
+    }
+  ],
+  "passed": true,
+  "validPaidReceiptVerified": false
+}

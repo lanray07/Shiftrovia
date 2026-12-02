@@ -1,6 +1,6 @@
 # Shiftrovia privacy notice
 
-Updated 29 November 2026. This notice describes the current development build and prepared production configuration. Store declarations, publisher details and third-party SDK disclosures require final review before distribution.
+Updated 2 December 2026. This notice describes Shiftrovia's current implementation and production configuration. The app has been submitted to Amazon for review. Submission does not establish store approval or completion of every production/device validation; see the release checklist for remaining reviews.
 
 ## Work records and settings
 
@@ -22,7 +22,7 @@ On the Fire KFTRWI / Android 9 configuration checked on 28 November 2026, no com
 
 Further checks recorded no increase in the app's or tested speech providers' Android UID network counters during short idle, fictional-speech and post-test windows. Some UIDs had no accounting history. These aggregate observations do not inspect network payloads, service-to-service traffic, later activity or retention. Speech-provider privacy terms still apply when using an offline voice.
 
-Optional Amazon purchase/restore support, when commercially configured, uses Amazon and a receipt-verification service hosted on Cloudflare Workers. The approved product is a one-time Premium entitlement; the Amazon draft remains unsubmitted. Ordinary development builds keep commercial billing disabled. The prepared production verifier receives the Amazon user and receipt identifiers over HTTPS and sends them to Amazon's Receipt Verification Service. Shift, salary, payslip and document contents are not sent to the verifier.
+Optional Amazon purchase/restore support, when commercially configured, uses Amazon and a receipt-verification service hosted on Cloudflare Workers. Amazon approved the £4.99 base-price, one-time Premium entitlement on 2 December 2026. Ordinary development builds keep commercial billing disabled. The production verifier receives the Amazon user and receipt identifiers over HTTPS and sends them to Amazon's Receipt Verification Service. Shift, salary, payslip and document contents are not sent to the verifier.
 
 The verifier returns a signed entitlement assertion containing hashes of those identifiers, product identity, access status and validity times. The app retains verified purchase proofs locally. The verifier has no application receipt database and its code does not log request bodies, identifiers or Amazon verification URLs. Worker observability is disabled. Cloudflare still handles requests and infrastructure metadata under its own service practices; this is not a claim that third parties retain no data. Approximate rate-limit counters use a hash of the Amazon account identifier and apply separately in each Cloudflare location. Amazon, Cloudflare and installed speech providers have their own terms and data practices. Production purchase/restore and final vendor/privacy review remain release requirements.
 
