@@ -1,5 +1,7 @@
 # Privacy and security implementation review
 
+Latest checkpoint — 2 December 2026: [Android 16 preparation and full-app UI validation](ANDROID16_READINESS.md). Twenty Fire cases pass, including deletion Cancel/Confirm and fixed Help/Home Back dispatch. The QA APK targets 36 on an API 28 device; Android 16 runtime validation is still blocked. Default production target remains 35. App and IAP remain unsubmitted. Earlier checkpoints below are historical.
+
 ## Current scoped update — 29 November 2026
 
 A reproduced deletion defect is fixed: shift/pay notification cleanup now runs and alarm cancellation reads database identities before erasure. Twelve isolated native deletion/reminder/backup/persistence cases pass, including cleared document files/key and local cached proof. Full confirmation/cancel UI, device credential/lifecycle, provider retention and legal review remain open. No primary records or store purchases were changed. See [current evidence and owner actions](RELEASE_BLOCKERS.md).

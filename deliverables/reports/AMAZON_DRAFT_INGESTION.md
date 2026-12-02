@@ -1,5 +1,7 @@
 # Amazon draft ingestion — 29 November 2026
 
+Latest checkpoint — 2 December 2026: [Android 16 preparation and full-app UI validation](ANDROID16_READINESS.md). Twenty Fire cases pass, including deletion Cancel/Confirm and fixed Help/Home Back dispatch. The QA APK targets 36 on an API 28 device; Android 16 runtime validation is still blocked. Default production target remains 35. App and IAP remain unsubmitted. Earlier checkpoints below are historical.
+
 Latest checkpoint: [release blocker fixes and owner actions](RELEASE_BLOCKERS.md). The deletion fix and candidate replacement status supersede the earlier binary/source checkpoint below. App and IAP remain unsubmitted.
 
 **Draft upload complete; release BLOCKED. App and IAP remain unsubmitted.** The owner explicitly declined IAP-only submission for testing. No purchase, tester/certificate registration, export attestation or submission occurred. [Recorded evidence](../amazon-draft-upload/20261129/EVIDENCE.json).

@@ -1,0 +1,14 @@
+{
+  "package": "com.shiftrovia.app",
+  "signingMode": "amazon-managed-upload",
+  "certificateSha256": null,
+  "apkSha256": "0e650545dd171898b95f22d9832180d49057a8faa752d76cee93b95f40f9aff2",
+  "signatureV2Verified": false,
+  "amazonDistributionSignatureVerified": false,
+  "debuggable": false,
+  "testOnly": false,
+  "billingConfigured": true,
+  "sandboxTrustPresent": false,
+  "productionBillingLiveReceiptVerified": false,
+  "submitted": false
+}

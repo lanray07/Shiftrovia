@@ -1,0 +1,58 @@
+INSTRUMENTATION_STATUS: class=com.shiftrovia.app.PlatformNavigationTest
+INSTRUMENTATION_STATUS: current=1
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=2
+INSTRUMENTATION_STATUS: stream=
+com.shiftrovia.app.PlatformNavigationTest:
+INSTRUMENTATION_STATUS: test=systemBackClosesHelpThenReturnsToHomeWithoutFinishing
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.shiftrovia.app.PlatformNavigationTest
+INSTRUMENTATION_STATUS: current=1
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=2
+INSTRUMENTATION_STATUS: stack=java.lang.AssertionError: Back closes the help page instead of finishing the activity expected:<RESUMED> but was:<STARTED>
+	at org.junit.Assert.fail(Assert.java:89)
+	at org.junit.Assert.failNotEquals(Assert.java:835)
+	at org.junit.Assert.assertEquals(Assert.java:120)
+	at com.shiftrovia.app.PlatformNavigationTest.systemBackClosesHelpThenReturnsToHomeWithoutFinishing(PlatformNavigationTest.kt:65)
+
+INSTRUMENTATION_STATUS: stream=
+Error in systemBackClosesHelpThenReturnsToHomeWithoutFinishing(com.shiftrovia.app.PlatformNavigationTest):
+java.lang.AssertionError: Back closes the help page instead of finishing the activity expected:<RESUMED> but was:<STARTED>
+	at org.junit.Assert.fail(Assert.java:89)
+	at org.junit.Assert.failNotEquals(Assert.java:835)
+	at org.junit.Assert.assertEquals(Assert.java:120)
+	at com.shiftrovia.app.PlatformNavigationTest.systemBackClosesHelpThenReturnsToHomeWithoutFinishing(PlatformNavigationTest.kt:65)
+
+INSTRUMENTATION_STATUS: test=systemBackClosesHelpThenReturnsToHomeWithoutFinishing
+INSTRUMENTATION_STATUS_CODE: -2
+INSTRUMENTATION_STATUS: class=com.shiftrovia.app.PlatformNavigationTest
+INSTRUMENTATION_STATUS: current=2
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=2
+INSTRUMENTATION_STATUS: stream=
+INSTRUMENTATION_STATUS: test=deletionCancelRetainsRecordsAndConfirmSurvivesRelaunch
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.shiftrovia.app.PlatformNavigationTest
+INSTRUMENTATION_STATUS: current=2
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=2
+INSTRUMENTATION_STATUS: stream=.
+INSTRUMENTATION_STATUS: test=deletionCancelRetainsRecordsAndConfirmSurvivesRelaunch
+INSTRUMENTATION_STATUS_CODE: 0
+INSTRUMENTATION_RESULT: stream=
+
+Time: 9.939
+There was 1 failure:
+1) systemBackClosesHelpThenReturnsToHomeWithoutFinishing(com.shiftrovia.app.PlatformNavigationTest)
+java.lang.AssertionError: Back closes the help page instead of finishing the activity expected:<RESUMED> but was:<STARTED>
+	at org.junit.Assert.fail(Assert.java:89)
+	at org.junit.Assert.failNotEquals(Assert.java:835)
+	at org.junit.Assert.assertEquals(Assert.java:120)
+	at com.shiftrovia.app.PlatformNavigationTest.systemBackClosesHelpThenReturnsToHomeWithoutFinishing(PlatformNavigationTest.kt:65)
+
+FAILURES!!!
+Tests run: 2,  Failures: 1
+
+
+INSTRUMENTATION_CODE: -1

@@ -1,5 +1,7 @@
 # Screen-reader and keyboard development review — 0.4.4
 
+Latest checkpoint — 2 December 2026: [Android 16 preparation and full-app UI validation](ANDROID16_READINESS.md). Twenty Fire cases pass, including deletion Cancel/Confirm and fixed Help/Home Back dispatch. The QA APK targets 36 on an API 28 device; Android 16 runtime validation is still blocked. Default production target remains 35. App and IAP remain unsubmitted. Earlier checkpoints below are historical.
+
 No submission or publication. This document records scoped engineering evidence, not accessibility certification.
 
 ## Implemented

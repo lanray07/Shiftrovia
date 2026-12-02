@@ -1,0 +1,8 @@
+api36-persistent.log: INFO         | Android emulator version 37.3.10.0 (build_id 16970787) (CL:N/A)
+api36-persistent.log: ERROR        | Software CPU emulation (-accel off) is not supported. A hardware CPU accelerator is required (or set ANDROID_I_WANT_MY_TCG=yes to force TCG software emulation).
+api36-tcg.log: INFO         | Android emulator version 37.3.10.0 (build_id 16970787) (CL:N/A)
+api36-tcg.log: WARNING      | x86_64 emulation may not work without hardware acceleration!
+api36-tcg.log: DEBUG   | Starting QEMU main loop
+api36-tcg-no-vulkan.log: INFO         | Android emulator version 37.3.10.0 (build_id 16970787) (CL:N/A)
+api36-tcg-no-vulkan.log: WARNING      | x86_64 emulation may not work without hardware acceleration!
+api36-tcg-no-vulkan.log: DEBUG   | Starting QEMU main loop

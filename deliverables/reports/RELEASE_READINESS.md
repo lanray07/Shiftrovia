@@ -1,8 +1,14 @@
 # Shiftrovia 0.4.4 — development delivery
 
-Date: 29 November 2026. **Overall release status: BLOCKED.** Cloudflare production verifier deployed and Amazon paid-item draft saved; no app/IAP submission or publication. Amazon-managed upload signing is selected. See [current production billing/signing evidence](PRODUCTION_BILLING_SIGNING.md). Earlier baseline results below remain historical unless superseded here.
+Date: 2 December 2026. **Overall release status: BLOCKED.** Cloudflare production verifier deployed and Amazon paid-item draft saved; no app/IAP submission or publication. Amazon-managed upload signing is selected. See [current production billing/signing evidence](PRODUCTION_BILLING_SIGNING.md). Earlier baseline results below remain historical unless superseded here.
 
-## Latest release-blocker validation
+## Latest platform and UI validation — 2 December 2026
+
+Fixed the reproduced Help/Home Back-dispatch defect. The full deletion Cancel/Confirm/relaunch journey passes. Twenty native checks pass on Fire API 28 with an isolated compile/target API 36 QA APK, alongside 31 app JVM and 36 Python tests; lint has zero errors, 145 warnings and one informational finding. The SDK/image are installed, but software emulation did not boot and one probe returned Windows status 0xC0000005. Android 16 native/gesture compatibility remains unverified. Default production target stays 35 and API 36 commercial activation is explicitly rejected pending runtime validation. No layout/text changed or screenshots regenerated.
+
+[Current scoped evidence, remaining engineering work and owner acceleration/device action](ANDROID16_READINESS.md). App and IAP stay unsubmitted; production paid receipt/restore, Amazon distribution signing, export compliance and publisher/language reviews remain open. Older results below are historical.
+
+## Earlier deletion checkpoint — 29 November 2026
 
 A real Fire deletion defect was reproduced and fixed: posted shift/pay notifications remained after local deletion, and alarm cancellation relied on UI state. The fixed path cancels posted reminders and reads persisted alarm identities before erasing records. All 12 scoped native deletion/reminder/backup/persistence cases pass. App unit tests: 31 executed and passed; unchanged core: 153 passing results reused (UP-TO-DATE). Python 36, backend 29 and four fresh live HTTPS rejection cases pass. Lint has zero errors, 145 warnings and one informational finding. Primary Fire APK/routing/reverse mappings are preserved and isolated packages removed.
 

@@ -10,6 +10,7 @@ import android.graphics.pdf.PdfRenderer
 import android.os.ParcelFileDescriptor
 import android.speech.RecognizerIntent
 import androidx.activity.compose.rememberLauncherForActivityResult
+import androidx.activity.compose.BackHandler
 import androidx.activity.compose.LocalActivityResultRegistryOwner
 import androidx.activity.result.ActivityResultRegistryOwner
 import androidx.activity.result.contract.ActivityResultContracts
@@ -145,6 +146,16 @@ private val statusLabels = mapOf(ComparisonStatus.MATCH to R.string.match, Compa
             var setup by rememberSaveable { mutableStateOf(false) };var help by rememberSaveable{mutableStateOf(false)}
             LaunchedEffect(state.loaded){if(state.loaded && state.employers.isEmpty() && !devicePreferences.getBoolean("setup_complete",false))setup=true}
             fun finishSetup(){devicePreferences.edit().putBoolean("setup_complete",true).apply();setup=false}
+
+            BackHandler(enabled=setup || help || planning || detail!=null || tab!=0) {
+                when {
+                    setup -> setup=false
+                    help -> help=false
+                    planning -> planning=false
+                    detail!=null -> detail=null
+                    else -> tab=0
+                }
+            }
 
             val pageScroll=rememberScrollState()
             LaunchedEffect(tab,detail?.id,planning,tag,setup,help){pageScroll.scrollTo(0)}

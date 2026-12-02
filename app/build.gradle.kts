@@ -19,6 +19,11 @@ val ownerSigning = providers.gradleProperty("signRelease").orNull == "true"
 val amazonManagedUpload = providers.gradleProperty("amazonManagedUpload").orNull == "true"
 require(!(ownerSigning&&amazonManagedUpload)){"Choose either owner signing or an unsigned Amazon-managed upload"}
 val productionBilling = providers.gradleProperty("productionBilling").orNull == "true"
+// Opt-in validation builds only; keep the uploaded production target unchanged.
+val api36Candidate=providers.gradleProperty("api36Candidate").orNull
+require(api36Candidate in listOf(null,"true","false")){"api36Candidate must be true or false"}
+require(!(productionBilling && api36Candidate=="true")){"API 36 production billing awaits Android 16 runtime validation"}
+val validationSdk=if(api36Candidate=="true")36 else 35
 // Approved feature mapping is implemented; core and isolated Fire access-policy checks pass.
 val commercialFeatureGatesImplemented=true
 abstract class ReleaseBuildFeatures { @get:Inject abstract val features:BuildFeatures }
@@ -69,11 +74,11 @@ if(productionBilling){
 }else require(productionSku.isEmpty()&&productionUrl.isEmpty()&&productionAssets==null){"Billing properties require the explicit productionBilling release path"}
 android {
     namespace = "com.shiftrovia.app"
-    compileSdk = 35
+    compileSdk = validationSdk
     defaultConfig {
         applicationId = "com.shiftrovia.app"
         minSdk = 26
-        targetSdk = 35
+        targetSdk = validationSdk
         versionCode = 8
         versionName = "0.4.4"
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"

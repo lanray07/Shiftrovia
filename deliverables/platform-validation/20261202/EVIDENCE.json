@@ -1,0 +1,96 @@
+{
+  "schema": 1,
+  "recordedAtUtc": "2026-12-02T11:53:34.596011+00:00",
+  "baselineCommit": "b7a241d3838e3d73c8b5d7e2bc7e7a7fe3bae9b2",
+  "sourceHashes": "tested-source-hashes.json",
+  "nativeRed": {
+    "tests": 2,
+    "failures": 1,
+    "deletionUiPassed": true,
+    "failure": "Back from Help left Activity STARTED instead of RESUMED"
+  },
+  "nativeGreen": {
+    "tests": 20,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "seconds": 53.332,
+    "device": "KFTRWI",
+    "deviceApi": 28,
+    "apkCompileSdk": 36,
+    "apkTargetSdk": 36,
+    "package": "com.shiftrovia.app.sandbox",
+    "billingAssetsIncluded": false,
+    "storeListenerConfigured": false,
+    "deletionCancelConfirmRelaunchPassed": true,
+    "activityBackDispatcherPassed": true,
+    "android16GestureBackVerified": false,
+    "keyboardAccessibilityCases": 6
+  },
+  "appUnitTests": {
+    "tests": 31,
+    "failures": 0,
+    "execution": "testDebugUnitTest under API36 candidate configuration"
+  },
+  "python": {
+    "tests": 36,
+    "failures": 0
+  },
+  "lint": {
+    "errors": 0,
+    "warnings": 145,
+    "information": 1
+  },
+  "emulator": {
+    "version": "37.3.10.0",
+    "imageApi": 36,
+    "imageRevision": 2,
+    "hypervisorUsable": false,
+    "softwareOptInRequired": true,
+    "softwareGraphicsProbeExitCode": -1073741819,
+    "softwareGraphicsProbeWindowsStatus": "0xC0000005",
+    "adbReady": false,
+    "androidBootVerified": false,
+    "guestTestsExecuted": 0,
+    "rawLogsKeptLocal": true,
+    "osFeaturesOrDriversChanged": false,
+    "allTaskEmulatorProcessesStopped": true
+  },
+  "api36CommercialGuardVerified": true,
+  "productionTargetSdk": 35,
+  "productionAndroid16CompatibilityVerified": false,
+  "appSubmitted": false,
+  "iapSubmitted": false,
+  "productionPurchaseOrRestoreExecuted": false,
+  "amazonDistributionSignatureVerified": false,
+  "draftReplacementVerified": true,
+  "screenshotsRegenerated": false,
+  "screenshotsReason": "No visible layout, text or poster journey changed; root Back behavior only.",
+  "productionCandidate": {
+    "file": "shiftrovia-0.4.4-navigation-fix-amazon-upload-unsigned.apk",
+    "sha256": "0e650545dd171898b95f22d9832180d49057a8faa752d76cee93b95f40f9aff2",
+    "targetSdk": 35,
+    "minSdk": 26,
+    "publicKeysAndBillingConfigurationVerified": true,
+    "zipAlignmentVerified": true,
+    "unsignedAmazonManagedUpload": true,
+    "sandboxTrustPresent": false
+  },
+  "draftPersistedAfterReload": true,
+  "draftDownloadMatchesCandidate": true,
+  "draftDownloadSha256": "0e650545dd171898b95f22d9832180d49057a8faa752d76cee93b95f40f9aff2",
+  "amazonManifest": {
+    "package": "com.shiftrovia.app",
+    "versionName": "0.4.4",
+    "versionCode": 8,
+    "minSdk": 26,
+    "targetSdk": 35,
+    "fireTabletsSelected": 12,
+    "fireTvSelected": 0,
+    "automotiveSelected": 0,
+    "drmApplied": false,
+    "targetApiWarningRemains": true
+  },
+  "exportComplianceAccepted": false,
+  "reviewerInstructionsPersisted": false
+}

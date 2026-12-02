@@ -1,8 +1,10 @@
-# Remaining release blockers — 29 November 2026
+# Remaining release blockers — 2 December 2026
+
+Latest checkpoint — 2 December 2026: [Android 16 preparation and full-app UI validation](ANDROID16_READINESS.md). Twenty Fire cases pass, including deletion Cancel/Confirm and fixed Help/Home Back dispatch. The QA APK targets 36 on an API 28 device; Android 16 runtime validation is still blocked. Default production target remains 35. App and IAP remain unsubmitted. Earlier checkpoints below are historical.
 
 **BLOCKED. Keep both app and IAP unsubmitted.** The latest owner instruction is unchanged. This checkpoint fixes a reproduced local-deletion defect; it does not certify production purchases, Amazon distribution signing, legal declarations or all device/language combinations.
 
-## Fixed and tested
+## Earlier deletion checkpoint — 29 November 2026
 
 Deletion previously removed local records, encrypted attachments/key and cached receipt proofs but left posted shift/pay reminders visible. A real isolated Fire regression failed after a 15-second wait for notification removal. The fixed path cancels all three posted reminder kinds and reads persisted shift/pay identities inside the database transaction before erasing them, so alarm cleanup does not depend on a UI flow subscriber.
 
@@ -39,7 +41,7 @@ A second reviewer-instruction attempt used native paste (1,036 characters) and b
 - Production-service purchase/restore, paid receipt, cancellation/refund and authentic failure behavior. Amazon [DevTest prerequisites](https://developer.amazon.com/docs/app-testing/get-started-appstore-devtest-iap) require a submitted/live IAP; these cannot be completed while the paid item remains a draft. App Tester results remain distinct.
 - Obtain and verify an authentic Amazon-distributed signed binary against the recorded account fingerprint. The prior console download is the original unsigned upload, not an Amazon-signed artifact.
 - Android 16/API 36 migration and runtime validation before enabling the new Alexa devices. The currently observed API warning is consistent with target 35 versus newer API 36 hardware. [Amazon device/API rules](https://developer.amazon.com/docs/app-submission/device-filtering-and-compatibility) and [Android 16 behavior changes](https://developer.android.com/about/versions/16/behavior-changes-16) require further testing; the target is unchanged and no compatibility claim was expanded. The exact unconfirmed ATTQWI public-model mapping stays open.
-- Complete deletion confirmation/cancel UI, app-lock credentials/lifecycle, physical notification permission/denial, screen-reader listening, voice-provider retention/network and broader layout/device reviews from the master checklist. These are not all tasks for the owner; engineering continues when the relevant test environment is available.
+- Complete app-lock credentials/lifecycle, physical notification permission/denial, screen-reader listening, voice-provider retention/network and broader layout/device reviews from the master checklist. These are not all tasks for the owner; engineering continues when the relevant test environment is available.
 - Persist the prepared reviewer instructions through a supported draft-save path. Previous reload emptied the field; submission or export acceptance must not be used to force saving.
 
 Submission conditions are not met. Do not click Submit IAP or Submit for Review.
