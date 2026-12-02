@@ -4,7 +4,7 @@ Native Kotlin / Jetpack Compose application for private shift records and eviden
 
 ## Run
 
-Requires JDK 17 and Android SDK platform 35 / build tools 35.0.0. Create `local.properties` containing `sdk.dir=/absolute/path/to/Android/Sdk` (on Windows, forward slashes work). No API keys are required. See `.env.example`.
+Requires JDK 17 and Android SDK platform 36 / build tools 36.0.0. Create `local.properties` containing `sdk.dir=/absolute/path/to/Android/Sdk` (on Windows, forward slashes work). No API keys are required. See `.env.example`.
 
 Source is pushed to https://github.com/lanray07/Shiftrovia. Pushing source does not publish an app or submit it to a store. This workspace filesystem does not record ownership, so Git may require a command-scoped trust setting, for example `git -c safe.directory="D:/App Projects/Shiftrovia" status`. No global Git trust settings were changed.
 
@@ -17,7 +17,7 @@ adb install -r app/build/outputs/apk/debug/app-debug.apk
 
 Default release builds are **unsigned and billing-disabled**. The approved production configuration uses Amazon-managed upload signing; Amazon applies its distribution signature to uploaded APKs. Optional local owner signing requires a verified release identity outside Git. Never use a debug key or an unrelated application’s key for a commercial upload. See [production billing and signing](deliverables/reports/PRODUCTION_BILLING_SIGNING.md) for the tested process and remaining release gates.
 
-Instrumentation must run only on an isolated QA installation/device: its fictional UI fixture deletes the target app's records. GitHub Actions runs actual Android API 30 emulator tests using KVM, with native screenshots and JUnit artifacts. Physical Fire hardware is not yet verified. The local Windows software emulator exits with a native access violation; see the device report.
+Instrumentation must run only on an isolated QA installation/device: its fictional UI fixture deletes the target app's records. Physical Fire checks and an accelerated Android 16 emulator are now available locally. GitHub Actions is disabled for the account; earlier API 30 CI evidence is historical. See [current platform validation and limits](deliverables/reports/ANDROID16_READINESS.md) for actual results, artifact identities and outstanding release gates.
 
 ## Modules
 

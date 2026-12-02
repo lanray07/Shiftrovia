@@ -9,6 +9,7 @@ import java.time.format.DateTimeFormatter
 import java.time.format.FormatStyle
 import com.shiftrovia.app.R
 import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.platform.LocalConfiguration
 
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable fun DateField(label: Int, value: String, change: (String) -> Unit) {
@@ -23,6 +24,7 @@ import androidx.compose.ui.platform.LocalContext
 
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable fun DateTimeField(label:Int,value:String,zone:String,change:(String)->Unit) {
+    val configuration=LocalConfiguration.current
     val context=LocalContext.current;val activity=LocalHostActivity.current;val clock=LocalDisplayPreferences.current.clock;val use24=clock=="24" || clock=="device"&&android.text.format.DateFormat.is24HourFormat(context)
     val parsed=runCatching{OffsetDateTime.parse(value)}.getOrNull()
     val initial=parsed?.toLocalDateTime() ?: LocalDateTime.now().withSecond(0).withNano(0)
@@ -36,7 +38,7 @@ import androidx.compose.ui.platform.LocalContext
             open=false
             if(date!=null&&activity!=null) {
                 val theme=android.view.ContextThemeWrapper(activity,android.R.style.Theme_Material_Light_Dialog_Alert)
-                theme.applyOverrideConfiguration(android.content.res.Configuration(context.resources.configuration))
+                theme.applyOverrideConfiguration(android.content.res.Configuration(configuration))
                 android.app.TimePickerDialog(theme,{_,hour,minute->candidate=date.atTime(hour,minute)},initial.hour,initial.minute,use24).show()
             }
         }){Text(tr(android.R.string.ok))}},dismissButton={TextButton({open=false}){Text(tr(R.string.cancel))}}){AppLanguageContent { DatePicker(picker) }}

@@ -30,10 +30,15 @@ class AccessibilityLayoutTest {
     private fun shell(command:String):String = instrumentation.uiAutomation.executeShellCommand(command).use { fd -> java.io.FileInputStream(fd.fileDescriptor).use { String(it.readBytes()).trim() } }
     private var originalFont="1.0"
     private var originalSize:String?=null
+    private var originalAutoRotate=0
+    private var originalUserRotation=0
     @Before fun rememberDisplaySettings() {
         Assume.assumeTrue("Display override matrix is restricted to an isolated emulator",android.os.Build.HARDWARE in listOf("ranchu","goldfish"))
+        check(BuildConfig.DEBUG && context.packageName in listOf("com.shiftrovia.app.sandbox","com.shiftrovia.app"))
         originalFont=shell("settings get system font_scale").takeIf{it.toFloatOrNull()!=null} ?: "1.0"
         originalSize=Regex("Override size: (\\d+x\\d+)").find(shell("wm size"))?.groupValues?.get(1)
+        originalAutoRotate=shell("settings get system accelerometer_rotation").toIntOrNull() ?: 0
+        originalUserRotation=shell("settings get system user_rotation").toIntOrNull() ?: 0
     }
     private fun fixture():ShiftroviaDatabase {
         WorkloadOptions.preferences(context).edit().clear().putBoolean("setup_complete",true).commit()
@@ -60,7 +65,15 @@ class AccessibilityLayoutTest {
     }
     private fun click(text:String) { compose.onNodeWithText(text).performScrollTo().performSemanticsAction(SemanticsActions.OnClick){assertTrue(it())} }
     private fun rotate(scenario:ActivityScenario<MainActivity>,portrait:Boolean) {
-        scenario.onActivity{it.requestedOrientation=if(portrait)ActivityInfo.SCREEN_ORIENTATION_PORTRAIT else ActivityInfo.SCREEN_ORIENTATION_LANDSCAPE}
+        var naturalPortrait=true
+        scenario.onActivity{
+            it.requestedOrientation=ActivityInfo.SCREEN_ORIENTATION_UNSPECIFIED
+            val display=it.windowManager.defaultDisplay
+            val size=android.graphics.Point();display.getRealSize(size)
+            naturalPortrait=if(display.rotation%2==0)size.x<size.y else size.y<size.x
+        }
+        // API36 ignores app orientation restrictions on large screens. Rotate the device itself.
+        assertTrue(instrumentation.uiAutomation.setRotation(if(portrait==naturalPortrait)android.app.UiAutomation.ROTATION_FREEZE_0 else android.app.UiAutomation.ROTATION_FREEZE_90))
         compose.waitUntil(15000){var ready=false;scenario.onActivity{ready=it.resources.configuration.orientation==if(portrait)Configuration.ORIENTATION_PORTRAIT else Configuration.ORIENTATION_LANDSCAPE};ready}
         compose.waitForIdle()
     }
@@ -78,6 +91,8 @@ class AccessibilityLayoutTest {
     }
 
     private fun reset() {
+        instrumentation.uiAutomation.setRotation(android.app.UiAutomation.ROTATION_UNFREEZE)
+        shell("settings put system accelerometer_rotation $originalAutoRotate");shell("settings put system user_rotation $originalUserRotation")
         shell("settings put system font_scale $originalFont");shell("wm size ${originalSize ?: "reset"}")
         ActivityScenario.launch(MainActivity::class.java).use { scenario ->
             scenario.onActivity{ViewModelProvider(it)[AppModel::class.java].locale("en-GB")}
@@ -110,6 +125,8 @@ class AccessibilityLayoutTest {
                     }
                     click(strings.getString(R.string.back))
                     navigate(1)
+                    // Bring the grid through the outer vertical viewport before its inner horizontal scroll.
+                    compose.onNodeWithTag("page:scroll").performScrollToNode(hasTestTag("calendar:day:1"))
                     val day=compose.onNodeWithTag("calendar:day:1").performScrollTo().assertIsDisplayed()
                     day.assert(SemanticsMatcher.expectValue(SemanticsProperties.Role,Role.Button))
                     val bounds=day.fetchSemanticsNode().boundsInRoot
@@ -128,7 +145,12 @@ class AccessibilityLayoutTest {
         try {
             shell("wm size 540x960");shell("settings put system font_scale 2.0")
             ActivityScenario.launch(MainActivity::class.java).use { scenario ->
-                scenario.onActivity{ViewModelProvider(it)[AppModel::class.java].locale("en-GB")}
+                scenario.onActivity{
+                    val model=ViewModelProvider(it)[AppModel::class.java];model.locale("en-GB")
+                    // Layout-only fixture, never a receipt or production entitlement assertion.
+                    check(!model.billing.state.value.configured)
+                    model.billing.state.value=model.billing.state.value.copy(active=true)
+                }
                 compose.waitUntil(20000){compose.onAllNodesWithTag("locale:en-GB").fetchSemanticsNodes().isNotEmpty()}
                 rotate(scenario,true);click(context.getString(R.string.add_shift))
                 compose.onNodeWithTag("field:hourly_rate").performScrollTo().performTextReplacement("19.75")

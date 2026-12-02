@@ -19,11 +19,6 @@ val ownerSigning = providers.gradleProperty("signRelease").orNull == "true"
 val amazonManagedUpload = providers.gradleProperty("amazonManagedUpload").orNull == "true"
 require(!(ownerSigning&&amazonManagedUpload)){"Choose either owner signing or an unsigned Amazon-managed upload"}
 val productionBilling = providers.gradleProperty("productionBilling").orNull == "true"
-// Opt-in validation builds only; keep the uploaded production target unchanged.
-val api36Candidate=providers.gradleProperty("api36Candidate").orNull
-require(api36Candidate in listOf(null,"true","false")){"api36Candidate must be true or false"}
-require(!(productionBilling && api36Candidate=="true")){"API 36 production billing awaits Android 16 runtime validation"}
-val validationSdk=if(api36Candidate=="true")36 else 35
 // Approved feature mapping is implemented; core and isolated Fire access-policy checks pass.
 val commercialFeatureGatesImplemented=true
 abstract class ReleaseBuildFeatures { @get:Inject abstract val features:BuildFeatures }
@@ -74,11 +69,11 @@ if(productionBilling){
 }else require(productionSku.isEmpty()&&productionUrl.isEmpty()&&productionAssets==null){"Billing properties require the explicit productionBilling release path"}
 android {
     namespace = "com.shiftrovia.app"
-    compileSdk = validationSdk
+    compileSdk = 36
     defaultConfig {
         applicationId = "com.shiftrovia.app"
         minSdk = 26
-        targetSdk = validationSdk
+        targetSdk = 36
         versionCode = 8
         versionName = "0.4.4"
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
@@ -126,7 +121,7 @@ ksp { arg("room.schemaLocation", "$projectDir/schemas") }
 dependencies {
     implementation(project(":core"))
     implementation("com.amazon.device:amazon-appstore-sdk:3.0.9")
-    implementation(platform("androidx.compose:compose-bom:2024.12.01"))
+    implementation(platform("androidx.compose:compose-bom:2025.05.01"))
     implementation("androidx.activity:activity-compose:1.10.1")
     implementation("androidx.compose.material3:material3")
     implementation("androidx.compose.ui:ui-tooling-preview")
@@ -144,7 +139,7 @@ dependencies {
     androidTestImplementation("androidx.test.ext:junit:1.2.1")
     androidTestImplementation("androidx.test:runner:1.6.2")
     androidTestImplementation("androidx.room:room-testing:2.6.1")
-    androidTestImplementation(platform("androidx.compose:compose-bom:2024.12.01"))
+    androidTestImplementation(platform("androidx.compose:compose-bom:2025.05.01"))
     androidTestImplementation("androidx.compose.ui:ui-test-junit4")
     debugImplementation("androidx.compose.ui:ui-test-manifest")
     add("sandboxImplementation", "androidx.compose.ui:ui-test-manifest")

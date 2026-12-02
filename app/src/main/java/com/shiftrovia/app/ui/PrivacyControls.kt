@@ -19,7 +19,7 @@ import com.shiftrovia.app.AppState
     var lead by remember{mutableStateOf(Reminders.leadMinutes(context).toString())};var invalid by remember{mutableStateOf(false)}
     var payday by remember{mutableStateOf(Reminders.option(context,"payday"))};var timesheet by remember{mutableStateOf(Reminders.option(context,"timesheet"))}
     fun refresh(){state.shifts.forEach{if(!Reminders.schedule(context,it))denied=true};state.planning.pay.forEach{if(!Reminders.schedulePay(context,it))denied=true}}
-    fun apply(value:Boolean){enabled=value;Reminders.setEnabled(context,value);refresh()}
+    fun apply(value:Boolean){denied=false;enabled=value;Reminders.setEnabled(context,value);refresh()}
     val permission=rememberLauncherForActivityResult(ActivityResultContracts.RequestPermission()){granted->if(granted)apply(true)else denied=true}
     Panel {
         Text(tr(R.string.reminders),style=MaterialTheme.typography.titleLarge)

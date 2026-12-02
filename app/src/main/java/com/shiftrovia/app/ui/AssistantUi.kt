@@ -10,6 +10,7 @@ import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.platform.LocalConfiguration
 import androidx.compose.ui.platform.LocalFocusManager
 import androidx.compose.ui.platform.LocalSoftwareKeyboardController
 import com.shiftrovia.app.*
@@ -20,7 +21,7 @@ import java.time.*
 import java.util.UUID
 
 @Composable fun AssistantPanel(state:AppState,employer:String,model:AppModel){
-    val context=LocalContext.current;val language=locale();val speechLanguage=context.resources.configuration.locales[0];val activity=LocalHostActivity.current
+    val context=LocalContext.current;val language=locale();val speechLanguage=LocalConfiguration.current.locales[0];val activity=LocalHostActivity.current
     val focus=LocalFocusManager.current;val keyboard=LocalSoftwareKeyboardController.current
     var request by rememberSaveable{mutableStateOf("")};var parsed by remember{mutableStateOf<ShiftDraft?>(null)};var candidate by remember{mutableStateOf<Shift?>(null)};var query by remember{mutableStateOf<AssistantQuery?>(null)};var review by remember{mutableStateOf<Shift?>(null)};var invalid by remember{mutableStateOf(false)};var voiceNotice by remember{mutableStateOf(false)};var voiceError by remember{mutableStateOf(false)}
     val spoken=remember(activity){activity?.let(::SpokenFeedback)};DisposableEffect(spoken){onDispose{spoken?.close()}}

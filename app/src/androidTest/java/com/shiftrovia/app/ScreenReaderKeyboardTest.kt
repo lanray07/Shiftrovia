@@ -70,9 +70,20 @@ class ScreenReaderKeyboardTest {
             }
         }
         tabTo("opener");key(KeyEvent.KEYCODE_ENTER)
+        compose.waitUntil(10000){compose.onAllNodes(SemanticsMatcher.expectValue(SemanticsProperties.PaneTitle,context.getString(R.string.add_employer))).fetchSemanticsNodes().size==1}
         compose.onNode(SemanticsMatcher.expectValue(SemanticsProperties.PaneTitle,context.getString(R.string.add_employer))).assertExists()
         tabTo("field:employer_name")
-        instrumentation.sendStringSync("Fictional keyboard employer");compose.waitForIdle()
+        compose.waitUntil(10000){nodes().any{it.isEditable&&it.isFocused}}
+        compose.waitUntil(10000){context.getSystemService(android.view.inputmethod.InputMethodManager::class.java).isAcceptingText}
+        automation.waitForIdle(300,5000)
+        instrumentation.sendStringSync("Fictional keyboard employer")
+        compose.waitForIdle()
+        try {
+            compose.waitUntil(10000){compose.onAllNodes(hasTestTag("field:employer_name") and hasText("Fictional keyboard employer",substring=true)).fetchSemanticsNodes().size==1}
+        } catch(failure:ComposeTimeoutException) {
+            capture("30-keyboard-input-failure")
+            throw AssertionError("Hardware typing result: "+compose.onNodeWithTag("field:employer_name").fetchSemanticsNode().config.getOrNull(SemanticsProperties.EditableText),failure)
+        }
         compose.onNodeWithTag("field:employer_name").assertTextContains("Fictional keyboard employer")
         key(KeyEvent.KEYCODE_TAB);compose.onNodeWithTag("field:currency").assertIsFocused()
         compose.onNodeWithTag("field:currency").performKeyInput { keyDown(Key.ShiftLeft);pressKey(Key.Tab);keyUp(Key.ShiftLeft) }
@@ -109,6 +120,8 @@ class ScreenReaderKeyboardTest {
         compose.waitUntil(10000){nodes().any{it.isCheckable&&it.isAccessibilityFocused}}
         assertTrue(target.performAction(AccessibilityNodeInfo.ACTION_CLICK));compose.waitForIdle()
         compose.onNodeWithTag("toggle:completed").assertIsOn()
+        // Platform accessibility events can trail Compose's recomposition on newer Android.
+        compose.waitUntil(10000){nodes().count{it.isCheckable&&it.isChecked}==1}
         assertEquals(1,nodes().count{it.isCheckable&&it.isChecked})
         tabTo("toggle:completed");capture("31-checkbox-keyboard-focus")
         key(KeyEvent.KEYCODE_SPACE);compose.onNodeWithTag("toggle:completed").assertIsOff()
@@ -118,7 +131,7 @@ class ScreenReaderKeyboardTest {
     @Test fun wideComparisonAnnouncesColumnNamesAndUnknownValueInEachLanguage() {
         var language by mutableStateOf("en-GB")
         compose.setContent {
-            val localized=LocalContext.current.createConfigurationContext(Configuration(LocalContext.current.resources.configuration).apply{setLocale(Locale.forLanguageTag(language))})
+            val localized=LocalContext.current.createConfigurationContext(Configuration(androidx.compose.ui.platform.LocalConfiguration.current).apply{setLocale(Locale.forLanguageTag(language))})
             CompositionLocalProvider(LocalLanguageContext provides localized) {
                 AppLanguageContent { ShiftroviaTheme { ComparisonValues(listOf(ComparisonRow("gross",decimal("120"),null)),"GBP",mapOf("gross" to R.string.gross)) } }
             }
@@ -133,6 +146,7 @@ class ScreenReaderKeyboardTest {
             val description=row.fetchSemanticsNode().config[SemanticsProperties.ContentDescription].single()
             for(id in listOf(R.string.gross,R.string.expected,R.string.payslip,R.string.difference))assertTrue(description.contains(strings.getString(id)))
             assertTrue(description.contains(strings.getString(R.string.unknown_value)))
+            compose.waitUntil(10000){nodes().count{it.contentDescription?.toString()==description}==1}
             assertEquals("One platform node owns the complete financial row",1,nodes().count{it.contentDescription?.toString()==description})
             println("PLATFORM_ACCESSIBILITY comparison locale=$tag description=$description")
         }

@@ -7,6 +7,7 @@ import androidx.lifecycle.ViewModelProvider
 import androidx.test.core.app.ActivityScenario
 import androidx.test.ext.junit.runners.AndroidJUnit4
 import androidx.test.platform.app.InstrumentationRegistry
+import androidx.room.withTransaction
 import com.shiftrovia.app.data.*
 import kotlinx.coroutines.flow.first
 import kotlinx.coroutines.runBlocking
@@ -71,6 +72,24 @@ class PlatformNavigationTest {
             assertEquals(Lifecycle.State.RESUMED,scenario.state)
             compose.onNodeWithText(context.getString(R.string.privacy)).assertDoesNotExist()
             assertEquals(1,runBlocking{db.records().employers().first().size})
+        }
+    }
+    @Test fun replacingRecordsWhileDashboardIsVisibleKeepsEmployerSelectionCoherent() {
+        launch().use { scenario ->
+            nav(0)
+            lateinit var visibleDatabase:ShiftroviaDatabase
+            scenario.onActivity { visibleDatabase=ViewModelProvider(it)[AppModel::class.java].database }
+            repeat(24) { index ->
+                val name="Fictional replacement $index"
+                runBlocking { visibleDatabase.withTransaction {
+                    visibleDatabase.records().eraseRecords()
+                    visibleDatabase.records().saveEmployer(EmployerEntity("replacement-$index",name,"GBP","15"))
+                } }
+                scenario.onActivity { it.window.decorView.requestLayout() }
+                compose.waitUntil(15000){compose.onAllNodesWithText(name).fetchSemanticsNodes().isNotEmpty()}
+                compose.onNodeWithText(context.getString(R.string.command_centre)).assertExists()
+                assertEquals(Lifecycle.State.RESUMED,scenario.state)
+            }
         }
     }
 }

@@ -117,7 +117,8 @@ private val statusLabels = mapOf(ComparisonStatus.MATCH to R.string.match, Compa
 @Composable fun EmployerChoice(state: AppState, selected: String, change: (String) -> Unit) { var expanded by remember { mutableStateOf(false) }; Box { OutlinedButton({ expanded = true }) { Text(state.employers.find { it.id == selected }?.name ?: tr(R.string.employer)) }; DropdownMenu(expanded, { expanded = false },modifier=Modifier.dismissOnEscape{expanded=false}) { state.employers.forEach { e -> DropdownMenuItem({ Text(e.name) }, { change(e.id); expanded = false }) } } } }
 
 @Composable fun Shiftrovia(model: AppModel) {
-    val state by model.state.collectAsState()
+    // Scaffold subcomposition must use the same snapshot as employer selection.
+    val state = model.state.collectAsState().value
     val tag by model.settings.collectAsState()
     val store by model.billing.state.collectAsState()
     val devicePreferences=deviceOptions()
@@ -293,7 +294,7 @@ private val statusLabels = mapOf(ComparisonStatus.MATCH to R.string.match, Compa
 
 @Composable fun FormDialog(title: Int, dismiss: () -> Unit, content: @Composable ColumnScope.() -> Unit) {
     val pane=tr(title)
-    Dialog(onDismissRequest=dismiss,properties=DialogProperties(usePlatformDefaultWidth=false)) {
+    Dialog(onDismissRequest=dismiss,properties=DialogProperties(usePlatformDefaultWidth=false,decorFitsSystemWindows=false)) {
         AppLanguageContent {
             BoxWithConstraints(Modifier.fillMaxSize().safeDrawingPadding().imePadding().padding(16.dp),contentAlignment=Alignment.Center) {
                 Surface(Modifier.widthIn(max=650.dp).fillMaxWidth().heightIn(max=maxHeight),shape=RoundedCornerShape(24.dp)) {
@@ -508,7 +509,7 @@ private val statusLabels = mapOf(ComparisonStatus.MATCH to R.string.match, Compa
 
 @Composable fun VoiceButton(navigate: (Int) -> Unit) {
     val context = LocalContext.current; val activity = LocalHostActivity.current
-    var notice by remember { mutableStateOf(false) }; var unsupported by remember { mutableStateOf(false) }; var spoken by rememberSaveable { mutableStateOf(false) }; val locale = context.resources.configuration.locales[0]
+    var notice by remember { mutableStateOf(false) }; var unsupported by remember { mutableStateOf(false) }; var spoken by rememberSaveable { mutableStateOf(false) }; val locale = LocalConfiguration.current.locales[0]
     val feedback = remember(activity) { activity?.let(::SpokenFeedback) }; DisposableEffect(feedback) { onDispose { feedback?.close() } }
     val launcher = rememberLauncherForActivityResult(ActivityResultContracts.StartActivityForResult()) { result ->
         val text = result.data?.getStringArrayListExtra(RecognizerIntent.EXTRA_RESULTS)?.firstOrNull()?.lowercase(locale)
