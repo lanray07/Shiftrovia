@@ -1,0 +1,41 @@
+INSTRUMENTATION_STATUS: class=com.shiftrovia.app.Android16RuntimeTest
+INSTRUMENTATION_STATUS: current=1
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=1
+INSTRUMENTATION_STATUS: stream=
+com.shiftrovia.app.Android16RuntimeTest:
+INSTRUMENTATION_STATUS: test=keyboardInsetsAndTwoBackGesturesPreserveUnsavedEmployer
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.shiftrovia.app.Android16RuntimeTest
+INSTRUMENTATION_STATUS: current=1
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=1
+INSTRUMENTATION_STATUS: stack=java.lang.AssertionError: Save stays above the actual keyboard: save=Rect.fromLTRB(678.0, 637.0, 837.0, 733.0) offset=48 ime=Rect(0, 701 - 2560, 1600)
+	at org.junit.Assert.fail(Assert.java:89)
+	at org.junit.Assert.assertTrue(Assert.java:42)
+	at com.shiftrovia.app.Android16RuntimeTest.keyboardInsetsAndTwoBackGesturesPreserveUnsavedEmployer(Android16RuntimeTest.kt:154)
+
+INSTRUMENTATION_STATUS: stream=
+Error in keyboardInsetsAndTwoBackGesturesPreserveUnsavedEmployer(com.shiftrovia.app.Android16RuntimeTest):
+java.lang.AssertionError: Save stays above the actual keyboard: save=Rect.fromLTRB(678.0, 637.0, 837.0, 733.0) offset=48 ime=Rect(0, 701 - 2560, 1600)
+	at org.junit.Assert.fail(Assert.java:89)
+	at org.junit.Assert.assertTrue(Assert.java:42)
+	at com.shiftrovia.app.Android16RuntimeTest.keyboardInsetsAndTwoBackGesturesPreserveUnsavedEmployer(Android16RuntimeTest.kt:154)
+
+INSTRUMENTATION_STATUS: test=keyboardInsetsAndTwoBackGesturesPreserveUnsavedEmployer
+INSTRUMENTATION_STATUS_CODE: -2
+INSTRUMENTATION_RESULT: stream=
+
+Time: 16.035
+There was 1 failure:
+1) keyboardInsetsAndTwoBackGesturesPreserveUnsavedEmployer(com.shiftrovia.app.Android16RuntimeTest)
+java.lang.AssertionError: Save stays above the actual keyboard: save=Rect.fromLTRB(678.0, 637.0, 837.0, 733.0) offset=48 ime=Rect(0, 701 - 2560, 1600)
+	at org.junit.Assert.fail(Assert.java:89)
+	at org.junit.Assert.assertTrue(Assert.java:42)
+	at com.shiftrovia.app.Android16RuntimeTest.keyboardInsetsAndTwoBackGesturesPreserveUnsavedEmployer(Android16RuntimeTest.kt:154)
+
+FAILURES!!!
+Tests run: 1,  Failures: 1
+
+
+INSTRUMENTATION_CODE: -1

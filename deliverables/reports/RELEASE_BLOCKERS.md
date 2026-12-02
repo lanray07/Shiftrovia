@@ -1,8 +1,8 @@
 # Remaining release blockers — 2 December 2026
 
-Latest checkpoint — 2 December 2026: [Android 16 preparation and full-app UI validation](ANDROID16_READINESS.md). Twenty Fire cases pass, including deletion Cancel/Confirm and fixed Help/Home Back dispatch. The QA APK targets 36 on an API 28 device; Android 16 runtime validation is still blocked. Default production target remains 35. App and IAP remain unsubmitted. Earlier checkpoints below are historical.
+Latest checkpoint — 2 December 2026: [Android 16 runtime validation](ANDROID16_READINESS.md). WHPX boots API 36; notification, dialog/IME and dashboard snapshot defects are fixed. 33 Android 16 and 25 Fire checks pass, with 3 fresh authentic SDK sandbox restore checks and a clean layout repeat. Compile/target SDK are now 36 (min 26). The saved Amazon download matches the candidate and its API warning is gone. App and IAP remain unsubmitted. Earlier checkpoints below are historical.
 
-**BLOCKED. Keep both app and IAP unsubmitted.** The latest owner instruction is unchanged. This checkpoint fixes a reproduced local-deletion defect; it does not certify production purchases, Amazon distribution signing, legal declarations or all device/language combinations.
+**BLOCKED. Keep both app and IAP unsubmitted.** The latest owner instruction is unchanged. This checkpoint resolves scoped Android 16 boot, notification and dialog defects; it does not certify production purchases, Amazon distribution signing, legal declarations or all device/language combinations.
 
 ## Earlier deletion checkpoint — 29 November 2026
 
@@ -18,7 +18,7 @@ No layout, visible text or screenshot journey changed, so screenshots were not r
 
 [Raw results, exact tested APKs/source hashes and evidence](../release-blocker-validation/20261129/EVIDENCE.json). [Android 16/device investigation](../release-blocker-validation/20261129/device-review.md).
 
-## Production candidate and Amazon draft
+## Earlier production candidate and Amazon draft — 29 November 2026
 
 The fixed production candidate built successfully and passes package/debug/test, approved SKU/HTTPS URL, public-key/pin, sandbox-isolation and 16 KB ZIP alignment checks. [Unsigned APK](../release-blocker-validation/20261129/shiftrovia-0.4.4-deletion-fix-amazon-upload-unsigned.apk); SHA-256 `ecc051fb4e650b3461aae91b37da1216c58eb5d1781b33d0231e3c4376abd4f9`.
 
@@ -40,8 +40,8 @@ A second reviewer-instruction attempt used native paste (1,036 characters) and b
 
 - Production-service purchase/restore, paid receipt, cancellation/refund and authentic failure behavior. Amazon [DevTest prerequisites](https://developer.amazon.com/docs/app-testing/get-started-appstore-devtest-iap) require a submitted/live IAP; these cannot be completed while the paid item remains a draft. App Tester results remain distinct.
 - Obtain and verify an authentic Amazon-distributed signed binary against the recorded account fingerprint. The prior console download is the original unsigned upload, not an Amazon-signed artifact.
-- Android 16/API 36 migration and runtime validation before enabling the new Alexa devices. The currently observed API warning is consistent with target 35 versus newer API 36 hardware. [Amazon device/API rules](https://developer.amazon.com/docs/app-submission/device-filtering-and-compatibility) and [Android 16 behavior changes](https://developer.android.com/about/versions/16/behavior-changes-16) require further testing; the target is unchanged and no compatibility claim was expanded. The exact unconfirmed ATTQWI public-model mapping stays open.
-- Complete app-lock credentials/lifecycle, physical notification permission/denial, screen-reader listening, voice-provider retention/network and broader layout/device reviews from the master checklist. These are not all tasks for the owner; engineering continues when the relevant test environment is available.
-- Persist the prepared reviewer instructions through a supported draft-save path. Previous reload emptied the field; submission or export acceptance must not be used to force saving.
+- Physical newer-Alexa hardware coverage and final launch-device scope remain open. The compile/target SDK 36 migration now has scoped emulator and old-Fire evidence, and the console API warning is gone. Six newer Alexa entries remain disabled/unselected under the retained setup. The console identifies ATTQWI as Alexa Tablet 11 / Amazon Kids Tablet 11; physical model/firmware validation is separate. The same 12 Fire selections were preserved, not certified as 12 tested models.
+- Complete app-lock credentials/lifecycle, physical API 33+ notification permission/denial, screen-reader listening, voice-provider retention/network and broader layout/device reviews from the master checklist. These are not all tasks for the owner; engineering continues when the relevant test environment is available.
+- Persist the prepared reviewer instructions through a supported draft-save path. The fresh 1,231-character DOM/native-key attempt still returns 0/4000 after navigation. The current prepared copy is in android16-runtime/20261202; submission or export acceptance must not be used to force saving.
 
 Submission conditions are not met. Do not click Submit IAP or Submit for Review.

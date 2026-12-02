@@ -1,49 +1,68 @@
-# Android 16 preparation and native UI validation — 2 December 2026
+# Android 16 runtime validation — 2 December 2026
 
-**Scoped preparation passes; Android 16 runtime compatibility remains BLOCKED. App and IAP remain unsubmitted.** [Evidence and exact tested APKs](../platform-validation/20261202/EVIDENCE.json).
+**The emulator boot blocker is resolved. The commercial release remains BLOCKED; app and IAP stay unsubmitted.** [Exact artifacts, results and source fingerprints](../android16-runtime/20261202/EVIDENCE.json).
 
-## Completed
+## Implemented and reproduced
 
-Installed the official Android SDK 36 platform (revision 2), build tools 36.0.0, emulator 37.3.10.0 and the default x86_64 API 36 image (revision 2). The existing AGP 8.9.2 meets the minimum stated in [Android's SDK 36 setup guidance](https://developer.android.com/about/versions/16/setup-sdk). No Windows driver or OS feature was changed.
+After the owner-approved Windows restart, WHPX reports installed and usable and the Android 16 AOSP x86_64 emulator boots successfully. The guest reports API 36 / Android 16 / ranchu. The first accelerated cold boot completed in 216 seconds. This supersedes the earlier software-emulator failure; it does not establish physical Alexa-device compatibility. Private BIOS/Windows diagnostic logs remain local.
 
-Added the explicit `-Papi36Candidate=true` development option. It compiles and targets API 36. Default builds and the production upload still compile/target API 35 with min SDK 26. Commercial API 36 activation is rejected at Gradle configuration time until Android 16 runtime validation is complete; the actual failure message and BUILD FAILED result are archived. This keeps a validation build from silently enabling untested commercial device support.
+A real POST_NOTIFICATIONS denial followed by a grant reproduced a stale warning. Enabling reminders now clears the old denial before rescheduling; a fresh scheduling failure can still set the warning. The native regression uses the actual Android permission controller and verifies that microphone permission stays denied.
 
-A native back-dispatcher test reproduced Help leaving the activity STARTED (backgrounded) instead of returning to More. The root now uses AndroidX BackHandler to close setup/help/planning/comparison detail or return a secondary tab to Home. The existing dialog dismissal mechanisms remain. The same test now passes, preserving the employer and keeping the activity resumed. This checks the Activity dispatcher; an Android 16 predictive gesture was not executed.
+The employer form's Save control was partly covered by the real IME. Merely setting `decorFitsSystemWindows=false` in Compose 1.7.6 was insufficient: the focused floating window began 48 pixels below the screen origin and extended past the display. Compose BOM 2025.05.01 (UI/Foundation 1.8.2, Material3 1.3.2) together with that dialog property gives the dialog a correctly positioned window and usable insets. The same geometric assertion then passes; the before/after full-screen PNGs are retained. No fixed keyboard-height padding or weakened visibility assertion was added.
 
-The complete deletion UI fixture passed: Cancel retains the employer; Confirm removes it; relaunch still shows the empty state. Combined with the earlier vault/proof/alarm deletion regression, this closes the previously untested confirmation/cancel wiring for the scoped Fire journey. It is not legal/OEM deletion certification.
+A subsequent combined run reproduced an actual dashboard crash while employer records changed: employer selection used one state version while Scaffold subcomposition read a newer delegated state. The root now captures one `AppState` value per composition so selection and page content share it. A focused native case replaces employer records 24 times through the live app model database while Dashboard remains visible. That stress case passes on both the old and fixed APKs, so it is not presented as a deterministic red/green reproduction. The original fatal combined-run trace is retained; the corrected complete run and separate layout repeat pass with the snapshot fix. An initial separate-Room-instance harness timeout is excluded from defect evidence.
 
-## Tests and limits
+The dependency update also surfaced four configuration-read lint errors. Speech controls and the native time-picker configuration now observe `LocalConfiguration`; the localized accessibility fixture does likewise. This keeps those reads attached to Compose configuration updates.
 
-- 20 native cases passed, zero failures/errors/skips: two new full-app UI cases plus deletion cleanup, backup, reminder, persistence and six keyboard/accessibility cases.
-- The QA APK is com.shiftrovia.app.sandbox, compile SDK 36 / target SDK 36 / min SDK 26. It ran on the connected KFTRWI **Android API 28**, not on Android 16. Its resource-only configuration contains no billing assets, and the test checks billing is unconfigured before opening Settings.
-- 31 app JVM tests passed under the API 36 configuration; 36 Python tests passed. Core/backend results from earlier checkpoints are not presented as fresh runs.
-- Lint: zero errors, 145 warnings, one informational finding. Device-credential APIs produce existing deprecation warnings; success with real credentials remains unverified.
-- Primary APK, store routing and reverse mappings were preserved; isolated packages were removed. No App Tester fixture, production account lookup, purchase/restore, public draft declaration or OS feature was changed by these tests.
-- No visible text/layout/poster journey changed, so localized screenshots were not regenerated. Existing language and screenshot review limitations remain.
+Source references: [AndroidX 1.7.6 source archive](https://dl.google.com/dl/android/maven2/androidx/compose/ui/ui-android/1.7.6/ui-android-1.7.6-sources.jar), [AndroidX 1.8.2 source archive](https://dl.google.com/dl/android/maven2/androidx/compose/ui/ui-android/1.8.2/ui-android-1.8.2-sources.jar), [Compose inset handling](https://developer.android.com/develop/ui/compose/system/insets-ui), [Windows emulator acceleration](https://developer.android.com/studio/run/emulator-acceleration).
 
-## Current production draft
+## Final verification
 
-The default production candidate built with target SDK 35 / min SDK 26 and passes public key/pin, approved SKU/HTTPS URL, package/debug/test, sandbox-isolation and ZIP alignment checks. The [candidate APK](../platform-validation/20261202/shiftrovia-0.4.4-navigation-fix-amazon-upload-unsigned.apk) SHA-256 is `0e650545dd171898b95f22d9832180d49057a8faa752d76cee93b95f40f9aff2`.
+- Android 16: **33 passed**, zero failures/errors/skips (32 combined cases plus the separate real notification denial/grant case).
+- Physical Fire KFTRWI/API 28: **25 passed**, zero failures/errors/skips. Primary APK hash, SDK routing and reverse mappings are preserved; isolated packages are removed.
+- The two emulator layout/rotation cases passed again in a separate run after the combined run: 12 more financial compositions and the unsaved advanced form. These are repeat executions, not two additional unique test cases.
+- Actual Amazon SDK 3.0.9 + official App Tester on Fire, with target SDK 36: **3 passed**, zero failures/errors/skips: signed active restore, genuine three-page receipt pagination/duplicate replay, and complete-history recovery without withholding callbacks. Test user, response configuration, SDK routing, original fixture and reverse mapping are restored. These are sandbox restores; no production paid purchase/restore is inferred.
+- Fresh app JVM: **31 passed**. The unchanged core's 153 passing results were reused by Gradle in the preceding run, not re-executed. Python: **36 passed**; backend: **29 passed**; live HTTPS rejection checks: **4 passed**.
+- Final lint: **zero errors, 145 warnings, one information finding**. Existing warnings and device-credential limitations remain visible.
+- Final source snapshot: **b878b2420675f90d8b16cc45ed0372198531b3e1**. APKs were built from the working tree before that commit; normalized source fingerprints match the committed tree. Their embedded build baseline may still identify 7aebff0. Exact APK hashes and source fingerprints are archived.
 
-Amazon retained the replacement after reload and parsed com.shiftrovia.app, 0.4.4 (8), min 26 / target 35. The authenticated draft download matches the local candidate byte for byte. It is still the original unsigned upload, not Amazon distribution-signature evidence. Existing device selections remain 12 Fire tablets, zero Fire TV/Automotive, with the API warning still visible. DRM Applied remains No. Export compliance remains unchecked and the reviewer instruction field remains empty (the previously prepared local copy is retained). No app/IAP submission, price change, tester registration or purchase occurred.
+Native coverage includes full-app Help/Home Back dispatch, real edge gestures, system-bar bounds, IME/Save geometry, first Back hiding the keyboard and second Back canceling the unsaved form, actual document-picker cancellation, permission denial/grant, deletion Cancel/Confirm/relaunch, reminders, encrypted backup, financial persistence, payslip entry/correction/revisions, migrations, keyboard and platform accessibility nodes, and unavailable speech-service fallback. AOSP has no supported recognition service in this fixture; successful recognition or provider network privacy is not inferred from the fallback.
 
-## Emulator result and owner action
+The 200% text matrix covers English GB, German and Arabic, phone/tablet sizes and both actual device rotations (12 financial compositions), plus unsaved advanced-form retention across rotation. API 36 may ignore app orientation restrictions on larger screens, so the fixture rotates the emulator itself. Display overrides and rotation settings are restored by the fixture. Synthetic Premium state is used only inside the emulator's advanced-layout fixture with billing unconfigured; it is not a receipt, persisted purchase or store entitlement test.
 
-The acceleration probe reports no usable hypervisor. The current emulator rejects `-accel off` unless `ANDROID_I_WANT_MY_TCG=yes` is explicitly set for developer testing. With that process-local setting it entered QEMU initialization but never exposed an ADB device. A subsequent run requesting Vulkan disabled ended with Windows status `0xC0000005` (-1073741819) before Android boot. This does not identify the underlying native crash cause, prove that graphics was its cause, or establish that the app ran on Android 16. All task emulator processes are stopped. Raw host logs stay ignored/local; sanitized relevant diagnostics are archived.
+Native accessibility cache delivery can trail Compose state changes. Tests now wait for the expected current label/checked state before asserting one unique platform node. Keyboard tests wait for native focus/input readiness and idle events before injecting real key events. Original failed runs remain archived, rather than being relabeled as successes. A Back swipe while the IME is open starts in the unobscured app area, above the keyboard. Android-16-only cases skip other targets without touching their records; display overrides remain restricted to debug emulator installations.
 
-After this delivery, the owner can enable **Windows Hypervisor Platform**, ensure firmware virtualization is available/enabled, and restart Windows when convenient; then the emulator can be retried. Alternatively provide an Android 16 test device/environment. Android recommends WHPX on Windows and is retiring AEHD at the end of 2026; no security protections were disabled to install a legacy driver. [Official acceleration requirements and setup](https://developer.android.com/studio/run/emulator-acceleration).
+QA uses only the `.sandbox` app and a resource-only configuration with no billing assets. The fixture asserts billing is unconfigured. The primary Fire app is never cleared or uninstalled. Before/after checks record its exact APK hash, SDK routing and ADB reverse mappings, and isolated Fire packages are removed after capture.
 
-## Remaining engineering sequence
+## Build, screenshots and draft
 
-1. Obtain a working Android 16 runtime and repeat actual back/gesture, system-bar/keyboard insets, resizing/orientation/large-text, picker/backup, notification permission and voice-fallback checks.
-2. Repeat old-Fire regressions, validate the intended device set and then explicitly promote an API 36 production configuration. The current commercial guard must remain until those results exist.
-3. Verify the parsed Amazon candidate/device selections and regenerate screenshots only for affected visible journeys.
-4. Keep production paid receipt/restore and Amazon-distributed signing separate. The live-IAP prerequisite is intentionally unmet while the owner keeps the IAP unsubmitted. Export compliance, publisher/privacy and language review remain open.
+Compile/target SDK are now 36; min SDK remains 26 and version remains 0.4.4 (8). The temporary API-36 opt-in/commercial guard has been removed following scoped runtime validation. Production billing still requires the approved explicit SKU, verifier URL, signing route and pinned public-key assets. Upgrading the platform target does not establish live purchase readiness.
 
-Reproduce the noncommercial candidate with JDK 17 and SDK 36 installed:
+The changed dialogs and large-text compositions have fresh native QA captures. The eight normal store screenshot journeys contain no form dialog; their existing 192 compositions / 24 locales pass provenance, dimensions, listing-bound and icon checks. No English UI was substituted into localized screenshots. Final language/editorial approval remains open.
+
+The production [unsigned candidate](../android16-runtime/20261202/shiftrovia-0.4.4-android16-amazon-upload-unsigned.apk) SHA-256 is `47d1e59568220cdf94947210d804840978aabd2d9762d6eb14135fb34d007f96`. Approved SKU/HTTPS URL/public-key pins, release package/debug/test guards and sandbox isolation pass. ZIP alignment and all eight bundled native libraries' PT_LOAD alignment values meet 16 KiB checks; runtime on an actual 16 KiB-page device remains untested. AndroidX adds an app-specific signature receiver permission (protection level 2); it is not a new runtime permission. Amazon's viewer lists the same four application/system permissions.
+
+Amazon retained the replacement after reload and parsed com.shiftrovia.app, 0.4.4 (8), min 26 / target 36. Its authenticated download matches the candidate byte for byte. The API warning disappeared. The exact 12 previous Fire model codes remain selected, with zero Fire TV/Automotive. The six newer Alexa entries remain disabled/unselected under the retained draft setup; their other eligibility rules and physical coverage are not certified here. The console labels ATTQWI as Alexa Tablet 11 / Amazon Kids Tablet 11; this is console metadata, not a physical-device identification.
+
+The release track explicitly reads **Not Submitted**. The GBP 4.99 entitlement still reads **Ready to Submit**, Last Submitted N/A. DRM Applied remains No, export compliance remains unchecked, and no publishing schedule was set. No submission, price change or new tester registration occurred.
+
+A supported DOM fill/blur entered 1,231 reviewer-instruction characters, and native key/Tab and Back-to-Tracks navigation were also tried. Returning through View still shows 0/4000. The [prepared instructions](../android16-runtime/20261202/reviewer-instructions-prepared.txt) are retained. Their persistence remains incomplete; no export acceptance or submission was used to force saving. [Draft verification record](../android16-runtime/20261202/amazon-draft.json).
+
+## Remaining release gates
+
+- Authentic paid production receipt/purchase/restore validation still requires a submitted/live IAP. The owner explicitly keeps that item unsubmitted; no IAP-only exception is assumed.
+- The uploaded unsigned APK is an Amazon-managed signing input. Amazon distribution/DRM signature verification requires the actual distributed artifact; a draft download is not that artifact.
+- Export attestation, publisher/controller/privacy and retention approval, competent language/financial-terminology review, intended hardware coverage and remaining real screen-reader listening/provider checks remain explicit release gates. See [owner actions and checklist](RELEASE_BLOCKERS.md).
+- No app/IAP submission, publishing schedule, live purchase, account registration or legal declaration is performed by this validation.
+
+## Reproduce the isolated checks
+
+With JDK 17, SDK 36 and build tools installed, build the resource-only sandbox:
 
 ```powershell
-./gradlew.bat :app:assembleSandbox :app:assembleSandboxAndroidTest :app:testDebugUnitTest :app:lintDebug -Papi36Candidate=true -PbillingSandboxTests=true '-PbillingSandboxDir=<local resource-only QA directory>' --no-configuration-cache
+./gradlew.bat :app:assembleSandbox :app:assembleSandboxAndroidTest :app:testDebugUnitTest :app:lintDebug -PbillingSandboxTests=true '-PbillingSandboxDir=<resource-only QA directory>' --no-configuration-cache
 ```
 
-The local QA directory contains the existing sandbox network-security resources and public test CA under res/, with **no assets/**. Never run destructive fixture tests against the primary package. Use the archived QA APKs only for the isolated package; they are not store upload candidates.
+The QA directory contains the sandbox network-security XML and public test CA under `res/`, with no `assets/`. Start the API 36 AOSP emulator with WHPX, gestural navigation enabled and `show_ime_with_hard_keyboard=1`. Install only the isolated app/test APKs and use `adb -s <device>` for every operation. Reset POST_NOTIFICATIONS permission and its user flags only for `.sandbox` before the denial/grant case. Run the Android16RuntimeTest class only on that API 36 sandbox emulator, and AccessibilityLayoutTest only on the disposable debug emulator. Use a unique validated `captureRunId` to distinguish new images. Never run destructive fixture tests against a user's primary installation.
+
+Earlier preparation and API-28-only evidence remains unchanged under [platform-validation/20261202](../platform-validation/20261202/EVIDENCE.json).

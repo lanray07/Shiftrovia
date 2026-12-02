@@ -1,0 +1,75 @@
+INSTRUMENTATION_STATUS: class=com.shiftrovia.app.ScreenReaderKeyboardTest
+INSTRUMENTATION_STATUS: current=1
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=2
+INSTRUMENTATION_STATUS: stream=
+com.shiftrovia.app.ScreenReaderKeyboardTest:
+INSTRUMENTATION_STATUS: test=keyboardOpensEditsTraversesAndEscapesFinancialDialogWithoutSaving
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.shiftrovia.app.ScreenReaderKeyboardTest
+INSTRUMENTATION_STATUS: current=1
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=2
+INSTRUMENTATION_STATUS: stack=androidx.compose.ui.test.ComposeTimeoutException: Condition still not satisfied after 10000 ms
+	at androidx.compose.ui.test.AndroidComposeUiTestEnvironment$AndroidComposeUiTestImpl.waitUntil(ComposeUiTest.android.kt:504)
+	at androidx.compose.ui.test.junit4.AndroidComposeTestRule.waitUntil(AndroidComposeTestRule.android.kt:339)
+	at com.shiftrovia.app.ScreenReaderKeyboardTest.keyboardOpensEditsTraversesAndEscapesFinancialDialogWithoutSaving(ScreenReaderKeyboardTest.kt:80)
+
+INSTRUMENTATION_STATUS: stream=
+Error in keyboardOpensEditsTraversesAndEscapesFinancialDialogWithoutSaving(com.shiftrovia.app.ScreenReaderKeyboardTest):
+androidx.compose.ui.test.ComposeTimeoutException: Condition still not satisfied after 10000 ms
+	at androidx.compose.ui.test.AndroidComposeUiTestEnvironment$AndroidComposeUiTestImpl.waitUntil(ComposeUiTest.android.kt:504)
+	at androidx.compose.ui.test.junit4.AndroidComposeTestRule.waitUntil(AndroidComposeTestRule.android.kt:339)
+	at com.shiftrovia.app.ScreenReaderKeyboardTest.keyboardOpensEditsTraversesAndEscapesFinancialDialogWithoutSaving(ScreenReaderKeyboardTest.kt:80)
+
+INSTRUMENTATION_STATUS: test=keyboardOpensEditsTraversesAndEscapesFinancialDialogWithoutSaving
+INSTRUMENTATION_STATUS_CODE: -2
+INSTRUMENTATION_STATUS: class=com.shiftrovia.app.Android16RuntimeTest
+INSTRUMENTATION_STATUS: current=2
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=2
+INSTRUMENTATION_STATUS: stream=
+com.shiftrovia.app.Android16RuntimeTest:
+INSTRUMENTATION_STATUS: test=keyboardInsetsAndTwoBackGesturesPreserveUnsavedEmployer
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.shiftrovia.app.Android16RuntimeTest
+INSTRUMENTATION_STATUS: current=2
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=2
+INSTRUMENTATION_STATUS: stack=java.lang.AssertionError: First edge Back hides the keyboard
+	at org.junit.Assert.fail(Assert.java:89)
+	at org.junit.Assert.assertTrue(Assert.java:42)
+	at com.shiftrovia.app.Android16RuntimeTest.await(Android16RuntimeTest.kt:45)
+	at com.shiftrovia.app.Android16RuntimeTest.keyboardInsetsAndTwoBackGesturesPreserveUnsavedEmployer(Android16RuntimeTest.kt:156)
+
+INSTRUMENTATION_STATUS: stream=
+Error in keyboardInsetsAndTwoBackGesturesPreserveUnsavedEmployer(com.shiftrovia.app.Android16RuntimeTest):
+java.lang.AssertionError: First edge Back hides the keyboard
+	at org.junit.Assert.fail(Assert.java:89)
+	at org.junit.Assert.assertTrue(Assert.java:42)
+	at com.shiftrovia.app.Android16RuntimeTest.await(Android16RuntimeTest.kt:45)
+	at com.shiftrovia.app.Android16RuntimeTest.keyboardInsetsAndTwoBackGesturesPreserveUnsavedEmployer(Android16RuntimeTest.kt:156)
+
+INSTRUMENTATION_STATUS: test=keyboardInsetsAndTwoBackGesturesPreserveUnsavedEmployer
+INSTRUMENTATION_STATUS_CODE: -2
+INSTRUMENTATION_RESULT: stream=
+
+Time: 46.386
+There were 2 failures:
+1) keyboardOpensEditsTraversesAndEscapesFinancialDialogWithoutSaving(com.shiftrovia.app.ScreenReaderKeyboardTest)
+androidx.compose.ui.test.ComposeTimeoutException: Condition still not satisfied after 10000 ms
+	at androidx.compose.ui.test.AndroidComposeUiTestEnvironment$AndroidComposeUiTestImpl.waitUntil(ComposeUiTest.android.kt:504)
+	at androidx.compose.ui.test.junit4.AndroidComposeTestRule.waitUntil(AndroidComposeTestRule.android.kt:339)
+	at com.shiftrovia.app.ScreenReaderKeyboardTest.keyboardOpensEditsTraversesAndEscapesFinancialDialogWithoutSaving(ScreenReaderKeyboardTest.kt:80)
+2) keyboardInsetsAndTwoBackGesturesPreserveUnsavedEmployer(com.shiftrovia.app.Android16RuntimeTest)
+java.lang.AssertionError: First edge Back hides the keyboard
+	at org.junit.Assert.fail(Assert.java:89)
+	at org.junit.Assert.assertTrue(Assert.java:42)
+	at com.shiftrovia.app.Android16RuntimeTest.await(Android16RuntimeTest.kt:45)
+	at com.shiftrovia.app.Android16RuntimeTest.keyboardInsetsAndTwoBackGesturesPreserveUnsavedEmployer(Android16RuntimeTest.kt:156)
+
+FAILURES!!!
+Tests run: 2,  Failures: 2
+
+
+INSTRUMENTATION_CODE: -1

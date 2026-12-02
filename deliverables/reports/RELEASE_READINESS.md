@@ -4,9 +4,11 @@ Date: 2 December 2026. **Overall release status: BLOCKED.** Cloudflare productio
 
 ## Latest platform and UI validation — 2 December 2026
 
-Fixed the reproduced Help/Home Back-dispatch defect. The full deletion Cancel/Confirm/relaunch journey passes. Twenty native checks pass on Fire API 28 with an isolated compile/target API 36 QA APK, alongside 31 app JVM and 36 Python tests; lint has zero errors, 145 warnings and one informational finding. The SDK/image are installed, but software emulation did not boot and one probe returned Windows status 0xC0000005. Android 16 native/gesture compatibility remains unverified. Default production target stays 35 and API 36 commercial activation is explicitly rejected pending runtime validation. No layout/text changed or screenshots regenerated.
+WHPX now boots Android 16. Real notification denial/grant exposed a stale warning, now fixed. Real IME geometry exposed a floating dialog extending past the display; Compose UI 1.8.2 plus explicit dialog inset handling fixes it. Observable locale-configuration reads address the new lint findings. Compile/target SDK are now 36; min SDK remains 26.
 
-[Current scoped evidence, remaining engineering work and owner acceleration/device action](ANDROID16_READINESS.md). App and IAP stay unsubmitted; production paid receipt/restore, Amazon distribution signing, export compliance and publisher/language reviews remain open. Older results below are historical.
+33 Android 16 + 25 Fire cases pass, plus 3 authentic App Tester restore checks and a separate two-case layout repeat. App JVM 31, Python 36, backend 29 and live HTTPS rejection 4 pass; lint has zero errors, 145 warnings and one information finding. The saved production draft targets 36, its downloaded bytes match, and the API warning is gone.
+
+[Current exact results, native before/after captures, production candidate/draft state and scope](ANDROID16_READINESS.md). App and IAP stay unsubmitted; production paid receipt/restore, Amazon distribution signing, export compliance and publisher/language reviews remain open. Older results below are historical.
 
 ## Earlier deletion checkpoint — 29 November 2026
 

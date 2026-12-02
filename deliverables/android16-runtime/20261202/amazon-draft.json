@@ -1,0 +1,69 @@
+{
+  "checkedAtUtc": "2026-12-02T14:11:47.433204+00:00",
+  "appStatus": "Not Submitted",
+  "iapSku": "shiftrovia_premium_lifetime",
+  "iapStatus": "Ready to Submit",
+  "iapLastSubmitted": "N/A",
+  "iapPrice": {
+    "currency": "GBP",
+    "amount": "4.99",
+    "type": "Entitlement"
+  },
+  "candidate": "shiftrovia-0.4.4-android16-amazon-upload-unsigned.apk",
+  "candidateSha256": "47d1e59568220cdf94947210d804840978aabd2d9762d6eb14135fb34d007f96",
+  "authenticatedDownloadSha256": "47d1e59568220cdf94947210d804840978aabd2d9762d6eb14135fb34d007f96",
+  "downloadMatchesCandidateBytes": true,
+  "persistedAfterReload": true,
+  "parsedManifest": {
+    "package": "com.shiftrovia.app",
+    "versionName": "0.4.4",
+    "versionCode": 8,
+    "minSdk": 26,
+    "targetSdk": 36,
+    "displayedPermissions": [
+      "android.permission.INTERNET",
+      "android.permission.POST_NOTIFICATIONS",
+      "android.permission.RECEIVE_BOOT_COMPLETED",
+      "android.permission.RECORD_AUDIO"
+    ]
+  },
+  "targetApiWarningVisible": false,
+  "selectedFireModelCodes": [
+    "KFMUWI",
+    "KFMAWI",
+    "KFKAWI",
+    "KFONWI",
+    "KFTRWI",
+    "KFTRPWI",
+    "KFRAWI",
+    "KFRAPWI",
+    "KFQUWI",
+    "KFSNWI",
+    "KFTUWI",
+    "KFRASWI"
+  ],
+  "selectedFireCount": 12,
+  "selectedTvCount": 0,
+  "selectedAutomotiveCount": 0,
+  "sameDeviceSelectionRetained": true,
+  "newAlexaEntriesDisabledAndUnselected": 6,
+  "consoleModelMapping": {
+    "ATTQWI": "Alexa Tablet 11, Amazon Kids Tablet 11"
+  },
+  "drmApplied": "No",
+  "exportComplianceAccepted": false,
+  "publishingScheduleSet": false,
+  "reviewerInstructions": {
+    "enteredCharacterCount": 1231,
+    "persistedCharacterCount": 0,
+    "persisted": false,
+    "attempts": [
+      "DOM fill and blur",
+      "native key events and Tab",
+      "Back to Tracks and View"
+    ],
+    "preparedCopy": "reviewer-instructions-prepared.txt"
+  },
+  "appOrIapSubmitted": false,
+  "amazonDistributionSignatureVerified": false
+}

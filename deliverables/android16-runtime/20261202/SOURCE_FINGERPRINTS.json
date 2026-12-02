@@ -1,0 +1,836 @@
+{
+  "sourceSnapshotCommit": "b878b2420675f90d8b16cc45ed0372198531b3e1",
+  "buildBaseCommit": "7aebff03bb4450e8849255d44a66a0b54165a543",
+  "sourceCommitCreatedAfterBuild": true,
+  "workingSourcesMatchCommit": true,
+  "files": [
+    {
+      "path": "app/build.gradle.kts",
+      "commitBlobSha1": "52105ee9082dddeb7e436e09d554fa465768f40c",
+      "commitContentSha256": "41a666bb58dfd02663b6017975322d3101eef99a4513f1e374eb3c08f140222f",
+      "testedWorkingFileSha256": "1edd38fc61d1bd0955ec63f5ab8a3e9d9445117255ec5ebbb197bd173b48d883"
+    },
+    {
+      "path": "app/src/androidTest/java/com/shiftrovia/app/AccessibilityLayoutTest.kt",
+      "commitBlobSha1": "4858299124cc865b4d87d130aa4dfdbf3d6dea13",
+      "commitContentSha256": "14a01bf9b50d271650a2391264bd9e67b475affbc72f58d0ed0ead550fec328f",
+      "testedWorkingFileSha256": "c793298fd8158a32cd28a234c1eca60ecc1576ef70c6b3e968c660c1f7b1027f"
+    },
+    {
+      "path": "app/src/androidTest/java/com/shiftrovia/app/AllowanceAssistantUiTest.kt",
+      "commitBlobSha1": "2f2b8facfdd297822d4b2bc5e57e1c3013d1f7c0",
+      "commitContentSha256": "012a1b39f89385212b1386127866865e0383daa41d76c71be46a48df57fca5a5",
+      "testedWorkingFileSha256": "c941e9bc948abc3ed5ea7cd430baaab61f6e3e608b17660eb8701ab4102d7424"
+    },
+    {
+      "path": "app/src/androidTest/java/com/shiftrovia/app/Android16RuntimeTest.kt",
+      "commitBlobSha1": "fa48573236ffb90758bf30d5a08c76080de39219",
+      "commitContentSha256": "ac6c61b35c73f2689cacf9c5881fab2cc82566c696c78868b3c094f7bfcefb48",
+      "testedWorkingFileSha256": "ac6c61b35c73f2689cacf9c5881fab2cc82566c696c78868b3c094f7bfcefb48"
+    },
+    {
+      "path": "app/src/androidTest/java/com/shiftrovia/app/BackupTest.kt",
+      "commitBlobSha1": "973d6c173449cd5b972dafa2645ec88c8d956e10",
+      "commitContentSha256": "42189d2179f444a2b038ef804a4bb5d71cca6e483382ce17e0edb8550ff313ad",
+      "testedWorkingFileSha256": "42189d2179f444a2b038ef804a4bb5d71cca6e483382ce17e0edb8550ff313ad"
+    },
+    {
+      "path": "app/src/androidTest/java/com/shiftrovia/app/CaptureOutput.kt",
+      "commitBlobSha1": "57658e5ba3a4e0a6bf0a14861d9ef03d128bf4ea",
+      "commitContentSha256": "faef291918072ecb21cf4046bbabdb40dd5b0761a070b0cc64fedd312ce3d901",
+      "testedWorkingFileSha256": "faef291918072ecb21cf4046bbabdb40dd5b0761a070b0cc64fedd312ce3d901"
+    },
+    {
+      "path": "app/src/androidTest/java/com/shiftrovia/app/ComparisonUiTest.kt",
+      "commitBlobSha1": "603a2d6345af1750102375c905446388995996e1",
+      "commitContentSha256": "c2a004800d37b1b32859512353197582817610340595e5bcd9fc8ecc7d963ff8",
+      "testedWorkingFileSha256": "554265738e71851c28dc2641bd21a1d4eb6c8d089e01009818368fc1bf22ccef"
+    },
+    {
+      "path": "app/src/androidTest/java/com/shiftrovia/app/DataDeletionTest.kt",
+      "commitBlobSha1": "9eb8a3eea0f95f1c9cbb856250548a3f4a855f92",
+      "commitContentSha256": "6d003ebf6aee9be107e56995922005d73741f12291efe0bda8c9ba0bc1a0e1ba",
+      "testedWorkingFileSha256": "6d003ebf6aee9be107e56995922005d73741f12291efe0bda8c9ba0bc1a0e1ba"
+    },
+    {
+      "path": "app/src/androidTest/java/com/shiftrovia/app/MigrationTest.kt",
+      "commitBlobSha1": "cbc2dc780482aa6a995b134c5bbb8c1dc1b1bde1",
+      "commitContentSha256": "15a4fdb53ee2a8f3e5861712c2ea844a89c05d54ba5be1a3ae5a48305b455d1f",
+      "testedWorkingFileSha256": "15a4fdb53ee2a8f3e5861712c2ea844a89c05d54ba5be1a3ae5a48305b455d1f"
+    },
+    {
+      "path": "app/src/androidTest/java/com/shiftrovia/app/PayslipEntryTest.kt",
+      "commitBlobSha1": "7872219dca115946ea936b2fe09c42dce483f21f",
+      "commitContentSha256": "57162765d4b9a08ffa3736d775d66ba07b34d190356e9ab76632aefa21a72854",
+      "testedWorkingFileSha256": "57162765d4b9a08ffa3736d775d66ba07b34d190356e9ab76632aefa21a72854"
+    },
+    {
+      "path": "app/src/androidTest/java/com/shiftrovia/app/PersistenceTest.kt",
+      "commitBlobSha1": "c5812a6c8f321e161ae75f3e3191422ec4a6a883",
+      "commitContentSha256": "3c2e714029076cdd3b7a1c5aae170e01552d172ae2e5cef5c10cf72e9f0e1b7a",
+      "testedWorkingFileSha256": "3c2e714029076cdd3b7a1c5aae170e01552d172ae2e5cef5c10cf72e9f0e1b7a"
+    },
+    {
+      "path": "app/src/androidTest/java/com/shiftrovia/app/PlanningControlsTest.kt",
+      "commitBlobSha1": "cf488cbd7c6fbd6aa76b24c0f28308f7878d587e",
+      "commitContentSha256": "86564a96f23e85ae8679d9f2f9ab52a3bfc400c39bd4fb2edbcce171827581f9",
+      "testedWorkingFileSha256": "564f6e17e5550b94381d07a8b977ba7cbe3ff1024bf1afba58dae2eeb4e7d4db"
+    },
+    {
+      "path": "app/src/androidTest/java/com/shiftrovia/app/PlatformNavigationTest.kt",
+      "commitBlobSha1": "a4806cb7bbe35fc974833bb0fccf024ad921f3ab",
+      "commitContentSha256": "62ddaf251594934b0875ee4e466d42110abc66603ba915fc8bebc39b8ca54f44",
+      "testedWorkingFileSha256": "62ddaf251594934b0875ee4e466d42110abc66603ba915fc8bebc39b8ca54f44"
+    },
+    {
+      "path": "app/src/androidTest/java/com/shiftrovia/app/ProviderPrivacyTest.kt",
+      "commitBlobSha1": "0247410a7fbb57dc98fffbe57b7fe7210ac888e5",
+      "commitContentSha256": "f000c2006d1a955af3f438a02d9de298ac801b9fe8c0b689ec86797cba12b387",
+      "testedWorkingFileSha256": "f000c2006d1a955af3f438a02d9de298ac801b9fe8c0b689ec86797cba12b387"
+    },
+    {
+      "path": "app/src/androidTest/java/com/shiftrovia/app/SalaryAssistantUiTest.kt",
+      "commitBlobSha1": "4d72223ac3e377fe14518320af78d5239cea0059",
+      "commitContentSha256": "ff5ff6bdae424303141ea93abb3a68a3fb70ce6303f7dd86da97e907eac8609b",
+      "testedWorkingFileSha256": "28c2c1c33a44ece46a630f9cfce246a2f5d1218a0419329ec080999320b72083"
+    },
+    {
+      "path": "app/src/androidTest/java/com/shiftrovia/app/ScreenReaderKeyboardTest.kt",
+      "commitBlobSha1": "0c4026d4b7e68e2482ed721a78db98ae2ba617f8",
+      "commitContentSha256": "368411f2fd5c92107450712cb00fa92775e4c0e7b801926342347a51b0b3a8f1",
+      "testedWorkingFileSha256": "368411f2fd5c92107450712cb00fa92775e4c0e7b801926342347a51b0b3a8f1"
+    },
+    {
+      "path": "app/src/androidTest/java/com/shiftrovia/app/StoreCaptureTest.kt",
+      "commitBlobSha1": "83d1b3c45a2abba39bea5cc0f47a744041034253",
+      "commitContentSha256": "47d9f5448849d82d26a705828c31e7fcb32e41e9f0696ec0bbe8eb14adc7c003",
+      "testedWorkingFileSha256": "785439cdf9fe02639ddb3aae56bf56df8348e2327f196acfbad920dd7338a010"
+    },
+    {
+      "path": "app/src/androidTest/java/com/shiftrovia/app/StoreServiceBoundaryTest.kt",
+      "commitBlobSha1": "71e268fa82aecd62725089fb8b79b6240b7086d2",
+      "commitContentSha256": "bec4009b50564567ff177299a3910384fb231b8b017c246a9dab3425009c52ff",
+      "testedWorkingFileSha256": "bec4009b50564567ff177299a3910384fb231b8b017c246a9dab3425009c52ff"
+    },
+    {
+      "path": "app/src/androidTest/java/com/shiftrovia/app/WorkloadNotificationTest.kt",
+      "commitBlobSha1": "44e065e43ce16db0869a6ab442caf262a0d5fefa",
+      "commitContentSha256": "b9edfe8d35b383323129232defc762296c602527b3f01f974028bec70d7cbdf4",
+      "testedWorkingFileSha256": "6a78473c9e7611ce0261032cc71a6a941e844f3c4e5c947495b3bbcbedd53d21"
+    },
+    {
+      "path": "app/src/androidTest/java/com/shiftrovia/app/WorkloadSetupUiTest.kt",
+      "commitBlobSha1": "8dd0376a138a95a7af88278dfc9ca9e5d4180391",
+      "commitContentSha256": "56598f7c29a337e150dc3be29b3fa14caaf91f06bc20643fecbafa6526f2d788",
+      "testedWorkingFileSha256": "3783ba007a9e20d2e40ccfebfffd11104a062a2563197f2c8fc3a76eb8c4a1b6"
+    },
+    {
+      "path": "app/src/androidTestSandbox/java/com/shiftrovia/app/PremiumAccessUiTest.kt",
+      "commitBlobSha1": "5b0dd85487ac4ac923f64c9a31a0920aa11043e8",
+      "commitContentSha256": "6b0105e871f47973c873224491105754e9eb5e6889a45dd29e1323b1752a76fe",
+      "testedWorkingFileSha256": "6b0105e871f47973c873224491105754e9eb5e6889a45dd29e1323b1752a76fe"
+    },
+    {
+      "path": "app/src/androidTestSandbox/java/com/shiftrovia/app/SandboxBillingTest.kt",
+      "commitBlobSha1": "6b25800a0229495356cf90daa54998becb18a769",
+      "commitContentSha256": "a508febf43465a3b0a75cc7537799d428f1bc77c876a141c3d7db14d8aa2e591",
+      "testedWorkingFileSha256": "cb67f963f5f3b03478437e0fa888303bf77efd0bc69bb9001d270274eae06994"
+    },
+    {
+      "path": "app/src/main/AndroidManifest.xml",
+      "commitBlobSha1": "83b8ceeb6b0357b1d6c50fec76bdbb04dc821f74",
+      "commitContentSha256": "0c0fa869344eb5ba3c8af980b3c9d4203f45cc349b8d346073f3ea8d34174ecc",
+      "testedWorkingFileSha256": "ebd300c867873d85f64bd88ab5211c36c6030f669740d2918291afa93c4435b7"
+    },
+    {
+      "path": "app/src/main/java/com/shiftrovia/app/AppModel.kt",
+      "commitBlobSha1": "97153db854057d0962d8128940c7b2e4e5a96576",
+      "commitContentSha256": "3fb5de95033fede399f00bc2f8d40976d2da649a87c45b900cdc3e7d4d071751",
+      "testedWorkingFileSha256": "99d6fa6fcfe427dce4a7e881d81232fa432363555371624ed8d3ec04c0a73446"
+    },
+    {
+      "path": "app/src/main/java/com/shiftrovia/app/MainActivity.kt",
+      "commitBlobSha1": "15c4bf3ffa93bb54fc8b3a77d791f6d5dec851a0",
+      "commitContentSha256": "a3f73e8b697517ac27de438fd2c157f7d7d146ce9326682cce0fa5d76b49fc3f",
+      "testedWorkingFileSha256": "a3f73e8b697517ac27de438fd2c157f7d7d146ce9326682cce0fa5d76b49fc3f"
+    },
+    {
+      "path": "app/src/main/java/com/shiftrovia/app/PayContext.kt",
+      "commitBlobSha1": "945754202ad090dad11d2ec8feb7517248172636",
+      "commitContentSha256": "85f8fbb64b176d3566871952d6ad6f6d43e188babc83bafa55c1ddd545f6f194",
+      "testedWorkingFileSha256": "163f544cfa269468efeaa9962735aa19947b5cb18c69005a30b81221b2ed2fac"
+    },
+    {
+      "path": "app/src/main/java/com/shiftrovia/app/Reminders.kt",
+      "commitBlobSha1": "f116438e0b6bb78cf6b8a028b7d57785cde63350",
+      "commitContentSha256": "56cf7999b663f78e1837b028fd2f3e50c842395b2b2fde08a3c809ffa7e48ab6",
+      "testedWorkingFileSha256": "360d17f775f76c1e15bdc5d8a58798f56fbe00fd26ae673158a7f089e4bf44c9"
+    },
+    {
+      "path": "app/src/main/java/com/shiftrovia/app/Reports.kt",
+      "commitBlobSha1": "d1840449c80128cace73105ff22d0088c7a00240",
+      "commitContentSha256": "67bc965bc66694b6a1de39ce419e0b00b235d1e1869abc72cc56012ad74b259f",
+      "testedWorkingFileSha256": "67bc965bc66694b6a1de39ce419e0b00b235d1e1869abc72cc56012ad74b259f"
+    },
+    {
+      "path": "app/src/main/java/com/shiftrovia/app/Voice.kt",
+      "commitBlobSha1": "36315b5119dc30c662eb5c5e1785abf66ef1f700",
+      "commitContentSha256": "bb6561da61304a06b6a47b49a22987a7fd620a7812c8789968e56bf268fd7fdf",
+      "testedWorkingFileSha256": "bb6561da61304a06b6a47b49a22987a7fd620a7812c8789968e56bf268fd7fdf"
+    },
+    {
+      "path": "app/src/main/java/com/shiftrovia/app/WorkloadReminders.kt",
+      "commitBlobSha1": "e23befe6b3ea2c5d13df039d02312f2125a772b5",
+      "commitContentSha256": "5d5a88d0ef603da7983b70e849409030673a1e46dfaa10c948ae35859702f82d",
+      "testedWorkingFileSha256": "fb4d12e25551f8e1063cd05ffa341ba1278fc6b12e6a14f202c739a7f26400fb"
+    },
+    {
+      "path": "app/src/main/java/com/shiftrovia/app/billing/AmazonBilling.kt",
+      "commitBlobSha1": "e7d974638e62568860f9118ff94e1e20e0763175",
+      "commitContentSha256": "cde39b916fc474bd6dba9ac6d0421e12c7560763257bb93d1a9feb59c18ab0ab",
+      "testedWorkingFileSha256": "cde39b916fc474bd6dba9ac6d0421e12c7560763257bb93d1a9feb59c18ab0ab"
+    },
+    {
+      "path": "app/src/main/java/com/shiftrovia/app/billing/ReceiptToken.kt",
+      "commitBlobSha1": "e9d42efaf0dc9771438df42fe26d7586be5eae02",
+      "commitContentSha256": "15b6438895e957c0dedd79a206fec39c0da6aa90d89e1b9b977c0edbb539895f",
+      "testedWorkingFileSha256": "15b6438895e957c0dedd79a206fec39c0da6aa90d89e1b9b977c0edbb539895f"
+    },
+    {
+      "path": "app/src/main/java/com/shiftrovia/app/data/BackupStore.kt",
+      "commitBlobSha1": "2ca41fd3728bcfc73d2f7ffb09b4dcf07afd0180",
+      "commitContentSha256": "bfcf62851ebca83c1dff263e231708db4acc1ffcc3f20091c80a07ceb75f7246",
+      "testedWorkingFileSha256": "bfcf62851ebca83c1dff263e231708db4acc1ffcc3f20091c80a07ceb75f7246"
+    },
+    {
+      "path": "app/src/main/java/com/shiftrovia/app/data/Codec.kt",
+      "commitBlobSha1": "0901687d17056e66537b71a5f849b0b658b04c46",
+      "commitContentSha256": "b95ac0dd4460eeafd1e6005fe0fd4959389e1db244bef1191779482fed4c36e9",
+      "testedWorkingFileSha256": "bcce3c8e5edbe7781afc7818ebf750b2811a93a6bda1c1e0e3202b46304a1d63"
+    },
+    {
+      "path": "app/src/main/java/com/shiftrovia/app/data/Database.kt",
+      "commitBlobSha1": "dc48c6820229c3c83737f500d84beaedf54cfe24",
+      "commitContentSha256": "9fecdeb138c368e5c9f078124aa2ed8631e1ae84cd65cd571217d607010eb9d4",
+      "testedWorkingFileSha256": "9fecdeb138c368e5c9f078124aa2ed8631e1ae84cd65cd571217d607010eb9d4"
+    },
+    {
+      "path": "app/src/main/java/com/shiftrovia/app/data/DocumentVault.kt",
+      "commitBlobSha1": "8d6388c86560044bb75ad3a99b64452b416aa88c",
+      "commitContentSha256": "162ab436d80bf702324f7df6a68392cd2cdd3b09037332b3714486463e9dc80e",
+      "testedWorkingFileSha256": "162ab436d80bf702324f7df6a68392cd2cdd3b09037332b3714486463e9dc80e"
+    },
+    {
+      "path": "app/src/main/java/com/shiftrovia/app/data/Jobs.kt",
+      "commitBlobSha1": "49ca3196bd0aa3171c1dd114e18c6165c5755ae1",
+      "commitContentSha256": "226fd57701815595768fa474258e511924de2521eb7effeddcd4b87c689a4930",
+      "testedWorkingFileSha256": "226fd57701815595768fa474258e511924de2521eb7effeddcd4b87c689a4930"
+    },
+    {
+      "path": "app/src/main/java/com/shiftrovia/app/data/PlanningData.kt",
+      "commitBlobSha1": "53617f8d9f30427d171dbf44bb81ac1b02fa136a",
+      "commitContentSha256": "d4450b7c9f16279805be0f423ed9865228774256d04d534d6558c13686ef1724",
+      "testedWorkingFileSha256": "d4450b7c9f16279805be0f423ed9865228774256d04d534d6558c13686ef1724"
+    },
+    {
+      "path": "app/src/main/java/com/shiftrovia/app/data/Salaries.kt",
+      "commitBlobSha1": "8f86024321611193a8602274335fdb0c9732d2c0",
+      "commitContentSha256": "d3e3f772f040609d05a76bdab5812fb86508be9bcf99e31d1157191e9edf1d77",
+      "testedWorkingFileSha256": "d3e3f772f040609d05a76bdab5812fb86508be9bcf99e31d1157191e9edf1d77"
+    },
+    {
+      "path": "app/src/main/java/com/shiftrovia/app/ui/AdaptiveUi.kt",
+      "commitBlobSha1": "f698cdb58640dccccb82e35cde7ac7b0c0c9b6e9",
+      "commitContentSha256": "5c3373c3b13316418dcc82c11d22c57ce7b5f93a1b34d87983d26e58ad02a06c",
+      "testedWorkingFileSha256": "6bae1557153af8c3fcd89db0c9eedb338862857c6574b5684482c765660659c5"
+    },
+    {
+      "path": "app/src/main/java/com/shiftrovia/app/ui/AllowanceUi.kt",
+      "commitBlobSha1": "e9dffd6c1ac1f1eff3a91e67adb135dcbfcb8088",
+      "commitContentSha256": "2d6bd507956377a4f5896cff0b62ac3609fdb85984376fbc3ca42e5b16cf9c1d",
+      "testedWorkingFileSha256": "f03a9aa42070d42e8c7994e7236950f228bfe4e0aea4dfb48aa178ed1ac525ad"
+    },
+    {
+      "path": "app/src/main/java/com/shiftrovia/app/ui/AppIcons.kt",
+      "commitBlobSha1": "28e24912833b697dee3818675a5655065fe55f3f",
+      "commitContentSha256": "440e26c742c639eb8d6e987a751d3f7c1841c7104efa4870277b9c3ddd7d4c30",
+      "testedWorkingFileSha256": "afccecf225e5f8c2b1f46e00b0530635712b495cbef7f18f60db9ec7260990e5"
+    },
+    {
+      "path": "app/src/main/java/com/shiftrovia/app/ui/AssistantUi.kt",
+      "commitBlobSha1": "beed2992d9cfa69c2ee2e761eeb33983dcdc09bc",
+      "commitContentSha256": "6f00610cb8e22ec2ddb6f4e93f5d07be0939cbb18aec297eee32f9f3e35f702e",
+      "testedWorkingFileSha256": "dd9b6ee29b667fd96c6de14fb9bf2c9b7ba7764953d7f014f9f9155e0f9561f2"
+    },
+    {
+      "path": "app/src/main/java/com/shiftrovia/app/ui/BackupUi.kt",
+      "commitBlobSha1": "c4d25f66647522a0f52f772fe0ff5dfb56ac9088",
+      "commitContentSha256": "8aafcc9d937614f2edd3001202e08722706b4437bdb90c852d75caa2060f49c6",
+      "testedWorkingFileSha256": "f3cc0919d8af688ce9a94658edc8511c9a5e9430dd9e056f3fa5c7b5ed8e1f27"
+    },
+    {
+      "path": "app/src/main/java/com/shiftrovia/app/ui/CalculationTrail.kt",
+      "commitBlobSha1": "51c26549e89dca0247e05240acdc7d86d113e6a9",
+      "commitContentSha256": "c4d26aaa1240434836253be846209f29061856acf976034a79b42b63a2844e9b",
+      "testedWorkingFileSha256": "b901d6cff726446b9816968979c018669ab0c9379373bb6917a30e709ccb9078"
+    },
+    {
+      "path": "app/src/main/java/com/shiftrovia/app/ui/CycleEditor.kt",
+      "commitBlobSha1": "8c93f9dc97df217e07a4664ff973cfbc9f744137",
+      "commitContentSha256": "33e5beaae9ee0258724c1977db480f431df6c501ca7ebdb1c2709c8fc65f5c95",
+      "testedWorkingFileSha256": "98ae9647de56445aa314fc04f84454fa9ad57390acc247564e23405dc3dc86c4"
+    },
+    {
+      "path": "app/src/main/java/com/shiftrovia/app/ui/DateFields.kt",
+      "commitBlobSha1": "104c4e1688295bd8aab91650ba38c020e59f4f81",
+      "commitContentSha256": "dcc8ef981089493c603b4f749dce739acd6b9c9201faf8bb00c26f20394db597",
+      "testedWorkingFileSha256": "59c01e500eb4ae9af372fef38b20739437e2442638031ea8247279877f5aafa6"
+    },
+    {
+      "path": "app/src/main/java/com/shiftrovia/app/ui/DeviceLockGate.kt",
+      "commitBlobSha1": "ddfc2fe96e25b0192e751cc0ed8c41c3fb36007b",
+      "commitContentSha256": "89a2322d3fcc2a2d0049ce3fdb546f2f93e6793823a166bfaed1d1b35c263ed4",
+      "testedWorkingFileSha256": "5aba4d88e70c9f07adfc28b19ecc9eea02ca43a5eb6f16ec789af5f7aa50ffdb"
+    },
+    {
+      "path": "app/src/main/java/com/shiftrovia/app/ui/DisplayPreferences.kt",
+      "commitBlobSha1": "f7a0d2ea55544ed6bdbddb2bb8782df532911b60",
+      "commitContentSha256": "b7667e41fcd0b2db7dab2f973021253c0e8ebc639a356660dbccb7243bfbd471",
+      "testedWorkingFileSha256": "1fadb86c5d72c5ae8a34d942b002c74d91cc16f70b83fcdbe02f9115c1e401c3"
+    },
+    {
+      "path": "app/src/main/java/com/shiftrovia/app/ui/EnquiryDraft.kt",
+      "commitBlobSha1": "a11fba695e17eb6e47830e570af5fb024e0cb8bb",
+      "commitContentSha256": "6f7dc83394ee46485f927d394f5057399e2c74033c0a5a5fc8f816130a08c900",
+      "testedWorkingFileSha256": "ae378239c299dc85e13d27dc03a363387b5fe9f02d7293e452a22f365c817d00"
+    },
+    {
+      "path": "app/src/main/java/com/shiftrovia/app/ui/Formats.kt",
+      "commitBlobSha1": "409e891f4cb671c21b9dda492120314fd4284adc",
+      "commitContentSha256": "a11fe56a8a5deea5dc3f8d65ddeeb65f8c6d9980c2aa2e3913c3ce308ae5e091",
+      "testedWorkingFileSha256": "81e91f9c0aa69779862a61b34e2b1955a9bbfe74358c691f4655bdca0f23cf4e"
+    },
+    {
+      "path": "app/src/main/java/com/shiftrovia/app/ui/OvertimeBands.kt",
+      "commitBlobSha1": "43a42650344033dfb1fa70075458f47351ebe361",
+      "commitContentSha256": "d850c2450cb5b304cbdf2d9a0c86167eade32618ad92a9f04af1e7ef6680eec9",
+      "testedWorkingFileSha256": "52b7533990d2965a727aa6e8d59fcd1ccaaa3cfdae44246da46c0ecc273c6898"
+    },
+    {
+      "path": "app/src/main/java/com/shiftrovia/app/ui/PeriodSelector.kt",
+      "commitBlobSha1": "53c0461ebe8baa7456ed82db6165a2c1f6604bb4",
+      "commitContentSha256": "5b9c94dd4c8a21bc76867b49ffd3de4de4421cbc9d42fac1310fdc1d7ce5312b",
+      "testedWorkingFileSha256": "7ee0215151306f79a64a13f17d3ae2123fe3414ccbdb5b94519ac6dea773390e"
+    },
+    {
+      "path": "app/src/main/java/com/shiftrovia/app/ui/PlanningUi.kt",
+      "commitBlobSha1": "78e9e69c33420500ee239cd7c696bb10edbe9613",
+      "commitContentSha256": "b00a5693ac3b7ac8640e7ae12e591bb5057de8004858d894b7735c6554e01df1",
+      "testedWorkingFileSha256": "49b729e08d063f6967ba5128f4b368cee754bba8b32cbde4c4e958d46f63447d"
+    },
+    {
+      "path": "app/src/main/java/com/shiftrovia/app/ui/PremiumAccessUi.kt",
+      "commitBlobSha1": "3548df44fb3ab3a3c88157126d4b56f3c6f785aa",
+      "commitContentSha256": "0c94389016570f4ec9b1cc25b6b9e2980d04a2552fce49616e1a995b6379358c",
+      "testedWorkingFileSha256": "0c94389016570f4ec9b1cc25b6b9e2980d04a2552fce49616e1a995b6379358c"
+    },
+    {
+      "path": "app/src/main/java/com/shiftrovia/app/ui/PremiumUi.kt",
+      "commitBlobSha1": "13ab6e0e28214be6ec3afad1e443b5c2ab3d1dda",
+      "commitContentSha256": "603f9312ba48691e43c99ac98fb2ce8e970b34ba56d6c7d29e32b5f7b0ddfef9",
+      "testedWorkingFileSha256": "896fa1eeb3654269994436cea95a64a423bdb6ef42b1820462883671a2d9b248"
+    },
+    {
+      "path": "app/src/main/java/com/shiftrovia/app/ui/PrivacyControls.kt",
+      "commitBlobSha1": "a07d1d0359f2ca8d92c90b2e300989d2cf18d190",
+      "commitContentSha256": "3bfc4236fd081261f9ab9f2da404eea66b21ad2912b3cb08eef4531b881fd573",
+      "testedWorkingFileSha256": "f68d0b36880d6a8093b098773bb8561a3c9ab9e2d77c7551199cfbe85ebb8388"
+    },
+    {
+      "path": "app/src/main/java/com/shiftrovia/app/ui/RoundingSelector.kt",
+      "commitBlobSha1": "8faa9b173e063a7aeb47a61fedc96ebbb2880c2e",
+      "commitContentSha256": "254f1afe3b9d5964bd78b7d08fef59d65f002b880bea905a39f71bcf95ff160e",
+      "testedWorkingFileSha256": "bf2635f28bfa6d4bec4500a82ece129a19434896ea951952c5d309819695f307"
+    },
+    {
+      "path": "app/src/main/java/com/shiftrovia/app/ui/SalaryUi.kt",
+      "commitBlobSha1": "895a27872d3d45c54cd59821107fe95e74258739",
+      "commitContentSha256": "0f6dd2d16048e6222c95c184bde5c0d22a58ee58b7abb62b8f94ead83f745b8c",
+      "testedWorkingFileSha256": "06b675636ee1962b94f4078e62df5af9a6b9e848505dda08bed80318a8dd74d9"
+    },
+    {
+      "path": "app/src/main/java/com/shiftrovia/app/ui/SetupHelpUi.kt",
+      "commitBlobSha1": "66263f9cf5fd3b09104c7cd486d7aa2db1922b40",
+      "commitContentSha256": "2d495b80c48a37188692d3f2145edb15d8f38a2431051e176abb7ffeee33f4e5",
+      "testedWorkingFileSha256": "eb2b2c4eaea7c0a3ff81de1bdc755379f08f398fd829e52378437fe61f8ad509"
+    },
+    {
+      "path": "app/src/main/java/com/shiftrovia/app/ui/Theme.kt",
+      "commitBlobSha1": "9bd01ac1a95a8fd57cb50fcda886cf3c54daed26",
+      "commitContentSha256": "3dc1d7e182ed0bde28b968dfd5772997e03e255794d15d984995b91e2ce046d0",
+      "testedWorkingFileSha256": "71af038bff21caa64a828ca476dd762ca0db09d99d93e8c33c30d4fe73b8de48"
+    },
+    {
+      "path": "app/src/main/java/com/shiftrovia/app/ui/Timesheets.kt",
+      "commitBlobSha1": "5820c180eb4e7d5a9b6c9411c64b647de029aaa8",
+      "commitContentSha256": "b70b24db5641883e45816876bc596ca19c0321031f52b4e261102d83f2c17258",
+      "testedWorkingFileSha256": "6baedd6407bb11d4945f18d16d769c93f95f4fbbca872453b2992cd3bb0c8f7d"
+    },
+    {
+      "path": "app/src/main/java/com/shiftrovia/app/ui/Ui.kt",
+      "commitBlobSha1": "3754e860d73f6b351ff247b088ba8eb9adc48b5b",
+      "commitContentSha256": "8f3ed0197096a24475369a673b7e83ee05d88940ff70782df75305eb4f07c2c8",
+      "testedWorkingFileSha256": "4dcba9c8bcd6b02f3bd6f6b03a5d0179bc27d981e2f7d6b7dd3e6cc9630a4964"
+    },
+    {
+      "path": "app/src/main/java/com/shiftrovia/app/ui/WorkloadAlertsUi.kt",
+      "commitBlobSha1": "7f878c69dff6d251d5e77ff1cb19ec9de8635ca4",
+      "commitContentSha256": "d42d252830553111ea365d8e84f064f7dcb87d46d8ce01d118e3b08ee022837b",
+      "testedWorkingFileSha256": "31e0fab3399320c05c19ac578a0ec7f5c1984b3efc5a05a8335a43bf1f7c33ba"
+    },
+    {
+      "path": "app/src/main/java/com/shiftrovia/app/ui/WorkloadPanel.kt",
+      "commitBlobSha1": "e5faae11c05b03b2b0ebd5c582b115629b49e21d",
+      "commitContentSha256": "3416e48d89e6eec9e555c1f6faf2bb7c1aeb374e05db0caf937035c3e560d09a",
+      "testedWorkingFileSha256": "aa88517e9ee1718bce4e153d622d1162e5517330a269cbe5f8fccf87fc65f89b"
+    },
+    {
+      "path": "app/src/main/res/drawable-nodpi/onboarding_workers.png",
+      "commitBlobSha1": "c33190905180941869f907b0408e2c76473fff88",
+      "commitContentSha256": "5b19888b61b7acfe330f0b9b37907ac19de22e721d24ba5554193f5848ed1fe9",
+      "testedWorkingFileSha256": "5b19888b61b7acfe330f0b9b37907ac19de22e721d24ba5554193f5848ed1fe9"
+    },
+    {
+      "path": "app/src/main/res/drawable/ic_foreground.xml",
+      "commitBlobSha1": "bc3e72cc4ed60c19a26e4b3aadf68ec322ba0c44",
+      "commitContentSha256": "14679487908c26d393b8253c2cd2eb6b9f4347f44c859678f13f1cd8ec8cb135",
+      "testedWorkingFileSha256": "14679487908c26d393b8253c2cd2eb6b9f4347f44c859678f13f1cd8ec8cb135"
+    },
+    {
+      "path": "app/src/main/res/drawable/ic_monochrome.xml",
+      "commitBlobSha1": "f7fe7b1651776d42b10889117c83cfd6a87a7014",
+      "commitContentSha256": "b5e69404992da1968817ed82d2ae4fb415d415b5161c76e18a3715ef92f9bd2d",
+      "testedWorkingFileSha256": "b5e69404992da1968817ed82d2ae4fb415d415b5161c76e18a3715ef92f9bd2d"
+    },
+    {
+      "path": "app/src/main/res/drawable/ic_shiftrovia.xml",
+      "commitBlobSha1": "8b460f47005bb54ffa8027221c64ba36a5cef1e9",
+      "commitContentSha256": "d5b1b3c2a6924ffbbc35c5972b84c2498a55083707a8a45adff214d0adc0b117",
+      "testedWorkingFileSha256": "d5b1b3c2a6924ffbbc35c5972b84c2498a55083707a8a45adff214d0adc0b117"
+    },
+    {
+      "path": "app/src/main/res/mipmap-anydpi-v26/ic_launcher.xml",
+      "commitBlobSha1": "a9e00ed2cc40fcf1ab3abeb824e874798a073228",
+      "commitContentSha256": "7a84111e5699183289f11cd39f2e4f1eb9612ef1f791f698911be036adc905b4",
+      "testedWorkingFileSha256": "7a84111e5699183289f11cd39f2e4f1eb9612ef1f791f698911be036adc905b4"
+    },
+    {
+      "path": "app/src/main/res/mipmap-anydpi-v33/ic_launcher.xml",
+      "commitBlobSha1": "bff12a57bc94ddd8eb7a044ad3ba80e7c78b38b3",
+      "commitContentSha256": "27a4f18831d1902ae6f2f0556935f2760afe6913bc2a2ad8dd553c1f79380109",
+      "testedWorkingFileSha256": "27a4f18831d1902ae6f2f0556935f2760afe6913bc2a2ad8dd553c1f79380109"
+    },
+    {
+      "path": "app/src/main/res/values-ar/strings.xml",
+      "commitBlobSha1": "af0b925690f4fc2dbceca9ef3956699220a73e69",
+      "commitContentSha256": "a3461a94eebd1e183cb106fc944ec280da2d57326a58b1c2ae956f592b3e2491",
+      "testedWorkingFileSha256": "4284c1b8b6670d6ef01d3cd78311bc5e3b1bd5c8b67324e21acfdea0da9dfe48"
+    },
+    {
+      "path": "app/src/main/res/values-b+es+419/strings.xml",
+      "commitBlobSha1": "04e286dfd16607294fed3ff1018a2f66c85881c8",
+      "commitContentSha256": "160dd9e1993d39057b7ee6374e1781fa8a1fd56f56542275d4e8405e6fea6a7d",
+      "testedWorkingFileSha256": "6703040f8a8af14d616f24fb41b018c61227d6dfa0128ad85ca4304c5060b423"
+    },
+    {
+      "path": "app/src/main/res/values-de/strings.xml",
+      "commitBlobSha1": "e9471a03eab8d82b91ee48fe849d608899fde49f",
+      "commitContentSha256": "36e40b2164d74abd3a054c8399e080084257c348bcb9310f96a081e0d9ac840a",
+      "testedWorkingFileSha256": "2a475650121a98a7ca69b0f2285d390dec4bf77757ac993ae547f10ade8c5112"
+    },
+    {
+      "path": "app/src/main/res/values-en-rAU/strings.xml",
+      "commitBlobSha1": "9b66bfa9d9eefae3a4eec47c37722d8e8de9851f",
+      "commitContentSha256": "e7c9e83d22ff3f0ae6f3e0785f6cf5c0238ed8c55966400d2fc3a7cb9c0dcad3",
+      "testedWorkingFileSha256": "5569d14932fc7e75df5d63230d28107608d8221204316e929d77e1201ff91989"
+    },
+    {
+      "path": "app/src/main/res/values-en-rGB/strings.xml",
+      "commitBlobSha1": "9b66bfa9d9eefae3a4eec47c37722d8e8de9851f",
+      "commitContentSha256": "e7c9e83d22ff3f0ae6f3e0785f6cf5c0238ed8c55966400d2fc3a7cb9c0dcad3",
+      "testedWorkingFileSha256": "5569d14932fc7e75df5d63230d28107608d8221204316e929d77e1201ff91989"
+    },
+    {
+      "path": "app/src/main/res/values-en-rIN/strings.xml",
+      "commitBlobSha1": "9b66bfa9d9eefae3a4eec47c37722d8e8de9851f",
+      "commitContentSha256": "e7c9e83d22ff3f0ae6f3e0785f6cf5c0238ed8c55966400d2fc3a7cb9c0dcad3",
+      "testedWorkingFileSha256": "5569d14932fc7e75df5d63230d28107608d8221204316e929d77e1201ff91989"
+    },
+    {
+      "path": "app/src/main/res/values-en-rUS/strings.xml",
+      "commitBlobSha1": "9b66bfa9d9eefae3a4eec47c37722d8e8de9851f",
+      "commitContentSha256": "e7c9e83d22ff3f0ae6f3e0785f6cf5c0238ed8c55966400d2fc3a7cb9c0dcad3",
+      "testedWorkingFileSha256": "5569d14932fc7e75df5d63230d28107608d8221204316e929d77e1201ff91989"
+    },
+    {
+      "path": "app/src/main/res/values-es-rES/strings.xml",
+      "commitBlobSha1": "b24dabbb50ce8befe1e5db8a4b6875d25bf72542",
+      "commitContentSha256": "8ce4cc0e0abe1256c4f5403eb923bbade14692f423776d3b1ce334f799049dbc",
+      "testedWorkingFileSha256": "033056d2b28d6b80afede809716ea9019306548368f44b6270332e23280eff12"
+    },
+    {
+      "path": "app/src/main/res/values-es-rMX/strings.xml",
+      "commitBlobSha1": "881b6b5b619fcf0282217c9efffce6cd5756fdac",
+      "commitContentSha256": "ec89aadbc2e2daa4d5e2090f44dbec8d9882ced2fb4ab040427471c4a5c5c3cc",
+      "testedWorkingFileSha256": "20d402b0343e11b86f2653afa8832b2f36cfda617dd401194a6acec23f7651b9"
+    },
+    {
+      "path": "app/src/main/res/values-es/strings.xml",
+      "commitBlobSha1": "b24dabbb50ce8befe1e5db8a4b6875d25bf72542",
+      "commitContentSha256": "8ce4cc0e0abe1256c4f5403eb923bbade14692f423776d3b1ce334f799049dbc",
+      "testedWorkingFileSha256": "033056d2b28d6b80afede809716ea9019306548368f44b6270332e23280eff12"
+    },
+    {
+      "path": "app/src/main/res/values-fr-rCA/strings.xml",
+      "commitBlobSha1": "6f72f96e6e050316d3151a22afe122a9bc05799a",
+      "commitContentSha256": "1f923ea77ac0ccf23446ae4eb1db48df70d35ac9836813ef8adf41f92445fa16",
+      "testedWorkingFileSha256": "a49cdfe01932e040c4e62ba99ab274ff0342ec06459e0ab7a2b3846a1b2eacdd"
+    },
+    {
+      "path": "app/src/main/res/values-fr-rFR/strings.xml",
+      "commitBlobSha1": "6f72f96e6e050316d3151a22afe122a9bc05799a",
+      "commitContentSha256": "1f923ea77ac0ccf23446ae4eb1db48df70d35ac9836813ef8adf41f92445fa16",
+      "testedWorkingFileSha256": "a49cdfe01932e040c4e62ba99ab274ff0342ec06459e0ab7a2b3846a1b2eacdd"
+    },
+    {
+      "path": "app/src/main/res/values-fr/strings.xml",
+      "commitBlobSha1": "6f72f96e6e050316d3151a22afe122a9bc05799a",
+      "commitContentSha256": "1f923ea77ac0ccf23446ae4eb1db48df70d35ac9836813ef8adf41f92445fa16",
+      "testedWorkingFileSha256": "a49cdfe01932e040c4e62ba99ab274ff0342ec06459e0ab7a2b3846a1b2eacdd"
+    },
+    {
+      "path": "app/src/main/res/values-hi/strings.xml",
+      "commitBlobSha1": "31a729f1436bcc03d0f1f1aaa82978fef084aaf2",
+      "commitContentSha256": "e4057d7f549d28459563be8107190cc2a92a8087ae1cf8f7d048b99710a7d68d",
+      "testedWorkingFileSha256": "662eb55dba4942389d6b48e043a2a2513e64e70778e41146bd6a5a4bfaacf760"
+    },
+    {
+      "path": "app/src/main/res/values-in/strings.xml",
+      "commitBlobSha1": "9f76135809d429f7fba397d2afb10c93bf47881e",
+      "commitContentSha256": "3376ef57a6667654b8525f6f036232ad512d41cc5c4950b807991a6c8a5443fc",
+      "testedWorkingFileSha256": "f7d6569d8768da5837e6ab97ff2bce9e86c8d710f2377ee26b9b884bb782776e"
+    },
+    {
+      "path": "app/src/main/res/values-it/strings.xml",
+      "commitBlobSha1": "8a8a3d1d208962e37a8223e56d240c4d82af095f",
+      "commitContentSha256": "b46dfe14ca04b1ffcf7d0ed8a74b65616cbd719c8f02065a99ca7eb103f7c45b",
+      "testedWorkingFileSha256": "9caa59c294c23545b00d6a6e7802f8fa32e977a39ba68a8928bbad66d4bc902c"
+    },
+    {
+      "path": "app/src/main/res/values-ja/strings.xml",
+      "commitBlobSha1": "7613f0b9cb15bfabab00240a2b2eac54acdb5209",
+      "commitContentSha256": "0b3bcf522dde5ace55cfee94db2034497e0c4eef33431110ac7dbb21e27f9c0e",
+      "testedWorkingFileSha256": "0a41cffb815864ffb5e70063916356be67ef465901b527dde82a7c8ce9428175"
+    },
+    {
+      "path": "app/src/main/res/values-ko/strings.xml",
+      "commitBlobSha1": "534670bcef88f34596533221fab3255e10a45d12",
+      "commitContentSha256": "99ec5a85c430de2d674162078be5758bc2d290ef4aa9908816983cf48fd0d45b",
+      "testedWorkingFileSha256": "2ae67d45ba251fd9043ab8f46ee5e5f536ca16f60360d4695e586424d24d163f"
+    },
+    {
+      "path": "app/src/main/res/values-nl/strings.xml",
+      "commitBlobSha1": "0ae2b861cfd63b3771e0c60ce3dc438ba9efe042",
+      "commitContentSha256": "5a6d1fe2e728969cacf4678f6887d42c618a32010f25c89d40132d88a4761614",
+      "testedWorkingFileSha256": "53f32a57a9500144e377273be9bf23ccac200adca3d8bca36923b40496c02f84"
+    },
+    {
+      "path": "app/src/main/res/values-pl/strings.xml",
+      "commitBlobSha1": "93682ec1d85ccaeda3569bcb2797f71d5fcccf31",
+      "commitContentSha256": "c7a4aa3149649c1689041db42700c3e46d73a8d343dc8d9264fd8fe3fb7da7aa",
+      "testedWorkingFileSha256": "c3d01214adc8de6718083924b5afdaacecfb37fa9c17ad336f65ecda717edd25"
+    },
+    {
+      "path": "app/src/main/res/values-pt-rBR/strings.xml",
+      "commitBlobSha1": "0e0bb57aafa063f17b44ad5783634069b8e57f79",
+      "commitContentSha256": "55c8a9f62040fd976a3f56600c93c8f34fe5cbf3a65202ffa051a47e81548c90",
+      "testedWorkingFileSha256": "186f4a27b2f55089a24e0508e9e9418fa68a7e6cc521ed543a58d25fe3f14e37"
+    },
+    {
+      "path": "app/src/main/res/values-pt-rPT/strings.xml",
+      "commitBlobSha1": "c5070b2c871fc9bc1f71b30c16736d3aee0fcae7",
+      "commitContentSha256": "5ec8587d79686e3e2b8a66606e5dd8ef15e91a82731068e12b3e4941566884a3",
+      "testedWorkingFileSha256": "df8186996a4f1f08615b440534a5d732c9a4004b9df0ee5797722a955718042b"
+    },
+    {
+      "path": "app/src/main/res/values-sv/strings.xml",
+      "commitBlobSha1": "edb9cea504ec5351abc9464e1d95f325890823ae",
+      "commitContentSha256": "58b100950519b8e10627233f5c33999d517f66d6127bf16f540ed6d90b6bcb86",
+      "testedWorkingFileSha256": "ab5aaf60db92ee5d5798320738c454fb126f48ce580268d4f88c9cf838454605"
+    },
+    {
+      "path": "app/src/main/res/values-tr/strings.xml",
+      "commitBlobSha1": "7c7b558c769ff5ad7cd7cf1c50bcffb911f93cb0",
+      "commitContentSha256": "269a0011c1c55b62ffcbf762f748bf501dbc1490034661bdba8d2b9c09c38eb3",
+      "testedWorkingFileSha256": "bd84ee0f78ef82c5f72a26fbfed1f64d0f041f1782bedc26d0ccf81285d7c926"
+    },
+    {
+      "path": "app/src/main/res/values-zh-rCN/strings.xml",
+      "commitBlobSha1": "e520cdde984fd460ee98a145df17b1b28f9841cd",
+      "commitContentSha256": "8c65de4e528666b47559b749237249810632ccda3ba13b917453303ab015f49e",
+      "testedWorkingFileSha256": "88099be8bafd9e88364997f7eecabda3ca6f196ae11587f64aa1c3c2578c0c76"
+    },
+    {
+      "path": "app/src/main/res/values-zh-rTW/strings.xml",
+      "commitBlobSha1": "1e73dd83b45c45f8e03b4008b8017153828879e7",
+      "commitContentSha256": "6c115b507a14a768a4954efd3c897211dbc5ffb36129e76b79aa1842026abadf",
+      "testedWorkingFileSha256": "06576aadac700314f45a74f0972692d0134feb310d6014fdf1bfa76683f13dce"
+    },
+    {
+      "path": "app/src/main/res/values/colors.xml",
+      "commitBlobSha1": "2324b48cf49c063406205770e1bda3d5eea53261",
+      "commitContentSha256": "89726ef974bd9dc06626c15be5d38a43164337d828bc9dd379bf7d2ebab753ec",
+      "testedWorkingFileSha256": "89726ef974bd9dc06626c15be5d38a43164337d828bc9dd379bf7d2ebab753ec"
+    },
+    {
+      "path": "app/src/main/res/values/strings.xml",
+      "commitBlobSha1": "9b66bfa9d9eefae3a4eec47c37722d8e8de9851f",
+      "commitContentSha256": "e7c9e83d22ff3f0ae6f3e0785f6cf5c0238ed8c55966400d2fc3a7cb9c0dcad3",
+      "testedWorkingFileSha256": "5569d14932fc7e75df5d63230d28107608d8221204316e929d77e1201ff91989"
+    },
+    {
+      "path": "app/src/main/res/xml/backup_rules.xml",
+      "commitBlobSha1": "8194d8f6f113582ef356fc9d4e820d70748d44c8",
+      "commitContentSha256": "6235c99aeedc4702f2738276dfe65a70523cfd7f8796e29f7054b5b332135f2d",
+      "testedWorkingFileSha256": "6235c99aeedc4702f2738276dfe65a70523cfd7f8796e29f7054b5b332135f2d"
+    },
+    {
+      "path": "app/src/main/res/xml/data_extraction_rules.xml",
+      "commitBlobSha1": "8a3126f59eaee737c7716809652ffeabfe6831e4",
+      "commitContentSha256": "e51425f4a6bc1ca62ee0abd6e4b982f7f7732fb3f3b9a32fc0251b3fc6126d8b",
+      "testedWorkingFileSha256": "e51425f4a6bc1ca62ee0abd6e4b982f7f7732fb3f3b9a32fc0251b3fc6126d8b"
+    },
+    {
+      "path": "app/src/sandbox/AndroidManifest.xml",
+      "commitBlobSha1": "8e4b93f9e4b62a9c8b475c55464cb6fbc4b682d3",
+      "commitContentSha256": "53df5b2bcd290f2a296c959bb3e09e4850eb7f23c0f97f832da65e0e6c6c96df",
+      "testedWorkingFileSha256": "53df5b2bcd290f2a296c959bb3e09e4850eb7f23c0f97f832da65e0e6c6c96df"
+    },
+    {
+      "path": "app/src/sandbox/res/xml/sandbox_network_security_config.xml",
+      "commitBlobSha1": "009bd01871c00179b57fa71f9e0e4b76982e07ea",
+      "commitContentSha256": "76a1a74776c15a90dbac5836245e79a8af468fe451f205744a395ed2d4caabbb",
+      "testedWorkingFileSha256": "76a1a74776c15a90dbac5836245e79a8af468fe451f205744a395ed2d4caabbb"
+    },
+    {
+      "path": "app/src/test/java/com/shiftrovia/app/AllowanceCodecTest.kt",
+      "commitBlobSha1": "a0c286920375ec7fb0d56f066df101b811c05def",
+      "commitContentSha256": "34407504490a1b861da26cc2b916bffbeb7a1a839ad45833ca8a46baee8d878b",
+      "testedWorkingFileSha256": "da835f4f40b64dc3dca98426c6ebfdbf2fccc3cb672a70dd5a8b917a9d4bd436"
+    },
+    {
+      "path": "app/src/test/java/com/shiftrovia/app/DisplayPreferencesTest.kt",
+      "commitBlobSha1": "ac184883c0af744414a8cfe70d0c8132a4988c13",
+      "commitContentSha256": "458cddb54c457c4496dbaed4420822a8ab17d417e7c010985b149e4a2beb95b2",
+      "testedWorkingFileSha256": "14b3cf280e898f11187dde12a00948397e3fd9ff83122f88141e68e1d1e47682"
+    },
+    {
+      "path": "app/src/test/java/com/shiftrovia/app/FormatsTest.kt",
+      "commitBlobSha1": "2b62c7c1a02dd1dbf8b109b01e6ab5ab25e1e3af",
+      "commitContentSha256": "505475d33cc57833394d30019a569800286e84e78c7c39ed0f40da8bfc2be6ee",
+      "testedWorkingFileSha256": "505475d33cc57833394d30019a569800286e84e78c7c39ed0f40da8bfc2be6ee"
+    },
+    {
+      "path": "app/src/test/java/com/shiftrovia/app/PayContextTest.kt",
+      "commitBlobSha1": "c8d53cdbfe09d86424cb7c3b7d96818b25fef3d6",
+      "commitContentSha256": "cacd4267e08e9641b30c8826f40f0e84fb04f004e2d100af104e2c6f7b0b3e45",
+      "testedWorkingFileSha256": "93059977caf50f2b03b0a0883a5ec7ef6205217f269b4f7f4769b41259aaf39f"
+    },
+    {
+      "path": "app/src/test/java/com/shiftrovia/app/ReceiptTokenTest.kt",
+      "commitBlobSha1": "4f85500ecb0bce57fe177d0ae92790884bbff77b",
+      "commitContentSha256": "e0d6c9be8f2a32ff38c96478066bc077e4a4106bd083075be715a82d08161cd4",
+      "testedWorkingFileSha256": "e0d6c9be8f2a32ff38c96478066bc077e4a4106bd083075be715a82d08161cd4"
+    },
+    {
+      "path": "app/src/test/java/com/shiftrovia/app/SnapshotTest.kt",
+      "commitBlobSha1": "7ff10420d6a40674ab0781c2ab81241e7c1ef7c0",
+      "commitContentSha256": "1a1b33468947f8d891bce1df4432a717652616481666f96bf1646b28d44f0d25",
+      "testedWorkingFileSha256": "1a1b33468947f8d891bce1df4432a717652616481666f96bf1646b28d44f0d25"
+    },
+    {
+      "path": "build.gradle.kts",
+      "commitBlobSha1": "7320da3ba4f0b8bdae859d12a321444d26366f49",
+      "commitContentSha256": "c60aac8c71b9814ebcfa512871ccdaa7c6467715b47c80a3523270cab92b33df",
+      "testedWorkingFileSha256": "c60aac8c71b9814ebcfa512871ccdaa7c6467715b47c80a3523270cab92b33df"
+    },
+    {
+      "path": "core/src/main/kotlin/com/shiftrovia/core/AssistantCommands.kt",
+      "commitBlobSha1": "f656a343c5f2efc832e02eef1caf35f0b99b21fd",
+      "commitContentSha256": "9a5b130cdaae4db792f2006559fd35744fc0703101028297f84d13c17f79f88b",
+      "testedWorkingFileSha256": "19db53e5cad1368a9f807a2756218e14c905dc5d04bd92c601b3b1ba79d65467"
+    },
+    {
+      "path": "core/src/main/kotlin/com/shiftrovia/core/CalendarExport.kt",
+      "commitBlobSha1": "e6e48f14108aa9067e3bb529588449ce4dbb9803",
+      "commitContentSha256": "fd0a3d85d780742b7ce59a8d40b7611dd5a726a4aa764b604799de6ee769b1a5",
+      "testedWorkingFileSha256": "fd0a3d85d780742b7ce59a8d40b7611dd5a726a4aa764b604799de6ee769b1a5"
+    },
+    {
+      "path": "core/src/main/kotlin/com/shiftrovia/core/ComparisonEngine.kt",
+      "commitBlobSha1": "b1f86ef343a78aeaa6a777a7067cefa8963a1a5a",
+      "commitContentSha256": "c0a3f7cc3e35f99687c327138a274bb1389c5fd6cb0a68cd1e95a36c5f04bc81",
+      "testedWorkingFileSha256": "58edcb0497877218d76abcfead674d8cad8a5d2ec80e68383b999e6f66c5fad3"
+    },
+    {
+      "path": "core/src/main/kotlin/com/shiftrovia/core/EarningsEngine.kt",
+      "commitBlobSha1": "c8da7e8d82839357db15f21cc3a93a7b2491c42f",
+      "commitContentSha256": "e1994b6655279882d37f3824494a93cb41045ea6c404ba4a0138d8d3bca76ee6",
+      "testedWorkingFileSha256": "e1994b6655279882d37f3824494a93cb41045ea6c404ba4a0138d8d3bca76ee6"
+    },
+    {
+      "path": "core/src/main/kotlin/com/shiftrovia/core/EncryptedBackup.kt",
+      "commitBlobSha1": "35a1a079739f9210b939ae8f57a09b896b2fcf6d",
+      "commitContentSha256": "0814f086a35ce07aa215475144e3455ca2c1234b3d132e261a86a7ad840f88a6",
+      "testedWorkingFileSha256": "0814f086a35ce07aa215475144e3455ca2c1234b3d132e261a86a7ad840f88a6"
+    },
+    {
+      "path": "core/src/main/kotlin/com/shiftrovia/core/LocalAssistant.kt",
+      "commitBlobSha1": "c93968de971902e7c477d4e5b895f7396f92bb24",
+      "commitContentSha256": "19f7c395f13190a2819c7bb9801811144e4777c4aceecbb4ac14e15ca3751ffe",
+      "testedWorkingFileSha256": "3aa7fe94fd77190767ad0384bfd7d5cd45f1fd33708718490663e511d9c3557b"
+    },
+    {
+      "path": "core/src/main/kotlin/com/shiftrovia/core/Models.kt",
+      "commitBlobSha1": "1ae5fc416d46c90ed416ec3f547fee597a6854fa",
+      "commitContentSha256": "903fe2532b3e91bcd3128d9aa43054e64ddfba28ee3df3894d44f7e0003a7be2",
+      "testedWorkingFileSha256": "38c064dc284edde4540b7b2c3ef15a97d8f84dd261e9cf9d4a015ceec7ee380b"
+    },
+    {
+      "path": "core/src/main/kotlin/com/shiftrovia/core/PayCalendar.kt",
+      "commitBlobSha1": "1016e287cb4d71f654392e6e2bdccca90c0195ab",
+      "commitContentSha256": "e12fd8e21841a36851c4e47f9890f7cd0ed7d4a1dd49ade3b3c07ca1c833e5f5",
+      "testedWorkingFileSha256": "e12fd8e21841a36851c4e47f9890f7cd0ed7d4a1dd49ade3b3c07ca1c833e5f5"
+    },
+    {
+      "path": "core/src/main/kotlin/com/shiftrovia/core/Planning.kt",
+      "commitBlobSha1": "4917f7234456441a74204f17e8dc2db7080f4193",
+      "commitContentSha256": "f9679700ad833e591baea7a8d43578721a30dff18506f673c1acf47a5f9b9d88",
+      "testedWorkingFileSha256": "f9679700ad833e591baea7a8d43578721a30dff18506f673c1acf47a5f9b9d88"
+    },
+    {
+      "path": "core/src/main/kotlin/com/shiftrovia/core/PremiumAccess.kt",
+      "commitBlobSha1": "bb916d124d06145bc55c754a29931f9765b07128",
+      "commitContentSha256": "325a12740c754b8af053dcfde757ae2aee0bcacfa135ec8fee20e4215f92c7c6",
+      "testedWorkingFileSha256": "325a12740c754b8af053dcfde757ae2aee0bcacfa135ec8fee20e4215f92c7c6"
+    },
+    {
+      "path": "core/src/main/kotlin/com/shiftrovia/core/Salary.kt",
+      "commitBlobSha1": "081fcb2b9c476308ff6efc3d460c0690dc803819",
+      "commitContentSha256": "df2b0e0627da148e70aa40ccb406a57bd0f24f4d7c825a983a698d0b6dd12849",
+      "testedWorkingFileSha256": "df2b0e0627da148e70aa40ccb406a57bd0f24f4d7c825a983a698d0b6dd12849"
+    },
+    {
+      "path": "core/src/main/kotlin/com/shiftrovia/core/Workload.kt",
+      "commitBlobSha1": "659f2ce9452ea5104c47c55b2ce62e3f02f11d81",
+      "commitContentSha256": "5df575fc741b2101a59c3986335ada03e048c2213168871253050cabda39bdec",
+      "testedWorkingFileSha256": "5df575fc741b2101a59c3986335ada03e048c2213168871253050cabda39bdec"
+    },
+    {
+      "path": "core/src/main/kotlin/com/shiftrovia/core/WorkloadAlerts.kt",
+      "commitBlobSha1": "38ca88da48734a0576cb6b0f54a1545414e3bca5",
+      "commitContentSha256": "6aaf318e2a0249ba80276869a456c0e536fbc5df54e7c4bca1abba83c25f89e6",
+      "testedWorkingFileSha256": "4648a726d0e402e52a4565d378bec00f442575041a3f6a86f78f1f7f7d999a4a"
+    },
+    {
+      "path": "core/src/test/kotlin/com/shiftrovia/core/AllowanceEditingTest.kt",
+      "commitBlobSha1": "93b442344b07268478048d7913fd9c2a64809b4f",
+      "commitContentSha256": "0961f1a8050dfd7d23d3ca9081d71cebad57116612cf504872fc10f312550bab",
+      "testedWorkingFileSha256": "8f38603f959ef7cd58d35b96b869dcedbae955bdf79e0b98850f9e636ff43da2"
+    },
+    {
+      "path": "core/src/test/kotlin/com/shiftrovia/core/AssistantCommandsTest.kt",
+      "commitBlobSha1": "958421ffbfe6e529a330dd1eee1bf37233713d67",
+      "commitContentSha256": "932645bc6316d0fee65fd76f56ae2182e3aeff782960a063563555d0b5bdcae1",
+      "testedWorkingFileSha256": "fe98d8c760199406f8a44e22aefdc3001cab109999bfd9f41bc2f0ac4b7db9d6"
+    },
+    {
+      "path": "core/src/test/kotlin/com/shiftrovia/core/CalendarExportTest.kt",
+      "commitBlobSha1": "386e61479be827271f6919e230cd7b2925f64786",
+      "commitContentSha256": "6c70b07a2f1234b533777cc06557c3ec747bcdfb33ea6fa5d0e1e3496e2d9996",
+      "testedWorkingFileSha256": "6c70b07a2f1234b533777cc06557c3ec747bcdfb33ea6fa5d0e1e3496e2d9996"
+    },
+    {
+      "path": "core/src/test/kotlin/com/shiftrovia/core/EncryptedBackupTest.kt",
+      "commitBlobSha1": "10a0bd4b38413e6a3e3cbc028bd295cabc6aac68",
+      "commitContentSha256": "b2f31b3b12d09cd38535ead3e133c0f1211581aef6f09d72db2a9287f85ec13d",
+      "testedWorkingFileSha256": "b2f31b3b12d09cd38535ead3e133c0f1211581aef6f09d72db2a9287f85ec13d"
+    },
+    {
+      "path": "core/src/test/kotlin/com/shiftrovia/core/FixedPaymentTest.kt",
+      "commitBlobSha1": "c45940430ea4e35f44884ccaecbc6f55c0372c41",
+      "commitContentSha256": "53d2583ebe23da3de9dd5e42d2b3e928e11bce3ca7f6247607ccde08a945cb8a",
+      "testedWorkingFileSha256": "53d2583ebe23da3de9dd5e42d2b3e928e11bce3ca7f6247607ccde08a945cb8a"
+    },
+    {
+      "path": "core/src/test/kotlin/com/shiftrovia/core/PayCalendarTest.kt",
+      "commitBlobSha1": "702de58c6998653f658c90031d950cfe59c583e2",
+      "commitContentSha256": "fbf329ede14e1c0fa812ca726d0ba9bdb2d8b6d1c8ff9c1f7f0132b8aef0f48d",
+      "testedWorkingFileSha256": "fbf329ede14e1c0fa812ca726d0ba9bdb2d8b6d1c8ff9c1f7f0132b8aef0f48d"
+    },
+    {
+      "path": "core/src/test/kotlin/com/shiftrovia/core/PayrollTest.kt",
+      "commitBlobSha1": "57aff9443259800a5b4128d9342e9ec94f51f925",
+      "commitContentSha256": "8eeaa6ae7c36587e1eb267a19db362b3d6168938142ce31b34aea95e19601847",
+      "testedWorkingFileSha256": "8eeaa6ae7c36587e1eb267a19db362b3d6168938142ce31b34aea95e19601847"
+    },
+    {
+      "path": "core/src/test/kotlin/com/shiftrovia/core/PlanningTest.kt",
+      "commitBlobSha1": "a79d0bf1bbbcc934c0cefe6b704e074385d4bee3",
+      "commitContentSha256": "7754dfec7ca773447aa03fa7c8ff6d8974a803da418c63ac5cedfe0f66b581db",
+      "testedWorkingFileSha256": "7754dfec7ca773447aa03fa7c8ff6d8974a803da418c63ac5cedfe0f66b581db"
+    },
+    {
+      "path": "core/src/test/kotlin/com/shiftrovia/core/PremiumAccessTest.kt",
+      "commitBlobSha1": "7686fde8ee72c367354000107b0b1f29d483c894",
+      "commitContentSha256": "acdeab88121bf773701966b1b998d2c8ba1a8cefb43496c45c484c7217e1d96f",
+      "testedWorkingFileSha256": "acdeab88121bf773701966b1b998d2c8ba1a8cefb43496c45c484c7217e1d96f"
+    },
+    {
+      "path": "core/src/test/kotlin/com/shiftrovia/core/ReminderCadenceTest.kt",
+      "commitBlobSha1": "314fc5cffa44b78799c356c829c9a0864d8b9fee",
+      "commitContentSha256": "920507fe366e74aa223001dcbddc1a42535cfa9398256c75f8d612a39e22cf92",
+      "testedWorkingFileSha256": "920507fe366e74aa223001dcbddc1a42535cfa9398256c75f8d612a39e22cf92"
+    },
+    {
+      "path": "core/src/test/kotlin/com/shiftrovia/core/SalaryAssistantTest.kt",
+      "commitBlobSha1": "4887a67684872eac2dfbd541425be29878d34a16",
+      "commitContentSha256": "c3da7b41baf71758cdad32d385c7b84a457ec6a6abce622fa3fb318559234b97",
+      "testedWorkingFileSha256": "c3da7b41baf71758cdad32d385c7b84a457ec6a6abce622fa3fb318559234b97"
+    },
+    {
+      "path": "core/src/test/kotlin/com/shiftrovia/core/WorkloadAlertsTest.kt",
+      "commitBlobSha1": "5654cfe3ed27ba2a4450c98cbdb38b4fa63f7ad4",
+      "commitContentSha256": "53f9bb5eea26ccc8427ee009fa62d074bf2318a45ff901f7a77e1dbb80fd95c3",
+      "testedWorkingFileSha256": "9004de481654d1dc2dae94ccfa6961f28502e5938c6ba7c3970567a16916ade9"
+    },
+    {
+      "path": "core/src/test/kotlin/com/shiftrovia/core/WorkloadTest.kt",
+      "commitBlobSha1": "ed058178bdc8351259fc73519ae9843a8ea0821f",
+      "commitContentSha256": "56b4898571769cb5a19081db45225a01505da0befe2f1ae58a82445ac2d7c8a8",
+      "testedWorkingFileSha256": "56b4898571769cb5a19081db45225a01505da0befe2f1ae58a82445ac2d7c8a8"
+    },
+    {
+      "path": "gradle.properties",
+      "commitBlobSha1": "2430f7ad2eea8cb2f5f18dc918246e09626d8687",
+      "commitContentSha256": "e43a00491832254a35cf5a979ef6de17f78c4e159d446be39319d2e3d3e46325",
+      "testedWorkingFileSha256": "e43a00491832254a35cf5a979ef6de17f78c4e159d446be39319d2e3d3e46325"
+    },
+    {
+      "path": "settings.gradle.kts",
+      "commitBlobSha1": "f595c47d004aff135e9a3aeea320ce14978db063",
+      "commitContentSha256": "8e9374dbdbaa72d31ff68844d359317a548a50710d6fca5a0e42410a4d35f1e4",
+      "testedWorkingFileSha256": "8e9374dbdbaa72d31ff68844d359317a548a50710d6fca5a0e42410a4d35f1e4"
+    }
+  ]
+}

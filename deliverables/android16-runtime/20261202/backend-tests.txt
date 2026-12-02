@@ -1,0 +1,37 @@
+✔ production requires explicit mode and the pinned signing-key identity (4.8678ms)
+✔ known sandbox products cannot be enabled in production (0.5474ms)
+✔ weak or non-RSA assertion keys fail closed before any Amazon request (11.4776ms)
+✔ encrypted server key can be supplied through a separate secret passphrase (6.2231ms)
+✔ readiness returns only public configuration, never credential values or key objects (2.4919ms)
+✔ malformed upstream JSON values cannot produce a signed assertion (28.1775ms)
+✔ HTTP readiness binds app, production mode, SKU and public key; no-store is enforced (149.9606ms)
+✔ HTTP invalid configuration stays unready and never contacts Amazon (28.4059ms)
+✔ HTTP signed assertion traverses parsing, Amazon boundary and signature verification (18.4162ms)
+✔ HTTP rejects malformed JSON, oversized bodies, unsupported media and unexpected routes (19.5174ms)
+✔ HTTP rate-limit window is bounded and expires; forwarded address cannot bypass it (46.8109ms)
+✔ production listener refuses missing configuration and sandbox mode (2075.7501ms)
+✔ only Amazon-verified entitlement produces a valid signed active token (30.7874ms)
+✔ wrong SKU cannot grant premium (1.1207ms)
+✔ consumable cannot grant lifetime entitlement (1.1381ms)
+✔ sandbox receipt rejected in production (1.0155ms)
+✔ cancelled receipt produces signed inactive state (2.5099ms)
+✔ HTTP 410 revokes receipt (2.1583ms)
+✔ throttling is retryable and never a grant (0.6835ms)
+✔ unconfigured service fails closed (0.1908ms)
+✔ malformed request is rejected before contacting Amazon (0.5277ms)
+✔ trusted Amazon purchase date allows at most five minutes of clock skew (2.1823ms)
+✔ purchase dates beyond clock tolerance and invalid timestamps stay rejected (2.9131ms)
+✔ workerd uses the actual outbound fetch and refuses upstream redirects (13845.2425ms)
+✔ workerd executes production RSA verification adapter with real rate-limit binding (2148.7114ms)
+✔ Worker readiness requires production secrets, matching public key and limiter (57.6945ms)
+✔ Worker rejects malformed, oversized and non-JSON bodies without calling Amazon (10.3331ms)
+✔ Worker returns verifiable production assertion and only hashes identifiers in limiter (6.8154ms)
+✔ Worker fails closed on limiter failure and returns retry timing on exhaustion (2.9045ms)
+ℹ tests 29
+ℹ suites 0
+ℹ pass 29
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 54352.2914

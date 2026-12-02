@@ -1,0 +1,11 @@
+No app account or login is required. Work records and payslip figures are stored locally.
+
+Add an employer and currency, then record shifts and explicitly confirm completed work. Enter actual payslip figures for the same employer, currency and inclusive dates, confirm transcription, and save the comparison. Blank amounts mean unknown; zero means a confirmed zero. Differences are recorded estimates minus payslip amounts. The app does not calculate tax or determine legal underpayment.
+
+The free tier includes one employer and basic planning/pay comparison. Premium provides advanced tools through a one-time Amazon entitlement; Restore purchases is available in settings.
+
+Voice is optional and depends on an installed speech provider. A notice explains provider handling before recognition; text commands remain available when speech is unsupported. Microphone permission is requested only when needed for voice.
+
+Local deletion, help and encrypted backup controls are in More/settings. Backups require a user-chosen password.
+
+Scoped UI validation covers a physical Fire HD 10 (2021), API 28, and an AOSP Android 16 emulator. The draft retains its existing device selections; this is not certification of every selected model.

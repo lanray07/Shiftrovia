@@ -1,0 +1,139 @@
+To honour the JVM settings for this build a single-use Daemon process will be forked. For more on this, please refer to https://docs.gradle.org/8.13/userguide/gradle_daemon.html#sec:disabling_the_daemon in the Gradle documentation.
+Daemon will be stopped at the end of the build 
+> Task :app:preBuild UP-TO-DATE
+> Task :app:preSandboxBuild UP-TO-DATE
+> Task :app:mergeSandboxNativeDebugMetadata NO-SOURCE
+> Task :core:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :core:compileKotlin UP-TO-DATE
+> Task :core:compileJava NO-SOURCE
+> Task :core:processResources NO-SOURCE
+> Task :core:classes UP-TO-DATE
+> Task :core:jar UP-TO-DATE
+> Task :app:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :app:generateSandboxBuildConfig UP-TO-DATE
+> Task :app:checkSandboxAarMetadata UP-TO-DATE
+> Task :app:generateSandboxResValues UP-TO-DATE
+> Task :app:mapSandboxSourceSetPaths UP-TO-DATE
+> Task :app:generateSandboxResources UP-TO-DATE
+> Task :app:mergeSandboxResources UP-TO-DATE
+> Task :app:packageSandboxResources UP-TO-DATE
+> Task :app:parseSandboxLocalResources UP-TO-DATE
+> Task :app:createSandboxCompatibleScreenManifests UP-TO-DATE
+> Task :app:extractDeepLinksSandbox UP-TO-DATE
+> Task :app:processSandboxMainManifest UP-TO-DATE
+> Task :app:processSandboxManifest UP-TO-DATE
+> Task :app:processSandboxManifestForPackage UP-TO-DATE
+> Task :app:processSandboxResources UP-TO-DATE
+> Task :app:javaPreCompileSandbox UP-TO-DATE
+> Task :app:mergeSandboxShaders UP-TO-DATE
+> Task :app:compileSandboxShaders NO-SOURCE
+> Task :app:generateSandboxAssets UP-TO-DATE
+> Task :app:mergeSandboxAssets UP-TO-DATE
+> Task :app:compressSandboxAssets UP-TO-DATE
+> Task :app:checkSandboxDuplicateClasses UP-TO-DATE
+> Task :app:desugarSandboxFileDependencies UP-TO-DATE
+> Task :app:mergeExtDexSandbox UP-TO-DATE
+> Task :app:mergeLibDexSandbox UP-TO-DATE
+> Task :app:mergeSandboxJniLibFolders UP-TO-DATE
+> Task :app:mergeSandboxNativeLibs UP-TO-DATE
+> Task :app:stripSandboxDebugSymbols UP-TO-DATE
+> Task :app:validateSigningSandbox UP-TO-DATE
+> Task :app:writeSandboxAppMetadata UP-TO-DATE
+> Task :app:writeSandboxSigningConfigVersions UP-TO-DATE
+> Task :app:preSandboxAndroidTestBuild SKIPPED
+> Task :app:processSandboxAndroidTestManifest UP-TO-DATE
+> Task :app:generateSandboxAndroidTestBuildConfig UP-TO-DATE
+> Task :app:checkSandboxAndroidTestAarMetadata UP-TO-DATE
+> Task :app:generateSandboxAndroidTestResValues UP-TO-DATE
+> Task :app:mapSandboxAndroidTestSourceSetPaths UP-TO-DATE
+> Task :app:generateSandboxAndroidTestResources UP-TO-DATE
+> Task :app:mergeSandboxAndroidTestResources UP-TO-DATE
+> Task :app:processSandboxAndroidTestResources UP-TO-DATE
+> Task :app:javaPreCompileSandboxAndroidTest UP-TO-DATE
+> Task :app:mergeSandboxAndroidTestShaders UP-TO-DATE
+> Task :app:compileSandboxAndroidTestShaders NO-SOURCE
+> Task :app:generateSandboxAndroidTestAssets UP-TO-DATE
+> Task :app:mergeSandboxAndroidTestAssets UP-TO-DATE
+> Task :app:compressSandboxAndroidTestAssets UP-TO-DATE
+> Task :app:checkSandboxAndroidTestDuplicateClasses UP-TO-DATE
+> Task :app:desugarSandboxAndroidTestFileDependencies UP-TO-DATE
+> Task :app:mergeExtDexSandboxAndroidTest UP-TO-DATE
+> Task :app:mergeLibDexSandboxAndroidTest UP-TO-DATE
+> Task :app:mergeSandboxAndroidTestJniLibFolders UP-TO-DATE
+> Task :app:mergeSandboxAndroidTestNativeLibs NO-SOURCE
+> Task :app:stripSandboxAndroidTestDebugSymbols NO-SOURCE
+> Task :app:validateSigningSandboxAndroidTest UP-TO-DATE
+> Task :app:writeSandboxAndroidTestSigningConfigVersions UP-TO-DATE
+> Task :app:preDebugBuild UP-TO-DATE
+> Task :app:generateDebugBuildConfig UP-TO-DATE
+> Task :app:checkDebugAarMetadata UP-TO-DATE
+> Task :app:generateDebugResValues UP-TO-DATE
+> Task :app:mapDebugSourceSetPaths UP-TO-DATE
+> Task :app:generateDebugResources UP-TO-DATE
+> Task :app:mergeDebugResources UP-TO-DATE
+> Task :app:packageDebugResources UP-TO-DATE
+> Task :app:parseDebugLocalResources UP-TO-DATE
+> Task :app:createDebugCompatibleScreenManifests UP-TO-DATE
+> Task :app:extractDeepLinksDebug UP-TO-DATE
+> Task :app:processDebugMainManifest UP-TO-DATE
+> Task :app:processDebugManifest UP-TO-DATE
+> Task :app:processDebugManifestForPackage UP-TO-DATE
+> Task :app:processDebugResources UP-TO-DATE
+> Task :app:javaPreCompileDebug UP-TO-DATE
+> Task :app:preDebugUnitTestBuild UP-TO-DATE
+> Task :app:javaPreCompileDebugUnitTest UP-TO-DATE
+> Task :app:extractProguardFiles UP-TO-DATE
+> Task :app:kspDebugKotlin
+> Task :app:kspSandboxKotlin
+> Task :app:compileDebugKotlin
+> Task :app:compileSandboxKotlin
+> Task :app:compileDebugJavaWithJavac UP-TO-DATE
+> Task :app:compileSandboxJavaWithJavac UP-TO-DATE
+> Task :app:dexBuilderSandbox
+> Task :app:mergeSandboxGlobalSynthetics UP-TO-DATE
+> Task :app:processSandboxJavaRes UP-TO-DATE
+> Task :app:mergeSandboxJavaResource UP-TO-DATE
+> Task :app:processDebugJavaRes UP-TO-DATE
+> Task :app:generateDebugLintReportModel
+> Task :app:bundleDebugClassesToRuntimeJar
+> Task :app:bundleDebugClassesToCompileJar
+> Task :app:bundleSandboxClassesToCompileJar
+> Task :app:mergeProjectDexSandbox
+> Task :app:kspDebugUnitTestKotlin
+> Task :app:packageSandbox
+> Task :app:createSandboxApkListingFileRedirect UP-TO-DATE
+> Task :app:assembleSandbox
+> Task :app:generateDebugUnitTestLintModel
+> Task :app:compileDebugUnitTestKotlin
+> Task :app:compileDebugUnitTestJavaWithJavac NO-SOURCE
+> Task :app:processDebugUnitTestJavaRes UP-TO-DATE
+> Task :app:kspSandboxAndroidTestKotlin
+> Task :app:testDebugUnitTest
+> Task :app:lintAnalyzeDebug
+> Task :app:compileSandboxAndroidTestKotlin
+> Task :app:compileSandboxAndroidTestJavaWithJavac UP-TO-DATE
+> Task :app:dexBuilderSandboxAndroidTest UP-TO-DATE
+> Task :app:mergeProjectDexSandboxAndroidTest UP-TO-DATE
+> Task :app:mergeSandboxAndroidTestGlobalSynthetics UP-TO-DATE
+> Task :app:processSandboxAndroidTestJavaRes UP-TO-DATE
+> Task :app:mergeSandboxAndroidTestJavaResource UP-TO-DATE
+> Task :app:packageSandboxAndroidTest UP-TO-DATE
+> Task :app:createSandboxAndroidTestApkListingFileRedirect UP-TO-DATE
+> Task :app:assembleSandboxAndroidTest UP-TO-DATE
+> Task :app:lintAnalyzeDebugUnitTest
+
+> Task :app:lintReportDebug
+Wrote HTML report to file:///D:/App%20Projects/Shiftrovia/app/build/reports/lint-results-debug.html
+
+> Task :app:lintDebug
+
+[Incubating] Problems report is available at: file:///D:/App%20Projects/Shiftrovia/build/reports/problems/problems-report.html
+
+Deprecated Gradle features were used in this build, making it incompatible with Gradle 9.0.
+
+You can use '--warning-mode all' to show the individual deprecation warnings and determine if they come from your own scripts or plugins.
+
+For more on this, please refer to https://docs.gradle.org/8.13/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
+
+BUILD SUCCESSFUL in 3m 11s
+103 actionable tasks: 21 executed, 82 up-to-date

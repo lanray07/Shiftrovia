@@ -1,0 +1,608 @@
+D:\App Projects\Shiftrovia\app\build.gradle.kts:124: Warning: A newer version of androidx.compose:compose-bom than 2025.05.01 is available: 2026.11.01 [GradleDependency]
+    implementation(platform("androidx.compose:compose-bom:2025.05.01"))
+                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\App Projects\Shiftrovia\app\build.gradle.kts:125: Warning: A newer version of androidx.activity:activity-compose than 1.10.1 is available: 1.13.0 [GradleDependency]
+    implementation("androidx.activity:activity-compose:1.10.1")
+                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\App Projects\Shiftrovia\app\build.gradle.kts:130: Warning: A newer version of androidx.tracing:tracing than 1.2.0 is available: 2.0.5 [GradleDependency]
+    debugImplementation("androidx.tracing:tracing:1.2.0")
+                        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\App Projects\Shiftrovia\app\build.gradle.kts:132: Warning: A newer version of androidx.lifecycle:lifecycle-viewmodel-ktx than 2.8.7 is available: 2.11.1 [GradleDependency]
+    implementation("androidx.lifecycle:lifecycle-viewmodel-ktx:2.8.7")
+                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\App Projects\Shiftrovia\app\build.gradle.kts:133: Warning: A newer version of androidx.room:room-runtime than 2.6.1 is available: 2.8.5 [GradleDependency]
+    implementation("androidx.room:room-runtime:2.6.1")
+                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\App Projects\Shiftrovia\app\build.gradle.kts:134: Warning: A newer version of androidx.room:room-ktx than 2.6.1 is available: 2.8.5 [GradleDependency]
+    implementation("androidx.room:room-ktx:2.6.1")
+                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\App Projects\Shiftrovia\app\build.gradle.kts:135: Warning: A newer version of androidx.room:room-compiler than 2.6.1 is available: 2.8.5 [GradleDependency]
+    ksp("androidx.room:room-compiler:2.6.1")
+        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\App Projects\Shiftrovia\app\build.gradle.kts:136: Warning: A newer version of androidx.datastore:datastore-preferences than 1.1.1 is available: 1.3.0 [GradleDependency]
+    implementation("androidx.datastore:datastore-preferences:1.1.1")
+                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\App Projects\Shiftrovia\app\build.gradle.kts:139: Warning: A newer version of androidx.test.ext:junit than 1.2.1 is available: 1.3.0 [GradleDependency]
+    androidTestImplementation("androidx.test.ext:junit:1.2.1")
+                              ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\App Projects\Shiftrovia\app\build.gradle.kts:140: Warning: A newer version of androidx.test:runner than 1.6.2 is available: 1.7.0 [GradleDependency]
+    androidTestImplementation("androidx.test:runner:1.6.2")
+                              ~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\App Projects\Shiftrovia\app\build.gradle.kts:141: Warning: A newer version of androidx.room:room-testing than 2.6.1 is available: 2.8.5 [GradleDependency]
+    androidTestImplementation("androidx.room:room-testing:2.6.1")
+                              ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\App Projects\Shiftrovia\app\build.gradle.kts:142: Warning: A newer version of androidx.compose:compose-bom than 2025.05.01 is available: 2026.11.01 [GradleDependency]
+    androidTestImplementation(platform("androidx.compose:compose-bom:2025.05.01"))
+                              ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+   Explanation for issues of type "GradleDependency":
+   This detector looks for usages of libraries where the version you are using
+   is not the current stable release. Using older versions is fine, and there
+   are cases where you deliberately want to stick with an older version.
+   However, you may simply not be aware that a more recent version is
+   available, and that is what this lint check helps find.
+
+D:\App Projects\Shiftrovia\app\src\main\java\com\shiftrovia\app\ui\PeriodSelector.kt:14: Warning: Composable functions with a return type should start with a lowercase letter [ComposableNaming from androidx.compose.runtime]
+@Composable fun ReportingPeriod(state:AppState,employer:String):PeriodDates {
+                ~~~~~~~~~~~~~~~
+D:\App Projects\Shiftrovia\app\src\main\java\com\shiftrovia\app\ui\PeriodSelector.kt:28: Warning: Composable functions with a return type should start with a lowercase letter [ComposableNaming from androidx.compose.runtime]
+@Composable fun CurrencyChoice(state:AppState,employer:String,initial:String):String {
+                ~~~~~~~~~~~~~~
+
+   Explanation for issues of type "ComposableNaming":
+   @Composable functions without a return type should use similar naming to
+   classes, starting with an uppercase letter and ending with a noun.
+   @Composable functions with a return type should be treated as normal Kotlin
+   functions, starting with a lowercase letter.
+
+   Vendor: Jetpack Compose
+   Identifier: androidx.compose.runtime
+   Feedback: https://issuetracker.google.com/issues/new?component=612128
+
+D:\App Projects\Shiftrovia\app\src\main\res\values-tr\strings.xml:121: Warning: "itibariyle" is a common misspelling; did you mean "itibarıyla"? [Typos]
+    <string name="allocate_start">Başlangıç tarihi itibariyle tüm değişimleri ayırın</string>
+                                                   ^
+D:\App Projects\Shiftrovia\app\src\main\res\values-tr\strings.xml:296: Warning: Repeated word "ayrı" in message: possible typo [Typos]
+    <string name="fixed_payment_note">Sözleşmeli sabit ödeme, bir değişim ödeme dönemlerini geçtikçe ödenen dakikalar arasında dağıtılır. saatlik baz ödemeyi değiştirir. bu modun kullanımı öncesinde aşırı zamanlı dakikalar ve bantlar; ayrı ayrı sözleşmeli ek ödemeleri bağış olarak kaydeder.</string>
+                                                                                                                                                                                                                                           ^
+D:\App Projects\Shiftrovia\app\src\main\res\values-de\strings.xml:314: Warning: "seit dem" is a common misspelling; did you mean "seitdem"? [Typos]
+    <string name="rest_minutes">%1$d Minuten seit dem Ende der vorherigen erfassten Schicht</string>
+                                             ^
+D:\App Projects\Shiftrovia\app\src\main\res\values-de\strings.xml:360: Warning: "in Folge" is a common misspelling; did you mean "infolge"? [Typos]
+    <string name="workload_threshold_note">Deine persönlichen Schwellen sind keine gesetzlichen Grenzwerte. 0 deaktiviert die jeweilige Schwelle. Ruhezeit: 0–10080 Minuten. Arbeitstage in Folge: 0–31. Änderungen gelten nach dem Speichern.</string>
+                                                                                                                                                                                         ^
+D:\App Projects\Shiftrovia\app\src\main\res\values-de\strings.xml:371: Warning: "in Folge" is a common misspelling; did you mean "infolge"? [Typos]
+    <string name="workload_days_alert">Erfasste Arbeitstage in Folge: %1$d</string>
+                                                            ^
+D:\App Projects\Shiftrovia\app\src\main\res\values-tr\strings.xml:382: Warning: Repeated word "saat" in message: possible typo [Typos]
+    <string name="setup_clock_12">12 saat saat</string>
+                                     ^
+D:\App Projects\Shiftrovia\app\src\main\res\values-tr\strings.xml:383: Warning: Repeated word "saat" in message: possible typo [Typos]
+    <string name="setup_clock_24">24 saat saat</string>
+                                     ^
+D:\App Projects\Shiftrovia\app\src\main\res\values-tr\strings.xml:387: Warning: "hükümet" is a common misspelling; did you mean "hükûmet"? [Typos]
+    <string name="setup_employer_note">Bir profil oluşturun, tanıdığınız bir isim, para birimi ve seçmeli saatlik oran. tercih ettiğinizde bir soyadı kullanın. ücretli şifreleri veya hükümet kimliklerini girmeyin. ücretli iş için, bir sonraki adımda ücret hazırlayın.</string>
+                                                                                                                                                                                       ^
+D:\App Projects\Shiftrovia\app\src\main\res\values-tr\strings.xml:403: Warning: Repeated word "ayrı" in message: possible typo [Typos]
+    <string name="help_pay_body">Saat tahminleri kaydedilen oranları, boşlukları ve aşırı zaman kurallarını kullanır. Bir onaylanan ücret, tam işveren, para birimi ve süre için sıradan saat tabanını değiştirir. ayrı ayrı bonuslar ve açıklanan ayarları hazırlar. ücret aşırı zaman ve ücretler yalnızca uygun olduğunda ve oranlarını kaydeder. devam eden ücret, bir sonraki süreyi hazırlamaya gerektirir. hiçbir vergi, uzatma veya sözleşme hakkı sona ermez.</string>
+                                                                                                                                                                                                                   ^
+
+   Explanation for issues of type "Typos":
+   This check looks through the string definitions, and if it finds any words
+   that look like likely misspellings, they are flagged.
+
+D:\App Projects\Shiftrovia\app\src\main\res\values-en-rAU\strings.xml:206: Warning: Formatting %d followed by words ("new"): This should probably be a plural rather than a string [PluralsCandidate]
+    <string name="pattern_preview_count">Preview: %1$d new scheduled shifts. Previously deleted occurrences will remain excluded when saved.</string>
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\App Projects\Shiftrovia\app\src\main\res\values-en-rGB\strings.xml:206: Warning: Formatting %d followed by words ("new"): This should probably be a plural rather than a string [PluralsCandidate]
+    <string name="pattern_preview_count">Preview: %1$d new scheduled shifts. Previously deleted occurrences will remain excluded when saved.</string>
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\App Projects\Shiftrovia\app\src\main\res\values-en-rIN\strings.xml:206: Warning: Formatting %d followed by words ("new"): This should probably be a plural rather than a string [PluralsCandidate]
+    <string name="pattern_preview_count">Preview: %1$d new scheduled shifts. Previously deleted occurrences will remain excluded when saved.</string>
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\App Projects\Shiftrovia\app\src\main\res\values-en-rUS\strings.xml:206: Warning: Formatting %d followed by words ("new"): This should probably be a plural rather than a string [PluralsCandidate]
+    <string name="pattern_preview_count">Preview: %1$d new scheduled shifts. Previously deleted occurrences will remain excluded when saved.</string>
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\App Projects\Shiftrovia\app\src\main\res\values\strings.xml:206: Warning: Formatting %d followed by words ("new"): This should probably be a plural rather than a string [PluralsCandidate]
+    <string name="pattern_preview_count">Preview: %1$d new scheduled shifts. Previously deleted occurrences will remain excluded when saved.</string>
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\App Projects\Shiftrovia\app\src\main\res\values-en-rAU\strings.xml:245: Warning: Formatting %d followed by words ("completed"): This should probably be a plural rather than a string [PluralsCandidate]
+    <string name="assistant_summary">%1$d completed shifts and %2$d scheduled shifts are recorded for this employer. Review the earnings ledger and payslip comparisons to understand your figures.</string>
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\App Projects\Shiftrovia\app\src\main\res\values-en-rGB\strings.xml:245: Warning: Formatting %d followed by words ("completed"): This should probably be a plural rather than a string [PluralsCandidate]
+    <string name="assistant_summary">%1$d completed shifts and %2$d scheduled shifts are recorded for this employer. Review the earnings ledger and payslip comparisons to understand your figures.</string>
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\App Projects\Shiftrovia\app\src\main\res\values-en-rIN\strings.xml:245: Warning: Formatting %d followed by words ("completed"): This should probably be a plural rather than a string [PluralsCandidate]
+    <string name="assistant_summary">%1$d completed shifts and %2$d scheduled shifts are recorded for this employer. Review the earnings ledger and payslip comparisons to understand your figures.</string>
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\App Projects\Shiftrovia\app\src\main\res\values-en-rUS\strings.xml:245: Warning: Formatting %d followed by words ("completed"): This should probably be a plural rather than a string [PluralsCandidate]
+    <string name="assistant_summary">%1$d completed shifts and %2$d scheduled shifts are recorded for this employer. Review the earnings ledger and payslip comparisons to understand your figures.</string>
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\App Projects\Shiftrovia\app\src\main\res\values\strings.xml:245: Warning: Formatting %d followed by words ("completed"): This should probably be a plural rather than a string [PluralsCandidate]
+    <string name="assistant_summary">%1$d completed shifts and %2$d scheduled shifts are recorded for this employer. Review the earnings ledger and payslip comparisons to understand your figures.</string>
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\App Projects\Shiftrovia\app\src\main\res\values-en-rAU\strings.xml:283: Warning: Formatting %d followed by words ("days"): This should probably be a plural rather than a string [PluralsCandidate]
+    <string name="cycle_day_count">%1$d days in the custom cycle</string>
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\App Projects\Shiftrovia\app\src\main\res\values-en-rGB\strings.xml:283: Warning: Formatting %d followed by words ("days"): This should probably be a plural rather than a string [PluralsCandidate]
+    <string name="cycle_day_count">%1$d days in the custom cycle</string>
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\App Projects\Shiftrovia\app\src\main\res\values-en-rIN\strings.xml:283: Warning: Formatting %d followed by words ("days"): This should probably be a plural rather than a string [PluralsCandidate]
+    <string name="cycle_day_count">%1$d days in the custom cycle</string>
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\App Projects\Shiftrovia\app\src\main\res\values-en-rUS\strings.xml:283: Warning: Formatting %d followed by words ("days"): This should probably be a plural rather than a string [PluralsCandidate]
+    <string name="cycle_day_count">%1$d days in the custom cycle</string>
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\App Projects\Shiftrovia\app\src\main\res\values\strings.xml:283: Warning: Formatting %d followed by words ("days"): This should probably be a plural rather than a string [PluralsCandidate]
+    <string name="cycle_day_count">%1$d days in the custom cycle</string>
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\App Projects\Shiftrovia\app\src\main\res\values-en-rAU\strings.xml:311: Warning: Formatting %d followed by words ("consecutive"): This should probably be a plural rather than a string [PluralsCandidate]
+    <string name="consecutive_days">Longest recorded run: %1$d consecutive days</string>
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\App Projects\Shiftrovia\app\src\main\res\values-en-rGB\strings.xml:311: Warning: Formatting %d followed by words ("consecutive"): This should probably be a plural rather than a string [PluralsCandidate]
+    <string name="consecutive_days">Longest recorded run: %1$d consecutive days</string>
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\App Projects\Shiftrovia\app\src\main\res\values-en-rIN\strings.xml:311: Warning: Formatting %d followed by words ("consecutive"): This should probably be a plural rather than a string [PluralsCandidate]
+    <string name="consecutive_days">Longest recorded run: %1$d consecutive days</string>
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\App Projects\Shiftrovia\app\src\main\res\values-en-rUS\strings.xml:311: Warning: Formatting %d followed by words ("consecutive"): This should probably be a plural rather than a string [PluralsCandidate]
+    <string name="consecutive_days">Longest recorded run: %1$d consecutive days</string>
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\App Projects\Shiftrovia\app\src\main\res\values\strings.xml:311: Warning: Formatting %d followed by words ("consecutive"): This should probably be a plural rather than a string [PluralsCandidate]
+    <string name="consecutive_days">Longest recorded run: %1$d consecutive days</string>
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\App Projects\Shiftrovia\app\src\main\res\values-en-rAU\strings.xml:313: Warning: Formatting %d followed by words ("minutes"): This should probably be a plural rather than a string [PluralsCandidate]
+    <string name="overlap_minutes">%1$d minutes overlap</string>
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\App Projects\Shiftrovia\app\src\main\res\values-en-rGB\strings.xml:313: Warning: Formatting %d followed by words ("minutes"): This should probably be a plural rather than a string [PluralsCandidate]
+    <string name="overlap_minutes">%1$d minutes overlap</string>
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\App Projects\Shiftrovia\app\src\main\res\values-en-rIN\strings.xml:313: Warning: Formatting %d followed by words ("minutes"): This should probably be a plural rather than a string [PluralsCandidate]
+    <string name="overlap_minutes">%1$d minutes overlap</string>
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\App Projects\Shiftrovia\app\src\main\res\values-en-rUS\strings.xml:313: Warning: Formatting %d followed by words ("minutes"): This should probably be a plural rather than a string [PluralsCandidate]
+    <string name="overlap_minutes">%1$d minutes overlap</string>
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\App Projects\Shiftrovia\app\src\main\res\values\strings.xml:313: Warning: Formatting %d followed by words ("minutes"): This should probably be a plural rather than a string [PluralsCandidate]
+    <string name="overlap_minutes">%1$d minutes overlap</string>
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\App Projects\Shiftrovia\app\src\main\res\values-en-rAU\strings.xml:314: Warning: Formatting %d followed by words ("minutes"): This should probably be a plural rather than a string [PluralsCandidate]
+    <string name="rest_minutes">%1$d minutes since the previous recorded shift ended</string>
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\App Projects\Shiftrovia\app\src\main\res\values-en-rGB\strings.xml:314: Warning: Formatting %d followed by words ("minutes"): This should probably be a plural rather than a string [PluralsCandidate]
+    <string name="rest_minutes">%1$d minutes since the previous recorded shift ended</string>
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\App Projects\Shiftrovia\app\src\main\res\values-en-rIN\strings.xml:314: Warning: Formatting %d followed by words ("minutes"): This should probably be a plural rather than a string [PluralsCandidate]
+    <string name="rest_minutes">%1$d minutes since the previous recorded shift ended</string>
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\App Projects\Shiftrovia\app\src\main\res\values-en-rUS\strings.xml:314: Warning: Formatting %d followed by words ("minutes"): This should probably be a plural rather than a string [PluralsCandidate]
+    <string name="rest_minutes">%1$d minutes since the previous recorded shift ended</string>
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\App Projects\Shiftrovia\app\src\main\res\values\strings.xml:314: Warning: Formatting %d followed by words ("minutes"): This should probably be a plural rather than a string [PluralsCandidate]
+    <string name="rest_minutes">%1$d minutes since the previous recorded shift ended</string>
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\App Projects\Shiftrovia\app\src\main\res\values-en-rAU\strings.xml:369: Warning: Formatting %d followed by words ("minutes"): This should probably be a plural rather than a string [PluralsCandidate]
+    <string name="workload_overlap_alert">Overlapping recorded work: %1$d minutes</string>
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\App Projects\Shiftrovia\app\src\main\res\values-en-rGB\strings.xml:369: Warning: Formatting %d followed by words ("minutes"): This should probably be a plural rather than a string [PluralsCandidate]
+    <string name="workload_overlap_alert">Overlapping recorded work: %1$d minutes</string>
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\App Projects\Shiftrovia\app\src\main\res\values-en-rIN\strings.xml:369: Warning: Formatting %d followed by words ("minutes"): This should probably be a plural rather than a string [PluralsCandidate]
+    <string name="workload_overlap_alert">Overlapping recorded work: %1$d minutes</string>
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\App Projects\Shiftrovia\app\src\main\res\values-en-rUS\strings.xml:369: Warning: Formatting %d followed by words ("minutes"): This should probably be a plural rather than a string [PluralsCandidate]
+    <string name="workload_overlap_alert">Overlapping recorded work: %1$d minutes</string>
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\App Projects\Shiftrovia\app\src\main\res\values\strings.xml:369: Warning: Formatting %d followed by words ("minutes"): This should probably be a plural rather than a string [PluralsCandidate]
+    <string name="workload_overlap_alert">Overlapping recorded work: %1$d minutes</string>
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\App Projects\Shiftrovia\app\src\main\res\values-en-rAU\strings.xml:370: Warning: Formatting %d followed by words ("minutes"): This should probably be a plural rather than a string [PluralsCandidate]
+    <string name="workload_rest_alert">Recorded rest gap: %1$d minutes</string>
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\App Projects\Shiftrovia\app\src\main\res\values-en-rGB\strings.xml:370: Warning: Formatting %d followed by words ("minutes"): This should probably be a plural rather than a string [PluralsCandidate]
+    <string name="workload_rest_alert">Recorded rest gap: %1$d minutes</string>
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\App Projects\Shiftrovia\app\src\main\res\values-en-rIN\strings.xml:370: Warning: Formatting %d followed by words ("minutes"): This should probably be a plural rather than a string [PluralsCandidate]
+    <string name="workload_rest_alert">Recorded rest gap: %1$d minutes</string>
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\App Projects\Shiftrovia\app\src\main\res\values-en-rUS\strings.xml:370: Warning: Formatting %d followed by words ("minutes"): This should probably be a plural rather than a string [PluralsCandidate]
+    <string name="workload_rest_alert">Recorded rest gap: %1$d minutes</string>
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\App Projects\Shiftrovia\app\src\main\res\values\strings.xml:370: Warning: Formatting %d followed by words ("minutes"): This should probably be a plural rather than a string [PluralsCandidate]
+    <string name="workload_rest_alert">Recorded rest gap: %1$d minutes</string>
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+   Explanation for issues of type "PluralsCandidate":
+   This lint check looks for potential errors in internationalization where
+   you have translated a message which involves a quantity and it looks like
+   other parts of the string may need grammatical changes.
+
+   For example, rather than something like this:
+     <string name="try_again">Try again in %d seconds.</string>
+   you should be using a plural:
+      <plurals name="try_again">
+           <item quantity="one">Try again in %d second</item>
+           <item quantity="other">Try again in %d seconds</item>
+       </plurals>
+   This will ensure that in other languages the right set of translations are
+   provided for the different quantity classes.
+
+   (This check depends on some heuristics, so it may not accurately determine
+   whether a string really should be a quantity. You can use tools:ignore to
+   filter out false positives.
+
+   https://developer.android.com/guide/topics/resources/string-resource.html#Plurals
+
+D:\App Projects\Shiftrovia\app\src\main\res\mipmap-anydpi-v26: Warning: This folder configuration (v26) is unnecessary; minSdkVersion is 26. Merge all the resources in this folder into mipmap-anydpi. [ObsoleteSdkInt]
+
+   Explanation for issues of type "ObsoleteSdkInt":
+   This check flags version checks that are not necessary, because the
+   minSdkVersion (or surrounding known API level) is already at least as high
+   as the version checked for.
+
+   Similarly, it also looks for resources in -vNN folders, such as values-v14
+   where the version qualifier is less than or equal to the minSdkVersion,
+   where the contents should be merged into the best folder.
+
+D:\App Projects\Shiftrovia\app\src\main\java\com\shiftrovia\app\ui\SetupHelpUi.kt:71: Information: Prefer mutableIntStateOf instead of mutableStateOf [AutoboxingStateCreation from androidx.compose.runtime]
+    var query by rememberSaveable{mutableStateOf("")};var expanded by rememberSaveable{mutableStateOf(-1)}
+                                                                                       ~~~~~~~~~~~~~~
+
+   Explanation for issues of type "AutoboxingStateCreation":
+   Calling mutableStateOf<T>() when T is either backed by a primitive type on
+   the JVM or is a value class results in a state implementation that requires
+   all state values to be boxed. This usually causes an additional allocation
+   for each state write, and adds some additional work to auto-unbox values
+   when reading the value of the state. Instead, prefer to use a specialized
+   primitive state implementation for Int, Long, Float, and Double when the
+   state does not need to track null values and does not override the default
+   SnapshotMutationPolicy. See mutableIntStateOf(), mutableLongStateOf(),
+   mutableFloatStateOf(), and mutableDoubleStateOf() for more information.
+
+   Vendor: Jetpack Compose
+   Identifier: androidx.compose.runtime
+   Feedback: https://issuetracker.google.com/issues/new?component=612128
+
+D:\App Projects\Shiftrovia\app\src\main\res\drawable\ic_shiftrovia.xml:1: Warning: The resource R.drawable.ic_shiftrovia appears to be unused [UnusedResources]
+<vector xmlns:android="http://schemas.android.com/apk/res/android" android:width="108dp" android:height="108dp" android:viewportWidth="108" android:viewportHeight="108">
+^
+D:\App Projects\Shiftrovia\app\src\main\res\values\strings.xml:4: Warning: The resource R.string.dashboard appears to be unused [UnusedResources]
+    <string name="dashboard">Dashboard</string>
+            ~~~~~~~~~~~~~~~~
+D:\App Projects\Shiftrovia\app\src\main\res\values\strings.xml:27: Warning: The resource R.string.this_month appears to be unused [UnusedResources]
+    <string name="this_month">This month</string>
+            ~~~~~~~~~~~~~~~~~
+D:\App Projects\Shiftrovia\app\src\main\res\values\strings.xml:96: Warning: The resource R.string.time_input_note appears to be unused [UnusedResources]
+    <string name="time_input_note">Enter date, time and UTC offset, for example 2026-11-27T09:00+00:00. The offset must be valid in your chosen time zone, including clock-change days.</string>
+            ~~~~~~~~~~~~~~~~~~~~~~
+D:\App Projects\Shiftrovia\app\src\main\res\values\strings.xml:113: Warning: The resource R.string.allowance_note appears to be unused [UnusedResources]
+    <string name="allowance_note">Optional allowance entries can stack. Each entry controls its days, time window and overtime eligibility. Percentage entries use eligible base pay without the overtime uplift and do not compound on other allowances.</string>
+            ~~~~~~~~~~~~~~~~~~~~~
+D:\App Projects\Shiftrovia\app\src\main\res\values\strings.xml:161: Warning: The resource R.string.language appears to be unused [UnusedResources]
+    <string name="language">Language</string>
+            ~~~~~~~~~~~~~~~
+D:\App Projects\Shiftrovia\app\src\main\res\values\strings.xml:170: Warning: The resource R.string.billing_unavailable appears to be unused [UnusedResources]
+    <string name="billing_unavailable">Purchasing is unavailable in this development build. There is no charge and no simulated entitlement. Pricing and feature limits are not final.</string>
+            ~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\App Projects\Shiftrovia\app\src\main\res\values\strings.xml:258: Warning: The resource R.string.scheduled_hours appears to be unused [UnusedResources]
+    <string name="scheduled_hours">Scheduled hours · not confirmed work</string>
+            ~~~~~~~~~~~~~~~~~~~~~~
+D:\App Projects\Shiftrovia\app\src\main\res\values\strings.xml:260: Warning: The resource R.string.breaks appears to be unused [UnusedResources]
+    <string name="breaks">Breaks</string>
+            ~~~~~~~~~~~~~
+D:\App Projects\Shiftrovia\app\src\main\res\values\strings.xml:262: Warning: The resource R.string.cancel_shift appears to be unused [UnusedResources]
+    <string name="cancel_shift">Mark shift cancelled</string>
+            ~~~~~~~~~~~~~~~~~~~
+D:\App Projects\Shiftrovia\app\src\main\res\values\strings.xml:266: Warning: The resource R.string.end_pattern appears to be unused [UnusedResources]
+    <string name="end_pattern">End pattern</string>
+            ~~~~~~~~~~~~~~~~~~
+D:\App Projects\Shiftrovia\app\src\main\res\values\strings.xml:267: Warning: The resource R.string.privacy_exports appears to be unused [UnusedResources]
+    <string name="privacy_exports">Review private exports before sharing</string>
+            ~~~~~~~~~~~~~~~~~~~~~~
+D:\App Projects\Shiftrovia\app\src\main\res\values\strings.xml:268: Warning: The resource R.string.no_data appears to be unused [UnusedResources]
+    <string name="no_data">No records yet</string>
+            ~~~~~~~~~~~~~~
+D:\App Projects\Shiftrovia\app\src\main\res\values\strings.xml:346: Warning: The resource R.string.assistant_draft_help appears to be unused [UnusedResources]
+    <string name="assistant_draft_help">Use one ISO date (YYYY-MM-DD) or a supported relative-date word and two 24-hour times. Add details as explicit options. Free-form instructions are not interpreted; review every field before Save.</string>
+            ~~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\App Projects\Shiftrovia\app\src\main\res\values\strings.xml:347: Warning: The resource R.string.preview_shift_draft appears to be unused [UnusedResources]
+    <string name="preview_shift_draft">Preview shift draft</string>
+            ~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\App Projects\Shiftrovia\app\src\main\res\values\strings.xml:349: Warning: The resource R.string.assistant_clarify appears to be unused [UnusedResources]
+    <string name="assistant_clarify">Clarify the date and two 24-hour times. Multiple dates, equal times and ambiguous daylight-saving offsets need manual entry. Nothing was saved.</string>
+            ~~~~~~~~~~~~~~~~~~~~~~~~
+
+   Explanation for issues of type "UnusedResources":
+   Unused resources make applications larger and slow down builds.
+
+
+   The unused resource check can ignore tests. If you want to include
+   resources that are only referenced from tests, consider packaging them in a
+   test source set instead.
+
+   You can include test sources in the unused resource check by setting the
+   system property lint.unused-resources.include-tests =true, and to exclude
+   them (usually for performance reasons), use
+   lint.unused-resources.exclude-tests =true.
+   ,
+
+D:\App Projects\Shiftrovia\app\src\main\res\values-ar\strings.xml:96: Warning: Replace "-" with an "en dash" character (–, &#8211;) ? [TypographyDashes]
+    <string name="time_input_note">اكتب تاريخ وتوقيت وخصم UTC، على سبيل المثال 2026-11-27T09:00+00:00.يجب أن يكون خصم صالحًا في المنطقة الزمنية التي اخترتها، بما في ذلك أيام تبادل الساعة.</string>
+                                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\App Projects\Shiftrovia\app\src\main\res\values-b+es+419\strings.xml:96: Warning: Replace "-" with an "en dash" character (–, &#8211;) ? [TypographyDashes]
+    <string name="time_input_note">Introduce fecha, hora y desfase UTC, por ejemplo 2026-11-27T09:00+00:00. El desfase debe ser válido en la zona elegida, incluidos los días de cambio horario.</string>
+                                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\App Projects\Shiftrovia\app\src\main\res\values-de\strings.xml:96: Warning: Replace "-" with an "en dash" character (–, &#8211;) ? [TypographyDashes]
+    <string name="time_input_note">Datum, Uhrzeit und UTC-Abweichung eingeben, z. B. 2026-11-27T09:00+00:00. Die Abweichung muss in der gewählten Zeitzone gültig sein, auch an Tagen der Zeitumstellung.</string>
+                                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\App Projects\Shiftrovia\app\src\main\res\values-en-rAU\strings.xml:96: Warning: Replace "-" with an "en dash" character (–, &#8211;) ? [TypographyDashes]
+    <string name="time_input_note">Enter date, time and UTC offset, for example 2026-11-27T09:00+00:00. The offset must be valid in your chosen time zone, including clock-change days.</string>
+                                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\App Projects\Shiftrovia\app\src\main\res\values-en-rGB\strings.xml:96: Warning: Replace "-" with an "en dash" character (–, &#8211;) ? [TypographyDashes]
+    <string name="time_input_note">Enter date, time and UTC offset, for example 2026-11-27T09:00+00:00. The offset must be valid in your chosen time zone, including clock-change days.</string>
+                                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\App Projects\Shiftrovia\app\src\main\res\values-en-rIN\strings.xml:96: Warning: Replace "-" with an "en dash" character (–, &#8211;) ? [TypographyDashes]
+    <string name="time_input_note">Enter date, time and UTC offset, for example 2026-11-27T09:00+00:00. The offset must be valid in your chosen time zone, including clock-change days.</string>
+                                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\App Projects\Shiftrovia\app\src\main\res\values-en-rUS\strings.xml:96: Warning: Replace "-" with an "en dash" character (–, &#8211;) ? [TypographyDashes]
+    <string name="time_input_note">Enter date, time and UTC offset, for example 2026-11-27T09:00+00:00. The offset must be valid in your chosen time zone, including clock-change days.</string>
+                                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\App Projects\Shiftrovia\app\src\main\res\values-es-rES\strings.xml:96: Warning: Replace "-" with an "en dash" character (–, &#8211;) ? [TypographyDashes]
+    <string name="time_input_note">Introduce fecha, hora y desfase UTC, por ejemplo 2026-11-27T09:00+00:00. El desfase debe ser válido en la zona elegida, incluidos los días de cambio horario.</string>
+                                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\App Projects\Shiftrovia\app\src\main\res\values-es-rMX\strings.xml:96: Warning: Replace "-" with an "en dash" character (–, &#8211;) ? [TypographyDashes]
+    <string name="time_input_note">Introduce fecha, hora y desfase UTC, por ejemplo 2026-11-27T09:00+00:00. El desfase debe ser válido en la zona elegida, incluidos los días de cambio horario.</string>
+                                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\App Projects\Shiftrovia\app\src\main\res\values-es\strings.xml:96: Warning: Replace "-" with an "en dash" character (–, &#8211;) ? [TypographyDashes]
+    <string name="time_input_note">Introduce fecha, hora y desfase UTC, por ejemplo 2026-11-27T09:00+00:00. El desfase debe ser válido en la zona elegida, incluidos los días de cambio horario.</string>
+                                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\App Projects\Shiftrovia\app\src\main\res\values-fr-rCA\strings.xml:96: Warning: Replace "-" with an "en dash" character (–, &#8211;) ? [TypographyDashes]
+    <string name="time_input_note">Saisissez date, heure et décalage UTC, par exemple 2026-11-27T09:00+00:00. Le décalage doit être valide dans le fuseau choisi, y compris les jours de changement d’heure.</string>
+                                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\App Projects\Shiftrovia\app\src\main\res\values-fr-rFR\strings.xml:96: Warning: Replace "-" with an "en dash" character (–, &#8211;) ? [TypographyDashes]
+    <string name="time_input_note">Saisissez date, heure et décalage UTC, par exemple 2026-11-27T09:00+00:00. Le décalage doit être valide dans le fuseau choisi, y compris les jours de changement d’heure.</string>
+                                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\App Projects\Shiftrovia\app\src\main\res\values-fr\strings.xml:96: Warning: Replace "-" with an "en dash" character (–, &#8211;) ? [TypographyDashes]
+    <string name="time_input_note">Saisissez date, heure et décalage UTC, par exemple 2026-11-27T09:00+00:00. Le décalage doit être valide dans le fuseau choisi, y compris les jours de changement d’heure.</string>
+                                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\App Projects\Shiftrovia\app\src\main\res\values-hi\strings.xml:96: Warning: Replace "-" with an "en dash" character (–, &#8211;) ? [TypographyDashes]
+    <string name="time_input_note">तारीख, समय और यूटीसी छूट दर्ज करें, उदाहरण के लिए 2026-11-27T09:00+00:00. छूट आपके द्वारा चुने गए समय क्षेत्र में वैध होनी चाहिए, जिसमें घड़ी-परिवर्तन के दिन भी शामिल हैं.</string>
+                                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\App Projects\Shiftrovia\app\src\main\res\values-in\strings.xml:96: Warning: Replace "-" with an "en dash" character (–, &#8211;) ? [TypographyDashes]
+    <string name="time_input_note">Masukkan tanggal, waktu dan offset UTC, misalnya 2026-11-27T09:00+00:00. offset harus valid dalam zona waktu yang Anda pilih, termasuk hari pertukaran jam.</string>
+                                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\App Projects\Shiftrovia\app\src\main\res\values-it\strings.xml:96: Warning: Replace "-" with an "en dash" character (–, &#8211;) ? [TypographyDashes]
+    <string name="time_input_note">Inserisci data, ora e scostamento UTC, ad esempio 2026-11-27T09:00+00:00. Lo scostamento deve essere valido nel fuso scelto, anche nei giorni di cambio dell’ora.</string>
+                                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\App Projects\Shiftrovia\app\src\main\res\values-ja\strings.xml:96: Warning: Replace "-" with an "en dash" character (–, &#8211;) ? [TypographyDashes]
+    <string name="time_input_note">日付、時刻、UTCオフセットを入力します。例：2026-11-27T09:00+00:00。夏時間の切替日も含め、選んだタイムゾーンで有効なオフセットを指定してください。</string>
+                                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\App Projects\Shiftrovia\app\src\main\res\values-ko\strings.xml:96: Warning: Replace "-" with an "en dash" character (–, &#8211;) ? [TypographyDashes]
+    <string name="time_input_note">날짜, 시간 및 UTC 요금을 입력하십시오, 예를 들어 2026-11-27T09:00+00:00. 요금은 선택한 시간 영역에서 유효해야합니다.</string>
+                                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\App Projects\Shiftrovia\app\src\main\res\values-nl\strings.xml:96: Warning: Replace "-" with an "en dash" character (–, &#8211;) ? [TypographyDashes]
+    <string name="time_input_note">Voer datum, tijd en UTC-offset in, bijvoorbeeld 2026-11-27T09:00+00:00. De offset moet geldig zijn in je gekozen tijdzone, ook op dagen met een tijdsomstelling.</string>
+                                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\App Projects\Shiftrovia\app\src\main\res\values-pl\strings.xml:96: Warning: Replace "-" with an "en dash" character (–, &#8211;) ? [TypographyDashes]
+    <string name="time_input_note">Wpisz datę, godzinę i przesunięcie UTC, np. 2026-11-27T09:00+00:00. Przesunięcie musi być poprawne w wybranej strefie, także w dni zmiany czasu.</string>
+                                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\App Projects\Shiftrovia\app\src\main\res\values-pt-rBR\strings.xml:96: Warning: Replace "-" with an "en dash" character (–, &#8211;) ? [TypographyDashes]
+    <string name="time_input_note">Insira data, hora e deslocamento UTC, por exemplo 2026-11-27T09:00+00:00. O deslocamento deve ser válido no fuso escolhido, inclusive em dias de mudança de horário.</string>
+                                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\App Projects\Shiftrovia\app\src\main\res\values-pt-rPT\strings.xml:96: Warning: Replace "-" with an "en dash" character (–, &#8211;) ? [TypographyDashes]
+    <string name="time_input_note">Introduza data, hora e desvio UTC, por exemplo 2026-11-27T09:00+00:00. O desvio deve ser válido no fuso escolhido, incluindo dias de mudança de hora.</string>
+                                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\App Projects\Shiftrovia\app\src\main\res\values-sv\strings.xml:96: Warning: Replace "-" with an "en dash" character (–, &#8211;) ? [TypographyDashes]
+    <string name="time_input_note">Ange datum, tid och UTC-förskjutning, till exempel 2026-11-27T09:00+00:00. Förskjutningen måste vara giltig i vald tidszon, även vid tidsomställning.</string>
+                                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\App Projects\Shiftrovia\app\src\main\res\values-tr\strings.xml:96: Warning: Replace "-" with an "en dash" character (–, &#8211;) ? [TypographyDashes]
+    <string name="time_input_note">Tarih, saat ve UTC indirimini girin, örneğin 2026-11-27T09:00+00:00. indirim seçtiğiniz zaman aralığında, saat değişim günleri de dahil olmak üzere geçerli olmalıdır.</string>
+                                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\App Projects\Shiftrovia\app\src\main\res\values-zh-rCN\strings.xml:96: Warning: Replace "-" with an "en dash" character (–, &#8211;) ? [TypographyDashes]
+    <string name="time_input_note">输入日期、时间和 UTC 折扣,例如 2026-11-27T09:00+00:00. 折扣必须在您选择的时间区有效,包括时钟变更日期。</string>
+                                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\App Projects\Shiftrovia\app\src\main\res\values-zh-rTW\strings.xml:96: Warning: Replace "-" with an "en dash" character (–, &#8211;) ? [TypographyDashes]
+    <string name="time_input_note">輸入日期、時間和 UTC 折扣,例如 2026-11-27T09:00+00:00. 折扣必須在您選擇的時間區有效,包括時鐘變更日期。</string>
+                                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\App Projects\Shiftrovia\app\src\main\res\values\strings.xml:96: Warning: Replace "-" with an "en dash" character (–, &#8211;) ? [TypographyDashes]
+    <string name="time_input_note">Enter date, time and UTC offset, for example 2026-11-27T09:00+00:00. The offset must be valid in your chosen time zone, including clock-change days.</string>
+                                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\App Projects\Shiftrovia\app\src\main\res\values-tr\strings.xml:288: Warning: Replace "-" with an "en dash" character (–, &#8211;) ? [TypographyDashes]
+    <string name="reminder_lead">Shift hatırlatma çubuk · dakika (0-10080)</string>
+                                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\App Projects\Shiftrovia\app\src\main\res\values-ar\strings.xml:346: Warning: Replace "-" with an "en dash" character (–, &#8211;) ? [TypographyDashes]
+    <string name="assistant_draft_help">استخدم تاريخ ISO واحد (YYYY-MM-DD) أو كلمة محلية غير متكافئة أمس / اليوم / غدا، بالإضافة إلى مرتين 24 ساعة: 2026-11-27 09:00 - 17:00.</string>
+                                        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\App Projects\Shiftrovia\app\src\main\res\values-hi\strings.xml:346: Warning: Replace "-" with an "en dash" character (–, &#8211;) ? [TypographyDashes]
+    <string name="assistant_draft_help">एक आईएसओ तारीख (YYYY-MM-DD) या एक अस्पष्ट स्थानीय कल / आज / कल शब्द का उपयोग करें, प्लस दो 24 घंटे के समय: 2026-11-27 09:00-17:00. यह स्थानीय निकालने वाला स्वाभाविक निर्देशों, ब्रेक, भुगतान या नियोक्ता विकल्पों को नहीं समझता है।</string>
+                                        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\App Projects\Shiftrovia\app\src\main\res\values-in\strings.xml:346: Warning: Replace "-" with an "en dash" character (–, &#8211;) ? [TypographyDashes]
+    <string name="assistant_draft_help">Gunakan satu tanggal ISO (YYYY-MM-DD) atau kata lokal kemarin/hari ini/hari esok yang tidak jelas, ditambah dua kali 24 jam: 2026-11-27 09:00–17:00.</string>
+                                        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\App Projects\Shiftrovia\app\src\main\res\values-ko\strings.xml:346: Warning: Replace "-" with an "en dash" character (–, &#8211;) ? [TypographyDashes]
+    <string name="assistant_draft_help">하나의 ISO 날짜 (YYYY-MM-DD) 또는 어제 / 오늘 / 내일의 무관심한 지역 단어를 사용하고, 24 시간 시간 : 2026-11-27 09:00 - 17:00.이 지역 추출기는 자발적인 지침, 휴식, 지불 또는 고용주 선택을 이해하지 못합니다.</string>
+                                        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\App Projects\Shiftrovia\app\src\main\res\values-tr\strings.xml:346: Warning: Replace "-" with an "en dash" character (–, &#8211;) ? [TypographyDashes]
+    <string name="assistant_draft_help">Bir ISO tarihi (YYYY-MM-DD) veya bir anlaşılmaz yerel dün / bugün / yarın kelime, artı iki 24 saat zaman: 2026-11-27 09:00-17:00. Bu yerel ekstraktör isteksiz talimatları, kesintileri, ücret veya işveren seçenekleri anlamaz.</string>
+                                        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\App Projects\Shiftrovia\app\src\main\res\values-zh-rCN\strings.xml:346: Warning: Replace "-" with an "en dash" character (–, &#8211;) ? [TypographyDashes]
+    <string name="assistant_draft_help">使用一个ISO日期(YYYY-MM-DD)或一个无可争议的当地昨天/今天/明天字,加上两个24小时时间:2026-11-27 09:00–17:00. 这个当地抽象器不理解任意的指示,休息,支付或雇主选择。</string>
+                                        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\App Projects\Shiftrovia\app\src\main\res\values-zh-rTW\strings.xml:346: Warning: Replace "-" with an "en dash" character (–, &#8211;) ? [TypographyDashes]
+    <string name="assistant_draft_help">使用一個ISO日期(YYYY-MM-DD)或一個無可爭議的當地昨天/今天/明天字,加上兩個24小時時間:2026-11-27 09:00–17:00. 這個當地抽象器不理解任意的指示,休息,支付或僱主選擇。</string>
+                                        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\App Projects\Shiftrovia\app\src\main\res\values-ar\strings.xml:360: Warning: Replace "-" with an "en dash" character (–, &#8211;) ? [TypographyDashes]
+    <string name="workload_threshold_note">هذه هي حدودك الخاصة، وليس حدودك القانونية.صفر يمنع حدودك.الراحة: 0-1080 دقيقة.الأيام المتتالية: 0-31.تدخل التغييرات حيز التنفيذ بعد حفظ.</string>
+                                           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\App Projects\Shiftrovia\app\src\main\res\values-ko\strings.xml:360: Warning: Replace "-" with an "en dash" character (–, &#8211;) ? [TypographyDashes]
+    <string name="workload_threshold_note">이것은 법적 한계가 아닌 자신의 한계입니다.제로는 한계를 방해합니다.휴식 시간 : 0-1080 분.연속 날 : 0-31.변경은 저장 후에 효력을 발생합니다.</string>
+                                           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\App Projects\Shiftrovia\app\src\main\res\values-tr\strings.xml:360: Warning: Replace "-" with an "en dash" character (–, &#8211;) ? [TypographyDashes]
+    <string name="workload_threshold_note">Bunlar kendi sınırlarınızdır, yasal sınırlar değil. sıfır bir sınırı engeller. dinlenme: 0-1080 dakika. aralıksız günler: 0-31.</string>
+                                           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\App Projects\Shiftrovia\app\src\main\res\values-ar\strings.xml:363: Warning: Replace "-" with an "en dash" character (–, &#8211;) ? [TypographyDashes]
+    <string name="workload_daily_hour">ساعة التذكير اليومية (0-23)</string>
+                                       ~~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\App Projects\Shiftrovia\app\src\main\res\values-hi\strings.xml:363: Warning: Replace "-" with an "en dash" character (–, &#8211;) ? [TypographyDashes]
+    <string name="workload_daily_hour">दैनिक स्मृति घंटे (0-23)</string>
+                                       ~~~~~~~~~~~~~~~~~~~~~~~~
+D:\App Projects\Shiftrovia\app\src\main\res\values-in\strings.xml:363: Warning: Replace "-" with an "en dash" character (–, &#8211;) ? [TypographyDashes]
+    <string name="workload_daily_hour">Waktu peringatan harian (0-23)</string>
+                                       ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\App Projects\Shiftrovia\app\src\main\res\values-ko\strings.xml:363: Warning: Replace "-" with an "en dash" character (–, &#8211;) ? [TypographyDashes]
+    <string name="workload_daily_hour">매일 추억 시간 (0-23)</string>
+                                       ~~~~~~~~~~~~~~~
+D:\App Projects\Shiftrovia\app\src\main\res\values-tr\strings.xml:363: Warning: Replace "-" with an "en dash" character (–, &#8211;) ? [TypographyDashes]
+    <string name="workload_daily_hour">Günlük Hatırlatma Saati (0-23)</string>
+                                       ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+   Explanation for issues of type "TypographyDashes":
+   The "n dash" (u2013, &#8211;) and the "m dash" (u2014, &#8212;) characters
+   are used for ranges (n dash) and breaks (m dash). Using these instead of
+   plain hyphens can make text easier to read and your application will look
+   more polished.
+
+   https://en.wikipedia.org/wiki/Dash
+
+D:\App Projects\Shiftrovia\app\src\main\res\values-ar\strings.xml:131: Warning: Replace "..." with ellipsis character (…, &#8230;) ? [TypographyEllipsis]
+    <string name="saving">الادخار...</string>
+                          ~~~~~~~~~~
+D:\App Projects\Shiftrovia\app\src\main\res\values-hi\strings.xml:131: Warning: Replace "..." with ellipsis character (…, &#8230;) ? [TypographyEllipsis]
+    <string name="saving">बचत...</string>
+                          ~~~~~~
+D:\App Projects\Shiftrovia\app\src\main\res\values-in\strings.xml:131: Warning: Replace "..." with ellipsis character (…, &#8230;) ? [TypographyEllipsis]
+    <string name="saving">Menyelamatkan...</string>
+                          ~~~~~~~~~~~~~~~~
+D:\App Projects\Shiftrovia\app\src\main\res\values-ko\strings.xml:131: Warning: Replace "..." with ellipsis character (…, &#8230;) ? [TypographyEllipsis]
+    <string name="saving">절약...</string>
+                          ~~~~~
+D:\App Projects\Shiftrovia\app\src\main\res\values-tr\strings.xml:131: Warning: Replace "..." with ellipsis character (…, &#8230;) ? [TypographyEllipsis]
+    <string name="saving">Tasarruf...</string>
+                          ~~~~~~~~~~~
+D:\App Projects\Shiftrovia\app\src\main\res\values-zh-rCN\strings.xml:131: Warning: Replace "..." with ellipsis character (…, &#8230;) ? [TypographyEllipsis]
+    <string name="saving">节省...</string>
+                          ~~~~~
+D:\App Projects\Shiftrovia\app\src\main\res\values-zh-rTW\strings.xml:131: Warning: Replace "..." with ellipsis character (…, &#8230;) ? [TypographyEllipsis]
+    <string name="saving">節省...</string>
+                          ~~~~~
+
+   Explanation for issues of type "TypographyEllipsis":
+   You can replace the string "..." with a dedicated ellipsis character,
+   ellipsis character (u2026, &#8230;). This can help make the text more
+   readable.
+
+   https://en.wikipedia.org/wiki/Ellipsis
+
+D:\App Projects\Shiftrovia\app\src\main\res\mipmap-anydpi-v26\ic_launcher.xml:1: Warning: The application adaptive icon is missing a monochrome tag [MonochromeLauncherIcon]
+<adaptive-icon xmlns:android="http://schemas.android.com/apk/res/android">
+^
+
+   Explanation for issues of type "MonochromeLauncherIcon":
+   If android:roundIcon and android:icon are both in your manifest, you must
+   either remove the reference to android:roundIcon if it is not needed; or,
+   supply the monochrome icon in the drawable defined by the android:roundIcon
+   and android:icon attribute.
+
+   For example, if android:roundIcon and android:icon are both in the
+   manifest, a launcher might choose to use android:roundIcon over
+   android:icon to display the adaptive app icon. Therefore, your themed
+   application iconwill not show if your monochrome attribute is not also
+   specified in android:roundIcon.
+
+D:\App Projects\Shiftrovia\app\src\main\java\com\shiftrovia\app\billing\AmazonBilling.kt:64: Warning: Use the KTX extension function SharedPreferences.edit instead? [UseKtx]
+    fun clearLocalProof(){proofGeneration++;preferences.edit().clear().apply();state.value=state.value.copy(active=false)}
+                                            ~~~~~~~~~~~~~~~~~~
+D:\App Projects\Shiftrovia\app\src\main\java\com\shiftrovia\app\billing\AmazonBilling.kt:205: Warning: Use the KTX extension function SharedPreferences.edit instead? [UseKtx]
+                if(fulfill&&entitlement.active&&fulfilled.add(entitlement.receiptHash)){PurchasingService.notifyFulfillment(receipt.receiptId,FulfillmentResult.FULFILLED);preferences.edit().putStringSet("fulfilled",fulfilled).apply()}
+                                                                                                                                                                           ~~~~~~~~~~~~~~~~~~
+D:\App Projects\Shiftrovia\app\src\main\java\com\shiftrovia\app\AppModel.kt:40: Warning: Use the KTX extension function SharedPreferences.edit instead? [UseKtx]
+    fun locale(tag: String) = run { getApplication<Application>().preferences.edit { it[stringPreferencesKey("locale")] = tag };getApplication<Application>().getSharedPreferences("device_options",android.content.Context.MODE_PRIVATE).edit().putString("locale",tag).apply() }
+                                                                                                                                ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\App Projects\Shiftrovia\app\src\main\java\com\shiftrovia\app\ui\PrivacyControls.kt:41: Warning: Use the KTX extension function SharedPreferences.edit instead? [UseKtx]
+    val launcher=rememberLauncherForActivityResult(ActivityResultContracts.StartActivityForResult()){result->if(result.resultCode==android.app.Activity.RESULT_OK){enabled=!enabled;preferences.edit().putBoolean("lock",enabled).apply()}}
+                                                                                                                                                                                    ~~~~~~~~~~~~~~~~~~
+D:\App Projects\Shiftrovia\app\src\main\java\com\shiftrovia\app\Reminders.kt:19: Warning: Use the KTX extension function SharedPreferences.edit instead? [UseKtx]
+    fun setEnabled(context:Context,value:Boolean){context.getSharedPreferences("device_options",Context.MODE_PRIVATE).edit().putBoolean("reminders",value).apply()}
+                                                  ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\App Projects\Shiftrovia\app\src\main\java\com\shiftrovia\app\Reminders.kt:21: Warning: Use the KTX extension function SharedPreferences.edit instead? [UseKtx]
+    fun setOption(context:Context,key:String,value:Boolean){context.getSharedPreferences("device_options",Context.MODE_PRIVATE).edit().putBoolean(key,value).apply()}
+                                                            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\App Projects\Shiftrovia\app\src\main\java\com\shiftrovia\app\Reminders.kt:23: Warning: Use the KTX extension function SharedPreferences.edit instead? [UseKtx]
+    fun setLeadMinutes(context:Context,value:Int){require(value in 0..10080);context.getSharedPreferences("device_options",Context.MODE_PRIVATE).edit().putInt("reminder_minutes",value).apply()}
+                                                                             ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\App Projects\Shiftrovia\app\src\main\java\com\shiftrovia\app\Reminders.kt:24: Warning: Use the KTX extension function String.toUri instead? [UseKtx]
+    private fun alarmIntent(context:Context,id:String)=PendingIntent.getBroadcast(context,0,Intent(context,ShiftReminderReceiver::class.java).setAction("com.shiftrovia.REMIND").setData(android.net.Uri.parse("shiftrovia://reminder/$id")),PendingIntent.FLAG_UPDATE_CURRENT or PendingIntent.FLAG_IMMUTABLE)
+                                                                                                                                                                                         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\App Projects\Shiftrovia\app\src\main\java\com\shiftrovia\app\Reminders.kt:33: Warning: Use the KTX extension function String.toUri instead? [UseKtx]
+    private fun payIntent(context:Context,id:String,kind:String)=PendingIntent.getBroadcast(context,0,Intent(context,ShiftReminderReceiver::class.java).setAction("com.shiftrovia.REMIND").setData(android.net.Uri.parse("shiftrovia://$kind/$id")).putExtra("kind",kind).putExtra("employer",id),PendingIntent.FLAG_UPDATE_CURRENT or PendingIntent.FLAG_IMMUTABLE)
+                                                                                                                                                                                                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\App Projects\Shiftrovia\app\src\main\java\com\shiftrovia\app\ui\SetupHelpUi.kt:39: Warning: Use the KTX extension function SharedPreferences.edit instead? [UseKtx]
+            runCatching { val v=DisplayPreferences(region.trim(),currency.trim(),iso,clock);WorkloadOptions.preferences(context).edit().putString("display_region",v.region).putString("display_currency",v.currency).putBoolean("display_iso",v.isoDates).putString("display_clock",v.clock).apply();invalid=false;saved=true }.onFailure{invalid=true;saved=false}
+                                                                                            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\App Projects\Shiftrovia\app\src\main\java\com\shiftrovia\app\ui\Ui.kt:149: Warning: Use the KTX extension function SharedPreferences.edit instead? [UseKtx]
+            fun finishSetup(){devicePreferences.edit().putBoolean("setup_complete",true).apply();setup=false}
+                              ~~~~~~~~~~~~~~~~~~~~~~~~
+D:\App Projects\Shiftrovia\app\src\main\java\com\shiftrovia\app\ui\Ui.kt:476: Warning: Use the KTX function createBitmap instead? [UseKtx]
+            try { temp.writeBytes(bytes); ParcelFileDescriptor.open(temp, ParcelFileDescriptor.MODE_READ_ONLY).use { fd -> PdfRenderer(fd).use { renderer -> renderer.openPage(0).use { page -> val scale = minOf(2f, 1400f / page.width, 1800f / page.height); Bitmap.createBitmap((page.width * scale).toInt().coerceAtLeast(1), (page.height * scale).toInt().coerceAtLeast(1), Bitmap.Config.ARGB_8888).also { bitmap -> bitmap.eraseColor(android.graphics.Color.WHITE); page.render(bitmap, null, null, PdfRenderer.Page.RENDER_MODE_FOR_DISPLAY) } } } } } finally { temp.delete() }
+                                                                                                                                                                                                                                                                ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\App Projects\Shiftrovia\app\src\main\java\com\shiftrovia\app\WorkloadReminders.kt:19: Warning: Use the KTX extension function SharedPreferences.edit instead? [UseKtx]
+        preferences(c).edit().putBoolean("workload_enabled",p.enabled).putBoolean("workload_overlap",p.overlaps).putInt("workload_rest",p.minimumRestMinutes).putInt("workload_days",p.maximumConsecutiveDays).putBoolean("workload_daily",daily).putInt("workload_hour",hour).apply()
+        ~~~~~~~~~~~~~~~~~~~~~
+D:\App Projects\Shiftrovia\app\src\main\java\com\shiftrovia\app\WorkloadReminders.kt:34: Warning: Use the KTX extension function SharedPreferences.edit instead? [UseKtx]
+    fun clear(c:Context) { WorkloadOptions.preferences(c).edit().putBoolean("workload_enabled",false).putBoolean("workload_daily",false).apply();schedule(c) }
+                           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+   Explanation for issues of type "UseKtx":
+   The Android KTX libraries decorates the Android platform SDK as well as
+   various libraries with more convenient extension functions available from
+   Kotlin, allowing you to use default parameters, named parameters, and
+   more.
+
+   Available options:
+
+   **remove-defaults** (default is true):
+   Whether to skip arguments that match the defaults provided by the extension.
+
+   Extensions often provide default values for some of the parameters. For example:
+   ```kotlin
+   fun Path.readLines(charset: Charset = Charsets.UTF_8): List<String> { return Files.readAllLines(this, charset) }
+   ```
+   This lint check will by default automatically omit parameters that match the default, so if your code was calling ```kotlin
+   Files.readAllLines(file, Charset.UTF_8)
+   ```
+   lint would replace this with
+   ```kotlin
+   file.readLines()
+   ```
+   rather than
+   ```kotlin
+   file.readLines(Charset.UTF_8
+   ```
+   You can turn this behavior off using this option.
+
+   To configure this option, use a `lint.xml` file with an <option> like this:
+
+   ```xml
+   <lint>
+       <issue id="UseKtx">
+           <option name="remove-defaults" value="true" />
+       </issue>
+   </lint>
+   ```
+
+   **require-present** (default is true):
+   Whether to only offer extensions already available.
+
+   This option lets you only have lint suggest extension replacements if those extensions are already available on the class path (in other words, you're already depending on the library containing the extension method.)
+
+   To configure this option, use a `lint.xml` file with an <option> like this:
+
+   ```xml
+   <lint>
+       <issue id="UseKtx">
+           <option name="require-present" value="true" />
+       </issue>
+   </lint>
+   ```
+
+0 errors, 145 warnings

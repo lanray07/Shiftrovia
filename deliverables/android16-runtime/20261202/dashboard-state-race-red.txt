@@ -1,0 +1,577 @@
+INSTRUMENTATION_STATUS: class=com.shiftrovia.app.PlatformNavigationTest
+INSTRUMENTATION_STATUS: current=1
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=31
+INSTRUMENTATION_STATUS: stream=
+com.shiftrovia.app.PlatformNavigationTest:
+INSTRUMENTATION_STATUS: test=systemBackClosesHelpThenReturnsToHomeWithoutFinishing
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.shiftrovia.app.PlatformNavigationTest
+INSTRUMENTATION_STATUS: current=1
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=31
+INSTRUMENTATION_STATUS: stream=.
+INSTRUMENTATION_STATUS: test=systemBackClosesHelpThenReturnsToHomeWithoutFinishing
+INSTRUMENTATION_STATUS_CODE: 0
+INSTRUMENTATION_STATUS: class=com.shiftrovia.app.PlatformNavigationTest
+INSTRUMENTATION_STATUS: current=2
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=31
+INSTRUMENTATION_STATUS: stream=
+INSTRUMENTATION_STATUS: test=deletionCancelRetainsRecordsAndConfirmSurvivesRelaunch
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.shiftrovia.app.PlatformNavigationTest
+INSTRUMENTATION_STATUS: current=2
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=31
+INSTRUMENTATION_STATUS: stream=.
+INSTRUMENTATION_STATUS: test=deletionCancelRetainsRecordsAndConfirmSurvivesRelaunch
+INSTRUMENTATION_STATUS_CODE: 0
+INSTRUMENTATION_STATUS: class=com.shiftrovia.app.DataDeletionTest
+INSTRUMENTATION_STATUS: current=3
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=31
+INSTRUMENTATION_STATUS: stream=
+com.shiftrovia.app.DataDeletionTest:
+INSTRUMENTATION_STATUS: test=eraseWithoutUiCollectorRemovesRecordsVaultProofNotificationsAndAlarms
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.shiftrovia.app.DataDeletionTest
+INSTRUMENTATION_STATUS: current=3
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=31
+INSTRUMENTATION_STATUS: stream=.
+INSTRUMENTATION_STATUS: test=eraseWithoutUiCollectorRemovesRecordsVaultProofNotificationsAndAlarms
+INSTRUMENTATION_STATUS_CODE: 0
+INSTRUMENTATION_STATUS: class=com.shiftrovia.app.BackupTest
+INSTRUMENTATION_STATUS: current=4
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=31
+INSTRUMENTATION_STATUS: stream=
+com.shiftrovia.app.BackupTest:
+INSTRUMENTATION_STATUS: test=wrongPasswordLeavesExistingRecordsUntouched
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.shiftrovia.app.BackupTest
+INSTRUMENTATION_STATUS: current=4
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=31
+INSTRUMENTATION_STATUS: stream=.
+INSTRUMENTATION_STATUS: test=wrongPasswordLeavesExistingRecordsUntouched
+INSTRUMENTATION_STATUS_CODE: 0
+INSTRUMENTATION_STATUS: class=com.shiftrovia.app.BackupTest
+INSTRUMENTATION_STATUS: current=5
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=31
+INSTRUMENTATION_STATUS: stream=
+INSTRUMENTATION_STATUS: test=encryptedRestorePreservesFinancialSnapshotsAndRekeysDocuments
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.shiftrovia.app.BackupTest
+INSTRUMENTATION_STATUS: current=5
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=31
+INSTRUMENTATION_STATUS: stream=.
+INSTRUMENTATION_STATUS: test=encryptedRestorePreservesFinancialSnapshotsAndRekeysDocuments
+INSTRUMENTATION_STATUS_CODE: 0
+INSTRUMENTATION_STATUS: class=com.shiftrovia.app.BackupTest
+INSTRUMENTATION_STATUS: current=6
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=31
+INSTRUMENTATION_STATUS: stream=
+INSTRUMENTATION_STATUS: test=versionThreeBackupUpgradesWithoutInventingSalary
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.shiftrovia.app.BackupTest
+INSTRUMENTATION_STATUS: current=6
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=31
+INSTRUMENTATION_STATUS: stream=.
+INSTRUMENTATION_STATUS: test=versionThreeBackupUpgradesWithoutInventingSalary
+INSTRUMENTATION_STATUS_CODE: 0
+INSTRUMENTATION_STATUS: class=com.shiftrovia.app.WorkloadNotificationTest
+INSTRUMENTATION_STATUS: current=7
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=31
+INSTRUMENTATION_STATUS: stream=
+com.shiftrovia.app.WorkloadNotificationTest:
+INSTRUMENTATION_STATUS: test=receiverPostsGenericAlertAndDisablingCancelsIt
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.shiftrovia.app.WorkloadNotificationTest
+INSTRUMENTATION_STATUS: current=7
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=31
+INSTRUMENTATION_STATUS: stream=.
+INSTRUMENTATION_STATUS: test=receiverPostsGenericAlertAndDisablingCancelsIt
+INSTRUMENTATION_STATUS_CODE: 0
+INSTRUMENTATION_STATUS: class=com.shiftrovia.app.PersistenceTest
+INSTRUMENTATION_STATUS: current=8
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=31
+INSTRUMENTATION_STATUS: stream=
+com.shiftrovia.app.PersistenceTest:
+INSTRUMENTATION_STATUS: test=completeCalculationRoundTripsWithoutDecimalLoss
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.shiftrovia.app.PersistenceTest
+INSTRUMENTATION_STATUS: current=8
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=31
+INSTRUMENTATION_STATUS: stream=.
+INSTRUMENTATION_STATUS: test=completeCalculationRoundTripsWithoutDecimalLoss
+INSTRUMENTATION_STATUS_CODE: 0
+INSTRUMENTATION_STATUS: class=com.shiftrovia.app.PersistenceTest
+INSTRUMENTATION_STATUS: current=9
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=31
+INSTRUMENTATION_STATUS: stream=
+INSTRUMENTATION_STATUS: test=comparisonRevisionIsNotOverwrittenByWorkCorrection
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.shiftrovia.app.PersistenceTest
+INSTRUMENTATION_STATUS: current=9
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=31
+INSTRUMENTATION_STATUS: stream=.
+INSTRUMENTATION_STATUS: test=comparisonRevisionIsNotOverwrittenByWorkCorrection
+INSTRUMENTATION_STATUS_CODE: 0
+INSTRUMENTATION_STATUS: class=com.shiftrovia.app.PersistenceTest
+INSTRUMENTATION_STATUS: current=10
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=31
+INSTRUMENTATION_STATUS: stream=
+INSTRUMENTATION_STATUS: test=documentVaultDecryptsAndRejectsTampering
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.shiftrovia.app.PersistenceTest
+INSTRUMENTATION_STATUS: current=10
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=31
+INSTRUMENTATION_STATUS: stream=.
+INSTRUMENTATION_STATUS: test=documentVaultDecryptsAndRejectsTampering
+INSTRUMENTATION_STATUS_CODE: 0
+INSTRUMENTATION_STATUS: class=com.shiftrovia.app.PersistenceTest
+INSTRUMENTATION_STATUS: current=11
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=31
+INSTRUMENTATION_STATUS: stream=
+INSTRUMENTATION_STATUS: test=generatedMultilingualPdfOpensAndPaginatesInAndroid
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.shiftrovia.app.PersistenceTest
+INSTRUMENTATION_STATUS: current=11
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=31
+INSTRUMENTATION_STATUS: stream=.
+INSTRUMENTATION_STATUS: test=generatedMultilingualPdfOpensAndPaginatesInAndroid
+INSTRUMENTATION_STATUS_CODE: 0
+INSTRUMENTATION_STATUS: class=com.shiftrovia.app.PersistenceTest
+INSTRUMENTATION_STATUS: current=12
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=31
+INSTRUMENTATION_STATUS: stream=
+INSTRUMENTATION_STATUS: test=csvNeutralizesFormulaPrefixesAndEscapesQuotes
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.shiftrovia.app.PersistenceTest
+INSTRUMENTATION_STATUS: current=12
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=31
+INSTRUMENTATION_STATUS: stream=.
+INSTRUMENTATION_STATUS: test=csvNeutralizesFormulaPrefixesAndEscapesQuotes
+INSTRUMENTATION_STATUS_CODE: 0
+INSTRUMENTATION_STATUS: class=com.shiftrovia.app.PersistenceTest
+INSTRUMENTATION_STATUS: current=13
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=31
+INSTRUMENTATION_STATUS: stream=
+INSTRUMENTATION_STATUS: test=recordsSurviveDatabaseCloseAndReopen
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.shiftrovia.app.PersistenceTest
+INSTRUMENTATION_STATUS: current=13
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=31
+INSTRUMENTATION_STATUS: stream=.
+INSTRUMENTATION_STATUS: test=recordsSurviveDatabaseCloseAndReopen
+INSTRUMENTATION_STATUS_CODE: 0
+INSTRUMENTATION_STATUS: class=com.shiftrovia.app.PersistenceTest
+INSTRUMENTATION_STATUS: current=14
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=31
+INSTRUMENTATION_STATUS: stream=
+INSTRUMENTATION_STATUS: test=documentVaultRejectsMislabeledContent
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.shiftrovia.app.PersistenceTest
+INSTRUMENTATION_STATUS: current=14
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=31
+INSTRUMENTATION_STATUS: stream=.
+INSTRUMENTATION_STATUS: test=documentVaultRejectsMislabeledContent
+INSTRUMENTATION_STATUS_CODE: 0
+INSTRUMENTATION_STATUS: class=com.shiftrovia.app.ScreenReaderKeyboardTest
+INSTRUMENTATION_STATUS: current=15
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=31
+INSTRUMENTATION_STATUS: stream=
+com.shiftrovia.app.ScreenReaderKeyboardTest:
+INSTRUMENTATION_STATUS: test=keyboardOpensEditsTraversesAndEscapesFinancialDialogWithoutSaving
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.shiftrovia.app.ScreenReaderKeyboardTest
+INSTRUMENTATION_STATUS: current=15
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=31
+INSTRUMENTATION_STATUS: stream=.
+INSTRUMENTATION_STATUS: test=keyboardOpensEditsTraversesAndEscapesFinancialDialogWithoutSaving
+INSTRUMENTATION_STATUS_CODE: 0
+INSTRUMENTATION_STATUS: class=com.shiftrovia.app.ScreenReaderKeyboardTest
+INSTRUMENTATION_STATUS: current=16
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=31
+INSTRUMENTATION_STATUS: stream=
+INSTRUMENTATION_STATUS: test=navigationMenuCanBeSelectedAndDismissedWithKeyboard
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.shiftrovia.app.ScreenReaderKeyboardTest
+INSTRUMENTATION_STATUS: current=16
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=31
+INSTRUMENTATION_STATUS: stream=.
+INSTRUMENTATION_STATUS: test=navigationMenuCanBeSelectedAndDismissedWithKeyboard
+INSTRUMENTATION_STATUS_CODE: 0
+INSTRUMENTATION_STATUS: class=com.shiftrovia.app.ScreenReaderKeyboardTest
+INSTRUMENTATION_STATUS: current=17
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=31
+INSTRUMENTATION_STATUS: stream=
+INSTRUMENTATION_STATUS: test=calendarDatesSupportDirectionalFocusAndKeyboardSelection
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.shiftrovia.app.ScreenReaderKeyboardTest
+INSTRUMENTATION_STATUS: current=17
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=31
+INSTRUMENTATION_STATUS: stream=.
+INSTRUMENTATION_STATUS: test=calendarDatesSupportDirectionalFocusAndKeyboardSelection
+INSTRUMENTATION_STATUS_CODE: 0
+INSTRUMENTATION_STATUS: class=com.shiftrovia.app.ScreenReaderKeyboardTest
+INSTRUMENTATION_STATUS: current=18
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=31
+INSTRUMENTATION_STATUS: stream=
+INSTRUMENTATION_STATUS: test=accessibilityNodeHasOneLabeledCheckboxAndSupportsFocusAndActivation
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.shiftrovia.app.ScreenReaderKeyboardTest
+INSTRUMENTATION_STATUS: current=18
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=31
+INSTRUMENTATION_STATUS: stream=.
+INSTRUMENTATION_STATUS: test=accessibilityNodeHasOneLabeledCheckboxAndSupportsFocusAndActivation
+INSTRUMENTATION_STATUS_CODE: 0
+INSTRUMENTATION_STATUS: class=com.shiftrovia.app.ScreenReaderKeyboardTest
+INSTRUMENTATION_STATUS: current=19
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=31
+INSTRUMENTATION_STATUS: stream=
+INSTRUMENTATION_STATUS: test=wideComparisonAnnouncesColumnNamesAndUnknownValueInEachLanguage
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.shiftrovia.app.ScreenReaderKeyboardTest
+INSTRUMENTATION_STATUS: current=19
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=31
+INSTRUMENTATION_STATUS: stream=.
+INSTRUMENTATION_STATUS: test=wideComparisonAnnouncesColumnNamesAndUnknownValueInEachLanguage
+INSTRUMENTATION_STATUS_CODE: 0
+INSTRUMENTATION_STATUS: class=com.shiftrovia.app.ScreenReaderKeyboardTest
+INSTRUMENTATION_STATUS: current=20
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=31
+INSTRUMENTATION_STATUS: stream=
+INSTRUMENTATION_STATUS: test=repeatedAllowanceActionsAndWeekdaysHaveFullContext
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.shiftrovia.app.ScreenReaderKeyboardTest
+INSTRUMENTATION_STATUS: current=20
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=31
+INSTRUMENTATION_STATUS: stream=.
+INSTRUMENTATION_STATUS: test=repeatedAllowanceActionsAndWeekdaysHaveFullContext
+INSTRUMENTATION_STATUS_CODE: 0
+INSTRUMENTATION_STATUS: class=com.shiftrovia.app.PayslipEntryTest
+INSTRUMENTATION_STATUS: current=21
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=31
+INSTRUMENTATION_STATUS: stream=
+com.shiftrovia.app.PayslipEntryTest:
+INSTRUMENTATION_STATUS: test=manuallyEnteredPayslipAndCorrectionPreserveBothRevisions
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.shiftrovia.app.PayslipEntryTest
+INSTRUMENTATION_STATUS: current=21
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=31
+INSTRUMENTATION_STATUS: stream=.
+INSTRUMENTATION_STATUS: test=manuallyEnteredPayslipAndCorrectionPreserveBothRevisions
+INSTRUMENTATION_STATUS_CODE: 0
+INSTRUMENTATION_STATUS: class=com.shiftrovia.app.MigrationTest
+INSTRUMENTATION_STATUS: current=22
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=31
+INSTRUMENTATION_STATUS: stream=
+com.shiftrovia.app.MigrationTest:
+INSTRUMENTATION_STATUS: test=salaryMigrationKeepsJobsAndAllowsSalaryRecords
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.shiftrovia.app.MigrationTest
+INSTRUMENTATION_STATUS: current=22
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=31
+INSTRUMENTATION_STATUS: stream=.
+INSTRUMENTATION_STATUS: test=salaryMigrationKeepsJobsAndAllowsSalaryRecords
+INSTRUMENTATION_STATUS_CODE: 0
+INSTRUMENTATION_STATUS: class=com.shiftrovia.app.MigrationTest
+INSTRUMENTATION_STATUS: current=23
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=31
+INSTRUMENTATION_STATUS: stream=
+INSTRUMENTATION_STATUS: test=migrationPreservesExistingEmployerAndCreatesPlanningTables
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.shiftrovia.app.MigrationTest
+INSTRUMENTATION_STATUS: current=23
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=31
+INSTRUMENTATION_STATUS: stream=.
+INSTRUMENTATION_STATUS: test=migrationPreservesExistingEmployerAndCreatesPlanningTables
+INSTRUMENTATION_STATUS_CODE: 0
+INSTRUMENTATION_STATUS: class=com.shiftrovia.app.MigrationTest
+INSTRUMENTATION_STATUS: current=24
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=31
+INSTRUMENTATION_STATUS: stream=
+INSTRUMENTATION_STATUS: test=jobMigrationPreservesExistingPlanningRecords
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.shiftrovia.app.MigrationTest
+INSTRUMENTATION_STATUS: current=24
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=31
+INSTRUMENTATION_STATUS: stream=.
+INSTRUMENTATION_STATUS: test=jobMigrationPreservesExistingPlanningRecords
+INSTRUMENTATION_STATUS_CODE: 0
+INSTRUMENTATION_STATUS: class=com.shiftrovia.app.Android16RuntimeTest
+INSTRUMENTATION_STATUS: current=25
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=31
+INSTRUMENTATION_STATUS: stream=
+com.shiftrovia.app.Android16RuntimeTest:
+INSTRUMENTATION_STATUS: test=keyboardInsetsAndTwoBackGesturesPreserveUnsavedEmployer
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.shiftrovia.app.Android16RuntimeTest
+INSTRUMENTATION_STATUS: current=25
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=31
+INSTRUMENTATION_STATUS: stream=.
+INSTRUMENTATION_STATUS: test=keyboardInsetsAndTwoBackGesturesPreserveUnsavedEmployer
+INSTRUMENTATION_STATUS_CODE: 0
+INSTRUMENTATION_STATUS: class=com.shiftrovia.app.Android16RuntimeTest
+INSTRUMENTATION_STATUS: current=26
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=31
+INSTRUMENTATION_STATUS: stream=
+INSTRUMENTATION_STATUS: test=realEdgeGestureClosesHelpAndSystemBarsDoNotCoverMainControls
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.shiftrovia.app.Android16RuntimeTest
+INSTRUMENTATION_STATUS: current=26
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=31
+INSTRUMENTATION_STATUS: stream=.
+INSTRUMENTATION_STATUS: test=realEdgeGestureClosesHelpAndSystemBarsDoNotCoverMainControls
+INSTRUMENTATION_STATUS_CODE: 0
+INSTRUMENTATION_STATUS: class=com.shiftrovia.app.Android16RuntimeTest
+INSTRUMENTATION_STATUS: current=27
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=31
+INSTRUMENTATION_STATUS: stream=
+INSTRUMENTATION_STATUS: test=documentPickerCancellationLeavesLocalRecordsUntouched
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.shiftrovia.app.Android16RuntimeTest
+INSTRUMENTATION_STATUS: current=27
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=31
+INSTRUMENTATION_STATUS: stream=.
+INSTRUMENTATION_STATUS: test=documentPickerCancellationLeavesLocalRecordsUntouched
+INSTRUMENTATION_STATUS_CODE: 0
+INSTRUMENTATION_STATUS: class=com.shiftrovia.app.AccessibilityLayoutTest
+INSTRUMENTATION_STATUS: current=28
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=31
+INSTRUMENTATION_STATUS: stream=
+com.shiftrovia.app.AccessibilityLayoutTest:
+INSTRUMENTATION_STATUS: test=financialValuesReflowAtTwoHundredPercentInBothOrientationsAndThreeLanguages
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.shiftrovia.app.AccessibilityLayoutTest
+INSTRUMENTATION_STATUS: current=28
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=31
+INSTRUMENTATION_STATUS: stack=java.util.NoSuchElementException: Collection contains no element matching the predicate.
+	at com.shiftrovia.app.ui.UiKt.Dashboard(Ui.kt:730)
+	at com.shiftrovia.app.ui.UiKt$Shiftrovia$2$1$4$2.invoke(Ui.kt:185)
+	at com.shiftrovia.app.ui.UiKt$Shiftrovia$2$1$4$2.invoke(Ui.kt:168)
+	at androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:130)
+	at androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:51)
+	at androidx.compose.material3.ScaffoldKt$ScaffoldLayout$1$1$bodyContentPlaceables$1.invoke(Scaffold.kt:261)
+	at androidx.compose.material3.ScaffoldKt$ScaffoldLayout$1$1$bodyContentPlaceables$1.invoke(Scaffold.kt:238)
+	at androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:121)
+	at androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:51)
+	at androidx.compose.ui.layout.LayoutNodeSubcompositionsState$subcompose$3$1$1.invoke(SubcomposeLayout.kt:1042)
+	at androidx.compose.ui.layout.LayoutNodeSubcompositionsState$subcompose$3$1$1.invoke(SubcomposeLayout.kt:523)
+	at androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:121)
+	at androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:51)
+	at androidx.compose.runtime.internal.Utils_jvmKt.invokeComposable(Utils.jvm.kt:27)
+	at androidx.compose.runtime.ComposerImpl.doCompose-aFTiNEg(Composer.kt:3694)
+	at androidx.compose.runtime.ComposerImpl.composeContent--ZbOJvo$runtime_release(Composer.kt:3616)
+	at androidx.compose.runtime.CompositionImpl.composeContent(Composition.kt:792)
+	at androidx.compose.runtime.Recomposer.composeInitial$runtime_release(Recomposer.kt:1132)
+	at androidx.compose.runtime.ComposerImpl$CompositionContextImpl.composeInitial$runtime_release(Composer.kt:4034)
+	at androidx.compose.runtime.ComposerImpl$CompositionContextImpl.composeInitial$runtime_release(Composer.kt:4034)
+	at androidx.compose.runtime.CompositionImpl.composeInitial(Composition.kt:677)
+	at androidx.compose.runtime.CompositionImpl.setContent(Composition.kt:616)
+	at androidx.compose.ui.layout.LayoutNodeSubcompositionsState.subcomposeInto(SubcomposeLayout.kt:544)
+	at androidx.compose.ui.layout.LayoutNodeSubcompositionsState.subcompose(SubcomposeLayout.kt:514)
+	at androidx.compose.ui.layout.LayoutNodeSubcompositionsState.subcompose(SubcomposeLayout.kt:504)
+	at androidx.compose.ui.layout.LayoutNodeSubcompositionsState.subcompose(SubcomposeLayout.kt:490)
+	at androidx.compose.ui.layout.LayoutNodeSubcompositionsState$Scope.subcompose(SubcomposeLayout.kt:926)
+	at androidx.compose.material3.ScaffoldKt$ScaffoldLayout$1$1.invoke-0kLqBqw(Scaffold.kt:238)
+	at androidx.compose.material3.ScaffoldKt$ScaffoldLayout$1$1.invoke(Scaffold.kt:140)
+	at androidx.compose.ui.layout.LayoutNodeSubcompositionsState$createMeasurePolicy$1.measure-3p2s80s(SubcomposeLayout.kt:754)
+	at androidx.compose.ui.node.InnerNodeCoordinator.measure-BRTryo0(InnerNodeCoordinator.kt:128)
+	at androidx.compose.ui.node.MeasurePassDelegate$performMeasureBlock$1.invoke(MeasurePassDelegate.kt:171)
+	at androidx.compose.ui.node.MeasurePassDelegate$performMeasureBlock$1.invoke(MeasurePassDelegate.kt:170)
+	at androidx.compose.runtime.snapshots.Snapshot$Companion.observe(Snapshot.kt:2496)
+	at androidx.compose.runtime.snapshots.SnapshotStateObserver$ObservedScopeMap.observe(SnapshotStateObserver.kt:460)
+	at androidx.compose.runtime.snapshots.SnapshotStateObserver.observeReads(SnapshotStateObserver.kt:244)
+	at androidx.compose.ui.node.OwnerSnapshotObserver.observeReads$ui_release(OwnerSnapshotObserver.kt:124)
+	at androidx.compose.ui.node.OwnerSnapshotObserver.observeMeasureSnapshotReads$ui_release(OwnerSnapshotObserver.kt:107)
+	at androidx.compose.ui.node.MeasurePassDelegate.performMeasure-BRTryo0$ui_release(MeasurePassDelegate.kt:424)
+	at androidx.compose.ui.node.MeasurePassDelegate.remeasure-BRTryo0(MeasurePassDelegate.kt:472)
+	at androidx.compose.ui.node.LayoutNode.remeasure-_Sx5XlM$ui_release(LayoutNode.kt:1212)
+	at androidx.compose.ui.node.LayoutNode.remeasure-_Sx5XlM$ui_release$default(LayoutNode.kt:1205)
+	at androidx.compose.ui.node.MeasureAndLayoutDelegate.doRemeasure-sdFAvZA(MeasureAndLayoutDelegate.kt:369)
+	at androidx.compose.ui.node.MeasureAndLayoutDelegate.remeasureAndRelayoutIfNeeded(MeasureAndLayoutDelegate.kt:569)
+	at androidx.compose.ui.node.MeasureAndLayoutDelegate.remeasureAndRelayoutIfNeeded$default(MeasureAndLayoutDelegate.kt:535)
+	at androidx.compose.ui.node.MeasureAndLayoutDelegate.measureAndLayout(MeasureAndLayoutDelegate.kt:390)
+	at androidx.compose.ui.platform.AndroidComposeView.measureAndLayout(AndroidComposeView.android.kt:1541)
+	at androidx.compose.ui.node.Owner.measureAndLayout$default(Owner.kt:252)
+	at androidx.compose.ui.platform.AndroidComposeView.dispatchDraw(AndroidComposeView.android.kt:1889)
+	at android.view.View.draw(View.java:25097)
+	at android.view.View.updateDisplayListIfDirty(View.java:23937)
+	at android.view.ViewGroup.recreateChildDisplayList(ViewGroup.java:4554)
+	at android.view.ViewGroup.dispatchGetDisplayList(ViewGroup.java:4527)
+	at android.view.View.updateDisplayListIfDirty(View.java:23891)
+	at android.view.ViewGroup.recreateChildDisplayList(ViewGroup.java:4554)
+	at android.view.ViewGroup.dispatchGetDisplayList(ViewGroup.java:4527)
+	at android.view.View.updateDisplayListIfDirty(View.java:23891)
+	at android.view.ViewGroup.recreateChildDisplayList(ViewGroup.java:4554)
+	at android.view.ViewGroup.dispatchGetDisplayList(ViewGroup.java:4527)
+	at android.view.View.updateDisplayListIfDirty(View.java:23891)
+	at android.view.ViewGroup.recreateChildDisplayList(ViewGroup.java:4554)
+	at android.view.ViewGroup.dispatchGetDisplayList(ViewGroup.java:4527)
+	at android.view.View.updateDisplayListIfDirty(View.java:23891)
+	at android.view.ThreadedRenderer.updateViewTreeDisplayList(ThreadedRenderer.java:694)
+	at android.view.ThreadedRenderer.updateRootDisplayList(ThreadedRenderer.java:700)
+	at android.view.ThreadedRenderer.draw(ThreadedRenderer.java:798)
+	at android.view.ViewRootImpl.draw(ViewRootImpl.java:5837)
+	at android.view.ViewRootImpl.performDraw(ViewRootImpl.java:5488)
+	at android.view.ViewRootImpl.performTraversals(ViewRootImpl.java:4482)
+	at android.view.ViewRootImpl.doTraversal(ViewRootImpl.java:3076)
+	at android.view.ViewRootImpl$TraversalRunnable.run(ViewRootImpl.java:10643)
+	at android.view.Choreographer$CallbackRecord.run(Choreographer.java:1570)
+	at android.view.Choreographer$CallbackRecord.run(Choreographer.java:1579)
+	at android.view.Choreographer.doCallbacks(Choreographer.java:1179)
+	at android.view.Choreographer.doFrame(Choreographer.java:1108)
+	at android.view.Choreographer$FrameDisplayEventReceiver.run(Choreographer.java:1553)
+	at android.os.Handler.handleCallback(Handler.java:995)
+	at android.os.Handler.dispatchMessage(Handler.java:103)
+	at android.os.Looper.loopOnce(Looper.java:248)
+	at android.os.Looper.loop(Looper.java:338)
+	at android.app.ActivityThread.main(ActivityThread.java:9067)
+	at java.lang.reflect.Method.invoke(Native Method)
+	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:593)
+	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:932)
+
+INSTRUMENTATION_STATUS: stream=
+Process crashed while executing financialValuesReflowAtTwoHundredPercentInBothOrientationsAndThreeLanguages(com.shiftrovia.app.AccessibilityLayoutTest):
+java.util.NoSuchElementException: Collection contains no element matching the predicate.
+	at com.shiftrovia.app.ui.UiKt.Dashboard(Ui.kt:730)
+	at com.shiftrovia.app.ui.UiKt$Shiftrovia$2$1$4$2.invoke(Ui.kt:185)
+	at com.shiftrovia.app.ui.UiKt$Shiftrovia$2$1$4$2.invoke(Ui.kt:168)
+	at androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:130)
+	at androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:51)
+	at androidx.compose.material3.ScaffoldKt$ScaffoldLayout$1$1$bodyContentPlaceables$1.invoke(Scaffold.kt:261)
+	at androidx.compose.material3.ScaffoldKt$ScaffoldLayout$1$1$bodyContentPlaceables$1.invoke(Scaffold.kt:238)
+	at androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:121)
+	at androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:51)
+	at androidx.compose.ui.layout.LayoutNodeSubcompositionsState$subcompose$3$1$1.invoke(SubcomposeLayout.kt:1042)
+	at androidx.compose.ui.layout.LayoutNodeSubcompositionsState$subcompose$3$1$1.invoke(SubcomposeLayout.kt:523)
+	at androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:121)
+	at androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:51)
+	at androidx.compose.runtime.internal.Utils_jvmKt.invokeComposable(Utils.jvm.kt:27)
+	at androidx.compose.runtime.ComposerImpl.doCompose-aFTiNEg(Composer.kt:3694)
+	at androidx.compose.runtime.ComposerImpl.composeContent--ZbOJvo$runtime_release(Composer.kt:3616)
+	at androidx.compose.runtime.CompositionImpl.composeContent(Composition.kt:792)
+	at androidx.compose.runtime.Recomposer.composeInitial$runtime_release(Recomposer.kt:1132)
+	at androidx.compose.runtime.ComposerImpl$CompositionContextImpl.composeInitial$runtime_release(Composer.kt:4034)
+	at androidx.compose.runtime.ComposerImpl$CompositionContextImpl.composeInitial$runtime_release(Composer.kt:4034)
+	at androidx.compose.runtime.CompositionImpl.composeInitial(Composition.kt:677)
+	at androidx.compose.runtime.CompositionImpl.setContent(Composition.kt:616)
+	at androidx.compose.ui.layout.LayoutNodeSubcompositionsState.subcomposeInto(SubcomposeLayout.kt:544)
+	at androidx.compose.ui.layout.LayoutNodeSubcompositionsState.subcompose(SubcomposeLayout.kt:514)
+	at androidx.compose.ui.layout.LayoutNodeSubcompositionsState.subcompose(SubcomposeLayout.kt:504)
+	at androidx.compose.ui.layout.LayoutNodeSubcompositionsState.subcompose(SubcomposeLayout.kt:490)
+	at androidx.compose.ui.layout.LayoutNodeSubcompositionsState$Scope.subcompose(SubcomposeLayout.kt:926)
+	at androidx.compose.material3.ScaffoldKt$ScaffoldLayout$1$1.invoke-0kLqBqw(Scaffold.kt:238)
+	at androidx.compose.material3.ScaffoldKt$ScaffoldLayout$1$1.invoke(Scaffold.kt:140)
+	at androidx.compose.ui.layout.LayoutNodeSubcompositionsState$createMeasurePolicy$1.measure-3p2s80s(SubcomposeLayout.kt:754)
+	at androidx.compose.ui.node.InnerNodeCoordinator.measure-BRTryo0(InnerNodeCoordinator.kt:128)
+	at androidx.compose.ui.node.MeasurePassDelegate$performMeasureBlock$1.invoke(MeasurePassDelegate.kt:171)
+	at androidx.compose.ui.node.MeasurePassDelegate$performMeasureBlock$1.invoke(MeasurePassDelegate.kt:170)
+	at androidx.compose.runtime.snapshots.Snapshot$Companion.observe(Snapshot.kt:2496)
+	at androidx.compose.runtime.snapshots.SnapshotStateObserver$ObservedScopeMap.observe(SnapshotStateObserver.kt:460)
+	at androidx.compose.runtime.snapshots.SnapshotStateObserver.observeReads(SnapshotStateObserver.kt:244)
+	at androidx.compose.ui.node.OwnerSnapshotObserver.observeReads$ui_release(OwnerSnapshotObserver.kt:124)
+	at androidx.compose.ui.node.OwnerSnapshotObserver.observeMeasureSnapshotReads$ui_release(OwnerSnapshotObserver.kt:107)
+	at androidx.compose.ui.node.MeasurePassDelegate.performMeasure-BRTryo0$ui_release(MeasurePassDelegate.kt:424)
+	at androidx.compose.ui.node.MeasurePassDelegate.remeasure-BRTryo0(MeasurePassDelegate.kt:472)
+	at androidx.compose.ui.node.LayoutNode.remeasure-_Sx5XlM$ui_release(LayoutNode.kt:1212)
+	at androidx.compose.ui.node.LayoutNode.remeasure-_Sx5XlM$ui_release$default(LayoutNode.kt:1205)
+	at androidx.compose.ui.node.MeasureAndLayoutDelegate.doRemeasure-sdFAvZA(MeasureAndLayoutDelegate.kt:369)
+	at androidx.compose.ui.node.MeasureAndLayoutDelegate.remeasureAndRelayoutIfNeeded(MeasureAndLayoutDelegate.kt:569)
+	at androidx.compose.ui.node.MeasureAndLayoutDelegate.remeasureAndRelayoutIfNeeded$default(MeasureAndLayoutDelegate.kt:535)
+	at androidx.compose.ui.node.MeasureAndLayoutDelegate.measureAndLayout(MeasureAndLayoutDelegate.kt:390)
+	at androidx.compose.ui.platform.AndroidComposeView.measureAndLayout(AndroidComposeView.android.kt:1541)
+	at androidx.compose.ui.node.Owner.measureAndLayout$default(Owner.kt:252)
+	at androidx.compose.ui.platform.AndroidComposeView.dispatchDraw(AndroidComposeView.android.kt:1889)
+	at android.view.View.draw(View.java:25097)
+	at android.view.View.updateDisplayListIfDirty(View.java:23937)
+	at android.view.ViewGroup.recreateChildDisplayList(ViewGroup.java:4554)
+	at android.view.ViewGroup.dispatchGetDisplayList(ViewGroup.java:4527)
+	at android.view.View.updateDisplayListIfDirty(View.java:23891)
+	at android.view.ViewGroup.recreateChildDisplayList(ViewGroup.java:4554)
+	at android.view.ViewGroup.dispatchGetDisplayList(ViewGroup.java:4527)
+	at android.view.View.updateDisplayListIfDirty(View.java:23891)
+	at android.view.ViewGroup.recreateChildDisplayList(ViewGroup.java:4554)
+	at android.view.ViewGroup.dispatchGetDisplayList(ViewGroup.java:4527)
+	at android.view.View.updateDisplayListIfDirty(View.java:23891)
+	at android.view.ViewGroup.recreateChildDisplayList(ViewGroup.java:4554)
+	at android.view.ViewGroup.dispatchGetDisplayList(ViewGroup.java:4527)
+	at android.view.View.updateDisplayListIfDirty(View.java:23891)
+	at android.view.ThreadedRenderer.updateViewTreeDisplayList(ThreadedRenderer.java:694)
+	at android.view.ThreadedRenderer.updateRootDisplayList(ThreadedRenderer.java:700)
+	at android.view.ThreadedRenderer.draw(ThreadedRenderer.java:798)
+	at android.view.ViewRootImpl.draw(ViewRootImpl.java:5837)
+	at android.view.ViewRootImpl.performDraw(ViewRootImpl.java:5488)
+	at android.view.ViewRootImpl.performTraversals(ViewRootImpl.java:4482)
+	at android.view.ViewRootImpl.doTraversal(ViewRootImpl.java:3076)
+	at android.view.ViewRootImpl$TraversalRunnable.run(ViewRootImpl.java:10643)
+	at android.view.Choreographer$CallbackRecord.run(Choreographer.java:1570)
+	at android.view.Choreographer$CallbackRecord.run(Choreographer.java:1579)
+	at android.view.Choreographer.doCallbacks(Choreographer.java:1179)
+	at android.view.Choreographer.doFrame(Choreographer.java:1108)
+	at android.view.Choreographer$FrameDisplayEventReceiver.run(Choreographer.java:1553)
+	at android.os.Handler.handleCallback(Handler.java:995)
+	at android.os.Handler.dispatchMessage(Handler.java:103)
+	at android.os.Looper.loopOnce(Looper.java:248)
+	at android.os.Looper.loop(Looper.java:338)
+	at android.app.ActivityThread.main(ActivityThread.java:9067)
+	at java.lang.reflect.Method.invoke(Native Method)
+	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:593)
+	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:932)
+
+INSTRUMENTATION_STATUS: test=financialValuesReflowAtTwoHundredPercentInBothOrientationsAndThreeLanguages
+INSTRUMENTATION_STATUS_CODE: -2
+INSTRUMENTATION_RESULT: shortMsg=Process crashed.
+INSTRUMENTATION_CODE: 0

@@ -1,0 +1,22 @@
+{
+  "events": [
+    "products:SUCCESSFUL",
+    "user:SUCCESSFUL",
+    "updates:SUCCESSFUL",
+    "receipt-count:10:more:true",
+    "cancelled-receipts:0",
+    "updates:SUCCESSFUL",
+    "receipt-count:10:more:true",
+    "cancelled-receipts:0",
+    "updates:SUCCESSFUL",
+    "receipt-count:2:more:false",
+    "cancelled-receipts:0"
+  ],
+  "stages": [
+    "real-signed-proof-enables-employers-overtime-and-allowances",
+    "restore-active:passed"
+  ],
+  "sku": "com.shiftrovia.premium.sandbox",
+  "applicationId": "com.shiftrovia.app.sandbox",
+  "sandbox": true
+}

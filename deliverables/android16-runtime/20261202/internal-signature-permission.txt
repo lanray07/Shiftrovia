@@ -1,0 +1,7 @@
+      E: permission (line=33)
+>       A: android:name(0x01010003)="com.shiftrovia.app.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" (Raw: "com.shiftrovia.app.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION")
+        A: android:protectionLevel(0x01010009)=(type 0x11)0x2
+      E: uses-permission (line=37)
+>       A: android:name(0x01010003)="com.shiftrovia.app.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" (Raw: "com.shiftrovia.app.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION")
+      E: application (line=39)
+        A: android:theme(0x01010000)=@0x01030241

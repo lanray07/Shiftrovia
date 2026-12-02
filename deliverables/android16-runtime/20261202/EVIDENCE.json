@@ -1,0 +1,705 @@
+{
+  "recordedAtUtc": "2026-12-02T14:13:29.874542+00:00",
+  "sourceSnapshotCommit": "b878b2420675f90d8b16cc45ed0372198531b3e1",
+  "buildBaseCommit": "7aebff03bb4450e8849255d44a66a0b54165a543",
+  "sourceCommitCreatedAfterBuild": true,
+  "workingSourcesMatchCommit": true,
+  "sourceFingerprints": "SOURCE_FINGERPRINTS.json",
+  "releaseStatus": "BLOCKED",
+  "submitted": false,
+  "iapSubmitted": false,
+  "emulator": {
+    "hardwareAcceleration": "WHPX",
+    "api": 36,
+    "release": "16",
+    "hardware": "ranchu",
+    "firstAcceleratedBootMs": 216202,
+    "physicalAlexaHardwareTested": false
+  },
+  "native": {
+    "api36Combined": {
+      "tests": 32,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "log": "android16-native.txt"
+    },
+    "api36Notification": {
+      "tests": 1,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "log": "android16-notification.txt"
+    },
+    "api36TotalPassed": 33,
+    "physicalFire": {
+      "tests": 25,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "log": "fire-native.txt",
+      "model": "KFTRWI",
+      "api": 28
+    },
+    "additionalLayoutRepeat": {
+      "tests": 2,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "log": "layout-repeat.txt"
+    },
+    "sdkSandbox": {
+      "authenticAmazonSdk": "3.0.9",
+      "targetSdk": 36,
+      "physicalFireApi": 28,
+      "tests": [
+        {
+          "tests": 1,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 0,
+          "log": "sdk-sandbox/baseline.txt"
+        },
+        {
+          "tests": 1,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 0,
+          "log": "sdk-sandbox/pagination-fixture-preflight.txt"
+        },
+        {
+          "tests": 1,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 0,
+          "log": "sdk-sandbox/none.txt"
+        }
+      ],
+      "totalPassed": 3,
+      "productionPurchaseOrRestoreTested": false
+    }
+  },
+  "jvm": {
+    "tests": 31,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "appTaskExecuted": true,
+    "coreHistoricalPassingCount": 153,
+    "coreTask": "UP-TO-DATE in preceding run"
+  },
+  "lint": {
+    "errors": 0,
+    "warnings": 145,
+    "information": 1
+  },
+  "python": {
+    "tests": 36,
+    "failures": 0,
+    "log": "python-tests.txt"
+  },
+  "backend": {
+    "tests": 29,
+    "failures": 0,
+    "log": "backend-tests.txt"
+  },
+  "https": {
+    "tests": 4,
+    "passed": true,
+    "file": "https.json",
+    "validPaidReceiptVerified": false
+  },
+  "screenshots": {
+    "finalApi36Captures": 18,
+    "layoutRepeatCaptures": 13,
+    "physicalFireCaptures": 8,
+    "normalStorePostersIntegrityChecked": 192,
+    "normalStoreLocales": 24,
+    "normalStorePostersRegeneratedThisCheckpoint": false,
+    "editorialApproval": false
+  },
+  "production": {
+    "package": "com.shiftrovia.app",
+    "signingMode": "amazon-managed-upload",
+    "certificateSha256": null,
+    "apkSha256": "47d1e59568220cdf94947210d804840978aabd2d9762d6eb14135fb34d007f96",
+    "signatureV2Verified": false,
+    "amazonDistributionSignatureVerified": false,
+    "debuggable": false,
+    "testOnly": false,
+    "billingConfigured": true,
+    "sandboxTrustPresent": false,
+    "productionBillingLiveReceiptVerified": false,
+    "submitted": false
+  },
+  "draft": "amazon-draft.json",
+  "firePreserved": {
+    "primarySha256": "bae64fd30e8cd80384ba556a9a5fe4627980c8ab4de4a7a4ff7e387680cb43b8",
+    "sdkRouting": "",
+    "reverseMappings": "",
+    "isolatedPackagesRemoved": true
+  },
+  "sdkTechnicalRestoration": {
+    "sdkRoutingRestored": true,
+    "appTesterFixtureRestored": true,
+    "mainApkUnchangedSha256": "bae64fd30e8cd80384ba556a9a5fe4627980c8ab4de4a7a4ff7e387680cb43b8",
+    "reverseMappingsRestored": true,
+    "isolatedSandboxRemoved": true
+  },
+  "diagnostics": {
+    "notificationRed": "notification-red.txt",
+    "imeRed": "ime-overlap-red.png",
+    "imeGreen": "native-captures/en-GB/22-ime-save-position.png",
+    "dashboardFatalBeforeSnapshot": "dashboard-state-race-red.txt",
+    "buggyQaApp": "dashboard-before-snapshot-app.apk",
+    "replacementStressPassedOnBothOldAndFixedApps": true,
+    "deterministicDashboardRedGreenClaimed": false,
+    "separateRoomHarnessPreparationFailureExcluded": true,
+    "rawHostBiosNetworkLogsExcluded": true
+  },
+  "limitations": [
+    "Production paid receipt/purchase/restore awaits live IAP; item remains unsubmitted by owner instruction.",
+    "Draft download is unsigned upload identity, not Amazon distribution signing.",
+    "Reviewer instructions still empty after supported UI save attempts.",
+    "Publisher/privacy/export, competent language review and final hardware scope remain owner/release gates.",
+    "Real screen-reader listening, physical API33+ permission/device credential and wider provider retention/physical-device work remain scoped separately.",
+    "No 16KiB-page physical/runtime device was tested."
+  ],
+  "artifacts": [
+    {
+      "path": "acceleration.txt",
+      "bytes": 61,
+      "sha256": "02044a69832be34ea5a1bfcc39e9a43854fda6533dac62c315c6501f5c87d960"
+    },
+    {
+      "path": "accessibility-targeted-green.txt",
+      "bytes": 4319,
+      "sha256": "d78266d23b742f6f5bbf808e8c1859601a3b14fe38cc60552fd4f85ea83ca099"
+    },
+    {
+      "path": "amazon-draft.json",
+      "bytes": 2023,
+      "sha256": "e67250bc360ccb0aa78b7075cf9d514215afcecca8715ee43811dd12a8b558b2"
+    },
+    {
+      "path": "android16-native-before-accessibility-wait.txt",
+      "bytes": 23072,
+      "sha256": "c04edf75552445afb0f93151e9709385c570e3ea822cc9a385597cba9b203b7f"
+    },
+    {
+      "path": "android16-native.txt",
+      "bytes": 22285,
+      "sha256": "d076eaef45fb1048af92be7091925effdff9f634a297e65a0c38bff4959f8d8f"
+    },
+    {
+      "path": "android16-notification.txt",
+      "bytes": 835,
+      "sha256": "50f512de1fecfaaefd1aaf8c8b2d774af6a128224bae55cc9594bf9806931767"
+    },
+    {
+      "path": "api36-isolated-app.apk",
+      "bytes": 20810509,
+      "sha256": "e0fae973de5af1c5ee29c89df347d7c73273a92e7b7790e18222b040aedb8105"
+    },
+    {
+      "path": "api36-isolated-tests.apk",
+      "bytes": 2292372,
+      "sha256": "b2d25551238cd00b0595eb26a550a17e3c1c401e137662d5674073608a58f6ee"
+    },
+    {
+      "path": "backend-tests.txt",
+      "bytes": 2507,
+      "sha256": "62280f890413b9d25ebc94f0b94f1952abbe98c553d9ec02a07661a141cc2eb3"
+    },
+    {
+      "path": "compose-first-validation.txt",
+      "bytes": 4664,
+      "sha256": "3d208d655273503ea25b8330b1da3ec1da97808b7c0fc2ab2ad63f42f89614f8"
+    },
+    {
+      "path": "dashboard-before-snapshot-app.apk",
+      "bytes": 20810509,
+      "sha256": "12cd3c5b3cd0527d39865604bb57f8b0dcecf939df847978021238f5518a6142"
+    },
+    {
+      "path": "dashboard-state-race-red.txt",
+      "bytes": 34141,
+      "sha256": "e036c6fcae2bb37be97bf101435e6c23c787d54a7830e553752bf659633f501d"
+    },
+    {
+      "path": "dialog-properties-only.txt",
+      "bytes": 2987,
+      "sha256": "632d5832db705cd3703d2dd4905c134ec41aa6a54aa27d97d208ede071c442ca"
+    },
+    {
+      "path": "dialog-targeted-green.txt",
+      "bytes": 1573,
+      "sha256": "4e945d9e8da253c731412799c4768f834e9e2b8596fe1020312b78499be42b34"
+    },
+    {
+      "path": "final-build.txt",
+      "bytes": 6969,
+      "sha256": "dffaefccef26f268e35c719ba440cc2df824f98b85b612f2f69ec2678de07695"
+    },
+    {
+      "path": "final-lint.txt",
+      "bytes": 2520,
+      "sha256": "a0251da014523e679d6b8b640264cbf0e771865c37fb0ef15783e1e6591f4b6b"
+    },
+    {
+      "path": "fire-after.json",
+      "bytes": 176,
+      "sha256": "f6d127ac1c1bcb6ab037dc54c0a47369301361f0001bc5b3823a327a9c953533"
+    },
+    {
+      "path": "fire-before.json",
+      "bytes": 140,
+      "sha256": "5d417a8d9c2831f719e3cfdf680075a50cf055f393feef9a9b16301e9991e993"
+    },
+    {
+      "path": "fire-captures/android16-snapshot-fixed/en-GB/30-keyboard-financial-dialog.png",
+      "bytes": 54319,
+      "sha256": "4543688ebceb3fa6292ff9633326080af0c6bda810d433ca109371af27481a62"
+    },
+    {
+      "path": "fire-captures/android16-snapshot-fixed/en-GB/31-checkbox-keyboard-focus.png",
+      "bytes": 17238,
+      "sha256": "7ad2510534fce3add3a78e426aa6c1506a22c5c021f8ce1f05dd8b24e414a5f9"
+    },
+    {
+      "path": "fire-captures/android16-snapshot-fixed/en-GB/32-allowance-keyboard-weekday.png",
+      "bytes": 95134,
+      "sha256": "b41ac6abecd64ad071b0e129ab0ca24f4c8f7b1b0163c14df58a1f878217df4b"
+    },
+    {
+      "path": "fire-captures/android16-snapshot-fixed/en-GB/33-calendar-keyboard-selection.png",
+      "bytes": 82680,
+      "sha256": "eae760c7f6460632b5d7a6955348c6cc828a471c3f198ecc967c53480e7015a7"
+    },
+    {
+      "path": "fire-captures/en-GB/30-keyboard-financial-dialog.png",
+      "bytes": 54319,
+      "sha256": "4543688ebceb3fa6292ff9633326080af0c6bda810d433ca109371af27481a62"
+    },
+    {
+      "path": "fire-captures/en-GB/31-checkbox-keyboard-focus.png",
+      "bytes": 17238,
+      "sha256": "7ad2510534fce3add3a78e426aa6c1506a22c5c021f8ce1f05dd8b24e414a5f9"
+    },
+    {
+      "path": "fire-captures/en-GB/32-allowance-keyboard-weekday.png",
+      "bytes": 95134,
+      "sha256": "b41ac6abecd64ad071b0e129ab0ca24f4c8f7b1b0163c14df58a1f878217df4b"
+    },
+    {
+      "path": "fire-captures/en-GB/33-calendar-keyboard-selection.png",
+      "bytes": 82680,
+      "sha256": "eae760c7f6460632b5d7a6955348c6cc828a471c3f198ecc967c53480e7015a7"
+    },
+    {
+      "path": "fire-native.txt",
+      "bytes": 17257,
+      "sha256": "029c01077f9e8a149d68921a8e3e0d40e5093f745d93269464826da6a8af542f"
+    },
+    {
+      "path": "guest.json",
+      "bytes": 184,
+      "sha256": "95b42847433695d4901625ef301893aaccd0b616e77f3d18913fa4d80657ed17"
+    },
+    {
+      "path": "https.json",
+      "bytes": 623,
+      "sha256": "4043682974362bf962c0b5ff6c9b6fd14de6ad3c4528dda72126688d820ee815"
+    },
+    {
+      "path": "ime-insets-probe-red.txt",
+      "bytes": 2232,
+      "sha256": "8ed631792bf014a16cfb97bc4d8f099dedcf2eaf9276bc4b4a89fa14f9844b02"
+    },
+    {
+      "path": "ime-overlap-red.png",
+      "bytes": 161280,
+      "sha256": "14dc649778a2a4380c868e52d12dccac06424c80d91ea4533e4faf8dfe9aee1b"
+    },
+    {
+      "path": "ime-properties-only.png",
+      "bytes": 156859,
+      "sha256": "78876f3cd9a167a22d6dd03abd948fece7986d56c59d3622eed4b2b5a48cef4f"
+    },
+    {
+      "path": "ime-save-green.png",
+      "bytes": 162651,
+      "sha256": "712d0664641d76987f4312fa3d9782c005a1bf871449032f85333858e7475d93"
+    },
+    {
+      "path": "internal-signature-permission.txt",
+      "bytes": 548,
+      "sha256": "9c2a1b169fcdaef5b00ca1270a2762df06f8cbcbe227fc636d043c154be27f63"
+    },
+    {
+      "path": "jvm-lint-before-observable-configuration.txt",
+      "bytes": 5893,
+      "sha256": "1e28b7627ef5c2436b2c49449cd274490613e2217da3af465a75773ca22d10e1"
+    },
+    {
+      "path": "jvm-results.json",
+      "bytes": 184,
+      "sha256": "7ff03afb10d897da5f3db42b2499ccb570c669f1d2640231e85cd0abe6233d88"
+    },
+    {
+      "path": "jvm-tests/TEST-com.shiftrovia.app.AllowanceCodecTest.xml",
+      "bytes": 589,
+      "sha256": "ecd9c46583f61dd2b063b22a795fec5474dd0d2787ff978d01b743f3ee27f20f"
+    },
+    {
+      "path": "jvm-tests/TEST-com.shiftrovia.app.DisplayPreferencesTest.xml",
+      "bytes": 842,
+      "sha256": "c282cccbf63783fac9935365094ef52f4bb6f66fe75c4814a78e981556f21cad"
+    },
+    {
+      "path": "jvm-tests/TEST-com.shiftrovia.app.FormatsTest.xml",
+      "bytes": 997,
+      "sha256": "f7ca78f4fc5ac947c80778f339e30a5169b054733d02ff26723cd1f977a8affc"
+    },
+    {
+      "path": "jvm-tests/TEST-com.shiftrovia.app.PayContextTest.xml",
+      "bytes": 582,
+      "sha256": "9ef1a1fa06addcef13349377f8f0df7f914a8d3f7f8dbd7f52cff68e44872037"
+    },
+    {
+      "path": "jvm-tests/TEST-com.shiftrovia.app.ReceiptTokenTest.xml",
+      "bytes": 1092,
+      "sha256": "6eb2589df6ebb6f962acdd53d43b13dd8d03feef80e44b2b0acd155374e4f4b9"
+    },
+    {
+      "path": "jvm-tests/TEST-com.shiftrovia.app.SnapshotTest.xml",
+      "bytes": 1563,
+      "sha256": "fe86eeaced0a2571275cc063124a59e71ffd0ab52111527f1ef7f369b1c0311d"
+    },
+    {
+      "path": "keyboard-input-probe-red.txt",
+      "bytes": 4697,
+      "sha256": "ffa7f01795a9b87e00b1d217f8717f47fb49ae9ca97f8676911fdd5efc2c927f"
+    },
+    {
+      "path": "layout-repeat.txt",
+      "bytes": 1574,
+      "sha256": "593c436501bf87a092374e533b629f95170225ddc2d15d83990cf2a667ec188c"
+    },
+    {
+      "path": "lint-results-debug.txt",
+      "bytes": 70310,
+      "sha256": "456e94e8fe675a8f1be7dcb6a86a9c3b0fc705469e0be78e212f35e90cbadda5"
+    },
+    {
+      "path": "lint-results-debug.xml",
+      "bytes": 196005,
+      "sha256": "1eafdac92554b4f7884ed1d99db52334d058470c97b568f66778fae6b38d2958"
+    },
+    {
+      "path": "localization.txt",
+      "bytes": 48,
+      "sha256": "54b595c1822a8c60925c3b81edce593b70290129d8be8d88e9f3b7a063433faf"
+    },
+    {
+      "path": "native-before-dialog-fix.txt",
+      "bytes": 21961,
+      "sha256": "4716572995f959f388dd17c47ef15eafff609f214b46e9eaaacff4f10aad60ad"
+    },
+    {
+      "path": "native-captures/ar/20-large-text-phone-landscape.png",
+      "bytes": 27760,
+      "sha256": "7c7b0cc8b091c6d43f66e43dcbd8d3ea066edb578cadd453ecdb059ef9f99a41"
+    },
+    {
+      "path": "native-captures/ar/20-large-text-phone-portrait.png",
+      "bytes": 57147,
+      "sha256": "b379a1dd4f98bcdf4845e390e8b364ea0ab774294ff1704df9d7f737310bce0f"
+    },
+    {
+      "path": "native-captures/ar/20-large-text-tablet-landscape.png",
+      "bytes": 81731,
+      "sha256": "361f15d994cbcce707da89566730e12b6378c4eb9507657a888ba1e3e2840433"
+    },
+    {
+      "path": "native-captures/ar/20-large-text-tablet-portrait.png",
+      "bytes": 118389,
+      "sha256": "a5e853b4e36d1b44e5749662dc27d8b6b09f39cadc8221bf4a01d4dc8173fcb1"
+    },
+    {
+      "path": "native-captures/de-DE/20-large-text-phone-landscape.png",
+      "bytes": 32449,
+      "sha256": "f177d673fa9f1df887d887761cd4fdc8ee40ec49aee2182b1b6be3c302c65b53"
+    },
+    {
+      "path": "native-captures/de-DE/20-large-text-phone-portrait.png",
+      "bytes": 52873,
+      "sha256": "322c3dc49e027e0e41629591ba79b418f1ead1dfb788f72856c7fc16e00da6e0"
+    },
+    {
+      "path": "native-captures/de-DE/20-large-text-tablet-landscape.png",
+      "bytes": 83935,
+      "sha256": "132daa6e621acef91d47639ef56ee24bc339d0c6881fa3777e5de50c11e47a6e"
+    },
+    {
+      "path": "native-captures/de-DE/20-large-text-tablet-portrait.png",
+      "bytes": 123081,
+      "sha256": "1ca2613828dce514d707b2486bad8bfd1eced7f58585ff85a0f1ca6ab31b735d"
+    },
+    {
+      "path": "native-captures/en-GB/20-large-text-phone-landscape.png",
+      "bytes": 29059,
+      "sha256": "26172541ff69674f941ce03470abb0d49227d8755b6313fbc896be0aa8855b2a"
+    },
+    {
+      "path": "native-captures/en-GB/20-large-text-phone-portrait.png",
+      "bytes": 52000,
+      "sha256": "7833567307f27c0a26c4cb87f4400ea76c3dbf127139d5bac51a3bec3a69c1f7"
+    },
+    {
+      "path": "native-captures/en-GB/20-large-text-tablet-landscape.png",
+      "bytes": 76645,
+      "sha256": "807314b227ad91bf5e9656ee3fa88720f14e4e5ad686da98864fb95c2bccbcc6"
+    },
+    {
+      "path": "native-captures/en-GB/20-large-text-tablet-portrait.png",
+      "bytes": 112637,
+      "sha256": "6c30594c8e65a13bf8e743fc03252fdc82f284248c58c546a0d4b8f8213f198c"
+    },
+    {
+      "path": "native-captures/en-GB/21-rotated-unsaved-shift.png",
+      "bytes": 37063,
+      "sha256": "b2c7d86ddac85f4522b598d3542675fd9990ac29a1257d5c10674a2e2dde1bd9"
+    },
+    {
+      "path": "native-captures/en-GB/22-ime-save-position.png",
+      "bytes": 163419,
+      "sha256": "6e5e17910a94fe824685427077eb1d76127210635c07e1d9d572e48b1c18eff9"
+    },
+    {
+      "path": "native-captures/en-GB/30-keyboard-financial-dialog.png",
+      "bytes": 75615,
+      "sha256": "daf7cff3db0ce84f21dcd3f916d4312c293b1bc8559d2240e8a46fa6947af3b4"
+    },
+    {
+      "path": "native-captures/en-GB/31-checkbox-keyboard-focus.png",
+      "bytes": 28308,
+      "sha256": "11dc28e9699e4d8ff9924aaf4052077dd3e88eae3603bcdf16887edc5819dc16"
+    },
+    {
+      "path": "native-captures/en-GB/32-allowance-keyboard-weekday.png",
+      "bytes": 135133,
+      "sha256": "12563ce76dfe215f2f0595f4b87bba4d7baa21b5fb5ede7c631544c7a654c75a"
+    },
+    {
+      "path": "native-captures/en-GB/33-calendar-keyboard-selection.png",
+      "bytes": 131177,
+      "sha256": "8b737f32b680cab6fcda365d76608f1e7ded4fa1ce7888e59e6315c4c65c1cab"
+    },
+    {
+      "path": "native-elf-alignment.json",
+      "bytes": 1660,
+      "sha256": "275b406b05f6b2e59b9d5e86f8e4fbd2850d2715af1ef8bab3d93fe6198a08ed"
+    },
+    {
+      "path": "notification-red-fingerprints.json",
+      "bytes": 833,
+      "sha256": "138dd166167ba27ee74ba90502d0869b7e7d5889204df0db1eff5426eb6c809a"
+    },
+    {
+      "path": "notification-red.txt",
+      "bytes": 3537,
+      "sha256": "f15614ae7a93ecd034221850921205c98ba39f6ffe882a32c8bc868e6c5aeb05"
+    },
+    {
+      "path": "production-badging.txt",
+      "bytes": 551,
+      "sha256": "d2d61c38dd8de008dc2ec124ace140766238ca211fed4c0c4a13d5196e6bb031"
+    },
+    {
+      "path": "production-build.txt",
+      "bytes": 4249,
+      "sha256": "2288d1ffb5d1a8aa917e653c7c9d48dbc3a75320d2ce22ad537a745603eb0993"
+    },
+    {
+      "path": "production-zipalign.txt",
+      "bytes": 8346,
+      "sha256": "98f52a0bce5e3ecc5d98aa8a2b04f9bd7e4d1aa8c4fc5235b1b60d9715fc8f96"
+    },
+    {
+      "path": "python-tests.txt",
+      "bytes": 140,
+      "sha256": "3b309b34cd3ffddfe58423694c8acdbadbd3c092e690112282ddc7f8fcd4ba36"
+    },
+    {
+      "path": "record-replacement-old-stress-pass.txt",
+      "bytes": 849,
+      "sha256": "584f5adb946ebedc79bc5b262134ea39b1cd6838037392b4b733f145807b582e"
+    },
+    {
+      "path": "record-replacement-snapshot-stress-pass.txt",
+      "bytes": 850,
+      "sha256": "6d2fb88aa9571aacfd54555700a214d176458cadba1fd034242beb644527e54c"
+    },
+    {
+      "path": "repeat-captures/ar/20-large-text-phone-landscape.png",
+      "bytes": 27760,
+      "sha256": "7c7b0cc8b091c6d43f66e43dcbd8d3ea066edb578cadd453ecdb059ef9f99a41"
+    },
+    {
+      "path": "repeat-captures/ar/20-large-text-phone-portrait.png",
+      "bytes": 57147,
+      "sha256": "b379a1dd4f98bcdf4845e390e8b364ea0ab774294ff1704df9d7f737310bce0f"
+    },
+    {
+      "path": "repeat-captures/ar/20-large-text-tablet-landscape.png",
+      "bytes": 81731,
+      "sha256": "361f15d994cbcce707da89566730e12b6378c4eb9507657a888ba1e3e2840433"
+    },
+    {
+      "path": "repeat-captures/ar/20-large-text-tablet-portrait.png",
+      "bytes": 118389,
+      "sha256": "a5e853b4e36d1b44e5749662dc27d8b6b09f39cadc8221bf4a01d4dc8173fcb1"
+    },
+    {
+      "path": "repeat-captures/de-DE/20-large-text-phone-landscape.png",
+      "bytes": 32449,
+      "sha256": "f177d673fa9f1df887d887761cd4fdc8ee40ec49aee2182b1b6be3c302c65b53"
+    },
+    {
+      "path": "repeat-captures/de-DE/20-large-text-phone-portrait.png",
+      "bytes": 52873,
+      "sha256": "322c3dc49e027e0e41629591ba79b418f1ead1dfb788f72856c7fc16e00da6e0"
+    },
+    {
+      "path": "repeat-captures/de-DE/20-large-text-tablet-landscape.png",
+      "bytes": 83935,
+      "sha256": "132daa6e621acef91d47639ef56ee24bc339d0c6881fa3777e5de50c11e47a6e"
+    },
+    {
+      "path": "repeat-captures/de-DE/20-large-text-tablet-portrait.png",
+      "bytes": 123081,
+      "sha256": "1ca2613828dce514d707b2486bad8bfd1eced7f58585ff85a0f1ca6ab31b735d"
+    },
+    {
+      "path": "repeat-captures/en-GB/20-large-text-phone-landscape.png",
+      "bytes": 29059,
+      "sha256": "26172541ff69674f941ce03470abb0d49227d8755b6313fbc896be0aa8855b2a"
+    },
+    {
+      "path": "repeat-captures/en-GB/20-large-text-phone-portrait.png",
+      "bytes": 52000,
+      "sha256": "7833567307f27c0a26c4cb87f4400ea76c3dbf127139d5bac51a3bec3a69c1f7"
+    },
+    {
+      "path": "repeat-captures/en-GB/20-large-text-tablet-landscape.png",
+      "bytes": 76645,
+      "sha256": "807314b227ad91bf5e9656ee3fa88720f14e4e5ad686da98864fb95c2bccbcc6"
+    },
+    {
+      "path": "repeat-captures/en-GB/20-large-text-tablet-portrait.png",
+      "bytes": 112637,
+      "sha256": "6c30594c8e65a13bf8e743fc03252fdc82f284248c58c546a0d4b8f8213f198c"
+    },
+    {
+      "path": "repeat-captures/en-GB/21-rotated-unsaved-shift.png",
+      "bytes": 37063,
+      "sha256": "b2c7d86ddac85f4522b598d3542675fd9990ac29a1257d5c10674a2e2dde1bd9"
+    },
+    {
+      "path": "reviewer-instructions-prepared.txt",
+      "bytes": 1243,
+      "sha256": "b6c561844d16ef5c17052b316fe0b5b4151dee2fa265cd972a764652d3e9d748"
+    },
+    {
+      "path": "sdk-sandbox/app.apk",
+      "bytes": 20810671,
+      "sha256": "817173c0f6b27db92c4914e2c35b1bb230fae2be7f880454a559a5a40f84f0b2"
+    },
+    {
+      "path": "sdk-sandbox/baseline.json",
+      "bytes": 559,
+      "sha256": "6e9e269b3791d9b899ed681070abccef800fb92f36616e7ae218695d21e64e0f"
+    },
+    {
+      "path": "sdk-sandbox/baseline.txt",
+      "bytes": 761,
+      "sha256": "c9355af4cbb015af50879fed9af0d377a1d6bc7e0ca8f417a448e0c59a868973"
+    },
+    {
+      "path": "sdk-sandbox/build.txt",
+      "bytes": 5351,
+      "sha256": "8d59b2a96860c59d9365d129148080e6c099d29d7d9302ff3c7c05ec904b21e7"
+    },
+    {
+      "path": "sdk-sandbox/none.json",
+      "bytes": 957,
+      "sha256": "d3d35b5f147fe7b6743f2debb38ddd6f7ad0569526287d6ae22e6af916d4c349"
+    },
+    {
+      "path": "sdk-sandbox/none.txt",
+      "bytes": 742,
+      "sha256": "c8e05241313cc4fd16803ca3b67a3122a1ad22830a5561e8092ac0ff750d9dc8"
+    },
+    {
+      "path": "sdk-sandbox/pagination-fixture-preflight.json",
+      "bytes": 444,
+      "sha256": "0b8ffeadc1eeb865e104e53c8a592b7dbeb0c8fc437072862874c7af6c5f1f87"
+    },
+    {
+      "path": "sdk-sandbox/pagination-fixture-preflight.txt",
+      "bytes": 744,
+      "sha256": "dd2ac5bc7d335a602db63b5f347071a26c2c23cc352c1de90200e948e7f58117"
+    },
+    {
+      "path": "sdk-sandbox/results.json",
+      "bytes": 412,
+      "sha256": "65dbaad34025c0e2a82d01fcc92f5cba5e76f18f0593a8ccc3ff5a38f924fc73"
+    },
+    {
+      "path": "sdk-sandbox/run.txt",
+      "bytes": 158,
+      "sha256": "c20650e9c154bb48b904ae41ce1f3107319e1c75e1018a70601d1b2ba96153eb"
+    },
+    {
+      "path": "sdk-sandbox/technical-restoration.json",
+      "bytes": 239,
+      "sha256": "0e48c43d64ddb7c4b4d8a4e85d05ca5351f2d2bb3790e5dff89bfd107969f1af"
+    },
+    {
+      "path": "sdk-sandbox/tester-restored.json",
+      "bytes": 67,
+      "sha256": "b222492b7646862e1ba23e6cb969ed7efbe347d6c8c014fe57fed5d686ee7185"
+    },
+    {
+      "path": "sdk-sandbox/tests.apk",
+      "bytes": 2292372,
+      "sha256": "b2d25551238cd00b0595eb26a550a17e3c1c401e137662d5674073608a58f6ee"
+    },
+    {
+      "path": "shiftrovia-0.4.4-android16-amazon-upload-unsigned.apk",
+      "bytes": 11449461,
+      "sha256": "47d1e59568220cdf94947210d804840978aabd2d9762d6eb14135fb34d007f96"
+    },
+    {
+      "path": "shiftrovia-0.4.4-android16-amazon-upload-unsigned.json",
+      "bytes": 462,
+      "sha256": "ad5bbeea1dcb5476e09204036ad34190a48049cb445c931c8be262d12b54a052"
+    },
+    {
+      "path": "SOURCE_FINGERPRINTS.json",
+      "bytes": 49091,
+      "sha256": "94132b0c1eed05dd40e033fb1f19f8752627eebc9c9f74b8d1017353dc8c4ba1"
+    },
+    {
+      "path": "store-assets.txt",
+      "bytes": 121,
+      "sha256": "fe93d204cc88a264c7a0d80999708f9b8248e85f707dd7cf7026d1a684df24fa"
+    },
+    {
+      "path": "window-diagnostic.txt",
+      "bytes": 267,
+      "sha256": "01355db4b079f7aeb6fecc11128c76b9887b3d4dbce2367653920f0a26e6c90c"
+    }
+  ]
+}
