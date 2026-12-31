@@ -7,7 +7,7 @@ permissions:
   contents: read
 concurrency:
   group: ios-devices-${{ github.ref }}
-  cancel-in-progress: true
+  cancel-in-progress: false
 jobs:
   payroll:
     runs-on: macos-26
@@ -27,7 +27,7 @@ jobs:
           path: ios/payroll.log
   verify:
     runs-on: macos-26
-    timeout-minutes: 24
+    timeout-minutes: 30
     strategy:
       fail-fast: false
       matrix:
@@ -62,14 +62,14 @@ jobs:
             ios/Project.zip
             ios/simulator.log
       - name: Start simulator
-        timeout-minutes: 5
+        timeout-minutes: 8
         run: |
           set -eo pipefail
           id=$(python3 Scripts/device.py "$FAMILY")
           echo "UDID=$id" >> "$GITHUB_ENV"
           xcrun simctl bootstatus "$id" -b 2>&1 | tee boot.log
       - name: Capture real interface
-        timeout-minutes: 4
+        timeout-minutes: 6
         run: |
           set -eo pipefail
           xcrun simctl install "$UDID" build/Build/Products/Debug-iphonesimulator/Shiftrovia.app

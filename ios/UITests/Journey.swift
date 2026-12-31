@@ -1,16 +1,18 @@
 import XCTest
 final class Journey: XCTestCase {
     func testDifference() {
+        continueAfterFailure = false
         let app = XCUIApplication()
         app.launchArguments = ["-fictionalPayroll","-AppleLanguages","(en-GB)","-AppleLocale","en_GB"]
         app.launch()
-        let slips = app.tabBars.buttons["Payslips"]
-        if slips.waitForExistence(timeout:4) { slips.tap() }
-        else { app.buttons["Compare a payslip"].firstMatch.tap() }
+        let shortcut = app.buttons["Compare a payslip"].firstMatch
+        XCTAssertTrue(shortcut.waitForExistence(timeout:20))
+        shortcut.tap()
         let compare = app.buttons["compare"]
         XCTAssertTrue(compare.waitForExistence(timeout:5))
         compare.tap()
         let gross = app.textFields["gross"]
+        _ = app.textFields["regular_hours"].waitForExistence(timeout:8)
         for _ in 0..<6 {
             if gross.isHittable { break }
             app.swipeUp()
@@ -45,6 +47,7 @@ final class Journey: XCTestCase {
             let rate = app.textFields["hourly_rate"]
             rate.tap()
             rate.typeText("15")
+            if !app.buttons["saveEmployer"].isHittable { app.swipeUp() }
             app.buttons["saveEmployer"].tap()
         }
         XCTAssertTrue(app.buttons["addShift"].waitForExistence(timeout:10))

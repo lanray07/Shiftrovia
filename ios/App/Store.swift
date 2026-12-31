@@ -36,11 +36,11 @@ struct Book: Codable {
         return URL.applicationSupportDirectory.appending(path:"Shiftrovia-v1.json")
     }
     init() {
-        #if DEBUG && targetEnvironment(simulator)
-        if fixture { ready = true; unlocked = true; seed(); return }
-        #endif
         do {
             try FileManager.default.createDirectory(at:URL.applicationSupportDirectory,withIntermediateDirectories:true)
+            #if DEBUG && targetEnvironment(simulator)
+            if fixture { ready = true; unlocked = true; seed(); return }
+            #endif
             if FileManager.default.fileExists(atPath:file.path) {
                 book = try JSONDecoder().decode(Book.self,from:Data(contentsOf:file))
                 guard book.schema == 1 else { throw Fault.invalid }
@@ -54,10 +54,10 @@ struct Book: Codable {
         var copy = book
         change(&copy)
         do {
-            var directory = URL.applicationSupportDirectory
+            var directory = file.deletingLastPathComponent()
             var flags = URLResourceValues()
             flags.isExcludedFromBackup = true
-            try directory.setResourceValues(flags)
+            if directory.standardizedFileURL == URL.applicationSupportDirectory.standardizedFileURL { try directory.setResourceValues(flags) }
             try JSONEncoder().encode(copy).write(to:file,options:[.atomic,.completeFileProtection])
             let old = book.timer
             book = copy

@@ -74,7 +74,7 @@ struct Employer: View {
         Form {
             if store.job == nil {
                 Section {
-                    Image("workers").resizable().scaledToFit().accessibilityHidden(true)
+                    Image("workers").resizable().scaledToFit().frame(maxHeight:210).accessibilityHidden(true)
                     Text(t("welcome")).font(.title2.bold())
                     Text(t("tagline"))
                     Text(t("local_first"))

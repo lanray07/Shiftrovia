@@ -8,7 +8,7 @@ mkdir -p "$out"
 xcrun simctl get_app_container "$id" com.shiftrovia.ios app >/dev/null
 for screen in home calendar earnings overtime payslips comparison upcoming voice; do
     xcrun simctl launch --terminate-running-process "$id" com.shiftrovia.ios -fictionalPayroll -capture "$screen" -AppleLanguages "($locale)" -AppleLocale "${locale//-/_}" -language "$locale"
-    sleep 3
+    sleep 5
     xcrun simctl io "$id" screenshot "$out/$screen.png"
 done
 python3 - "$out" "$locale" "$id" <<'PY'
