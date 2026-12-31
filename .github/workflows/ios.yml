@@ -1,0 +1,42 @@
+name: Native iOS verification
+on:
+  push:
+    paths: ['ios/**', '.github/workflows/ios.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: ios-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  verify:
+    runs-on: macos-26
+    timeout-minutes: 35
+    defaults:
+      run:
+        working-directory: ios
+    steps:
+      - uses: actions/checkout@v4
+      - name: Verify Swift payroll
+        run: |
+          set -eo pipefail
+          xcodebuild -version
+          swift test 2>&1 | tee payroll.log
+      - name: Build iPhone and iPad app
+        if: hashFiles('ios/project.yml') != ''
+        run: |
+          set -eo pipefail
+          python3 Scripts/catalog.py --check
+          command -v xcodegen || brew install xcodegen
+          xcodegen generate
+          xcodebuild -scheme Shiftrovia -destination 'generic/platform=iOS Simulator' -derivedDataPath build CODE_SIGNING_ALLOWED=NO build 2>&1 | tee simulator.log
+          ditto -c -k --keepParent build/Build/Products/Debug-iphonesimulator/Shiftrovia.app Simulator.zip
+          bash Scripts/smoke.sh
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: ios-evidence
+          path: |
+            ios/*.log
+            ios/Simulator.zip
+            ios/*.xcresult
