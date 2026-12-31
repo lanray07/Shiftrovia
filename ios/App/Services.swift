@@ -1,0 +1,140 @@
+import SwiftUI
+import StoreKit
+import EventKit
+import UserNotifications
+import ActivityKit
+import WidgetKit
+import AppIntents
+
+@MainActor @Observable final class Purchases {
+    let sku = "shiftrovia_premium_lifetime"
+    var active = false
+    var product: Product?
+    var notice = ""
+    func refresh() async {
+        var allowed = false
+        for await result in StoreKit.Transaction.currentEntitlements {
+            if case .verified(let tx) = result, tx.productID == sku, tx.revocationDate == nil { allowed = true }
+        }
+        active = allowed
+    }
+    func listen() async {
+        await refresh()
+        for await result in StoreKit.Transaction.updates {
+            if case .verified(let tx) = result, tx.productID == sku {
+                await refresh()
+                await tx.finish()
+            }
+        }
+    }
+    func load() async { product = try? await Product.products(for:[sku]).first }
+    func buy(restore:Bool) async {
+        notice = ""
+        do {
+            if restore { try await AppStore.sync(); await refresh(); return }
+            guard let product else { throw Fault.invalid }
+            switch try await product.purchase() {
+            case .success(.verified(let tx)) where tx.productID == sku:
+                await refresh()
+                await tx.finish()
+            case .pending: notice = "Pending"
+            case .userCancelled: return
+            default: throw Fault.invalid
+            }
+        } catch { notice = t("purchase_error") }
+    }
+}
+struct Paywall: View {
+    @Environment(Purchases.self) var access
+    @Environment(\.dismiss) var dismiss
+    var body: some View {
+        NavigationStack {
+            List {
+                Text("Shiftrovia Premium").font(.title.bold())
+                Text("Free · 1 employer and 1 new comparison period per month. Corrections stay available.")
+                Text("Premium · Multiple employers, unlimited comparisons and PDF / CSV evidence.")
+                if access.active { Text(t("premium_active")) }
+                else if let product = access.product {
+                    Button(t("buy_premium") + " · " + product.displayPrice) { Task { await access.buy(restore:false) } }
+                } else { Text(t("purchase_error")) }
+                Button(t("restore_purchases")) { Task { await access.buy(restore:true) } }
+                Text(access.notice)
+            }.toolbar { Button(t("close")) { dismiss() } }.task { await access.load() }
+        }
+    }
+}
+extension Store {
+    func calendar(_ shift: Shift) async {
+        let db = EKEventStore()
+        do {
+            guard try await db.requestFullAccessToEvents() else { throw Fault.invalid }
+            let key = shift.id.uuidString
+            let event: EKEvent
+            if let id = book.events[key] {
+                guard let found = db.event(withIdentifier:id), found.url?.absoluteString == "shiftrovia://shift/" + key else { throw Fault.invalid }
+                event = found
+            } else {
+                event = EKEvent(eventStore:db)
+                event.calendar = db.defaultCalendarForNewEvents
+            }
+            event.title = "Shiftrovia"
+            event.url = URL(string:"shiftrovia://shift/" + key)
+            event.startDate = shift.start
+            event.endDate = shift.end
+            try db.save(event,span:.thisEvent)
+            if !save({ $0.events[key] = event.eventIdentifier }) { try db.remove(event,span:.thisEvent) }
+        } catch { message = t("error") }
+    }
+    func remind(_ shift:Shift) async {
+        let center = UNUserNotificationCenter.current()
+        do {
+            guard shift.start.timeIntervalSinceNow > 900, try await center.requestAuthorization(options:[.alert,.sound]) else { throw Fault.invalid }
+            let content = UNMutableNotificationContent()
+            content.title = "Shiftrovia"
+            content.body = t("next_shift") + " · " + shift.start.formatted()
+            let trigger = UNTimeIntervalNotificationTrigger(timeInterval:shift.start.timeIntervalSinceNow-900,repeats:false)
+            try await center.add(UNNotificationRequest(identifier:shift.id.uuidString,content:content,trigger:trigger))
+        } catch { message = t("notification_denied") }
+    }
+    func removeShift(_ s:Shift) {
+        if save({ $0.shifts.removeAll { $0.id == s.id } }) {
+            UNUserNotificationCenter.current().removePendingNotificationRequests(withIdentifiers:[s.id.uuidString])
+        }
+    }
+    func refreshApple(_ data:Book,old:ClockRecord?) {
+        if let shared = UserDefaults(suiteName:groupID) {
+            let next = data.shifts.filter { !$0.completed && $0.start > .now }.map(\.start).min()
+            shared.set(next,forKey:"next")
+            WidgetCenter.shared.reloadAllTimelines()
+        }
+        if old == nil && data.timer == nil { return }
+        let content = ActivityContent(state:WorkStatus.ContentState(onBreak:data.timer?.paused != nil),staleDate:nil)
+        if let timer = data.timer, old == nil, ActivityAuthorizationInfo().areActivitiesEnabled {
+            _ = try? Activity.request(attributes:WorkStatus(start:timer.start),content:content,pushType:nil)
+        } else {
+            for activity in Activity<WorkStatus>.activities {
+                Task {
+                    if data.timer == nil { await activity.end(nil,dismissalPolicy:.immediate) }
+                    else { await activity.update(content) }
+                }
+            }
+        }
+    }
+}
+extension Notification.Name { static let openSlip = Notification.Name("OpenSlip") }
+@MainActor enum Route { static var pending: Int? }
+struct OpenComparison: AppIntent {
+    static var title: LocalizedStringResource = "Open payslips"
+    static var openAppWhenRun = true
+    @MainActor func perform() async throws -> some IntentResult {
+        Route.pending = 3
+        NotificationCenter.default.post(name:.openSlip,object:nil)
+        return .result()
+    }
+}
+struct Shortcuts: AppShortcutsProvider {
+    static var appShortcuts: [AppShortcut] {
+        AppShortcut(intent:OpenComparison(),phrases:["Open payslips in \(.applicationName)"],shortTitle:"Payslips",systemImageName:"doc.text")
+    }
+}
+

@@ -1,0 +1,166 @@
+import SwiftUI
+
+struct ShiftRow: View {
+    let shift: Shift
+    var body: some View {
+        VStack(alignment:.leading,spacing:4) {
+            Text(shift.start.formatted() + " – " + shift.end.formatted()).bold()
+            Label(t(shift.completed ? "completed" : "scheduled") + " · \(shift.payable) min",systemImage:shift.completed ? "checkmark.circle" : "clock").font(.caption)
+            if !shift.notes.isEmpty { Text(shift.notes).font(.footnote) }
+        }
+    }
+}
+struct Schedule: View {
+    @Environment(Store.self) var store
+    @State private var day = Date()
+    @State private var all = true
+    @State private var draft: Shift?
+    @State private var remove: Shift?
+    @State private var query = ""
+    var body: some View {
+        List {
+            Scope(dates:false)
+            DatePicker(t("calendar"),selection:$day,displayedComponents:.date).datePickerStyle(.graphical).onChange(of:day) { all = false }
+            Toggle(t("all_records"),isOn:$all)
+            let list = store.shifts.filter { (all || Calendar.current.isDate($0.start,inSameDayAs:day)) && (query.isEmpty || $0.notes.localizedCaseInsensitiveContains(query)) }
+            if list.isEmpty { Text(t("no_data")) }
+            ForEach(list) { s in
+                Button { draft = s } label: { ShiftRow(shift:s) }
+                    .swipeActions {
+                        Button(t("delete"),role:.destructive) { remove = s }
+                        Button(t("duplicate")) {
+                            var copy = s
+                            copy.id = UUID()
+                            copy.completed = false
+                            copy.start = Calendar.current.date(byAdding:.day,value:1,to:s.start)!
+                            copy.end = Calendar.current.date(byAdding:.day,value:1,to:s.end)!
+                            draft = copy
+                        }
+                    }
+                    .contextMenu {
+                        Button(t("export_calendar")) { Task { await store.calendar(s) } }
+                        Button(t("reminders")) { Task { await store.remind(s) } }
+                    }
+            }
+        }.searchable(text:$query).navigationTitle(t("calendar"))
+        .toolbar { Button(t("add_shift")) {
+            if let j = store.job { draft = Shift(job:j.id,start:day,end:day.addingTimeInterval(28800),rate:j.rate) }
+        } }
+        .sheet(item:$draft) { ShiftEditor(original:$0) }
+        .confirmationDialog(t("delete_shift"),isPresented:Binding(get:{remove != nil},set:{if !$0 { remove = nil }}),presenting:remove) { s in
+            Button(t("delete"),role:.destructive) { store.removeShift(s) }
+        }
+    }
+}
+struct TimerPanel: View {
+    @Environment(Store.self) var store
+    @State private var finished: Shift?
+    var body: some View {
+        Section(t("work_timer")) {
+            if let clock = store.book.timer {
+                Text(clock.start,style:.timer).font(.title.monospacedDigit())
+                Button(t(clock.paused == nil ? "start_break" : "end_break")) {
+                    var updated = clock
+                    do { try updated.toggle(.now); store.save { $0.timer = updated } }
+                    catch { store.message = t("invalid_input") }
+                }
+                Button(t("end_work")) {
+                    do { finished = try clock.finish(.now,rate:store.book.jobs.first { $0.id == clock.job }?.rate) }
+                    catch { store.message = t("invalid_input") }
+                }
+            } else if let j = store.job {
+                Button(t("start_work")) { store.save { $0.timer = ClockRecord(job:j.id,start:.now) } }
+            }
+        }.sheet(item:$finished) { ShiftEditor(original:$0,timer:true) }
+    }
+}
+struct ShiftEditor: View {
+    @Environment(Store.self) var store
+    @Environment(\.dismiss) var dismiss
+    @State var shift: Shift
+    let timer: Bool
+    @State var fields: [String:String]
+    @State private var onDays = 1, offDays = 0, cycles = 1
+    @State private var pending = [Shift]()
+    @State private var invalid = false
+    @State private var warning = false
+    init(original s: Shift,timer:Bool = false) {
+        self.timer = timer
+        _shift = State(initialValue:s)
+        let values: [String:Decimal?] = ["hourly_rate":s.rate,"unpaid_break":Decimal(s.unpaid),"paid_break":Decimal(s.paid),"overtime_minutes":Decimal(s.overtime),"threshold_minutes":s.threshold.map { Decimal($0) },"overtime_multiplier":s.factor,"fixed_allowance":s.fixed,"hourly_allowance":s.hourly,"bonuses":s.bonus,"adjustments":s.adjustment,"fixed_shift_payment":s.fixedPay]
+        _fields = State(initialValue:values.compactMapValues { $0?.formatted(.number.grouping(.never).precision(.fractionLength(0...8))) })
+    }
+    var body: some View {
+        NavigationStack {
+            Form {
+                Section {
+                    DatePicker(t("start_time"),selection:$shift.start)
+                    DatePicker(t("end_time"),selection:$shift.end)
+                    Toggle(t("completed"),isOn:$shift.completed)
+                    TextField(t("notes"),text:$shift.notes)
+                }
+                Section(t("minutes")) {
+                    Input("unpaid_break",$fields["unpaid_break",default:""])
+                    Input("paid_break",$fields["paid_break",default:""])
+                }
+                Section {
+                    ForEach(["hourly_rate","overtime_minutes","threshold_minutes","overtime_multiplier","fixed_allowance","hourly_allowance","bonuses","adjustments","fixed_shift_payment"],id:\.self) { key in
+                        Input(key,$fields[key,default:""])
+                    }
+                }
+                if !shift.completed && !timer && !store.book.shifts.contains(where:{$0.id == shift.id}) {
+                    Section(t("rotating_patterns")) {
+                        Stepper(t("work_days") + " · \(onDays)",value:$onDays,in:1...14)
+                        Stepper(t("rest_days") + " · \(offDays)",value:$offDays,in:0...14)
+                        Stepper("× \(cycles)",value:$cycles,in:1...26)
+                    }
+                }
+            }.navigationTitle(t("shift_details")).navigationBarTitleDisplayMode(.inline)
+            .toolbar {
+                ToolbarItem(placement:.cancellationAction) { Button(t("cancel")) { dismiss() } }
+                ToolbarItem(placement:.confirmationAction) { Button(t("save"),action:prepare).accessibilityIdentifier("saveShift") }
+            }
+            .alert(t("invalid_input"),isPresented:$invalid) {}
+            .confirmationDialog(t("review"),isPresented:$warning) {
+                Button(t("save")) { commit() }
+            } message: { Text((conflicts ? t("overlapping_work") : "") + " \(pending.count) · " + (pending.last?.start.formatted() ?? "")) }
+        }
+    }
+    var conflicts: Bool {
+        pending.contains { s in store.book.shifts.contains(where:s.overlaps) } || zip(pending,pending.dropFirst()).contains { $0.overlaps($1) }
+    }
+    func prepare() {
+        do {
+            func number(_ key:String) throws -> Decimal? { try Decimal.input(fields[key] ?? "") }
+            func minutes(_ key:String) throws -> Int? {
+                guard let n = try number(key) else { return nil }
+                guard n >= 0, n <= 10080, n == n.rounded(0) else { throw Fault.invalid }
+                return NSDecimalNumber(decimal:n).intValue
+            }
+            var s = shift
+            s.rate = try number("hourly_rate")
+            s.fixedPay = try number("fixed_shift_payment")
+            s.unpaid = try minutes("unpaid_break") ?? 0
+            s.paid = try minutes("paid_break") ?? 0
+            s.overtime = try minutes("overtime_minutes") ?? 0
+            s.threshold = try minutes("threshold_minutes")
+            s.factor = try number("overtime_multiplier") ?? 1.5
+            s.fixed = try number("fixed_allowance") ?? 0
+            s.hourly = try number("hourly_allowance") ?? 0
+            s.bonus = try number("bonuses") ?? 0
+            s.adjustment = try number("adjustments") ?? 0
+            try s.validate()
+            guard !s.completed || s.end <= .now else { throw Fault.invalid }
+            pending = s.completed ? [s] : try s.rotation(on:onDays,off:offDays,cycles:cycles,calendar:.current)
+            if pending.count > 1 && pending.contains(where:{ p in store.book.shifts.contains { $0.job == p.job && $0.start == p.start && $0.end == p.end } }) { throw Fault.duplicate }
+            if conflicts || pending.count > 1 { warning = true } else { commit() }
+        } catch { invalid = true }
+    }
+    func commit() {
+        if store.save({ book in
+            book.shifts.removeAll { $0.id == shift.id }
+            book.shifts += pending
+            if timer { book.timer = nil }
+        }) { dismiss() }
+    }
+}

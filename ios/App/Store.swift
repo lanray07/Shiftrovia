@@ -1,0 +1,84 @@
+import SwiftUI
+import LocalAuthentication
+import WidgetKit
+import ActivityKit
+
+struct Book: Codable {
+    var schema = 1
+    var jobs = [Job]()
+    var shifts = [Shift]()
+    var history = [Snapshot]()
+    var timer: ClockRecord?
+    var events = [String:String]()
+}
+@MainActor @Observable final class Store {
+    private(set) var book = Book()
+    var selected: UUID?
+    var from = Calendar.current.dateInterval(of:.month,for:.now)!.start
+    var until = Calendar.current.dateInterval(of:.month,for:.now)!.end
+    var message: String?
+    var tab = 0
+    var ready = false
+    var unlocked = false
+    var job: Job? { book.jobs.first { $0.id == selected } ?? book.jobs.first }
+    var period: Period? { job.map { Period(job:$0.id,currency:$0.currency,from:from,until:until) } }
+    var estimate: Estimate? {
+        guard let job, let period else { return nil }
+        return try? Estimate(job,period,book.shifts)
+    }
+    var shifts: [Shift] { book.shifts.filter { $0.job == job?.id }.sorted { $0.start < $1.start } }
+    var next: Shift? { shifts.first { !$0.completed && $0.start >= .now } }
+    var file: URL { URL.applicationSupportDirectory.appending(path:"Shiftrovia-v1.json") }
+    init() {
+        do {
+            try FileManager.default.createDirectory(at:URL.applicationSupportDirectory,withIntermediateDirectories:true)
+            if FileManager.default.fileExists(atPath:file.path) {
+                book = try JSONDecoder().decode(Book.self,from:Data(contentsOf:file))
+                guard book.schema == 1 else { throw Fault.invalid }
+            }
+            ready = true
+            unlocked = !UserDefaults.standard.bool(forKey:"lock")
+        } catch { message = t("storage_error") }
+    }
+    @discardableResult func save(_ change: (inout Book) -> Void) -> Bool {
+        guard ready && unlocked else { return false }
+        var copy = book
+        change(&copy)
+        do {
+            var directory = URL.applicationSupportDirectory
+            var flags = URLResourceValues()
+            flags.isExcludedFromBackup = true
+            try directory.setResourceValues(flags)
+            try JSONEncoder().encode(copy).write(to:file,options:[.atomic,.completeFileProtection])
+            let old = book.timer
+            book = copy
+            refreshApple(copy,old:old)
+            return true
+        } catch { message = t("storage_error"); return false }
+    }
+    func unlock() async {
+        do { unlocked = try await LAContext().evaluatePolicy(.deviceOwnerAuthentication,localizedReason:t("unlock")) }
+        catch { message = t("lock_unavailable") }
+    }
+}
+extension Job {
+    func money(_ amount: Decimal?) -> String {
+        amount?.formatted(.currency(code:currency).precision(.fractionLength(digits))) ?? "—"
+    }
+}
+extension Field {
+    func display(_ value: Decimal?, _ job: Job) -> String {
+        hours ? value?.formatted(.number.precision(.fractionLength(0...8))) ?? "—" : job.money(value)
+    }
+}
+struct Input: View {
+    let key: String
+    @Binding var value: String
+    init(_ key: String,_ value: Binding<String>) { self.key = key; _value = value }
+    var body: some View {
+        VStack(alignment:.leading) {
+            Text(t(key)).font(.caption).foregroundStyle(.secondary)
+            TextField(t(key),text:$value).keyboardType(.numbersAndPunctuation).accessibilityIdentifier(key)
+        }
+    }
+}

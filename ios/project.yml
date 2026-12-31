@@ -1,0 +1,61 @@
+name: Shiftrovia
+options:
+  deploymentTarget:
+    iOS: "17.0"
+  developmentLanguage: en
+settings:
+  base:
+    SWIFT_VERSION: "5.0"
+    TARGETED_DEVICE_FAMILY: "1,2"
+    MARKETING_VERSION: 0.1.0
+    CURRENT_PROJECT_VERSION: 1
+    GENERATE_INFOPLIST_FILE: YES
+targets:
+  Shiftrovia:
+    type: application
+    platform: iOS
+    sources: [App, Sources/Ledger, Shared]
+    dependencies:
+      - target: ShiftroviaWidgets
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.shiftrovia.ios
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        INFOPLIST_KEY_UILaunchScreen_Generation: YES
+        INFOPLIST_KEY_UIApplicationSceneManifest_Generation: YES
+        INFOPLIST_KEY_NSSupportsLiveActivities: YES
+        INFOPLIST_KEY_NSFaceIDUsageDescription: Unlock your private work records.
+        INFOPLIST_KEY_NSCameraUsageDescription: Scan a payslip on this device.
+        INFOPLIST_KEY_NSMicrophoneUsageDescription: Listen while you dictate a command.
+        INFOPLIST_KEY_NSSpeechRecognitionUsageDescription: Convert your spoken command to text.
+        INFOPLIST_KEY_NSCalendarsFullAccessUsageDescription: Create and update selected shift events without duplicating them.
+  ShiftroviaWidgets:
+    type: app-extension
+    platform: iOS
+    sources: [Widgets, Shared]
+    info:
+      path: Widgets/Info.plist
+      properties:
+        NSExtension:
+          NSExtensionPointIdentifier: com.apple.widgetkit-extension
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.shiftrovia.ios.widgets
+        SKIP_INSTALL: YES
+  ShiftroviaUITests:
+    type: bundle.ui-testing
+    platform: iOS
+    sources: [UITests]
+    dependencies:
+      - target: Shiftrovia
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.shiftrovia.ios.uitests
+        TEST_TARGET_NAME: Shiftrovia
+schemes:
+  Shiftrovia:
+    build:
+      targets:
+        Shiftrovia: all
+    test:
+      targets: [ShiftroviaUITests]
