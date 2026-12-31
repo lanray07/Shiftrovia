@@ -80,7 +80,9 @@ struct ShiftEditor: View {
     @State var shift: Shift
     let timer: Bool
     @State var fields: [String:String]
-    @State private var onDays = 1, offDays = 0, cycles = 1
+    @State private var onDays = 1
+    @State private var offDays = 0
+    @State private var cycles = 1
     @State private var pending = [Shift]()
     @State private var invalid = false
     @State private var warning = false

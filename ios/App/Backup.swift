@@ -3,30 +3,35 @@ import UniformTypeIdentifiers
 
 struct BackupPanel: View {
     @Environment(Store.self) var store
+    @State private var password = ""
+    @State private var repeated = ""
     @State private var output: Output?
     @State private var exporting = false
     @State private var importing = false
     @State private var restored: Book?
     var body: some View {
         Section {
+            SecureField(t("backup_password"),text:$password)
+            SecureField(t("backup_password_repeat"),text:$repeated)
             Button(t("backup_export")) {
                 do {
-                    output = Output(data:try JSONEncoder().encode(store.book))
+                    guard password == repeated else { throw Fault.invalid }
+                    output = Output(data:try Vault.seal(JSONEncoder().encode(store.book),password:password))
                     exporting = true
                 } catch { store.message = t("storage_error") }
             }
             Button(t("backup_restore")) { importing = true }
-        } footer: { Text("JSON contains private records in plain text. Save only to a secure location. Restore replaces current records.") }
-        .fileExporter(isPresented:$exporting,document:output,contentType:.json,defaultFilename:"Shiftrovia-backup") { result in
+        } footer: { Text("Keep your password safe. Restoring replaces all current records. Android imports support basic shift-only backups.") }
+        .fileExporter(isPresented:$exporting,document:output,contentType:.data,defaultFilename:"Shiftrovia-backup") { result in
             if case .failure = result { store.message = t("storage_error") }
         }
-        .fileImporter(isPresented:$importing,allowedContentTypes:[.json]) { result in
+        .fileImporter(isPresented:$importing,allowedContentTypes:[.data]) { result in
             guard case .success(let url) = result else { return }
             let scoped = url.startAccessingSecurityScopedResource()
             defer { if scoped { url.stopAccessingSecurityScopedResource() } }
             do {
-                guard let size = try url.resourceValues(forKeys:[.fileSizeKey]).fileSize,size < 25000000 else { throw Fault.invalid }
-                var book = try JSONDecoder().decode(Book.self,from:Data(contentsOf:url))
+                guard let size = try url.resourceValues(forKeys:[.fileSizeKey]).fileSize,size < 33554433 else { throw Fault.invalid }
+                var book = try Vault.open(Data(contentsOf:url),password:password)
                 let ids = Set(book.jobs.map(\.id))
                 guard book.schema == 1, ids.count == book.jobs.count,
                       Set(book.shifts.map(\.id)).count == book.shifts.count,

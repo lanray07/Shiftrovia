@@ -59,7 +59,7 @@ extension Snapshot {
     }
 }
 struct Output: FileDocument {
-    static var readableContentTypes: [UTType] { [.pdf,.commaSeparatedText,.json] }
+    static var readableContentTypes: [UTType] { [.pdf,.commaSeparatedText,.data] }
     var data: Data
     init(data:Data) { self.data = data }
     init(configuration:ReadConfiguration) throws { data = configuration.file.regularFileContents ?? Data() }

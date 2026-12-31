@@ -1,0 +1,16 @@
+{
+  "identifier":"BF85A31E-5C84-4F34-A564-C7FB772DE147",
+  "nonRenewingSubscriptions":[],
+  "products":[{
+    "displayPrice":"9.99",
+    "familyShareable":false,
+    "internalID":"1029384756",
+    "localizations":[{"description":"Unlock additional employers, comparison periods and evidence exports.","displayName":"Shiftrovia Premium","locale":"en_GB"}],
+    "productID":"shiftrovia_premium_lifetime",
+    "referenceName":"Shiftrovia Premium",
+    "type":"NonConsumable"
+  }],
+  "settings":{"_failTransactionsEnabled":false,"_locale":"en_GB","_storefront":"GBR","_storeKitErrors":[]},
+  "subscriptionGroups":[],
+  "version":{"major":3,"minor":0}
+}

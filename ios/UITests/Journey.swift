@@ -1,5 +1,39 @@
 import XCTest
 final class Journey: XCTestCase {
+    func testDifference() {
+        let app = XCUIApplication()
+        app.launchArguments = ["-fictionalPayroll","-AppleLanguages","(en-GB)","-AppleLocale","en_GB"]
+        app.launch()
+        let slips = app.tabBars.buttons["Payslips"]
+        if slips.waitForExistence(timeout:4) { slips.tap() }
+        else { app.buttons["Compare a payslip"].firstMatch.tap() }
+        let compare = app.buttons["compare"]
+        XCTAssertTrue(compare.waitForExistence(timeout:5))
+        compare.tap()
+        let gross = app.textFields["gross"]
+        for _ in 0..<6 {
+            if gross.isHittable { break }
+            app.swipeUp()
+        }
+        gross.tap()
+        gross.typeText("1790")
+        let toggle = app.switches["confirm"].firstMatch
+        for _ in 0..<4 {
+            if toggle.isHittable { break }
+            app.swipeUp()
+        }
+        toggle.coordinate(withNormalizedOffset:CGVector(dx:0.92,dy:0.5)).tap()
+        let save = app.buttons["saveComparison"]
+        if !save.isHittable { app.swipeUp() }
+        save.tap()
+        let delta = app.staticTexts["grossDelta"]
+        XCTAssertTrue(delta.waitForExistence(timeout:8))
+        XCTAssertTrue(delta.label.contains("60.00"),delta.label)
+        let shot = XCTAttachment(screenshot:app.screenshot())
+        shot.name = "Comparison"
+        shot.lifetime = .keepAlways
+        add(shot)
+    }
     func testLaunch() {
         let app = XCUIApplication()
         app.launchArguments = ["-AppleLanguages","(en-GB)","-AppleLocale","en_GB"]

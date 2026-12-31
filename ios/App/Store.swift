@@ -28,8 +28,16 @@ struct Book: Codable {
     }
     var shifts: [Shift] { book.shifts.filter { $0.job == job?.id }.sorted { $0.start < $1.start } }
     var next: Shift? { shifts.first { !$0.completed && $0.start >= .now } }
-    var file: URL { URL.applicationSupportDirectory.appending(path:"Shiftrovia-v1.json") }
+    var file: URL {
+        #if DEBUG && targetEnvironment(simulator)
+        if fixture { return URL.temporaryDirectory.appending(path:"Fictional.json") }
+        #endif
+        return URL.applicationSupportDirectory.appending(path:"Shiftrovia-v1.json")
+    }
     init() {
+        #if DEBUG && targetEnvironment(simulator)
+        if fixture { ready = true; unlocked = true; seed(); return }
+        #endif
         do {
             try FileManager.default.createDirectory(at:URL.applicationSupportDirectory,withIntermediateDirectories:true)
             if FileManager.default.fileExists(atPath:file.path) {

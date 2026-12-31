@@ -29,9 +29,6 @@ struct Job: Identifiable, Codable, Equatable {
     var currency: String
     var rate: Decimal?
     var digits: Int {
-        let f = NumberFormatter()
-        f.numberStyle = .currency
-        f.currencyCode = currency
         // Some Foundation implementations cache the locale's default precision.
         switch currency {
         case "JPY","KRW","CLP","VND","ISK","XAF","XOF","XPF","BIF","DJF","GNF","KMF","PYG","RWF","UGX","VUV": return 0

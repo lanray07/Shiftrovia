@@ -17,6 +17,10 @@ jobs:
         working-directory: ios
     steps:
       - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            ios
+            app/src/main/res
       - name: Verify Swift payroll
         run: |
           set -eo pipefail
@@ -29,9 +33,11 @@ jobs:
           python3 Scripts/catalog.py --check
           command -v xcodegen || brew install xcodegen
           xcodegen generate
-          xcodebuild -scheme Shiftrovia -destination 'generic/platform=iOS Simulator' -derivedDataPath build CODE_SIGNING_ALLOWED=NO build 2>&1 | tee simulator.log
+          ditto -c -k --keepParent Shiftrovia.xcodeproj Project.zip
+          xcodebuild -configuration Debug -scheme Shiftrovia -destination 'generic/platform=iOS Simulator' -derivedDataPath build CODE_SIGNING_ALLOWED=NO build 2>&1 | tee simulator.log
           ditto -c -k --keepParent build/Build/Products/Debug-iphonesimulator/Shiftrovia.app Simulator.zip
-          bash Scripts/smoke.sh
+      - name: Simulator journeys
+        run: bash Scripts/smoke.sh
       - uses: actions/upload-artifact@v4
         if: always()
         with:
@@ -39,4 +45,5 @@ jobs:
           path: |
             ios/*.log
             ios/Simulator.zip
+            ios/Project.zip
             ios/*.xcresult
