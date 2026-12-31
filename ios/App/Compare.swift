@@ -66,7 +66,7 @@ struct Trail: View {
                     if let flat = s.fixedPay { Text(verbatim:"\(t("fixed_shift_payment")) · \(estimate.job.money(flat))") }
                     Text(verbatim:"\(t("allowances")) · \(s.fixed) + \(s.hourly) × \(line.eligibleMinutes ?? s.payable) / 60")
                     ForEach(Field.parts,id:\.self) { key in
-                        LabeledContent(t(key),value:key.display(line.values[key],estimate.job))
+                        LabeledContent(t(key.rawValue),value:key.display(line.values[key],estimate.job))
                     }
                 }.font(.footnote).padding(.vertical,6)
             }
