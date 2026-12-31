@@ -15,7 +15,14 @@ import AppIntents
                 if !store.ready { Text(t("storage_error")) }
                 else if !store.unlocked { Button(t("unlock")) { Task { await store.unlock() } } }
                 else if store.job == nil { NavigationStack { Employer() } }
-                else { Shell() }
+                else {
+                    #if DEBUG && targetEnvironment(simulator)
+                    if let screen = store.capture { CaptureRoute(screen:screen) }
+                    else { Shell() }
+                    #else
+                    Shell()
+                    #endif
+                }
             }
             .id(code)
             .environment(store).environment(access)
@@ -128,7 +135,7 @@ struct Home: View {
                 ForEach(e.warnings,id:\.self) { Text(t($0)).font(.footnote) }
                 Button { store.tab = 3 } label: { Label(t("add_payslip"),systemImage:"doc.text.magnifyingglass") }
                 Section(t("next_shift")) {
-                    if let s = store.next { ShiftRow(shift:s) } else { Text(t("no_next_shift")) }
+                    if let s = store.next { NavigationLink { Upcoming() } label: { ShiftRow(shift:s) } } else { Text(t("no_next_shift")) }
                     Button { draft = Shift(job:e.job.id,start:.now,end:Date.now.addingTimeInterval(28800),rate:e.job.rate) } label: {
                         Label(t("add_shift"),systemImage:"plus.circle.fill")
                     }.accessibilityIdentifier("addShift")

@@ -61,10 +61,10 @@ struct Trail: View {
                     Text(s.start.formatted() + " – " + s.end.formatted()).bold()
                     Text(s.zone)
                     Text(t("unpaid_break") + " · \(s.unpaid) min")
-                    Text(t("regular_hours") + " · \(s.payable - s.extra) min × " + estimate.job.money(s.rate) + " / 60")
-                    Text(t("overtime_pay") + " · \(s.extra) min × \(s.factor) × " + estimate.job.money(s.rate) + " / 60")
-                    if let flat = s.fixedPay { Text(t("fixed_shift_payment") + " " + estimate.job.money(flat)) }
-                    Text(t("allowances") + " · \(s.fixed) + \(s.hourly) × \(line.eligibleMinutes ?? s.payable) / 60")
+                    Text(verbatim:"\(t("regular_hours")) · \(s.payable - s.extra) min × \(estimate.job.money(s.rate)) / 60")
+                    Text(verbatim:"\(t("overtime_pay")) · \(s.extra) min × \(s.factor) × \(estimate.job.money(s.rate)) / 60")
+                    if let flat = s.fixedPay { Text(verbatim:"\(t("fixed_shift_payment")) · \(estimate.job.money(flat))") }
+                    Text(verbatim:"\(t("allowances")) · \(s.fixed) + \(s.hourly) × \(line.eligibleMinutes ?? s.payable) / 60")
                     ForEach(Field.parts,id:\.self) { key in
                         LabeledContent(t(key),value:key.display(line.values[key],estimate.job))
                     }
@@ -108,7 +108,7 @@ struct Review: View {
                         DisclosureGroup(t("attachment_preview")) { Text(raw).textSelection(.enabled) }
                         ForEach(Field.allCases,id:\.self) { key in
                             if let n = suggestions[key] {
-                                Button(t(key) + " · \(n)") {
+                                Button([t(key.rawValue),n.formatted()].joined(separator:" · ")) {
                                     entries[key] = n.formatted(.number.grouping(.never).precision(.fractionLength(0...8)))
                                     suggestions[key] = nil
                                 }

@@ -66,3 +66,4 @@ jobs:
             ios/Simulator.zip
             ios/Project.zip
             ios/*.xcresult
+            ios/captures/

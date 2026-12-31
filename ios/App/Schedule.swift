@@ -10,6 +10,24 @@ struct ShiftRow: View {
         }
     }
 }
+struct Upcoming: View {
+    @Environment(Store.self) var store
+    var body: some View {
+        List {
+            ForEach(store.shifts.filter { !$0.completed && $0.start > Date() }) { shift in
+                Section {
+                    ShiftRow(shift:shift)
+                    Button { Task { await store.calendar(shift) } } label: {
+                        Label(t("export_calendar"),systemImage:"calendar.badge.plus")
+                    }
+                    Button { Task { await store.remind(shift) } } label: {
+                        Label(t("reminders") + " · −15 min",systemImage:"bell")
+                    }.disabled(shift.start.timeIntervalSinceNow <= 900)
+                }
+            }
+        }.navigationTitle(t("next_shift"))
+    }
+}
 struct Schedule: View {
     @Environment(Store.self) var store
     @State private var day = Date()

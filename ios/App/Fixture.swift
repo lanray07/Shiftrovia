@@ -2,6 +2,11 @@
 import Foundation
 extension Store {
     var fixture: Bool { ProcessInfo.processInfo.arguments.contains("-fictionalPayroll") }
+    var capture: String? {
+        let args = ProcessInfo.processInfo.arguments
+        guard fixture, let i = args.firstIndex(of:"-capture"), i+1 < args.count else { return nil }
+        return args[i+1]
+    }
     func seed() {
         let job = Job(name:"Harbour Studio",currency:"GBP",rate:20)
         let cal = Calendar.current
@@ -18,8 +23,21 @@ extension Store {
             if day == 9 { s.overtime = 60 }
             shifts.append(s)
         }
+        if capture != nil {
+            let next = cal.date(byAdding:.day,value:1,to:cal.startOfDay(for:Date()))!.addingTimeInterval(28800)
+            for offset in [0,2,3,5] {
+                let date = cal.date(byAdding:.day,value:offset,to:next)!
+                shifts.append(Shift(job:job.id,start:date,end:date.addingTimeInterval(28800),rate:job.rate))
+            }
+        }
         selected = job.id
         save { $0 = Book(jobs:[job],shifts:shifts) }
+        if capture != nil, let e = estimate {
+            let actual: Values = [.regular_hours:80,.overtime_hours:1,.basic_pay:1600,.overtime_pay:30,.allowances:160,.adjustments:0,.bonuses:0,.gross:1790]
+            if let snap = try? Snapshot(e,slip:e.period,actual:actual,confirmed:true) {
+                save { $0.history.append(snap) }
+            }
+        }
     }
 }
 #endif
