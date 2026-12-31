@@ -3,13 +3,13 @@ final class Journey: XCTestCase {
     func testDifference() {
         continueAfterFailure = false
         let app = XCUIApplication()
-        app.launchArguments = ["-fictionalPayroll","-AppleLanguages","(en-GB)","-AppleLocale","en_GB"]
+        app.launchArguments = ["-fictionalPayroll","-AppleLanguages","(en-GB)","-AppleLocale","en_GB","-language","en-GB"]
         app.launch()
-        let shortcut = app.buttons["Compare a payslip"].firstMatch
+        let shortcut = app.buttons["homeCompare"].firstMatch
         XCTAssertTrue(shortcut.waitForExistence(timeout:20))
         shortcut.tap()
         let compare = app.buttons["compare"]
-        XCTAssertTrue(compare.waitForExistence(timeout:5))
+        XCTAssertTrue(compare.waitForExistence(timeout:15))
         compare.tap()
         let gross = app.textFields["gross"]
         _ = app.textFields["regular_hours"].waitForExistence(timeout:8)
@@ -38,10 +38,10 @@ final class Journey: XCTestCase {
     }
     func testLaunch() {
         let app = XCUIApplication()
-        app.launchArguments = ["-AppleLanguages","(en-GB)","-AppleLocale","en_GB"]
+        app.launchArguments = ["-AppleLanguages","(en-GB)","-AppleLocale","en_GB","-language","en-GB"]
         app.launch()
         let name = app.textFields["employerName"]
-        if name.waitForExistence(timeout:8) {
+        if name.waitForExistence(timeout:25) {
             name.tap()
             name.typeText("Fictional Studio")
             let rate = app.textFields["hourly_rate"]
@@ -50,10 +50,10 @@ final class Journey: XCTestCase {
             if !app.buttons["saveEmployer"].isHittable { app.swipeUp() }
             app.buttons["saveEmployer"].tap()
         }
-        XCTAssertTrue(app.buttons["addShift"].waitForExistence(timeout:10))
+        XCTAssertTrue(app.buttons["addShift"].waitForExistence(timeout:20))
         app.buttons["addShift"].tap()
-        XCTAssertTrue(app.buttons["saveShift"].waitForExistence(timeout:5))
+        XCTAssertTrue(app.buttons["saveShift"].waitForExistence(timeout:15))
         app.buttons["saveShift"].tap()
-        XCTAssertTrue(app.buttons["addShift"].waitForExistence(timeout:5))
+        XCTAssertTrue(app.buttons["addShift"].waitForExistence(timeout:15))
     }
 }

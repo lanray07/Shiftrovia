@@ -133,7 +133,7 @@ struct Home: View {
                     LabeledContent(t("overtime_hours"),value:Field.overtime_hours.display(e.totals[.overtime_hours],e.job))
                 }.foregroundStyle(.white).padding(.vertical,10).listRowBackground(Color(red:0.09,green:0.17,blue:0.26))
                 ForEach(e.warnings,id:\.self) { Text(t($0)).font(.footnote) }
-                Button { store.tab = 3 } label: { Label(t("add_payslip"),systemImage:"doc.text.magnifyingglass") }
+                Button { store.tab = 3 } label: { Label(t("add_payslip"),systemImage:"doc.text.magnifyingglass") }.accessibilityIdentifier("homeCompare")
                 Section(t("next_shift")) {
                     if let s = store.next { NavigationLink { Upcoming() } label: { ShiftRow(shift:s) } } else { Text(t("no_next_shift")) }
                     Button { draft = Shift(job:e.job.id,start:.now,end:Date.now.addingTimeInterval(28800),rate:e.job.rate) } label: {
