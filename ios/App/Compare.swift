@@ -101,7 +101,7 @@ struct Review: View {
                 Section {
                     Button(t("attach_document")) { importing = true }
                     if VNDocumentCameraViewController.isSupported {
-                        Button("Scan") { scanning = true }
+                        Button("Scan") { scanning = true }.disabled(busy)
                     }
                     if busy { ProgressView() }
                     if !raw.isEmpty {
@@ -118,7 +118,7 @@ struct Review: View {
                 } footer: { Text("Check the current period and currency. Tap a suggestion to copy it. The document is not saved.") }
                 Section {
                     Text(t("blank_is_unknown"))
-                    ForEach(Field.allCases,id:\.self) { key in Input(key.rawValue,$entries[key,default:""]) }
+                    ForEach(Field.allCases,id:\.self) { key in Input(key.rawValue,Binding(get:{entries[key] ?? ""},set:{entries[key] = $0})) }
                     TextField(t("notes"),text:$notes,axis:.vertical)
                     Toggle(t("confirm_payslip"),isOn:$confirmed).accessibilityIdentifier("confirm")
                     Button(t("save_comparison"),action:save).disabled(!confirmed || busy).accessibilityIdentifier("saveComparison")
@@ -132,7 +132,7 @@ struct Review: View {
             .sheet(isPresented:$scanning) {
                 Scanner { data in
                     scanning = false
-                    if let data { process { try Document.image(data) } }
+                    if let data { process { try Document.pages(data) } } else { problem = true }
                 }
             }
             .alert(t("error"),isPresented:$problem) { Button("OK") {} } message: { Text(t("invalid_input")) }

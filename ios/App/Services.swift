@@ -82,7 +82,7 @@ extension Store {
             event.startDate = shift.start
             event.endDate = shift.end
             try db.save(event,span:.thisEvent)
-            if !save({ $0.events[key] = event.eventIdentifier }) { try db.remove(event,span:.thisEvent) }
+            if !save({ $0.events[key] = event.eventIdentifier }) && book.events[key] == nil { try db.remove(event,span:.thisEvent) }
         } catch { message = t("error") }
     }
     func remind(_ shift:Shift) async {

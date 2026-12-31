@@ -10,6 +10,9 @@ enum Document {
         guard let size = try url.resourceValues(forKeys:[.fileSizeKey]).fileSize, size <= 15_000_000 else { throw Fault.invalid }
         let data = try Data(contentsOf:url)
         guard url.pathExtension.lowercased() == "pdf" else { return try image(data) }
+        return try pages(data)
+    }
+    static func pages(_ data:Data) throws -> String {
         guard let pdf = PDFDocument(data:data), !pdf.isLocked, (1...12).contains(pdf.pageCount) else { throw Fault.invalid }
         var pages = [String]()
         for i in 0..<pdf.pageCount {
@@ -49,7 +52,8 @@ struct Scanner: UIViewControllerRepresentable {
         func documentCameraViewController(_ controller:VNDocumentCameraViewController,didFailWithError error:Error) { done(nil) }
         func documentCameraViewController(_ controller:VNDocumentCameraViewController,didFinishWith scan:VNDocumentCameraScan) {
             let pdf = PDFDocument()
-            for i in 0..<min(scan.pageCount,12) {
+            guard (1...12).contains(scan.pageCount) else { done(nil); return }
+            for i in 0..<scan.pageCount {
                 if let page = PDFPage(image:scan.imageOfPage(at:i)) { pdf.insert(page,at:pdf.pageCount) }
             }
             done(pdf.dataRepresentation())

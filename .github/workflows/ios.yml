@@ -9,6 +9,22 @@ concurrency:
   group: ios-${{ github.ref }}
   cancel-in-progress: true
 jobs:
+  payroll:
+    runs-on: macos-26
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: ios
+      - name: Swift XCTest
+        working-directory: ios
+        run: |
+          set -eo pipefail
+          swift test 2>&1 | tee payroll.log
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: payroll
+          path: ios/payroll.log
   verify:
     runs-on: macos-26
     timeout-minutes: 35
@@ -21,21 +37,24 @@ jobs:
           sparse-checkout: |
             ios
             app/src/main/res
-      - name: Verify Swift payroll
-        run: |
-          set -eo pipefail
-          xcodebuild -version
-          swift test 2>&1 | tee payroll.log
       - name: Build iPhone and iPad app
         if: hashFiles('ios/project.yml') != ''
         run: |
           set -eo pipefail
+          xcodebuild -version
           python3 Scripts/catalog.py --check
           command -v xcodegen || HOMEBREW_NO_AUTO_UPDATE=1 brew install xcodegen
           xcodegen generate
           ditto -c -k --keepParent Shiftrovia.xcodeproj Project.zip
           xcodebuild -configuration Debug -scheme Shiftrovia -destination 'generic/platform=iOS Simulator' -derivedDataPath build ARCHS=arm64 CODE_SIGNING_ALLOWED=NO build 2>&1 | tee simulator.log
           ditto -c -k --keepParent build/Build/Products/Debug-iphonesimulator/Shiftrovia.app Simulator.zip
+      - uses: actions/upload-artifact@v4
+        with:
+          name: unsigned-simulator
+          path: |
+            ios/Simulator.zip
+            ios/Project.zip
+            ios/simulator.log
       - name: Simulator journeys
         run: bash Scripts/smoke.sh
       - uses: actions/upload-artifact@v4

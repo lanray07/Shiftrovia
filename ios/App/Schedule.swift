@@ -111,21 +111,21 @@ struct ShiftEditor: View {
                     TextField(t("notes"),text:$shift.notes)
                 }
                 Section(t("minutes")) {
-                    Input("unpaid_break",$fields["unpaid_break",default:""])
-                    Input("paid_break",$fields["paid_break",default:""])
+                    Input("unpaid_break",entry("unpaid_break"))
+                    Input("paid_break",entry("paid_break"))
                 }
                 Section {
                     ForEach(["hourly_rate","overtime_minutes","threshold_minutes","overtime_multiplier","fixed_allowance","hourly_allowance","bonuses","adjustments","fixed_shift_payment"],id:\.self) { key in
-                        Input(key,$fields[key,default:""])
+                        Input(key,entry(key))
                     }
                 }
                 Section(t("hourly_allowance")) {
                     Toggle(t("night_window_start"),isOn:$timed)
                     if timed {
-                        Input("night_window_start",$fields["night_window_start",default:""])
-                        Input("night_window_end",$fields["night_window_end",default:""])
+                        Input("night_window_start",entry("night_window_start"))
+                        Input("night_window_end",entry("night_window_end"))
                         Toggle(t("allowance_include_ot"),isOn:$window.includeOvertime)
-                        TextField("Unpaid break starts after (min)",text:$fields["offset",default:""]).keyboardType(.numberPad)
+                        TextField("Unpaid break starts after (min)",text:entry("offset")).keyboardType(.numberPad)
                         ForEach(1...7,id:\.self) { day in
                             Toggle(Calendar.current.weekdaySymbols[day-1],isOn:Binding(get:{window.weekdays.contains(day)},set:{ selected in
                                 if selected { window.weekdays.insert(day) } else { window.weekdays.remove(day) }
@@ -150,6 +150,9 @@ struct ShiftEditor: View {
                 Button(t("save")) { commit() }
             } message: { Text(summary) }
         }
+    }
+    func entry(_ key:String) -> Binding<String> {
+        Binding(get:{ fields[key] ?? "" },set:{ fields[key] = $0 })
     }
     var summary: String {
         let title: String = conflicts ? t("overlapping_work") : t("rotating_patterns")

@@ -100,6 +100,8 @@ struct More: View {
 struct VoicePanel: View {
     @Environment(Store.self) var store
     @State var voice = Voice()
+    @State private var draft: Shift?
+    @State private var unclear = false
     @AppStorage("speak") var speak = false
     @State private var recording: Task<Void,Never>?
     var body: some View {
@@ -119,7 +121,24 @@ struct VoicePanel: View {
                     store.tab = index
                 } else { voice.error = true }
             }
+            Section(t("assistant_request")) {
+                Text(t("assistant_draft_help"))
+                Text(t("assistant_review_note"))
+                Button(t("add_shift")) {
+                    voice.stop()
+                    let words = ["en":"tomorrow","fr":"demain","es":"mañana","de":"morgen","it":"domani","pt":"amanhã","nl":"morgen","pl":"jutro","sv":"imorgon","ar":"غدًا","ja":"明日","ko":"내일","tr":"yarın","id":"besok","zh":"明天"]
+                    let word = words[voice.locale.language.languageCode?.identifier ?? "en"] ?? "tomorrow"
+                    if let job = store.job {
+                        do {
+                            draft = try Assistant.draft(voice.text,job:job,zone:.current,today:.now,tomorrow:word)
+                            unclear = false
+                        } catch { unclear = true }
+                    }
+                }
+                if unclear { Text(t("assistant_clarify")) }
+            }
             if voice.error { Text(t("voice_fallback")) }
-        }.onDisappear { recording?.cancel(); voice.stop() }
+        }.sheet(item:$draft) { ShiftEditor(original:$0) }
+        .onDisappear { recording?.cancel(); voice.stop() }
     }
 }
