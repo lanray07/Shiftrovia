@@ -9,6 +9,7 @@ struct Book: Codable {
     var shifts = [Shift]()
     var history = [Snapshot]()
     var timer: ClockRecord?
+    var salaries: [Salary]?
     var events = [String:String]()
 }
 @MainActor @Observable final class Store {
@@ -24,7 +25,7 @@ struct Book: Codable {
     var period: Period? { job.map { Period(job:$0.id,currency:$0.currency,from:from,until:until) } }
     var estimate: Estimate? {
         guard let job, let period else { return nil }
-        return try? Estimate(job,period,book.shifts)
+        return try? Estimate(job,period,book.shifts,salary:book.salaries?.first { $0.period == period })
     }
     var shifts: [Shift] { book.shifts.filter { $0.job == job?.id }.sorted { $0.start < $1.start } }
     var next: Shift? { shifts.first { !$0.completed && $0.start >= .now } }

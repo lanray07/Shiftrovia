@@ -1,0 +1,38 @@
+# Shiftrovia for iPhone and iPad
+
+Development branch for iOS 17 and later. Start with fictional records. No production signing, uploads or submissions.
+
+## Build and verify
+
+From a checkout containing ios and app/src/main/res, on macOS with Xcode, an iOS simulator runtime and XcodeGen installed:
+
+```sh
+cd ios
+swift test
+python3 Scripts/catalog.py --check
+xcodegen generate
+xcodebuild -configuration Debug -scheme Shiftrovia -destination 'generic/platform=iOS Simulator' -derivedDataPath build CODE_SIGNING_ALLOWED=NO build
+bash Scripts/smoke.sh
+open Shiftrovia.xcodeproj
+```
+
+The generated project is reproducible from project.yml. Swift Package Manager builds the Foundation ledger and XCTest suite on Windows and macOS. Only Xcode validates application and extension targets. GitHub Actions runs the unsigned job in ../.github/workflows/ios.yml. Keep signing material out of the repository. No environment variables, account or API credentials are needed for the ledger. Configuration/Shiftrovia.storekit is local test data only. Select it manually under Run → Options in a development scheme. The product ID, £9.99 proposal, app IDs and App Group are provisional. Activate the shared group for both targets before device validation.
+
+## Reconcile a period
+
+Create an employer and choose the currency. Record completed shifts with actual times and unpaid minutes. Use the last part of the paid shift for manual overtime. Enter the hourly rate or fixed payment that applied on that date. A fixed payment replaces base pay and cannot be combined with overtime. The hourly premium stacks on all eligible paid minutes, with an optional local weekday/time window. When using this window, specify the unpaid break offset in elapsed minutes. One contiguous unpaid block is supported. Additional adjustments can be negative.
+
+Choose the inclusive dates in Payslips. The entire shift belongs to its start date. Check the ledger, including the employer and currency, before comparing. Optionally import a document from Files or scan on supported devices. Suggestions are unconfirmed. Copy only current-period numbers you can verify. Enter gross separately from net. Empty fields mean unknown. A zero is a statement that the figure was zero. Check the confirmation switch and save. Review any differences and supporting calculations before sharing a report. Corrections save a separate snapshot for the same employer and period.
+
+The simulator-only Debug argument -fictionalPayroll opens a separate temporary fixture with ten completed shifts, £1,600 regular pay, £30 overtime and £220 allowances. Enter £1,790 gross to see a positive £60 difference. No customer data is used.
+
+## Architecture and boundaries
+
+* Sources/Ledger holds pure Decimal calculations, schedule generation, comparison, timer, candidate recognition and limited import. Minutes stay integral through category accumulation. Rounding is half-up at currency precision. Missing rates, unresolved past work and overlaps suppress the gross estimate.
+* App holds the SwiftUI shell and local protected Codable file. This version uses atomic snapshots with complete file protection and backup exclusion. It does not use a hosted database. A large ledger will need profiling and potentially indexed storage.
+* Widgets and Shared contain ActivityKit, WidgetKit, the date-only shared cache and translations. The extension receives no employer name or pay amount.
+* Backups use authenticated AES-GCM envelopes and a password-derived key. Save the password separately. Restore replaces the book after confirmation. Android SHFTBK02 import accepts a restricted subset of schema versions 2–4. Only unarchived UUID employers and elapsed shifts with representable rules and no other populated tables are eligible. No billing information migrates. Keep the original Android backup.
+* The listing generator uses baseline fbf4e1a, including its original multilingual text. Run python3 Scripts/store.py from a clone with that commit. Drafts need native review. The calendar/clock mark was rendered edge-to-edge from the original tools/render_brand_icon.py geometry. Workers artwork comes from this project's drawable-nodpi/onboarding_workers.png. See deliverables/brand-assets/ASSET_PROVENANCE.md on main.
+* No external AI service, analytics, advertising, remote payroll upload or automatic employer communication. The local command parser opens tabs. Only a user-selected export or interaction with a platform service should leave the app. Review all permissions, backup behaviour and privacy manifests on devices.
+
+See Reports/Parity.md and Reports/Release.md for scope and release gates.

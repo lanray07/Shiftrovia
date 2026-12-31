@@ -87,7 +87,7 @@ struct More: View {
                 }
             }
             timeout = Task { try? await Task.sleep(for:.seconds(12)); if !Task.isCancelled { stop() } }
-        } catch { stop(); error = true }
+        } catch { stop(); self.error = true }
     }
     func speak() {
         let utterance = AVSpeechUtterance(string:text)

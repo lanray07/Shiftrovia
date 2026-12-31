@@ -54,6 +54,7 @@ struct Shift: Identifiable, Codable, Equatable {
     var threshold: Int?
     var factor: Decimal = 1.5
     var fixed: Decimal = 0, hourly: Decimal = 0, bonus: Decimal = 0, adjustment: Decimal = 0
+    var window: PremiumWindow?
     var fixedPay: Decimal?
     var notes = ""
     var duration: Int { Int(end.timeIntervalSince(start) / 60) }
@@ -87,25 +88,42 @@ struct Shift: Identifiable, Codable, Equatable {
 }
 struct Line: Codable {
     let shift: Shift
+    let eligibleMinutes: Int?
     let values: Values
 }
+struct Salary: Codable {
+    let period: Period
+    let base: Decimal
+    let extras: Bool
+    let notes: String
+    static func allocation(_ annual: Decimal, payments: Int, job: Job) throws -> Decimal {
+        guard annual > 0, annual <= 999999999, (1...366).contains(payments) else { throw Fault.invalid }
+        return (annual / Decimal(payments)).rounded(job.digits)
+    }
+}
 struct Estimate: Codable {
+    let salary: Salary?
     let job: Job
     let period: Period
     let trail: [Line]
     let totals: Values
     let warnings: [String]
 
-    init(_ job: Job, _ period: Period, _ shifts: [Shift], now: Date = .now) throws {
+    init(_ job: Job, _ period: Period, _ shifts: [Shift], now: Date = .now, salary: Salary? = nil) throws {
         guard period.from < period.until, job.id == period.job, job.currency == period.currency,
               Locale.commonISOCurrencyCodes.contains(job.currency) else { throw Fault.mismatch }
         guard Set(shifts.map(\.id)).count == shifts.count else { throw Fault.duplicate }
+        if let salary {
+            guard salary.period == period, salary.base >= 0, salary.base <= 999999999,
+                  salary.base == salary.base.rounded(job.digits) else { throw Fault.mismatch }
+        }
+        self.salary = salary
         self.job = job
         self.period = period
         let scoped = shifts.filter { $0.job == job.id && $0.start >= period.from && $0.start < period.until }
         let work = scoped.filter(\.completed).sorted { $0.start < $1.start }
         var issues = [String]()
-        if work.isEmpty { issues.append("no_completed_work") }
+        if work.isEmpty && salary == nil { issues.append("no_completed_work") }
         if scoped.contains(where: { !$0.completed && $0.end <= now }) { issues.append("unconfirmed_shift") }
         if zip(work,work.dropFirst()).contains(where: { $0.overlaps($1) }) { issues.append("overlapping_work") }
         var lines = [Line]()
@@ -115,18 +133,28 @@ struct Estimate: Codable {
             try s.validate()
             guard s.end <= now else { throw Fault.invalid }
             let base = Decimal(s.payable - s.extra), ot = Decimal(s.extra)
-            var v: Values = [.regular_hours:base, .overtime_hours:ot, .allowances:s.fixed * 60 + s.hourly * Decimal(s.payable),
+            let eligible = try s.window?.eligible(s) ?? s.payable
+            var v: Values = [.regular_hours:base, .overtime_hours:ot, .allowances:s.fixed * 60 + s.hourly * Decimal(eligible),
                              .bonuses:s.bonus, .adjustments:s.adjustment]
-            if let flat = s.fixedPay { v[.basic_pay] = flat * 60 }
+            if salary != nil { v[.basic_pay] = 0 }
+            else if let flat = s.fixedPay { v[.basic_pay] = flat * 60 }
             else if base == 0 || s.rate != nil { v[.basic_pay] = base * (s.rate ?? 0) }
             if ot == 0 || s.rate != nil { v[.overtime_pay] = ot * (s.rate ?? 0) * s.factor }
+            if salary?.extras == false {
+                v[.overtime_pay] = 0
+                v[.allowances] = 0
+            }
             for key in Field.parts + [.regular_hours,.overtime_hours] {
                 if let amount = v[key] { sums[key,default:0] += amount }
                 else { unknown.insert(key) }
             }
-            lines.append(Line(shift:s, values:v.mapValuesWithKey { k,n in
+            lines.append(Line(shift:s, eligibleMinutes:eligible, values:v.mapValuesWithKey { k,n in
                 k == .bonuses || k == .adjustments ? n : (n / 60).rounded(8)
             }))
+        }
+        if let salary {
+            for k in Field.parts where sums[k] == nil && !unknown.contains(k) { sums[k] = 0 }
+            sums[.basic_pay] = salary.base * 60
         }
         if !unknown.isEmpty { issues.append("missing_rate") }
         var result = Values()

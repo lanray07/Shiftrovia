@@ -17,6 +17,7 @@ extension Snapshot {
         result.append([t("difference_direction")])
         result.append([t("review_guidance")])
         result += findings.map { [t($0)] }
+        if let salary = estimate.salary { result.append([t("salary_base"),estimate.job.money(salary.base),salary.notes]) }
         for line in estimate.trail {
             let s = line.shift
             result.append([s.start.formatted(),s.end.formatted(),s.zone,t("unpaid_break"),"\(s.unpaid) min"])

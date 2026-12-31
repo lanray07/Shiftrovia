@@ -69,6 +69,7 @@ struct Employer: View {
                 Section {
                     Image("workers").resizable().scaledToFit().accessibilityHidden(true)
                     Text(t("welcome")).font(.title2.bold())
+                    Text(t("tagline"))
                     Text(t("local_first"))
                     Language()
                 }
@@ -147,6 +148,7 @@ struct Earnings: View {
         List {
             Scope()
             if let e = store.estimate {
+                NavigationLink(t("salary_workflow")) { SalaryForm(estimate:e) }
                 Section(t("estimated_gross")) {
                     Text(e.job.money(e.totals[.gross])).font(.largeTitle.bold())
                     if !e.trail.isEmpty {

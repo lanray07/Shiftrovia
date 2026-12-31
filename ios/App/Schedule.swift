@@ -80,6 +80,8 @@ struct ShiftEditor: View {
     @State var shift: Shift
     let timer: Bool
     @State var fields: [String:String]
+    @State private var window: PremiumWindow
+    @State private var timed: Bool
     @State private var onDays = 1
     @State private var offDays = 0
     @State private var cycles = 1
@@ -88,9 +90,16 @@ struct ShiftEditor: View {
     @State private var warning = false
     init(original s: Shift,timer:Bool = false) {
         self.timer = timer
+        let window = s.window ?? PremiumWindow()
+        _window = State(initialValue:window)
+        _timed = State(initialValue:s.window != nil)
         _shift = State(initialValue:s)
         let values: [String:Decimal?] = ["hourly_rate":s.rate,"unpaid_break":Decimal(s.unpaid),"paid_break":Decimal(s.paid),"overtime_minutes":Decimal(s.overtime),"threshold_minutes":s.threshold.map { Decimal($0) },"overtime_multiplier":s.factor,"fixed_allowance":s.fixed,"hourly_allowance":s.hourly,"bonuses":s.bonus,"adjustments":s.adjustment,"fixed_shift_payment":s.fixedPay]
-        _fields = State(initialValue:values.compactMapValues { $0?.formatted(.number.grouping(.never).precision(.fractionLength(0...8))) })
+        var inputs = values.compactMapValues { $0?.formatted(.number.grouping(.never).precision(.fractionLength(0...8))) }
+        inputs["night_window_start"] = PremiumWindow.time(window.start)
+        inputs["night_window_end"] = PremiumWindow.time(window.end)
+        inputs["offset"] = window.unpaidOffset.map(String.init)
+        _fields = State(initialValue:inputs)
     }
     var body: some View {
         NavigationStack {
@@ -110,6 +119,20 @@ struct ShiftEditor: View {
                         Input(key,$fields[key,default:""])
                     }
                 }
+                Section(t("hourly_allowance")) {
+                    Toggle(t("night_window_start"),isOn:$timed)
+                    if timed {
+                        Input("night_window_start",$fields["night_window_start",default:""])
+                        Input("night_window_end",$fields["night_window_end",default:""])
+                        Toggle(t("allowance_include_ot"),isOn:$window.includeOvertime)
+                        TextField("Unpaid break starts after (min)",text:$fields["offset",default:""]).keyboardType(.numberPad)
+                        ForEach(1...7,id:\.self) { day in
+                            Toggle(Calendar.current.weekdaySymbols[day-1],isOn:Binding(get:{window.weekdays.contains(day)},set:{ selected in
+                                if selected { window.weekdays.insert(day) } else { window.weekdays.remove(day) }
+                            }))
+                        }
+                    }
+                }
                 if !shift.completed && !timer && !store.book.shifts.contains(where:{$0.id == shift.id}) {
                     Section(t("rotating_patterns")) {
                         Stepper(t("work_days") + " · \(onDays)",value:$onDays,in:1...14)
@@ -125,8 +148,13 @@ struct ShiftEditor: View {
             .alert(t("invalid_input"),isPresented:$invalid) {}
             .confirmationDialog(t("review"),isPresented:$warning) {
                 Button(t("save")) { commit() }
-            } message: { Text((conflicts ? t("overlapping_work") : "") + " \(pending.count) · " + (pending.last?.start.formatted() ?? "")) }
+            } message: { Text(summary) }
         }
+    }
+    var summary: String {
+        let title: String = conflicts ? t("overlapping_work") : t("rotating_patterns")
+        let last: String = pending.last?.start.formatted() ?? ""
+        return [title,String(pending.count),last].joined(separator:" · ")
     }
     var conflicts: Bool {
         pending.contains { s in store.book.shifts.contains(where:s.overlaps) } || zip(pending,pending.dropFirst()).contains { $0.overlaps($1) }
@@ -152,6 +180,13 @@ struct ShiftEditor: View {
             s.bonus = try number("bonuses") ?? 0
             s.adjustment = try number("adjustments") ?? 0
             try s.validate()
+            if timed {
+                window.start = try PremiumWindow.minutes(fields["night_window_start"] ?? "")
+                window.end = try PremiumWindow.minutes(fields["night_window_end"] ?? "")
+                window.unpaidOffset = try minutes("offset")
+                _ = try window.eligible(s)
+                s.window = window
+            } else { s.window = nil }
             guard !s.completed || s.end <= .now else { throw Fault.invalid }
             pending = s.completed ? [s] : try s.rotation(on:onDays,off:offDays,cycles:cycles,calendar:.current)
             if pending.count > 1 && pending.contains(where:{ p in store.book.shifts.contains { $0.job == p.job && $0.start == p.start && $0.end == p.end } }) { throw Fault.duplicate }

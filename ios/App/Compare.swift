@@ -19,7 +19,7 @@ struct Slips: View {
                     Button(t("add_payslip")) {
                         let used = store.book.history.contains { Calendar.current.isDate($0.date,equalTo:.now,toGranularity:.month) && $0.estimate.period != e.period }
                         if used && !access.active { premium = true } else { edit = true }
-                    }.disabled(e.trail.isEmpty).accessibilityIdentifier("compare")
+                    }.disabled(e.trail.isEmpty && e.salary == nil).accessibilityIdentifier("compare")
                 }
             }
             Section(t("review_comparisons")) {
@@ -48,6 +48,11 @@ extension Period {
 struct Trail: View {
     let estimate: Estimate
     var body: some View {
+        if let salary = estimate.salary {
+            LabeledContent(t("salary_base"),value:estimate.job.money(salary.base))
+            Text(t("salary_scope_note"))
+            Text(salary.notes)
+        }
         ForEach(estimate.warnings,id:\.self) { Text(t($0)).foregroundStyle(.orange) }
         DisclosureGroup(t("calculation_trail")) {
             ForEach(estimate.trail,id:\.shift.id) { line in
@@ -59,7 +64,7 @@ struct Trail: View {
                     Text(t("regular_hours") + " · \(s.payable - s.extra) min × " + estimate.job.money(s.rate) + " / 60")
                     Text(t("overtime_pay") + " · \(s.extra) min × \(s.factor) × " + estimate.job.money(s.rate) + " / 60")
                     if let flat = s.fixedPay { Text(t("fixed_shift_payment") + " " + estimate.job.money(flat)) }
-                    Text(t("allowances") + " · \(s.fixed) + \(s.hourly) × \(s.payable) / 60")
+                    Text(t("allowances") + " · \(s.fixed) + \(s.hourly) × \(line.eligibleMinutes ?? s.payable) / 60")
                     ForEach(Field.parts,id:\.self) { key in
                         LabeledContent(t(key),value:key.display(line.values[key],estimate.job))
                     }
@@ -179,6 +184,7 @@ struct Evidence: View {
                 Text(item.estimate.job.money(item.differences[.gross])).font(.largeTitle.bold()).accessibilityIdentifier("grossDelta")
                 Text(t("difference_direction"))
                 Text(t("review_guidance")).foregroundStyle(.secondary)
+                Text(t("no_tax_estimate")).font(.footnote)
                 ForEach(item.findings,id:\.self) { Text(t($0)) }
                 if let n = item.residual { LabeledContent(t("unexplained"),value:item.estimate.job.money(n)) }
             }
@@ -208,7 +214,7 @@ struct Evidence: View {
         }.navigationTitle(t("comparison_report")).navigationBarTitleDisplayMode(.inline)
         .onAppear { if enquiry.isEmpty { enquiry = item.draft } }
         .sheet(isPresented:$revision) {
-            if let estimate = try? Estimate(item.estimate.job,item.estimate.period,store.book.shifts) { Review(estimate:estimate) }
+            if let estimate = try? Estimate(item.estimate.job,item.estimate.period,store.book.shifts,salary:store.book.salaries?.first { $0.period == item.estimate.period }) { Review(estimate:estimate) }
         }
     }
 }

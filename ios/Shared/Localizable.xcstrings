@@ -859,6 +859,149 @@
     }
    }
   },
+  "allowance_include_ot": {
+   "extractionState": "manual",
+   "localizations": {
+    "en": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Apply enhancements to overtime minutes"
+     }
+    },
+    "en-GB": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Apply enhancements to overtime minutes"
+     }
+    },
+    "en-US": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Apply enhancements to overtime minutes"
+     }
+    },
+    "en-AU": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Apply enhancements to overtime minutes"
+     }
+    },
+    "es-ES": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Aplicar complementos a los minutos de horas extra"
+     }
+    },
+    "es-419": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Aplicar complementos a los minutos de horas extra"
+     }
+    },
+    "fr-FR": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Appliquer les majorations aux minutes supplémentaires"
+     }
+    },
+    "fr-CA": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Appliquer les majorations aux minutes supplémentaires"
+     }
+    },
+    "de-DE": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Zulagen auch auf Überstundenminuten anwenden"
+     }
+    },
+    "it-IT": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Applica maggiorazioni ai minuti di straordinario"
+     }
+    },
+    "pt-BR": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Aplicar adicionais aos minutos de horas extras"
+     }
+    },
+    "pt-PT": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Aplicar suplementos aos minutos de horas extraordinárias"
+     }
+    },
+    "nl-NL": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Toeslagen op overwerkminuten toepassen"
+     }
+    },
+    "pl-PL": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Stosuj dodatki do minut nadgodzin"
+     }
+    },
+    "sv-SE": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Tillämpa tillägg på övertidsminuter"
+     }
+    },
+    "ja-JP": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "時間外勤務の分数にも手当を適用"
+     }
+    },
+    "hi-IN": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "अतिरिक्त समय के मिनटों पर सुधार लागू करें"
+     }
+    },
+    "ar": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "تطبيق التحسينات إلى دقائق الزمن الزائد"
+     }
+    },
+    "tr-TR": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Süreç süresi dakikalar için yükseltmeler uygulayın"
+     }
+    },
+    "id-ID": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Menggunakan peningkatan pada waktu berlebihan menit"
+     }
+    },
+    "ko": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "추가 시간 분에 향상된 응용 프로그램"
+     }
+    },
+    "zh-Hans": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "将增强应用到超时分钟"
+     }
+    },
+    "zh-Hant": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "將增強應用到超時分鐘"
+     }
+    }
+   }
+  },
   "allowances": {
    "extractionState": "manual",
    "localizations": {
@@ -998,6 +1141,149 @@
      "stringUnit": {
       "state": "translated",
       "value": "津貼"
+     }
+    }
+   }
+  },
+  "annual_salary": {
+   "extractionState": "manual",
+   "localizations": {
+    "en": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Annual gross salary · optional"
+     }
+    },
+    "en-GB": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Annual gross salary · optional"
+     }
+    },
+    "en-US": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Annual gross salary · optional"
+     }
+    },
+    "en-AU": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Annual gross salary · optional"
+     }
+    },
+    "es-ES": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Salario bruto anual · opcional"
+     }
+    },
+    "es-419": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Salario bruto anual · opcional"
+     }
+    },
+    "fr-FR": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Salaire brut annuel · facultatif"
+     }
+    },
+    "fr-CA": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Salaire brut annuel · facultatif"
+     }
+    },
+    "de-DE": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Jährliches Bruttogehalt · optional"
+     }
+    },
+    "it-IT": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Stipendio lordo annuo · facoltativo"
+     }
+    },
+    "pt-BR": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Salário bruto anual · opcional"
+     }
+    },
+    "pt-PT": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Salário bruto anual · opcional"
+     }
+    },
+    "nl-NL": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Bruto jaarsalaris · optioneel"
+     }
+    },
+    "pl-PL": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Roczna pensja brutto · opcjonalnie"
+     }
+    },
+    "sv-SE": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Årslön före skatt · valfritt"
+     }
+    },
+    "ja-JP": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "年額の固定給・控除前・任意"
+     }
+    },
+    "hi-IN": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "वार्षिक वेतन - वैकल्पिक"
+     }
+    },
+    "ar": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "الأجور السنوية الإجمالية · الاختيارية"
+     }
+    },
+    "tr-TR": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Yıllık Gümüş Maaş · Seçmeli"
+     }
+    },
+    "id-ID": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Gaji tahunan (Gross Salary) Optional"
+     }
+    },
+    "ko": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "매년 임금 : 선택적"
+     }
+    },
+    "zh-Hans": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "年度 全额工资 · 可选"
+     }
+    },
+    "zh-Hant": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "年度 全額工資 · 可選"
      }
     }
    }
@@ -3004,6 +3290,149 @@
     }
    }
   },
+  "calculate_salary": {
+   "extractionState": "manual",
+   "localizations": {
+    "en": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Calculate period base"
+     }
+    },
+    "en-GB": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Calculate period base"
+     }
+    },
+    "en-US": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Calculate period base"
+     }
+    },
+    "en-AU": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Calculate period base"
+     }
+    },
+    "es-ES": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Calcular base del período"
+     }
+    },
+    "es-419": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Calcular base del período"
+     }
+    },
+    "fr-FR": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Calculer la base de la période"
+     }
+    },
+    "fr-CA": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Calculer la base de la période"
+     }
+    },
+    "de-DE": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Grundbetrag des Zeitraums berechnen"
+     }
+    },
+    "it-IT": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Calcola base del periodo"
+     }
+    },
+    "pt-BR": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Calcular base do período"
+     }
+    },
+    "pt-PT": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Calcular base do período"
+     }
+    },
+    "nl-NL": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Basisbedrag voor periode berekenen"
+     }
+    },
+    "pl-PL": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Oblicz podstawę za okres"
+     }
+    },
+    "sv-SE": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Beräkna periodens grundbelopp"
+     }
+    },
+    "ja-JP": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "期間の基本額を計算"
+     }
+    },
+    "hi-IN": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "समय आधार का गणना"
+     }
+    },
+    "ar": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "قاعدة مدة الحساب"
+     }
+    },
+    "tr-TR": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Tarih bazı hesaplaması"
+     }
+    },
+    "id-ID": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Berdasarkan kalkulasi periode"
+     }
+    },
+    "ko": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "계산 기간 기초"
+     }
+    },
+    "zh-Hans": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "计算时间基础"
+     }
+    },
+    "zh-Hant": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "計算時間基礎"
+     }
+    }
+   }
+  },
   "calculation_trail": {
    "extractionState": "manual",
    "localizations": {
@@ -5002,6 +5431,149 @@
      "stringUnit": {
       "state": "translated",
       "value": "此永久刪除僱主、轉換、 payslip 審查、時間記錄和加密附件。"
+     }
+    }
+   }
+  },
+  "delete_salary": {
+   "extractionState": "manual",
+   "localizations": {
+    "en": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Delete this salary period?"
+     }
+    },
+    "en-GB": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Delete this salary period?"
+     }
+    },
+    "en-US": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Delete this salary period?"
+     }
+    },
+    "en-AU": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Delete this salary period?"
+     }
+    },
+    "es-ES": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "¿Eliminar este período salarial?"
+     }
+    },
+    "es-419": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "¿Eliminar este período salarial?"
+     }
+    },
+    "fr-FR": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Supprimer cette période de salaire ?"
+     }
+    },
+    "fr-CA": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Supprimer cette période de salaire ?"
+     }
+    },
+    "de-DE": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Diesen Gehaltszeitraum löschen?"
+     }
+    },
+    "it-IT": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Eliminare questo periodo di stipendio?"
+     }
+    },
+    "pt-BR": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Excluir este período salarial?"
+     }
+    },
+    "pt-PT": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Eliminar este período salarial?"
+     }
+    },
+    "nl-NL": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Deze salarisperiode verwijderen?"
+     }
+    },
+    "pl-PL": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Usunąć ten okres pensji?"
+     }
+    },
+    "sv-SE": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Radera denna löneperiod?"
+     }
+    },
+    "ja-JP": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "この固定給の期間を削除しますか？"
+     }
+    },
+    "hi-IN": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "इस वेतन अवधि को समाप्त कर दें?"
+     }
+    },
+    "ar": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "هل تريد إلغاء هذه الفترة؟"
+     }
+    },
+    "tr-TR": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Bu ücret süresini kaldırır mısınız?"
+     }
+    },
+    "id-ID": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Apakah Anda menghapus periode upah ini?"
+     }
+    },
+    "ko": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "이 임금 기간을 삭제하십니까?"
+     }
+    },
+    "zh-Hans": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "取消此薪水期?"
+     }
+    },
+    "zh-Hant": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "取消此薪水期?"
      }
     }
    }
@@ -11298,6 +11870,292 @@
     }
    }
   },
+  "night_window_end": {
+   "extractionState": "manual",
+   "localizations": {
+    "en": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Enhancement window end · optional HH:MM"
+     }
+    },
+    "en-GB": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Enhancement window end · optional HH:MM"
+     }
+    },
+    "en-US": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Enhancement window end · optional HH:MM"
+     }
+    },
+    "en-AU": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Enhancement window end · optional HH:MM"
+     }
+    },
+    "es-ES": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Fin de franja del complemento · opcional HH:MM"
+     }
+    },
+    "es-419": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Fin de franja del complemento · opcional HH:MM"
+     }
+    },
+    "fr-FR": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Fin de plage de majoration · facultative HH:MM"
+     }
+    },
+    "fr-CA": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Fin de plage de majoration · facultative HH:MM"
+     }
+    },
+    "de-DE": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Ende des Zulagenfensters · optional HH:MM"
+     }
+    },
+    "it-IT": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Fine fascia di maggiorazione · facoltativa HH:MM"
+     }
+    },
+    "pt-BR": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Fim da faixa do adicional · opcional HH:MM"
+     }
+    },
+    "pt-PT": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Fim da faixa do suplemento · opcional HH:MM"
+     }
+    },
+    "nl-NL": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Einde toeslagvenster · optioneel HH:MM"
+     }
+    },
+    "pl-PL": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Koniec przedziału dodatku · opcjonalnie HH:MM"
+     }
+    },
+    "sv-SE": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Tilläggsfönstrets slut · valfritt HH:MM"
+     }
+    },
+    "ja-JP": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "手当の対象時間帯の終了・任意・HH:MM"
+     }
+    },
+    "hi-IN": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "विंडो के अंत में सुधार · वैकल्पिक HH:MM"
+     }
+    },
+    "ar": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "تحسين نهاية النافذة · اختياري HH:MM"
+     }
+    },
+    "tr-TR": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Geliştirme pencere son · seçmeli HH:MM"
+     }
+    },
+    "id-ID": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Peningkatan jendela akhir · opsi HH:MM"
+     }
+    },
+    "ko": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "개선 창 끝 · 선택 HH:MM"
+     }
+    },
+    "zh-Hans": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "改进窗口终端 · 可选 HH:MM"
+     }
+    },
+    "zh-Hant": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "改進窗口終端 · 可選 HH:MM"
+     }
+    }
+   }
+  },
+  "night_window_start": {
+   "extractionState": "manual",
+   "localizations": {
+    "en": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Enhancement window start · optional HH:MM"
+     }
+    },
+    "en-GB": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Enhancement window start · optional HH:MM"
+     }
+    },
+    "en-US": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Enhancement window start · optional HH:MM"
+     }
+    },
+    "en-AU": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Enhancement window start · optional HH:MM"
+     }
+    },
+    "es-ES": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Inicio de franja del complemento · opcional HH:MM"
+     }
+    },
+    "es-419": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Inicio de franja del complemento · opcional HH:MM"
+     }
+    },
+    "fr-FR": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Début de plage de majoration · facultatif HH:MM"
+     }
+    },
+    "fr-CA": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Début de plage de majoration · facultatif HH:MM"
+     }
+    },
+    "de-DE": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Beginn des Zulagenfensters · optional HH:MM"
+     }
+    },
+    "it-IT": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Inizio fascia di maggiorazione · facoltativo HH:MM"
+     }
+    },
+    "pt-BR": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Início da faixa do adicional · opcional HH:MM"
+     }
+    },
+    "pt-PT": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Início da faixa do suplemento · opcional HH:MM"
+     }
+    },
+    "nl-NL": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Begin toeslagvenster · optioneel HH:MM"
+     }
+    },
+    "pl-PL": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Początek przedziału dodatku · opcjonalnie HH:MM"
+     }
+    },
+    "sv-SE": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Tilläggsfönstrets början · valfritt HH:MM"
+     }
+    },
+    "ja-JP": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "手当の対象時間帯の開始・任意・HH:MM"
+     }
+    },
+    "hi-IN": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "सुधार विंडो प्रारंभ · वैकल्पिक HH:MM"
+     }
+    },
+    "ar": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "بدء نافذة التحسين · اختياري HH:MM"
+     }
+    },
+    "tr-TR": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Geliştirme penceresi başlangıç · seçmeli HH:MM"
+     }
+    },
+    "id-ID": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Meningkatkan jendela mulai · opsi HH:MM"
+     }
+    },
+    "ko": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "개선 창 시작 · 선택 HH:MM"
+     }
+    },
+    "zh-Hans": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "改进窗口启动 · 可选 HH:MM"
+     }
+    },
+    "zh-Hant": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "改進窗口啓動 · 可選 HH:MM"
+     }
+    }
+   }
+  },
   "no_completed_work": {
    "extractionState": "manual",
    "localizations": {
@@ -11866,6 +12724,149 @@
      "stringUnit": {
       "state": "translated",
       "value": "您的第一次比較開始於您的記錄. 添加完成的轉換,然後從您的 payslip 中輸入數字。"
+     }
+    }
+   }
+  },
+  "no_tax_estimate": {
+   "extractionState": "manual",
+   "localizations": {
+    "en": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Deductions and net pay are recorded figures only. No tax, legal entitlement or take-home-pay estimate is calculated."
+     }
+    },
+    "en-GB": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Deductions and net pay are recorded figures only. No tax, legal entitlement or take-home-pay estimate is calculated."
+     }
+    },
+    "en-US": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Deductions and net pay are recorded figures only. No tax, legal entitlement or take-home-pay estimate is calculated."
+     }
+    },
+    "en-AU": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Deductions and net pay are recorded figures only. No tax, legal entitlement or take-home-pay estimate is calculated."
+     }
+    },
+    "es-ES": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Las deducciones y el neto son solo datos registrados. No se calculan impuestos, derechos legales ni estimaciones del salario neto."
+     }
+    },
+    "es-419": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Las deducciones y el neto son solo datos registrados. No se calculan impuestos, derechos legales ni estimaciones del salario neto."
+     }
+    },
+    "fr-FR": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Les retenues et le net sont uniquement des valeurs saisies. Aucun impôt, droit légal ni montant net à verser n’est calculé."
+     }
+    },
+    "fr-CA": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Les retenues et le net sont uniquement des valeurs saisies. Aucun impôt, droit légal ni montant net à verser n’est calculé."
+     }
+    },
+    "de-DE": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Abzüge und Netto sind ausschließlich erfasste Werte. Steuern, rechtliche Ansprüche oder ein Nettoauszahlungsbetrag werden nicht berechnet."
+     }
+    },
+    "it-IT": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Trattenute e netto sono solo dati registrati. Non vengono calcolate imposte, spettanze legali o stime del netto."
+     }
+    },
+    "pt-BR": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Descontos e líquido são apenas valores registrados. Não são calculados impostos, direitos legais nem estimativas do líquido a receber."
+     }
+    },
+    "pt-PT": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Descontos e líquido são apenas valores registados. Não são calculados impostos, direitos legais nem estimativas do líquido a receber."
+     }
+    },
+    "nl-NL": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Inhoudingen en nettoloon zijn alleen vastgelegde cijfers. Belastingen, wettelijke aanspraken en verwacht nettoloon worden niet berekend."
+     }
+    },
+    "pl-PL": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Potrącenia i netto to wyłącznie zapisane dane. Aplikacja nie oblicza podatków, uprawnień prawnych ani prognoz wypłaty netto."
+     }
+    },
+    "sv-SE": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Avdrag och nettolön är endast registrerade uppgifter. Skatt, rättsliga anspråk eller beräknad nettoutbetalning räknas inte ut."
+     }
+    },
+    "ja-JP": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "控除と手取り額は、入力された数値のみを表示します。税額、法的な受給権、手取り額の見積もりは計算しません。"
+     }
+    },
+    "hi-IN": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "छूट और शुद्ध भुगतान केवल रिकॉर्ड किए गए आंकड़े हैं. कोई कर, कानूनी योग्यता या ले-होम-भुगतान अनुमान गणना नहीं की जाती है."
+     }
+    },
+    "ar": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "الخصومات والراتب الصافي هي الأرقام المسجلة فقط.لا يتم حساب أي ضريبة أو حق قانوني أو تقدير دفع المنزل."
+     }
+    },
+    "tr-TR": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Vergi ve net ücretler sadece kayıtlı rakamlardır.Hiçbir vergi, yasal hak veya evden alınan ücret tahmini hesaplanmaz."
+     }
+    },
+    "id-ID": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Pengeluaran dan upah bersih hanya angka yang tercatat.Tidak ada pajak, hak hukum atau anggaran upah take-home dikira."
+     }
+    },
+    "ko": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "추출 및 순수 지불은 기록된 숫자만입니다.세금, 법적 권한 또는 가정 지불 추정치가 계산되지 않습니다."
+     }
+    },
+    "zh-Hans": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "退款和净工资仅是记录的数字,没有税收、法律权利或收费估计计算。"
+     }
+    },
+    "zh-Hant": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "退款和淨工資僅是記錄的數字,沒有稅收、法律權利或收費估計計算。"
      }
     }
    }
@@ -15588,6 +16589,1150 @@
     }
    }
   },
+  "salary_adjustment_note": {
+   "extractionState": "manual",
+   "localizations": {
+    "en": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Salary adjustment explanation / notes"
+     }
+    },
+    "en-GB": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Salary adjustment explanation / notes"
+     }
+    },
+    "en-US": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Salary adjustment explanation / notes"
+     }
+    },
+    "en-AU": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Salary adjustment explanation / notes"
+     }
+    },
+    "es-ES": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Explicación del ajuste salarial / notas"
+     }
+    },
+    "es-419": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Explicación del ajuste salarial / notas"
+     }
+    },
+    "fr-FR": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Explication de l’ajustement salarial / notes"
+     }
+    },
+    "fr-CA": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Explication de l’ajustement salarial / notes"
+     }
+    },
+    "de-DE": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Begründung der Gehaltskorrektur / Notizen"
+     }
+    },
+    "it-IT": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Motivo della rettifica dello stipendio / note"
+     }
+    },
+    "pt-BR": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Explicação do ajuste salarial / notas"
+     }
+    },
+    "pt-PT": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Explicação do ajuste salarial / notas"
+     }
+    },
+    "nl-NL": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Toelichting salarisaanpassing / notities"
+     }
+    },
+    "pl-PL": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Wyjaśnienie korekty pensji / notatki"
+     }
+    },
+    "sv-SE": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Förklaring till lönejustering / anteckningar"
+     }
+    },
+    "ja-JP": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "固定給の調整理由・メモ"
+     }
+    },
+    "hi-IN": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "भुगतान अनुकूलन स्पष्टीकरण / नोट्स"
+     }
+    },
+    "ar": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "شرح التعديلات الأجور / ملاحظات"
+     }
+    },
+    "tr-TR": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Maaş Değiştirme Açıklaması / Notlar"
+     }
+    },
+    "id-ID": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Penjelasan Penyesuaian Gaji / Notes"
+     }
+    },
+    "ko": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "월급 조정 설명 / 노트"
+     }
+    },
+    "zh-Hans": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "工资调整解释 / 笔记"
+     }
+    },
+    "zh-Hant": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "工資調整解釋 / 筆記"
+     }
+    }
+   }
+  },
+  "salary_base": {
+   "extractionState": "manual",
+   "localizations": {
+    "en": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Gross salary base for this period"
+     }
+    },
+    "en-GB": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Gross salary base for this period"
+     }
+    },
+    "en-US": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Gross salary base for this period"
+     }
+    },
+    "en-AU": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Gross salary base for this period"
+     }
+    },
+    "es-ES": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Salario bruto base de este período"
+     }
+    },
+    "es-419": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Salario bruto base de este período"
+     }
+    },
+    "fr-FR": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Salaire brut de base de cette période"
+     }
+    },
+    "fr-CA": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Salaire brut de base de cette période"
+     }
+    },
+    "de-DE": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Bruttogrundgehalt für diesen Zeitraum"
+     }
+    },
+    "it-IT": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Stipendio lordo base per questo periodo"
+     }
+    },
+    "pt-BR": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Salário-base bruto deste período"
+     }
+    },
+    "pt-PT": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Salário base bruto deste período"
+     }
+    },
+    "nl-NL": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Bruto basissalaris voor deze periode"
+     }
+    },
+    "pl-PL": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Podstawowa pensja brutto za ten okres"
+     }
+    },
+    "sv-SE": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Bruttogrundlön för perioden"
+     }
+    },
+    "ja-JP": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "この期間の固定給の基本額・控除前"
+     }
+    },
+    "hi-IN": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "इस अवधि के लिए कुल मजदूरी"
+     }
+    },
+    "ar": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "قاعدة الأجور الإجمالية لهذا الفترة"
+     }
+    },
+    "tr-TR": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Bu dönem için toplam ücret"
+     }
+    },
+    "id-ID": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Bagian GDP untuk periode ini"
+     }
+    },
+    "ko": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "이 기간 동안의 총 임금 기준"
+     }
+    },
+    "zh-Hans": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "此期间的总工资"
+     }
+    },
+    "zh-Hant": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "此期間的總工資"
+     }
+    }
+   }
+  },
+  "salary_calculator_note": {
+   "extractionState": "manual",
+   "localizations": {
+    "en": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Annual salary divided by your entered payment count is a preparation aid. Confirm your contractual amount. Enter an explanation when adjusting it, including partial periods. No automatic proration is applied."
+     }
+    },
+    "en-GB": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Annual salary divided by your entered payment count is a preparation aid. Confirm your contractual amount. Enter an explanation when adjusting it, including partial periods. No automatic proration is applied."
+     }
+    },
+    "en-US": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Annual salary divided by your entered payment count is a preparation aid. Confirm your contractual amount. Enter an explanation when adjusting it, including partial periods. No automatic proration is applied."
+     }
+    },
+    "en-AU": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Annual salary divided by your entered payment count is a preparation aid. Confirm your contractual amount. Enter an explanation when adjusting it, including partial periods. No automatic proration is applied."
+     }
+    },
+    "es-ES": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "El salario anual dividido entre los pagos introducidos es solo una ayuda. Confirma el importe contractual. Explica los ajustes, también para períodos parciales. No se aplica prorrateo automático."
+     }
+    },
+    "es-419": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "El salario anual dividido entre los pagos introducidos es solo una ayuda. Confirma el importe contractual. Explica los ajustes, también para períodos parciales. No se aplica prorrateo automático."
+     }
+    },
+    "fr-FR": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Le salaire annuel divisé par le nombre de versements saisi est une aide à la préparation. Confirmez le montant contractuel. Expliquez les ajustements, même pour une période partielle. Aucun prorata automatique n’est appliqué."
+     }
+    },
+    "fr-CA": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Le salaire annuel divisé par le nombre de versements saisi est une aide à la préparation. Confirmez le montant contractuel. Expliquez les ajustements, même pour une période partielle. Aucun prorata automatique n’est appliqué."
+     }
+    },
+    "de-DE": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Jahresgehalt geteilt durch die eingegebene Zahlungsanzahl ist nur eine Vorbereitungshilfe. Bestätige den Vertragsbetrag. Begründe Änderungen, auch für Teilzeiträume. Es erfolgt keine automatische anteilige Berechnung."
+     }
+    },
+    "it-IT": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Lo stipendio annuo diviso per i pagamenti inseriti è solo un aiuto. Conferma l’importo contrattuale. Spiega le modifiche, anche per periodi parziali. Non si applica alcun riproporzionamento automatico."
+     }
+    },
+    "pt-BR": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "O salário anual dividido pelo número de pagamentos informado é apenas uma ajuda. Confirme o valor contratual. Explique ajustes, inclusive períodos parciais. Não há cálculo proporcional automático."
+     }
+    },
+    "pt-PT": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "O salário anual dividido pelo número de pagamentos indicado é apenas uma ajuda. Confirme o valor contratual. Explique os ajustes, incluindo períodos parciais. Não há cálculo proporcional automático."
+     }
+    },
+    "nl-NL": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Jaarsalaris gedeeld door het ingevoerde aantal betalingen is alleen een hulpmiddel. Bevestig je contractbedrag. Licht aanpassingen toe, ook voor deelperioden. Er is geen automatische evenredige berekening."
+     }
+    },
+    "pl-PL": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Roczna pensja podzielona przez wpisaną liczbę wypłat to tylko pomoc. Potwierdź kwotę z umowy. Wyjaśnij korekty, także za część okresu. Nie stosuje się automatycznego naliczania proporcjonalnego."
+     }
+    },
+    "sv-SE": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Årslön delad med angivet antal utbetalningar är bara ett hjälpmedel. Bekräfta avtalsbeloppet. Förklara justeringar, även delperioder. Ingen automatisk proportionering görs."
+     }
+    },
+    "ja-JP": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "年額を入力した年間支払回数で割る計算は、準備のための補助です。契約上の金額を確認してください。一部期間を含め、金額を調整する場合は理由を記入します。自動の日割りや比例配分は行いません。"
+     }
+    },
+    "hi-IN": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "आपके दर्ज भुगतान खाते द्वारा विभाजित वार्षिक वेतन एक तैयारी सहायता है. अनुबंध राशि की पुष्टि करें. इसे समायोजित करते समय एक स्पष्टीकरण दर्ज करें, जिसमें भाग अवधि भी शामिल है. कोई स्वचालित प्रगति लागू नहीं होती है."
+     }
+    },
+    "ar": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "الراتب السنوي المشترك مع حساب الدفع الذي أدخلته هو مساعدة التحضيرية. تأكيد المبلغ العقدي الخاص بك. أدخل تفسير عند تعديلها، بما في ذلك فترات جزئية. لا يتم تطبيق أي تمديد تلقائي."
+     }
+    },
+    "tr-TR": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Yıllık ücret, girilen ödeme sayınızla bölünmüş bir hazırlık yardımıdır. sözleşme miktarınızı doğrulayın. ayarlandığınızda, kısmi dönemler de dahil olmak üzere bir açıklama girin. otomatik tahsilat uygulanmaz."
+     }
+    },
+    "id-ID": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Gaji tahunan dibagi dengan jumlah pembayaran yang Anda masukkan adalah bantuan persiapan. mengkonfirmasi jumlah kontrak Anda. masukkan penjelasan saat menyesuaikannya, termasuk periode parsial. tidak ada prorasi otomatis yang berlaku."
+     }
+    },
+    "ko": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "입금된 지불 계산에 의해 분할된 연간 급여는 준비 지원입니다. 계약 금액을 확인합니다. 조정할 때 설명을 입력합니다. 부분 기간을 포함합니다. 자동 연장은 적용되지 않습니다."
+     }
+    },
+    "zh-Hans": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "根据您的输入支付账单分为年度工资,是准备援助,确认您的合同金额,在调整时输入解释,包括部分期限,没有自动延迟。"
+     }
+    },
+    "zh-Hant": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "根據您的輸入支付賬單分爲年度工資,是準備援助,確認您的合同金額,在調整時輸入解釋,包括部分期限,沒有自動延遲。"
+     }
+    }
+   }
+  },
+  "salary_confirmed": {
+   "extractionState": "manual",
+   "localizations": {
+    "en": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Salary amount confirmed by you"
+     }
+    },
+    "en-GB": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Salary amount confirmed by you"
+     }
+    },
+    "en-US": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Salary amount confirmed by you"
+     }
+    },
+    "en-AU": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Salary amount confirmed by you"
+     }
+    },
+    "es-ES": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Importe salarial confirmado por ti"
+     }
+    },
+    "es-419": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Importe salarial confirmado por ti"
+     }
+    },
+    "fr-FR": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Montant du salaire confirmé par vous"
+     }
+    },
+    "fr-CA": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Montant du salaire confirmé par vous"
+     }
+    },
+    "de-DE": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Gehaltsbetrag von dir bestätigt"
+     }
+    },
+    "it-IT": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Importo dello stipendio confermato da te"
+     }
+    },
+    "pt-BR": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Valor do salário confirmado por você"
+     }
+    },
+    "pt-PT": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Valor do salário confirmado por si"
+     }
+    },
+    "nl-NL": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Salarisbedrag door jou bevestigd"
+     }
+    },
+    "pl-PL": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Kwota pensji potwierdzona przez Ciebie"
+     }
+    },
+    "sv-SE": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Lönebelopp bekräftat av dig"
+     }
+    },
+    "ja-JP": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "固定給の金額を確認済み"
+     }
+    },
+    "hi-IN": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "आपके द्वारा पुष्टि की गई मजदूरी"
+     }
+    },
+    "ar": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "مبلغ الراتب الذي أكدته لك"
+     }
+    },
+    "tr-TR": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Sizin tarafından onaylanan ücret miktarı"
+     }
+    },
+    "id-ID": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Jumlah gaji yang disahkan oleh Anda"
+     }
+    },
+    "ko": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "당신이 확인한 급여"
+     }
+    },
+    "zh-Hans": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "您确认的工资"
+     }
+    },
+    "zh-Hant": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "您確認的工資"
+     }
+    }
+   }
+  },
+  "salary_extras": {
+   "extractionState": "manual",
+   "localizations": {
+    "en": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Add recorded overtime and allowances above salary"
+     }
+    },
+    "en-GB": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Add recorded overtime and allowances above salary"
+     }
+    },
+    "en-US": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Add recorded overtime and allowances above salary"
+     }
+    },
+    "en-AU": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Add recorded overtime and allowances above salary"
+     }
+    },
+    "es-ES": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Añadir horas extra y complementos registrados al salario"
+     }
+    },
+    "es-419": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Añadir horas extra y complementos registrados al salario"
+     }
+    },
+    "fr-FR": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Ajouter les heures supplémentaires et primes au salaire"
+     }
+    },
+    "fr-CA": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Ajouter les heures supplémentaires et primes au salaire"
+     }
+    },
+    "de-DE": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Erfasste Überstunden und Zulagen zusätzlich zum Gehalt"
+     }
+    },
+    "it-IT": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Aggiungi straordinari e indennità registrati allo stipendio"
+     }
+    },
+    "pt-BR": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Adicionar horas extras e adicionais registrados ao salário"
+     }
+    },
+    "pt-PT": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Adicionar horas extraordinárias e suplementos registados ao salário"
+     }
+    },
+    "nl-NL": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Vastgelegd overwerk en toeslagen boven op salaris"
+     }
+    },
+    "pl-PL": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Dodaj zapisane nadgodziny i dodatki ponad pensję"
+     }
+    },
+    "sv-SE": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Lägg till registrerad övertid och tillägg utöver fast lön"
+     }
+    },
+    "ja-JP": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "記録済みの時間外勤務と手当を固定給に加算"
+     }
+    },
+    "hi-IN": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "रिकॉर्ड अतिरिक्त समय और वेतन से ऊपर अनुदान जोड़ें"
+     }
+    },
+    "ar": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "إضافة ساعات الزمن الزائد المسجلة والمنح أعلى من الراتب"
+     }
+    },
+    "tr-TR": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "* Rekorlu aşırı zaman ve ücretin üstünde ücretler ekleyin"
+     }
+    },
+    "id-ID": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Menambahkan overtime dan subsidi di atas gaji"
+     }
+    },
+    "ko": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "기록된 과도한 시간과 급여를 추가"
+     }
+    },
+    "zh-Hans": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "添加记录过时和补贴超过工资"
+     }
+    },
+    "zh-Hant": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "添加記錄過時和補貼超過工資"
+     }
+    }
+   }
+  },
+  "salary_payment_count": {
+   "extractionState": "manual",
+   "localizations": {
+    "en": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Contractual payments per year"
+     }
+    },
+    "en-GB": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Contractual payments per year"
+     }
+    },
+    "en-US": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Contractual payments per year"
+     }
+    },
+    "en-AU": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Contractual payments per year"
+     }
+    },
+    "es-ES": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Pagos contractuales por año"
+     }
+    },
+    "es-419": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Pagos contractuales por año"
+     }
+    },
+    "fr-FR": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Nombre de versements contractuels par an"
+     }
+    },
+    "fr-CA": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Nombre de versements contractuels par an"
+     }
+    },
+    "de-DE": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Vertragliche Zahlungen pro Jahr"
+     }
+    },
+    "it-IT": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Pagamenti contrattuali all’anno"
+     }
+    },
+    "pt-BR": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Pagamentos contratuais por ano"
+     }
+    },
+    "pt-PT": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Pagamentos contratuais por ano"
+     }
+    },
+    "nl-NL": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Contractuele betalingen per jaar"
+     }
+    },
+    "pl-PL": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Liczba wypłat rocznie według umowy"
+     }
+    },
+    "sv-SE": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Avtalat antal utbetalningar per år"
+     }
+    },
+    "ja-JP": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "契約上の年間支払回数"
+     }
+    },
+    "hi-IN": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "अनुबंध भुगतान प्रति वर्ष"
+     }
+    },
+    "ar": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "المدفوعات التعاقدية سنوياً"
+     }
+    },
+    "tr-TR": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Sözleşmeli ücretler yılda"
+     }
+    },
+    "id-ID": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Pembayaran kontrak per tahun"
+     }
+    },
+    "ko": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "계약금 매년 지급"
+     }
+    },
+    "zh-Hans": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "合同年度支付"
+     }
+    },
+    "zh-Hant": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "合同年度支付"
+     }
+    }
+   }
+  },
+  "salary_scope_note": {
+   "extractionState": "manual",
+   "localizations": {
+    "en": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Salary replaces hourly and fixed-shift base pay for this exact period. Working hours remain separate. No tax, leave deduction or partial-period entitlement is inferred."
+     }
+    },
+    "en-GB": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Salary replaces hourly and fixed-shift base pay for this exact period. Working hours remain separate. No tax, leave deduction or partial-period entitlement is inferred."
+     }
+    },
+    "en-US": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Salary replaces hourly and fixed-shift base pay for this exact period. Working hours remain separate. No tax, leave deduction or partial-period entitlement is inferred."
+     }
+    },
+    "en-AU": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Salary replaces hourly and fixed-shift base pay for this exact period. Working hours remain separate. No tax, leave deduction or partial-period entitlement is inferred."
+     }
+    },
+    "es-ES": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "El salario sustituye la base por horas y los pagos fijos por turno para este período exacto. Las horas se mantienen separadas. No se calculan impuestos, descuentos por permisos ni derechos de períodos parciales."
+     }
+    },
+    "es-419": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "El salario sustituye la base por horas y los pagos fijos por turno para este período exacto. Las horas se mantienen separadas. No se calculan impuestos, descuentos por permisos ni derechos de períodos parciales."
+     }
+    },
+    "fr-FR": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Le salaire remplace la base horaire et les forfaits par poste pour cette période exacte. Les heures restent séparées. Aucun impôt, retrait pour congé ni droit pour une période partielle n’est déduit."
+     }
+    },
+    "fr-CA": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Le salaire remplace la base horaire et les forfaits par poste pour cette période exacte. Les heures restent séparées. Aucun impôt, retrait pour congé ni droit pour une période partielle n’est déduit."
+     }
+    },
+    "de-DE": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Gehalt ersetzt für genau diesen Zeitraum Stundenlohn und feste Schichtzahlungen. Arbeitsstunden bleiben separat. Steuern, Urlaubsabzüge oder Ansprüche für Teilzeiträume werden nicht ermittelt."
+     }
+    },
+    "it-IT": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Lo stipendio sostituisce la base oraria e i compensi fissi per turno per questo esatto periodo. Le ore restano separate. Non si calcolano imposte, detrazioni per ferie o spettanze per periodi parziali."
+     }
+    },
+    "pt-BR": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "O salário substitui a base por hora e os pagamentos fixos por turno neste período exato. As horas ficam separadas. Não são calculados impostos, descontos de férias nem direitos por períodos parciais."
+     }
+    },
+    "pt-PT": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "O salário substitui a base horária e os pagamentos fixos por turno neste período exato. As horas ficam separadas. Não são calculados impostos, descontos de férias nem direitos por períodos parciais."
+     }
+    },
+    "nl-NL": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Salaris vervangt uurloon en vaste dienstbedragen voor precies deze periode. Gewerkte uren blijven apart. Belastingen, verlofinhoudingen en aanspraken voor deelperioden worden niet bepaald."
+     }
+    },
+    "pl-PL": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Pensja zastępuje podstawę godzinową i stałe zapłaty za zmiany w tym dokładnym okresie. Godziny pozostają oddzielne. Podatki, potrącenia urlopowe i uprawnienia za część okresu nie są obliczane."
+     }
+    },
+    "sv-SE": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Fast lön ersätter timbaserad grundlön och fasta passbelopp för exakt denna period. Arbetstimmar hålls separata. Skatt, ledighetsavdrag eller rätt till lön för delperioder beräknas inte."
+     }
+    },
+    "ja-JP": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "固定給は、この正確な期間の時給による基本給とシフト固定報酬を置き換えます。勤務時間は別に記録します。税額、休暇による控除、期間の一部に対する給与の権利は推定しません。"
+     }
+    },
+    "hi-IN": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "वेतन इस सटीक अवधि के लिए घंटे और निश्चित-परिवर्तन आधार भुगतान को प्रतिस्थापित करता है. काम के घंटे अलग रहते हैं. कोई कर, छुट्टी छूट या अंशकालिक योग्यता समाप्त नहीं होती है."
+     }
+    },
+    "ar": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "ويستبدل الراتب الراتب الساعي والراتب الأساسي الثابت في هذه الفترة الدقيقة.يظل ساعات العمل منفصلة.لا يتم فرض ضريبة أو خصم أو حق بدوام جزئي."
+     }
+    },
+    "tr-TR": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "İş saatleri bu tam dönem için saatlik ve sabit değişken baz ücreti yerine getirir. çalışma saatleri ayrı kalır. hiçbir vergi, izin indirim veya kısmi dönem hakları alınmaz."
+     }
+    },
+    "id-ID": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Gaji menggantikan gaji jam dan tetap-perubahan dasar gaji untuk periode yang tepat ini. jam kerja tetap terpisah. tidak ada pajak, pengurangan izin atau hak-hak paruh waktu dihitung."
+     }
+    },
+    "ko": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "임금은 이 정확한 기간 동안 시간 및 고정 변경 기지 급여를 대체합니다.직장 시간은 분리되어 있습니다.세금, 휴가 할인 또는 부분 기간의 권한이 부과되지 않습니다."
+     }
+    },
+    "zh-Hans": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "工资取代了这个准确期限的每小时和固定转基薪,工作时间保持不分开,没有税收、假期退款或部分期权被征收。"
+     }
+    },
+    "zh-Hant": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "工資取代了這個準確期限的每小時和固定轉基薪,工作時間保持不分開,沒有稅收、假期退款或部分期權被徵收。"
+     }
+    }
+   }
+  },
+  "salary_workflow": {
+   "extractionState": "manual",
+   "localizations": {
+    "en": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Salary by pay period"
+     }
+    },
+    "en-GB": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Salary by pay period"
+     }
+    },
+    "en-US": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Salary by pay period"
+     }
+    },
+    "en-AU": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Salary by pay period"
+     }
+    },
+    "es-ES": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Salario por período de pago"
+     }
+    },
+    "es-419": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Salario por período de pago"
+     }
+    },
+    "fr-FR": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Salaire par période de paie"
+     }
+    },
+    "fr-CA": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Salaire par période de paie"
+     }
+    },
+    "de-DE": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Gehalt nach Abrechnungszeitraum"
+     }
+    },
+    "it-IT": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Stipendio per periodo di paga"
+     }
+    },
+    "pt-BR": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Salário por período de pagamento"
+     }
+    },
+    "pt-PT": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Salário por período de pagamento"
+     }
+    },
+    "nl-NL": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Salaris per loonperiode"
+     }
+    },
+    "pl-PL": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Pensja według okresu płacowego"
+     }
+    },
+    "sv-SE": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Månadslön per löneperiod"
+     }
+    },
+    "ja-JP": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "給与期間ごとの固定給"
+     }
+    },
+    "hi-IN": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "भुगतान अवधि के अनुसार भुगतान"
+     }
+    },
+    "ar": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "الراتب حسب فترة الدفع"
+     }
+    },
+    "tr-TR": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Ücretler Ücretli Süreç"
+     }
+    },
+    "id-ID": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Gaji dengan periode pembayaran"
+     }
+    },
+    "ko": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "월급 기간에 따라"
+     }
+    },
+    "zh-Hans": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "按付款期薪"
+     }
+    },
+    "zh-Hant": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "按付款期薪"
+     }
+    }
+   }
+  },
   "save": {
    "extractionState": "manual",
    "localizations": {
@@ -17157,6 +19302,149 @@
      "stringUnit": {
       "state": "translated",
       "value": "操作無法完成. 您的存儲記錄仍然可用. 查看可用的存儲庫,然後再試一次。"
+     }
+    }
+   }
+  },
+  "tagline": {
+   "extractionState": "manual",
+   "localizations": {
+    "en": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Know your shifts. Track your hours. Understand your pay."
+     }
+    },
+    "en-GB": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Know your shifts. Track your hours. Understand your pay."
+     }
+    },
+    "en-US": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Know your shifts. Track your hours. Understand your pay."
+     }
+    },
+    "en-AU": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Know your shifts. Track your hours. Understand your pay."
+     }
+    },
+    "es-ES": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Organiza tus turnos. Registra tus horas. Entiende tu salario."
+     }
+    },
+    "es-419": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Organiza tus turnos. Registra tus horas. Entiende tu salario."
+     }
+    },
+    "fr-FR": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Planifiez vos postes. Suivez vos heures. Comprenez votre paie."
+     }
+    },
+    "fr-CA": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Planifiez vos postes. Suivez vos heures. Comprenez votre paie."
+     }
+    },
+    "de-DE": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Schichten kennen. Stunden erfassen. Entgelt verstehen."
+     }
+    },
+    "it-IT": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Organizza i turni. Registra le ore. Comprendi la tua paga."
+     }
+    },
+    "pt-BR": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Organize seus turnos. Registre suas horas. Entenda seu pagamento."
+     }
+    },
+    "pt-PT": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Organize os seus turnos. Registe as suas horas. Compreenda o seu vencimento."
+     }
+    },
+    "nl-NL": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Ken je diensten. Registreer je uren. Begrijp je loon."
+     }
+    },
+    "pl-PL": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Planuj zmiany. Zapisuj godziny. Zrozum wynagrodzenie."
+     }
+    },
+    "sv-SE": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Planera dina pass. Registrera dina timmar. Förstå din lön."
+     }
+    },
+    "ja-JP": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "シフトを把握。時間を記録。給与を確認。"
+     }
+    },
+    "hi-IN": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "अपने घंटे का अनुसरण करें. अपने भुगतान को समझें."
+     }
+    },
+    "ar": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "تعرّف على أوقاتك، تعرّف على أوقاتك، تعرّف على أوقاتك، تعرّف على أوقاتك."
+     }
+    },
+    "tr-TR": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Girişlerinizi bilin, saatlerinizi takip edin, ücretlerinizi anlayın."
+     }
+    },
+    "id-ID": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Ketahui pergeseran Anda, ikuti jam Anda, ketahui gaji Anda."
+     }
+    },
+    "ko": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "당신의 움직임을 알아보십시오.당신의 시간을 추적하십시오.당신의 급여를 이해하십시오."
+     }
+    },
+    "zh-Hans": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "知道你的交换,跟踪你的时间,了解你的薪水。"
+     }
+    },
+    "zh-Hant": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "知道你的交換,跟蹤你的時間,瞭解你的薪水。"
      }
     }
    }

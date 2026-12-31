@@ -11,6 +11,34 @@ final class PayrollTests: XCTestCase {
     }
     func estimate(_ s: Shift) throws -> Estimate { try Estimate(job,period,[s]) }
     func compare(_ s: Shift,_ values: Values) throws -> Snapshot { try Snapshot(estimate(s),slip:period,actual:values,confirmed:true) }
+    func testSalaryReplacesHourly() throws {
+        let base = try Salary.allocation(30000,payments:12,job:job)
+        var s = shift()
+        s.overtime = 60
+        s.fixed = 25
+        for extras in [true,false] {
+            let salary = Salary(period:period,base:base,extras:extras,notes:"")
+            let e = try Estimate(job,period,[s],salary:salary)
+            XCTAssertEqual(e.totals[.gross],extras ? 2547.5 : 2500)
+            XCTAssertEqual(e.totals[.regular_hours],7)
+        }
+        XCTAssertThrowsError(try Salary.allocation(30000,payments:0,job:job))
+    }
+    func testNightWindow() throws {
+        var s = shift(12)
+        s.zone = "UTC"
+        s.window = PremiumWindow()
+        s.hourly = 2
+        XCTAssertEqual(try estimate(s).totals[.allowances],16)
+        s.unpaid = 30
+        XCTAssertThrowsError(try estimate(s))
+        s.window?.unpaidOffset = 180
+        XCTAssertEqual(try estimate(s).totals[.allowances],15)
+        s.overtime = 180
+        s.window?.includeOvertime = false
+        XCTAssertEqual(try estimate(s).totals[.allowances],13)
+        XCTAssertThrowsError(try PremiumWindow.minutes("24:00"))
+    }
     func testRegular() throws { XCTAssertEqual(try estimate(shift()).totals[.gross],120) }
     func testOvernight() throws {
         var s = shift(12)
