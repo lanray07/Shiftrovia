@@ -6,7 +6,7 @@ on:
 permissions:
   contents: read
 concurrency:
-  group: ios-${{ github.ref }}
+  group: ios-devices-${{ github.ref }}
   cancel-in-progress: true
 jobs:
   payroll:
@@ -27,7 +27,13 @@ jobs:
           path: ios/payroll.log
   verify:
     runs-on: macos-26
-    timeout-minutes: 35
+    timeout-minutes: 24
+    strategy:
+      fail-fast: false
+      matrix:
+        device: [iPhone, iPad]
+    env:
+      FAMILY: ${{ matrix.device }}
     defaults:
       run:
         working-directory: ios
@@ -50,17 +56,41 @@ jobs:
           ditto -c -k --keepParent build/Build/Products/Debug-iphonesimulator/Shiftrovia.app Simulator.zip
       - uses: actions/upload-artifact@v4
         with:
-          name: unsigned-simulator
+          name: unsigned-${{ matrix.device }}
           path: |
             ios/Simulator.zip
             ios/Project.zip
             ios/simulator.log
-      - name: Simulator journeys
-        run: bash Scripts/smoke.sh
+      - name: Start simulator
+        timeout-minutes: 5
+        run: |
+          set -eo pipefail
+          id=$(python3 Scripts/device.py "$FAMILY")
+          echo "UDID=$id" >> "$GITHUB_ENV"
+          xcrun simctl bootstatus "$id" -b 2>&1 | tee boot.log
+      - name: Capture real interface
+        timeout-minutes: 4
+        run: |
+          set -eo pipefail
+          xcrun simctl install "$UDID" build/Build/Products/Debug-iphonesimulator/Shiftrovia.app
+          bash Scripts/capture.sh "$UDID" en-GB 2>&1 | tee capture.log
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: ios-evidence
+          name: captures-${{ matrix.device }}
+          path: |
+            ios/captures/
+            ios/*.log
+      - name: Test payroll journey
+        if: always() && env.UDID != ''
+        timeout-minutes: 9
+        run: |
+          set -eo pipefail
+          xcodebuild -scheme Shiftrovia -destination "platform=iOS Simulator,id=$UDID" -derivedDataPath build -resultBundlePath "$FAMILY.xcresult" -parallel-testing-enabled NO -test-timeouts-enabled YES -default-test-execution-time-allowance 110 test 2>&1 | tee "$FAMILY.log"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: ios-evidence-${{ matrix.device }}
           path: |
             ios/*.log
             ios/Simulator.zip
