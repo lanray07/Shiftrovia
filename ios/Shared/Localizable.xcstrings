@@ -246,43 +246,43 @@
     "hi-IN": {
      "stringUnit": {
       "state": "translated",
-      "value": "एक भुगतान की तुलना करें"
+      "value": "वेतन पर्ची की तुलना करें"
      }
     },
     "ar": {
      "stringUnit": {
       "state": "translated",
-      "value": "مقارنة الذهب"
+      "value": "مقارنة قسيمة الراتب"
      }
     },
     "tr-TR": {
      "stringUnit": {
       "state": "translated",
-      "value": "Bir paylip ile karşılaştırın"
+      "value": "Bordro karşılaştır"
      }
     },
     "id-ID": {
      "stringUnit": {
       "state": "translated",
-      "value": "Perbandingan dengan paylip"
+      "value": "Bandingkan slip gaji"
      }
     },
     "ko": {
      "stringUnit": {
       "state": "translated",
-      "value": "값을 비교해 보세요"
+      "value": "명세서 비교"
      }
     },
     "zh-Hans": {
      "stringUnit": {
       "state": "translated",
-      "value": "比较一张钱包"
+      "value": "对比工资单"
      }
     },
     "zh-Hant": {
      "stringUnit": {
       "state": "translated",
-      "value": "比較一張錢包"
+      "value": "比對薪資單"
      }
     }
    }
@@ -407,7 +407,7 @@
     "id-ID": {
      "stringUnit": {
       "state": "translated",
-      "value": "Tambahkan Shift"
+      "value": "Tambah sif"
      }
     },
     "ko": {
@@ -532,7 +532,7 @@
     "hi-IN": {
      "stringUnit": {
       "state": "translated",
-      "value": "अनुकूलन"
+      "value": "समायोजन"
      }
     },
     "ar": {
@@ -1408,7 +1408,7 @@
     "id-ID": {
      "stringUnit": {
       "state": "translated",
-      "value": "Gaji tahunan (Gross Salary) Optional"
+      "value": "Gaji bruto tahunan · opsional"
      }
     },
     "ko": {
@@ -3392,43 +3392,43 @@
     "hi-IN": {
      "stringUnit": {
       "state": "translated",
-      "value": "अज्ञात आंकड़ों को खाली छोड़ दें. केवल तभी 0 दर्ज करें जब आप जानते हैं कि मूल्य शून्य है."
+      "value": "अज्ञात रकम खाली छोड़ें। शून्य तभी दर्ज करें जब रकम शून्य हो।"
      }
     },
     "ar": {
      "stringUnit": {
       "state": "translated",
-      "value": "اترك الأرقام غير المعروفة فارغة.إدخال 0 فقط عندما تعرف القيمة صفر."
+      "value": "اترك المبلغ المجهول فارغًا. أدخل صفرًا فقط إذا كنت متأكدًا."
      }
     },
     "tr-TR": {
      "stringUnit": {
       "state": "translated",
-      "value": "Bilinmeyen rakamları boş bırakın. 0'ı yalnızca değerin sıfır olduğunu bildiğinizde girin."
+      "value": "Bilinmeyenleri boş bırak. Yalnızca değerin sıfır olduğunu biliyorsan 0 gir."
      }
     },
     "id-ID": {
      "stringUnit": {
       "state": "translated",
-      "value": "Tinggalkan angka yang tidak diketahui kosong. entri 0 hanya ketika Anda tahu nilai adalah nol."
+      "value": "Kosongkan angka yang tidak diketahui. Isi 0 hanya jika nilainya benar-benar nol."
      }
     },
     "ko": {
      "stringUnit": {
       "state": "translated",
-      "value": "알려지지 않은 숫자를 빈으로 남겨 두십시오. 0을 입력하면 값이 0이라는 것을 알 수 있습니다."
+      "value": "모르는 값은 비워 두고 실제로 0인 경우에만 0을 입력하세요."
      }
     },
     "zh-Hans": {
      "stringUnit": {
       "state": "translated",
-      "value": "留下未知的数字空白 输入 0 只有当您知道值为 0 时。"
+      "value": "未知金额请留空，只有确定为零时才填 0。"
      }
     },
     "zh-Hant": {
      "stringUnit": {
       "state": "translated",
-      "value": "留下未知的數字空白 輸入 0 只有當您知道值爲 0 時。"
+      "value": "未知金額請留空，只有確定為零時才填 0。"
      }
     }
    }
@@ -3541,19 +3541,19 @@
     "ar": {
      "stringUnit": {
       "state": "translated",
-      "value": "مكافآت"
+      "value": "المكافآت"
      }
     },
     "tr-TR": {
      "stringUnit": {
       "state": "translated",
-      "value": "Bonuslar"
+      "value": "Primler"
      }
     },
     "id-ID": {
      "stringUnit": {
       "state": "translated",
-      "value": "Bonus yang"
+      "value": "Bonus"
      }
     },
     "ko": {
@@ -4679,43 +4679,43 @@
     "hi-IN": {
      "stringUnit": {
       "state": "translated",
-      "value": "गणना का पालन करें"
+      "value": "गणना देखें"
      }
     },
     "ar": {
      "stringUnit": {
       "state": "translated",
-      "value": "اتبع الحساب"
+      "value": "تفاصيل الحساب"
      }
     },
     "tr-TR": {
      "stringUnit": {
       "state": "translated",
-      "value": "Hesaplamayı takip edin"
+      "value": "Hesaplama ayrıntıları"
      }
     },
     "id-ID": {
      "stringUnit": {
       "state": "translated",
-      "value": "Ikuti kalkulasi"
+      "value": "Rincian perhitungan"
      }
     },
     "ko": {
      "stringUnit": {
       "state": "translated",
-      "value": "계산을 따르십시오"
+      "value": "계산 내역"
      }
     },
     "zh-Hans": {
      "stringUnit": {
       "state": "translated",
-      "value": "跟随计算"
+      "value": "查看计算过程"
      }
     },
     "zh-Hant": {
      "stringUnit": {
       "state": "translated",
-      "value": "跟隨計算"
+      "value": "查看計算過程"
      }
     }
    }
@@ -4840,7 +4840,7 @@
     "id-ID": {
      "stringUnit": {
       "state": "translated",
-      "value": "Kalendar"
+      "value": "Kalender"
      }
     },
     "ko": {
@@ -4858,7 +4858,7 @@
     "zh-Hant": {
      "stringUnit": {
       "state": "translated",
-      "value": "日曆"
+      "value": "行事曆"
      }
     }
    }
@@ -5251,43 +5251,43 @@
     "hi-IN": {
      "stringUnit": {
       "state": "translated",
-      "value": "Payslip की तुलना"
+      "value": "वेतन पर्ची की तुलना"
      }
     },
     "ar": {
      "stringUnit": {
       "state": "translated",
-      "value": "مقارنة Payslip"
+      "value": "مقارنة قسيمة الراتب"
      }
     },
     "tr-TR": {
      "stringUnit": {
       "state": "translated",
-      "value": "Payslip karşılaştırması"
+      "value": "Bordro karşılaştırması"
      }
     },
     "id-ID": {
      "stringUnit": {
       "state": "translated",
-      "value": "Perbandingan Payslip"
+      "value": "Perbandingan slip gaji"
      }
     },
     "ko": {
      "stringUnit": {
       "state": "translated",
-      "value": "Payslip 비교"
+      "value": "급여명세서 비교"
      }
     },
     "zh-Hans": {
      "stringUnit": {
       "state": "translated",
-      "value": "Payslip 比较"
+      "value": "工资单对比"
      }
     },
     "zh-Hant": {
      "stringUnit": {
       "state": "translated",
-      "value": "Payslip 比較"
+      "value": "薪資單比對"
      }
     }
    }
@@ -5537,43 +5537,43 @@
     "hi-IN": {
      "stringUnit": {
       "state": "translated",
-      "value": "एक या अधिक भुगतान घटकों में अंतर होता है, भले ही बड़े पैमाने पर कुल मिलता है।"
+      "value": "कुल वेतन समान होने पर भी एक या अधिक मदों में अंतर है।"
      }
     },
     "ar": {
      "stringUnit": {
       "state": "translated",
-      "value": "واحد أو أكثر من مكونات الدفع تختلف، حتى لو كان الإجمالي الإجمالي يتماشى."
+      "value": "هناك اختلاف في بند واحد على الأقل حتى لو تطابق الإجمالي."
      }
     },
     "tr-TR": {
      "stringUnit": {
       "state": "translated",
-      "value": "Bir veya daha fazla ödeme bileşenleri farklılık gösterir, hatta toptan toplam eşleşir."
+      "value": "Toplamlar aynı olsa bile en az bir ücret kalemi farklı."
      }
     },
     "id-ID": {
      "stringUnit": {
       "state": "translated",
-      "value": "Satu atau lebih komponen pembayaran berbeda, bahkan jika total bruto sepadan."
+      "value": "Ada perbedaan pada rincian gaji meski totalnya mungkin sama."
      }
     },
     "ko": {
      "stringUnit": {
       "state": "translated",
-      "value": "한 개 이상의 지불 구성 요소가 다르지만, 총액이 일치하는 경우에도."
+      "value": "총액이 같아도 일부 급여 항목이 다릅니다."
      }
     },
     "zh-Hans": {
      "stringUnit": {
       "state": "translated",
-      "value": "一个或多个付款组件不同,即使总值相匹配。"
+      "value": "即使总额相同，个别工资项目也有差异。"
      }
     },
     "zh-Hant": {
      "stringUnit": {
       "state": "translated",
-      "value": "一個或多個付款組件不同,即使總值相匹配。"
+      "value": "即使總額相符，部分薪資項目仍有差異。"
      }
     }
    }
@@ -5680,43 +5680,43 @@
     "hi-IN": {
      "stringUnit": {
       "state": "translated",
-      "value": "घोषित पूर्ण payslip घटकों को बड़े पैमाने पर भुगतान तक नहीं जोड़ा जाता है।"
+      "value": "दर्ज मदों का योग पर्ची के सकल वेतन से मेल नहीं खाता।"
      }
     },
     "ar": {
      "stringUnit": {
       "state": "translated",
-      "value": "المكونات الكاملة المعلنة لا تضاف إلى الراتب الإجمالي."
+      "value": "مجموع البنود المدخلة لا يطابق الأجر الإجمالي في القسيمة."
      }
     },
     "tr-TR": {
      "stringUnit": {
       "state": "translated",
-      "value": "Açıklanan tam paylip bileşenleri, brüt ücrete ekleyemez."
+      "value": "Girilen kalemlerin toplamı bordrodaki brüt ücretle uyuşmuyor."
      }
     },
     "id-ID": {
      "stringUnit": {
       "state": "translated",
-      "value": "Komponen paylip lengkap yang diisytiharkan tidak menambah gaji bruto."
+      "value": "Jumlah rincian yang dimasukkan tidak sama dengan gaji bruto pada slip."
      }
     },
     "ko": {
      "stringUnit": {
       "state": "translated",
-      "value": "선언된 완전한 payslip 구성 요소는 총 급여에 추가되지 않습니다."
+      "value": "입력한 항목의 합계가 명세서의 총급여와 일치하지 않습니다."
      }
     },
     "zh-Hans": {
      "stringUnit": {
       "state": "translated",
-      "value": "被宣布的完整的 payslip 组件不会增加到总工资。"
+      "value": "输入的各项金额之和与工资单上的税前工资不符。"
      }
     },
     "zh-Hant": {
      "stringUnit": {
       "state": "translated",
-      "value": "被宣佈的完整的 payslip 組件不會增加到總工資。"
+      "value": "輸入的各項金額總和與薪資單上的稅前薪資不符。"
      }
     }
    }
@@ -5823,43 +5823,43 @@
     "hi-IN": {
      "stringUnit": {
       "state": "translated",
-      "value": "मैंने इन आंकड़ों की जांच की है मेरे भुगतान के खिलाफ"
+      "value": "मैंने इन आँकड़ों का वेतन पर्ची से मिलान कर लिया है"
      }
     },
     "ar": {
      "stringUnit": {
       "state": "translated",
-      "value": "لقد قمت بفحص هذه الأرقام ضد paylip الخاص بي"
+      "value": "راجعت هذه الأرقام مقابل قسيمة راتبي"
      }
     },
     "tr-TR": {
      "stringUnit": {
       "state": "translated",
-      "value": "Bu rakamları paylip'ime karşı kontrol ettim"
+      "value": "Bu değerleri bordromla karşılaştırdım"
      }
     },
     "id-ID": {
      "stringUnit": {
       "state": "translated",
-      "value": "Saya telah memeriksa angka ini terhadap paylip saya"
+      "value": "Saya sudah memeriksa angka ini dengan slip gaji"
      }
     },
     "ko": {
      "stringUnit": {
       "state": "translated",
-      "value": "나는 내 paylip에 대한 이러한 숫자를 확인했습니다."
+      "value": "명세서와 입력한 금액을 대조했습니다"
      }
     },
     "zh-Hans": {
      "stringUnit": {
       "state": "translated",
-      "value": "我已经检查了这些数字对我的 payslip"
+      "value": "我已对照工资单核实这些数字"
      }
     },
     "zh-Hant": {
      "stringUnit": {
       "state": "translated",
-      "value": "我已經檢查了這些數字對我的 payslip"
+      "value": "我已對照薪資單確認這些數字"
      }
     }
    }
@@ -7253,43 +7253,43 @@
     "hi-IN": {
      "stringUnit": {
       "state": "translated",
-      "value": "यह स्थायी रूप से नियोक्ताओं, स्विच, payslip समीक्षाओं, टाइमर रिकॉर्ड और एन्क्रिप्टेड एप्लिकेशन को हटा देता है. निर्यात किए गए फ़ाइलों और क्लिपबोर्ड प्रतियां इस ऐप से बाहर रहेंगी."
+      "value": "डिवाइस के सभी कार्य रिकॉर्ड स्थायी रूप से मिट जाएँगे। ऐप से बाहर की प्रतियाँ बनी रहेंगी।"
      }
     },
     "ar": {
      "stringUnit": {
       "state": "translated",
-      "value": "هذا يزيل بشكل دائم أصحاب العمل، والتبديلات، والتحليلات payslip، وتاريخ السجلات، والمرفقات المشفرة."
+      "value": "ستُحذف جميع سجلات العمل المحلية نهائيًا. ستبقى النسخ المصدّرة وخارج التطبيق."
      }
     },
     "tr-TR": {
      "stringUnit": {
       "state": "translated",
-      "value": "Bu işverenleri, değişiklikleri, payslip incelemeleri, zamanlama kayıtları ve şifreli eklentileri kalıcı olarak silecektir."
+      "value": "Cihazdaki tüm çalışma kayıtları kalıcı olarak silinir. Uygulama dışındaki kopyalar kalır."
      }
     },
     "id-ID": {
      "stringUnit": {
       "state": "translated",
-      "value": "Ini secara permanen menghapus majikan, pergeseran, revisi payslip, rekaman timer dan lampiran tersulit. file yang diekspor dan salinan klipboard akan tetap di luar aplikasi ini."
+      "value": "Semua catatan kerja lokal akan dihapus permanen. Salinan di luar aplikasi tetap ada."
      }
     },
     "ko": {
      "stringUnit": {
       "state": "translated",
-      "value": "이 영구적으로 고용주, 스위트, payslip 검토, 타이머 기록 및 암호화 된 첨부 파일을 삭제합니다."
+      "value": "기기에 저장된 근무 기록이 모두 영구 삭제됩니다. 앱 외부 사본은 남습니다."
      }
     },
     "zh-Hans": {
      "stringUnit": {
       "state": "translated",
-      "value": "此永久删除雇主、转换、 payslip 审查、时间记录和加密附件。"
+      "value": "将永久删除本机所有工作记录。保存在应用外的副本仍会保留。"
      }
     },
     "zh-Hant": {
      "stringUnit": {
       "state": "translated",
-      "value": "此永久刪除僱主、轉換、 payslip 審查、時間記錄和加密附件。"
+      "value": "將永久刪除本機所有工作紀錄。應用程式外的副本仍會保留。"
      }
     }
    }
@@ -7837,31 +7837,31 @@
     "tr-TR": {
      "stringUnit": {
       "state": "translated",
-      "value": "farklılık"
+      "value": "Fark"
      }
     },
     "id-ID": {
      "stringUnit": {
       "state": "translated",
-      "value": "Perbedaan"
+      "value": "Selisih"
      }
     },
     "ko": {
      "stringUnit": {
       "state": "translated",
-      "value": "차이점"
+      "value": "차이"
      }
     },
     "zh-Hans": {
      "stringUnit": {
       "state": "translated",
-      "value": "差异"
+      "value": "差额"
      }
     },
     "zh-Hant": {
      "stringUnit": {
       "state": "translated",
-      "value": "差異"
+      "value": "差額"
      }
     }
    }
@@ -7968,43 +7968,43 @@
     "hi-IN": {
      "stringUnit": {
       "state": "translated",
-      "value": "अंतर = अनुमानित ग्रुप minus payslip ग्रुप. एक सकारात्मक मूल्य का मतलब है कि आपका रिकॉर्ड अनुमान अधिक है."
+      "value": "अंतर के लिए अनुमानित सकल वेतन से पर्ची का सकल वेतन घटाते हैं। धनात्मक अंतर का अर्थ है कि आपका अनुमान अधिक है।"
      }
     },
     "ar": {
      "stringUnit": {
       "state": "translated",
-      "value": "الفرق = تقدير الجودة minus payslip الجودة.قيمة إيجابية تعني أن تقديرك المسجل أعلى."
+      "value": "الفرق هو تقدير الأجر الإجمالي مطروحًا منه الإجمالي في القسيمة. إذا كان موجبًا فتقديرك أعلى."
      }
     },
     "tr-TR": {
      "stringUnit": {
       "state": "translated",
-      "value": "Farklılık = tahmini gross minus payslip gross. pozitif bir değer kaydedilen tahmini daha yüksek anlamına gelir."
+      "value": "Fark, tahmini brüt ücretten bordrodaki brüt ücret çıkarılarak hesaplanır. Pozitifse tahminin daha yüksektir."
      }
     },
     "id-ID": {
      "stringUnit": {
       "state": "translated",
-      "value": "Perbedaan = estimated gross minus payslip gross. nilai positif berarti anggaran Anda yang tercatat lebih tinggi."
+      "value": "Selisih dihitung dari perkiraan gaji bruto dikurangi gaji bruto pada slip. Nilai positif berarti perkiraan Anda lebih tinggi."
      }
     },
     "ko": {
      "stringUnit": {
       "state": "translated",
-      "value": "차이점 = 추정된 총 minus payslip 총. 긍정적 가치는 기록된 추정치가 더 높다는 것을 의미합니다."
+      "value": "예상 세전 급여에서 명세서의 총급여를 뺀 값입니다. 양수이면 예상 금액이 더 큽니다."
      }
     },
     "zh-Hans": {
      "stringUnit": {
       "state": "translated",
-      "value": "差异 = 估计的总值 minus payslip gross. 一个积极的值意味着您的记录估计更高。"
+      "value": "差额等于预计税前工资减去工资单上的税前工资。正数表示预计金额更高。"
      }
     },
     "zh-Hant": {
      "stringUnit": {
       "state": "translated",
-      "value": "差異 = 估計的總值 minus payslip gross. 一個積極的值意味着您的記錄估計更高。"
+      "value": "差額為預估稅前薪資減去薪資單上的稅前薪資。正數表示預估金額較高。"
      }
     }
    }
@@ -8397,43 +8397,43 @@
     "hi-IN": {
      "stringUnit": {
       "state": "translated",
-      "value": "लाभ"
+      "value": "कमाई"
      }
     },
     "ar": {
      "stringUnit": {
       "state": "translated",
-      "value": "الأرباح"
+      "value": "الأجور"
      }
     },
     "tr-TR": {
      "stringUnit": {
       "state": "translated",
-      "value": "kazançlar"
+      "value": "Kazançlar"
      }
     },
     "id-ID": {
      "stringUnit": {
       "state": "translated",
-      "value": "Keuntungan"
+      "value": "Pendapatan"
      }
     },
     "ko": {
      "stringUnit": {
       "state": "translated",
-      "value": "이익"
+      "value": "수입"
      }
     },
     "zh-Hans": {
      "stringUnit": {
       "state": "translated",
-      "value": "收益"
+      "value": "收入"
      }
     },
     "zh-Hant": {
      "stringUnit": {
       "state": "translated",
-      "value": "收益"
+      "value": "收入"
      }
     }
    }
@@ -9684,43 +9684,43 @@
     "hi-IN": {
      "stringUnit": {
       "state": "translated",
-      "value": "नमस्ते, आप मेरी रिकॉर्ड को संतुलित करने में मेरी मदद कर सकते हैं %1$@ के लिए %2$@ मेरा रिकॉर्ड रिकॉर्ड है %3$@ और आउटपुट में प्रवेश किया गया है %4$@ . क्या हम घंटे, दरों, अतिरिक्त समय, अनुदान और भुगतान कटौती की जांच कर सकते हैं? मेरा व्यक्तिगत रिकॉर्ड अपूर्ण हो सकता है. धन्यवाद."
+      "value": "नमस्ते, क्या हम %1$@ से %2$@ की अवधि के रिकॉर्ड जाँच सकते हैं? मेरा अनुमानित सकल वेतन %3$@ है और पर्ची पर %4$@ है। कृपया घंटे, दरें, ओवरटाइम, भत्ते और वेतन की अंतिम तारीख जाँचें। मेरे रिकॉर्ड अधूरे हो सकते हैं। धन्यवाद।"
      }
     },
     "ar": {
      "stringUnit": {
       "state": "translated",
-      "value": "مرحبا، يمكنك مساعدتي في تسوية سجلاتي %1$@ إلى %2$@ أعتقد أن تقديري الإجمالي المكتوب هو %3$@ وَالْمَدِينَةُ الْمَدِينَةُ الْمَدِينَةُ %4$@ هل يمكننا التحقق من الساعات والمعدلات والساعات الزائدة والمكافآت وقطع الأجور؟ قد تكون سجلاتي الشخصية غير كاملة."
+      "value": "مرحبًا، هل يمكن مراجعة الفترة من %1$@ إلى %2$@؟ تقديري للأجر الإجمالي هو %3$@ وفي القسيمة %4$@. أرجو التحقق من الساعات والأجر والعمل الإضافي والبدلات وتاريخ إقفال الرواتب. قد تكون سجلاتي ناقصة. شكرًا."
      }
     },
     "tr-TR": {
      "stringUnit": {
       "state": "translated",
-      "value": "Merhaba, benim kayıtlarımı bir araya getirmeme yardımcı olabilir misiniz? %1$@ için %2$@ Benim kayıtlı tahminim %3$@ Gümüşhane’de Gümüşhane’ye girdi %4$@ Saatleri, ücretleri, aşırı saatleri, ücretleri ve ücretleri kesebilir miyiz? kişisel kayıtlarım eksik olabilir. teşekkürler."
+      "value": "Merhaba, %1$@ ile %2$@ arasındaki dönemi inceleyebilir miyiz? Brüt tahminim %3$@, bordrodaki brüt ücret %4$@. Saatleri, ücretleri, fazla mesaiyi, ek ödemeleri ve bordro kesim tarihini kontrol edebilir miyiz? Kayıtlarım eksik olabilir. Teşekkürler."
      }
     },
     "id-ID": {
      "stringUnit": {
       "state": "translated",
-      "value": "Hello, bisa membantu saya menyelaraskan rekaman saya untuk %1$@ Untuk %2$@ Penilaian besar yang saya rekam adalah %3$@ Dan yang masuk ke dalamnya adalah %4$@ Apakah kami dapat memeriksa jam, tarif, overtime, subsidi dan pengurangan gaji? rekaman pribadi saya mungkin tidak lengkap. terima kasih."
+      "value": "Halo, bisakah kita memeriksa periode %1$@ hingga %2$@? Perkiraan gaji bruto saya %3$@ dan di slip %4$@. Mohon periksa jam kerja, tarif, lembur, tunjangan, dan batas waktu penggajian. Catatan saya mungkin belum lengkap. Terima kasih."
      }
     },
     "ko": {
      "stringUnit": {
       "state": "translated",
-      "value": "안녕하세요, 저의 기록을 조화시키는 데 도움을 줄 수 있습니다. %1$@ 를 위한 %2$@ 저의 기록된 대량 추정치는 %3$@ 그리고  ⁇ 이  ⁇ 에 들어가는 것은 %4$@ 시간, 요금, 과도한 시간, 보조금 및 임금 절감을 확인할 수 있습니까?내 개인 기록은 불완전할 수 있습니다."
+      "value": "안녕하세요. %1$@부터 %2$@까지 급여를 확인해 주실 수 있나요? 제 예상 세전 급여는 %3$@이고 명세서상 총급여는 %4$@입니다. 근무 시간, 시급, 초과 근무, 수당과 급여 마감일을 확인 부탁드립니다. 제 기록이 불완전할 수 있습니다. 감사합니다."
      }
     },
     "zh-Hans": {
      "stringUnit": {
       "state": "translated",
-      "value": "您好,您可以帮助我和解我的记录 %1$@ 到 %2$@ 我的记录的总估计是 %3$@ 到目前为止,Gross 已进入 %4$@ . 我們可以檢查時間、利率、過時間、補助金和薪水折扣嗎? 我的個人記錄可能不完整。"
+      "value": "您好，能否帮忙核对 %1$@ 至 %2$@ 的工资？我预计税前工资为 %3$@，工资单上为 %4$@。请核对工时、工资标准、加班、津贴和工资结算截止日期。我的记录可能不完整。谢谢。"
      }
     },
     "zh-Hant": {
      "stringUnit": {
       "state": "translated",
-      "value": "您好,您可以幫助我和解我的記錄 %1$@ 到 %2$@ 我的記錄的總估計是 %3$@ 到目前爲止,Gross 已進入 %4$@ . 我們可以檢查時間、利率、過時間、補助金和薪水折扣嗎? 我的個人記錄可能不完整。"
+      "value": "您好，能否協助核對 %1$@ 至 %2$@ 的薪資？我預估稅前薪資為 %3$@，薪資單上為 %4$@。請核對工時、薪資標準、加班、津貼及薪資結算截止日期。我的紀錄可能不完整。謝謝。"
      }
     }
    }
@@ -9970,43 +9970,43 @@
     "hi-IN": {
      "stringUnit": {
       "state": "translated",
-      "value": "अनुमानित वेतन"
+      "value": "अनुमानित सकल वेतन"
      }
     },
     "ar": {
      "stringUnit": {
       "state": "translated",
-      "value": "الراتب الإجمالي المتوقع"
+      "value": "الأجر الإجمالي التقديري"
      }
     },
     "tr-TR": {
      "stringUnit": {
       "state": "translated",
-      "value": "tahmini payı"
+      "value": "Tahmini brüt ücret"
      }
     },
     "id-ID": {
      "stringUnit": {
       "state": "translated",
-      "value": "Anggaran Gross Pay"
+      "value": "Perkiraan gaji bruto"
      }
     },
     "ko": {
      "stringUnit": {
       "state": "translated",
-      "value": "추정된 대량 급여"
+      "value": "예상 세전 급여"
      }
     },
     "zh-Hans": {
      "stringUnit": {
       "state": "translated",
-      "value": "估计的Gross Pay"
+      "value": "预计税前工资"
      }
     },
     "zh-Hant": {
      "stringUnit": {
       "state": "translated",
-      "value": "估計的Gross Pay"
+      "value": "預估稅前薪資"
      }
     }
    }
@@ -10113,43 +10113,43 @@
     "hi-IN": {
      "stringUnit": {
       "state": "translated",
-      "value": "रिकॉर्ड किए गए अनुमान"
+      "value": "रिकॉर्ड का अनुमान"
      }
     },
     "ar": {
      "stringUnit": {
       "state": "translated",
-      "value": "التقديرات المسجلة"
+      "value": "تقدير السجلات"
      }
     },
     "tr-TR": {
      "stringUnit": {
       "state": "translated",
-      "value": "kaydedilen tahmin"
+      "value": "Kayıt tahmini"
      }
     },
     "id-ID": {
      "stringUnit": {
       "state": "translated",
-      "value": "Rekod anggaran"
+      "value": "Perkiraan dari catatan"
      }
     },
     "ko": {
      "stringUnit": {
       "state": "translated",
-      "value": "기록된 추정치"
+      "value": "기록 기반 예상액"
      }
     },
     "zh-Hans": {
      "stringUnit": {
       "state": "translated",
-      "value": "记录估计"
+      "value": "记录估算"
      }
     },
     "zh-Hant": {
      "stringUnit": {
       "state": "translated",
-      "value": "記錄估計"
+      "value": "紀錄估算"
      }
     }
    }
@@ -11722,7 +11722,7 @@
     "zh-Hant": {
      "stringUnit": {
       "state": "translated",
-      "value": "稅前工資"
+      "value": "稅前薪資"
      }
     }
    }
@@ -11829,43 +11829,43 @@
     "hi-IN": {
      "stringUnit": {
       "state": "translated",
-      "value": "रिकॉर्ड किए गए अनुमानित सकल भुगतान payslip सकल भुगतान से अलग है।"
+      "value": "अनुमानित सकल वेतन और पर्ची का सकल वेतन अलग हैं।"
      }
     },
     "ar": {
      "stringUnit": {
       "state": "translated",
-      "value": "الراتب الإجمالي المذكور يختلف عن الراتب الإجمالي المذكور."
+      "value": "يختلف تقدير الأجر الإجمالي عن المبلغ في القسيمة."
      }
     },
     "tr-TR": {
      "stringUnit": {
       "state": "translated",
-      "value": "Kayıtlı tahmin edilen toplam ücret, paylip toplam ücretinden farklıdır."
+      "value": "Tahmini brüt ücret bordrodaki tutardan farklı."
      }
     },
     "id-ID": {
      "stringUnit": {
       "state": "translated",
-      "value": "Anggaran Gross Gross Gross Gross Gross Gross Gross Gross Gross Gross Gross Gross"
+      "value": "Perkiraan gaji bruto berbeda dari angka pada slip."
      }
     },
     "ko": {
      "stringUnit": {
       "state": "translated",
-      "value": "기록된 추정된 총 임금은 payslip 총 임금과 다릅니다."
+      "value": "예상 세전 급여가 명세서의 총급여와 다릅니다."
      }
     },
     "zh-Hans": {
      "stringUnit": {
       "state": "translated",
-      "value": "记录的估计总工资与 payslip 总工资不同。"
+      "value": "预计税前工资与工资单上的税前工资不同。"
      }
     },
     "zh-Hant": {
      "stringUnit": {
       "state": "translated",
-      "value": "記錄的估計總工資與 payslip 總工資不同。"
+      "value": "預估稅前薪資和薪資單上的稅前薪資不同。"
      }
     }
    }
@@ -13259,43 +13259,43 @@
     "hi-IN": {
      "stringUnit": {
       "state": "translated",
-      "value": "आपके रिकॉर्ड इस डिवाइस पर रहते हैं. कोई खाता या इंटरनेट कनेक्शन परिवर्तन ट्रैकिंग या payslip तुलना के लिए आवश्यक नहीं है."
+      "value": "रिकॉर्ड इसी डिवाइस पर रहते हैं। शिफ्ट दर्ज करने और पर्ची की तुलना के लिए खाते या इंटरनेट की ज़रूरत नहीं है।"
      }
     },
     "ar": {
      "stringUnit": {
       "state": "translated",
-      "value": "لا تحتاج إلى حساب أو اتصال بالإنترنت لتتبع التغيير أو مقارنة paylip."
+      "value": "سجلاتك على هذا الجهاز. لا تحتاج إلى حساب أو إنترنت لتسجيل المناوبات ومقارنة القسائم."
      }
     },
     "tr-TR": {
      "stringUnit": {
       "state": "translated",
-      "value": "Kayıtlarınız bu cihazda kalır. değişim izleme veya paylip karşılaştırması için hesap veya internet bağlantısı gerekmez."
+      "value": "Kayıtlar bu cihazda kalır. Vardiya takibi ve bordro karşılaştırması hesap veya internet gerektirmez."
      }
     },
     "id-ID": {
      "stringUnit": {
       "state": "translated",
-      "value": "Rekaman Anda tetap di perangkat ini.Tidak ada akun atau koneksi internet yang diperlukan untuk perbandingan tracking shift atau payslip."
+      "value": "Catatan tetap di perangkat ini. Anda tidak memerlukan akun atau internet untuk mencatat sif dan membandingkan slip gaji."
      }
     },
     "ko": {
      "stringUnit": {
       "state": "translated",
-      "value": "귀하의 기록은 이 장치에 남아 있습니다.이 계정이나 인터넷 연결은 스위트 추적 또는 paylip 비교를 위해 필요하지 않습니다."
+      "value": "이 기기에 기록이 저장됩니다. 근무 기록과 명세서 비교에 계정이나 인터넷이 필요하지 않습니다."
      }
     },
     "zh-Hans": {
      "stringUnit": {
       "state": "translated",
-      "value": "您的记录留在此设备上. 没有帐户或互联网连接需要转换跟踪或 payslip 比较。"
+      "value": "记录保存在本机。记录班次和对比工资单无需账号或网络。"
      }
     },
     "zh-Hant": {
      "stringUnit": {
       "state": "translated",
-      "value": "您的記錄留在此設備上. 沒有帳戶或互聯網連接需要轉換跟蹤或 payslip 比較。"
+      "value": "紀錄保存在本機。記錄班次和比對薪資單不需要帳號或網路。"
      }
     }
    }
@@ -13831,43 +13831,43 @@
     "hi-IN": {
      "stringUnit": {
       "state": "translated",
-      "value": "कुछ घंटे या भुगतान घटकों की अनुपस्थिति है. सफेद का मतलब अज्ञात है, न कि शून्य।"
+      "value": "कुछ घंटों या वेतन का विवरण उपलब्ध नहीं है।"
      }
     },
     "ar": {
      "stringUnit": {
       "state": "translated",
-      "value": "بعض الساعات أو مكونات الدفع مفقودة. Blank يعني غير معروف وليس صفر."
+      "value": "بعض تفاصيل الساعات أو الأجر غير متوفرة."
      }
     },
     "tr-TR": {
      "stringUnit": {
       "state": "translated",
-      "value": "Bazı saatler veya ücretli bileşenler eksik. Blank, sıfır değil, bilinmeyen anlamına gelir."
+      "value": "Bazı saat veya ücret ayrıntıları eksik."
      }
     },
     "id-ID": {
      "stringUnit": {
       "state": "translated",
-      "value": "Beberapa jam atau komponen pembayaran hilang. Blank berarti tidak diketahui, bukan nol."
+      "value": "Sebagian rincian jam atau gaji belum tersedia."
      }
     },
     "ko": {
      "stringUnit": {
       "state": "translated",
-      "value": "몇 시간 또는 지불 구성 요소가 부족합니다. 흰색은 알려지지 않은 것을 의미하며, 0이 아닙니다."
+      "value": "일부 시간이나 급여 내역이 없습니다."
      }
     },
     "zh-Hans": {
      "stringUnit": {
       "state": "translated",
-      "value": "一些小时或付费组件是缺少的,白色意味着未知,而不是零。"
+      "value": "部分工时或工资明细缺失。"
      }
     },
     "zh-Hant": {
      "stringUnit": {
       "state": "translated",
-      "value": "一些小時或付費組件是缺少的,白色意味着未知,而不是零。"
+      "value": "缺少部分工時或薪資明細。"
      }
     }
    }
@@ -13974,43 +13974,43 @@
     "hi-IN": {
      "stringUnit": {
       "state": "translated",
-      "value": "Payslip Gross Pay की कमी है. Net Pay इसे प्रतिस्थापित नहीं कर सकता है."
+      "value": "पर्ची का सकल वेतन नहीं मिला। उसकी जगह शुद्ध वेतन न भरें।"
      }
     },
     "ar": {
      "stringUnit": {
       "state": "translated",
-      "value": "يفتقر الراتب الإجمالي لـ Payslip ، لا يمكن استبدال الراتب الصافي."
+      "value": "الأجر الإجمالي في القسيمة مفقود. لا يحل محله صافي الأجر."
      }
     },
     "tr-TR": {
      "stringUnit": {
       "state": "translated",
-      "value": "Payslip gross pay eksik. net pay bunu değiştiremez."
+      "value": "Bordrodaki brüt ücret eksik. Net ücret bunun yerine kullanılamaz."
      }
     },
     "id-ID": {
      "stringUnit": {
       "state": "translated",
-      "value": "Payslip Gross Pay hilang. net pay tidak dapat menggantikannya."
+      "value": "Gaji bruto pada slip belum diisi. Gaji bersih tidak dapat menggantikannya."
      }
     },
     "ko": {
      "stringUnit": {
       "state": "translated",
-      "value": "Payslip Gross Pay가 부족합니다.Net Pay는 그것을 대체 할 수 없습니다."
+      "value": "명세서의 총급여가 없습니다. 실수령액으로 대체할 수 없습니다."
      }
     },
     "zh-Hans": {
      "stringUnit": {
       "state": "translated",
-      "value": "Payslip Gross Pay 缺失,净薪不能取代。"
+      "value": "缺少工资单上的税前工资，不能用实发工资代替。"
      }
     },
     "zh-Hant": {
      "stringUnit": {
       "state": "translated",
-      "value": "Payslip Gross Pay 缺失,淨薪不能取代。"
+      "value": "缺少薪資單上的稅前薪資，不能用實領薪資代替。"
      }
     }
    }
@@ -14582,7 +14582,7 @@
     "zh-Hant": {
      "stringUnit": {
       "state": "translated",
-      "value": "實發工資"
+      "value": "實領薪資"
      }
     }
    }
@@ -14689,43 +14689,43 @@
     "hi-IN": {
      "stringUnit": {
       "state": "translated",
-      "value": "कुल भुगतान minus रिकॉर्ड किए गए छूट रिकॉर्ड किए गए शुद्ध भुगतान के बराबर नहीं हैं. सभी प्रविष्टियों की जांच करें."
+      "value": "सकल वेतन से कटौतियाँ घटाने पर दर्ज शुद्ध वेतन से मिलान नहीं होता।"
      }
     },
     "ar": {
      "stringUnit": {
       "state": "translated",
-      "value": "الراتب الإجمالي minus الخصومات المسجلة لا تساوي الراتب الصافي المسجلة."
+      "value": "الأجر الإجمالي بعد طرح الاستقطاعات لا يطابق صافي الأجر المسجّل."
      }
     },
     "tr-TR": {
      "stringUnit": {
       "state": "translated",
-      "value": "Toplam ücret az kaydedilen indirimler kaydedilen net ücret eşit değildir. tüm girişleri kontrol edin."
+      "value": "Brüt ücretten kesintiler çıkarıldığında kayıtlı net ücretle eşleşmiyor."
      }
     },
     "id-ID": {
      "stringUnit": {
       "state": "translated",
-      "value": "Gross pay minus deductions yang tercatat tidak sama dengan gaji bersih yang tercatat."
+      "value": "Gaji bruto setelah dikurangi potongan tidak sesuai dengan gaji bersih yang dicatat."
      }
     },
     "ko": {
      "stringUnit": {
       "state": "translated",
-      "value": "Gross pay minus 기록된 할인은 기록된 순수 급여와 동일하지 않습니다."
+      "value": "총급여에서 공제액을 뺀 금액과 기록한 실수령액이 다릅니다."
      }
     },
     "zh-Hans": {
      "stringUnit": {
       "state": "translated",
-      "value": "总工资 minus 记录的折扣不等于记录的净工资. 查看所有输入。"
+      "value": "税前工资减去扣款后与记录的实发工资不符。"
      }
     },
     "zh-Hant": {
      "stringUnit": {
       "state": "translated",
-      "value": "總工資 minus 記錄的折扣不等於記錄的淨工資. 查看所有輸入。"
+      "value": "稅前薪資扣除扣款後與紀錄的實領薪資不符。"
      }
     }
    }
@@ -15976,43 +15976,43 @@
     "hi-IN": {
      "stringUnit": {
       "state": "translated",
-      "value": "आपका पहला तुलना आपके रिकॉर्ड के साथ शुरू होता है. पूरा स्विच जोड़ें, फिर अपने payslip से आंकड़ों को दर्ज करें."
+      "value": "पहले पूरी हो चुकी शिफ्ट जोड़ें, फिर पर्ची के आँकड़े दर्ज करें।"
      }
     },
     "ar": {
      "stringUnit": {
       "state": "translated",
-      "value": "يبدأ المقارنة الأولى مع سجلاتك.إضافة التبديلات المكتملة، ثم أدخل الأرقام من سجلاتك."
+      "value": "سجّل المناوبات المكتملة ثم أدخل أرقام القسيمة للمقارنة."
      }
     },
     "tr-TR": {
      "stringUnit": {
       "state": "translated",
-      "value": "İlk karşılaştırma kayıtlarınızla başlar. tamamlanmış değişiklikleri ekleyin, sonra paylip'inizden rakamları girin."
+      "value": "Önce tamamlanan vardiyaları, ardından bordrodaki değerleri gir."
      }
     },
     "id-ID": {
      "stringUnit": {
       "state": "translated",
-      "value": "Perbandingan pertama Anda dimulai dengan catatan Anda.Tambahkan perubahan selesai, kemudian masukkan angka dari landlip Anda."
+      "value": "Tambahkan sif yang sudah selesai, lalu masukkan angka dari slip gaji."
      }
     },
     "ko": {
      "stringUnit": {
       "state": "translated",
-      "value": "첫 번째 비교는 기록으로 시작됩니다. 완료된 움직임을 추가한 다음 payslip에서 숫자를 입력합니다."
+      "value": "완료한 근무를 추가하고 급여명세서의 금액을 입력하세요."
      }
     },
     "zh-Hans": {
      "stringUnit": {
       "state": "translated",
-      "value": "您的第一次比较开始于您的记录. 添加完成的转换,然后从您的 payslip 中输入数字。"
+      "value": "请先添加已完成的班次，再输入工资单上的数字。"
      }
     },
     "zh-Hant": {
      "stringUnit": {
       "state": "translated",
-      "value": "您的第一次比較開始於您的記錄. 添加完成的轉換,然後從您的 payslip 中輸入數字。"
+      "value": "請先加入已完成的班次，再輸入薪資單上的數字。"
      }
     }
    }
@@ -16262,43 +16262,43 @@
     "hi-IN": {
      "stringUnit": {
       "state": "translated",
-      "value": "छूट और शुद्ध भुगतान केवल रिकॉर्ड किए गए आंकड़े हैं. कोई कर, कानूनी योग्यता या ले-होम-भुगतान अनुमान गणना नहीं की जाती है."
+      "value": "कटौतियाँ और शुद्ध वेतन केवल दर्ज होते हैं। कर, कानूनी हक या शुद्ध वेतन की गणना नहीं होती।"
      }
     },
     "ar": {
      "stringUnit": {
       "state": "translated",
-      "value": "الخصومات والراتب الصافي هي الأرقام المسجلة فقط.لا يتم حساب أي ضريبة أو حق قانوني أو تقدير دفع المنزل."
+      "value": "يُسجّل صافي الأجر والاستقطاعات فقط. لا نحسب الضرائب أو الحقوق القانونية أو صافي الأجر."
      }
     },
     "tr-TR": {
      "stringUnit": {
       "state": "translated",
-      "value": "Vergi ve net ücretler sadece kayıtlı rakamlardır.Hiçbir vergi, yasal hak veya evden alınan ücret tahmini hesaplanmaz."
+      "value": "Kesintiler ve net ücret yalnızca kaydedilir. Vergi, yasal hak veya net ücret hesaplanmaz."
      }
     },
     "id-ID": {
      "stringUnit": {
       "state": "translated",
-      "value": "Pengeluaran dan upah bersih hanya angka yang tercatat.Tidak ada pajak, hak hukum atau anggaran upah take-home dikira."
+      "value": "Potongan dan gaji bersih hanya dicatat. Pajak, hak hukum, dan gaji bersih tidak dihitung."
      }
     },
     "ko": {
      "stringUnit": {
       "state": "translated",
-      "value": "추출 및 순수 지불은 기록된 숫자만입니다.세금, 법적 권한 또는 가정 지불 추정치가 계산되지 않습니다."
+      "value": "공제액과 실수령액은 기록만 합니다. 세금, 법적 권리 또는 실수령액은 계산하지 않습니다."
      }
     },
     "zh-Hans": {
      "stringUnit": {
       "state": "translated",
-      "value": "退款和净工资仅是记录的数字,没有税收、法律权利或收费估计计算。"
+      "value": "仅记录扣款和实发金额，不计算税款、法定权益或实发工资。"
      }
     },
     "zh-Hant": {
      "stringUnit": {
       "state": "translated",
-      "value": "退款和淨工資僅是記錄的數字,沒有稅收、法律權利或收費估計計算。"
+      "value": "僅記錄扣款和實領金額，不計算稅款、法定權益或實領薪資。"
      }
     }
    }
@@ -17853,7 +17853,7 @@
     "id-ID": {
      "stringUnit": {
       "state": "translated",
-      "value": "Overtime band yang"
+      "value": "Aturan lembur"
      }
     },
     "ko": {
@@ -19563,7 +19563,7 @@
     "tr-TR": {
      "stringUnit": {
       "state": "translated",
-      "value": "Payslip için"
+      "value": "Maaş bordrosu"
      }
     },
     "id-ID": {
@@ -19694,43 +19694,43 @@
     "hi-IN": {
      "stringUnit": {
       "state": "translated",
-      "value": "Payslip Gross भुगतान"
+      "value": "पर्ची का सकल वेतन"
      }
     },
     "ar": {
      "stringUnit": {
       "state": "translated",
-      "value": "Payslip الأجور الكبيرة"
+      "value": "الأجر الإجمالي في القسيمة"
      }
     },
     "tr-TR": {
      "stringUnit": {
       "state": "translated",
-      "value": "Payslip Toplam Ücret"
+      "value": "Bordrodaki brüt ücret"
      }
     },
     "id-ID": {
      "stringUnit": {
       "state": "translated",
-      "value": "Payslip Gross Pajak"
+      "value": "Gaji bruto pada slip"
      }
     },
     "ko": {
      "stringUnit": {
       "state": "translated",
-      "value": "Payslip Gross 급여"
+      "value": "명세서 총급여"
      }
     },
     "zh-Hans": {
      "stringUnit": {
       "state": "translated",
-      "value": "Payslip Gross 薪水"
+      "value": "工资单税前工资"
      }
     },
     "zh-Hant": {
      "stringUnit": {
       "state": "translated",
-      "value": "Payslip Gross 薪水"
+      "value": "薪資單稅前薪資"
      }
     }
    }
@@ -19873,7 +19873,7 @@
     "zh-Hant": {
      "stringUnit": {
       "state": "translated",
-      "value": "工資單"
+      "value": "薪資單"
      }
     }
    }
@@ -22268,43 +22268,43 @@
     "hi-IN": {
      "stringUnit": {
       "state": "translated",
-      "value": "शिफ्ट याद दिलाने के लिए लीड · मिनट (0–10080)"
+      "value": "शिफ्ट से कितने मिनट पहले याद दिलाएँ"
      }
     },
     "ar": {
      "stringUnit": {
       "state": "translated",
-      "value": "تحويل تذكير اليد · دقائق (0–10080)"
+      "value": "التذكير قبل المناوبة بالدقائق"
      }
     },
     "tr-TR": {
      "stringUnit": {
       "state": "translated",
-      "value": "Shift hatırlatma çubuk · dakika (0-10080)"
+      "value": "Vardiya öncesi hatırlatma süresi (dakika)"
      }
     },
     "id-ID": {
      "stringUnit": {
       "state": "translated",
-      "value": "Shift reminder lead · menit (0–10080)"
+      "value": "Pengingat sebelum sif (menit)"
      }
     },
     "ko": {
      "stringUnit": {
       "state": "translated",
-      "value": "Shift 추억 리드 · 분 (0–10080)"
+      "value": "근무 전 알림 시간(분)"
      }
     },
     "zh-Hans": {
      "stringUnit": {
       "state": "translated",
-      "value": "转换提醒 导向 · 分钟 (0–10080)"
+      "value": "提前提醒（分钟）"
      }
     },
     "zh-Hant": {
      "stringUnit": {
       "state": "translated",
-      "value": "轉換提醒 導向 · 分鐘 (0–10080)"
+      "value": "提前提醒（分鐘）"
      }
     }
    }
@@ -23984,43 +23984,43 @@
     "hi-IN": {
      "stringUnit": {
       "state": "translated",
-      "value": "अंतर की समीक्षा करें"
+      "value": "अंतर जाँचें"
      }
     },
     "ar": {
      "stringUnit": {
       "state": "translated",
-      "value": "فرق يحتاج إلى مراجعة"
+      "value": "فرق للمراجعة"
      }
     },
     "tr-TR": {
      "stringUnit": {
       "state": "translated",
-      "value": "Farkı inceleyin"
+      "value": "İncelenecek fark"
      }
     },
     "id-ID": {
      "stringUnit": {
       "state": "translated",
-      "value": "Selisih perlu ditinjau"
+      "value": "Selisih untuk ditinjau"
      }
     },
     "ko": {
      "stringUnit": {
       "state": "translated",
-      "value": "차이 확인 필요"
+      "value": "확인할 차이"
      }
     },
     "zh-Hans": {
      "stringUnit": {
       "state": "translated",
-      "value": "差额需要核查"
+      "value": "待核对的差额"
      }
     },
     "zh-Hant": {
      "stringUnit": {
       "state": "translated",
-      "value": "差額需要覈查"
+      "value": "待核對的差額"
      }
     }
    }
@@ -24413,43 +24413,43 @@
     "hi-IN": {
      "stringUnit": {
       "state": "translated",
-      "value": "एक अंतर आपके रिकॉर्ड की समीक्षा करने का एक कारण है, न कि उपभुगतान या गलतफहमी का सबूत।"
+      "value": "अंतर दिखे तो रिकॉर्ड जाँचें। यह कम भुगतान या गलती का प्रमाण नहीं है।"
      }
     },
     "ar": {
      "stringUnit": {
       "state": "translated",
-      "value": "الفرق هو سبب لفحص سجلاتك ، وليس دليل على سوء الدفع أو الإساءة."
+      "value": "راجع سجلاتك عند وجود فرق. لا يثبت الفرق وحده نقصًا في الدفع أو مخالفة."
      }
     },
     "tr-TR": {
      "stringUnit": {
       "state": "translated",
-      "value": "Bir fark, kayıtlarınızı incelemek için bir sebeptir, alçakgönüllülük veya yanlışlık kanıtı değildir."
+      "value": "Fark varsa kayıtlarını kontrol et. Fark tek başına eksik ödeme veya hata kanıtı değildir."
      }
     },
     "id-ID": {
      "stringUnit": {
       "state": "translated",
-      "value": "Perbedaan adalah alasan untuk meninjau rekaman Anda, bukan bukti penipuan atau penyalahgunaan."
+      "value": "Periksa catatan jika ada selisih. Selisih saja tidak membuktikan kekurangan pembayaran atau kesalahan."
      }
     },
     "ko": {
      "stringUnit": {
       "state": "translated",
-      "value": "차이점은 기록을 검토하는 이유이며, 부적절한 지불이나 잘못된 행위에 대한 증거가 아닙니다."
+      "value": "차이가 있으면 기록을 검토하세요. 차이만으로 미지급이나 잘못을 입증할 수 없습니다."
      }
     },
     "zh-Hans": {
      "stringUnit": {
       "state": "translated",
-      "value": "一个差异是审查记录的理由,而不是低薪或错误的证据。"
+      "value": "有差额时请核对记录。差额本身不能证明少发工资或存在违规行为。"
      }
     },
     "zh-Hant": {
      "stringUnit": {
       "state": "translated",
-      "value": "一個差異是審查記錄的理由,而不是低薪或錯誤的證據。"
+      "value": "如有差額，請核對紀錄。差額本身不能證明短付薪資或有違規情事。"
      }
     }
    }
@@ -25432,7 +25432,7 @@
     "id-ID": {
      "stringUnit": {
       "state": "translated",
-      "value": "Setiap kategori pembayaran dikelilingi sekali untuk ketepatan mata uang, kemudian ditambahkan ke gross."
+      "value": "Menit dihitung sebelum pembulatan. Setiap kategori dibulatkan sekali sesuai mata uang sebelum dijumlahkan. Nilai tiap baris dapat dibulatkan."
      }
     },
     "ko": {
@@ -26147,7 +26147,7 @@
     "id-ID": {
      "stringUnit": {
       "state": "translated",
-      "value": "Menambahkan overtime dan subsidi di atas gaji"
+      "value": "Tambahkan lembur dan tunjangan di luar gaji"
      }
     },
     "ko": {
@@ -29436,7 +29436,7 @@
     "id-ID": {
      "stringUnit": {
       "state": "translated",
-      "value": "Optional automatic overtime rule. meninggalkan batas kosong untuk menyalahkannya. multiplier di atas berlaku setelah ini banyak menit dibayar; manual overtime melebihi itu. peraturan mingguan memerlukan rekaman mingguan lengkap."
+      "value": "Kosongkan ambang untuk menonaktifkan lembur otomatis. Pengali berlaku setelah ambang menit berbayar. Lembur manual diutamakan. Aturan mingguan memerlukan catatan lengkap."
      }
     },
     "ko": {
@@ -30133,43 +30133,43 @@
     "hi-IN": {
      "stringUnit": {
       "state": "translated",
-      "value": "आयातित घटकों द्वारा नहीं समझाए गए बड़े अंतर"
+      "value": "अस्पष्ट अंतर"
      }
     },
     "ar": {
      "stringUnit": {
       "state": "translated",
-      "value": "الفرق الكلي غير المفسر عن طريق المكونات المقدمة"
+      "value": "فرق غير مفسّر"
      }
     },
     "tr-TR": {
      "stringUnit": {
       "state": "translated",
-      "value": "Girişli bileşenler tarafından açıklanmamış büyüklük farkı"
+      "value": "Açıklanamayan fark"
      }
     },
     "id-ID": {
      "stringUnit": {
       "state": "translated",
-      "value": "Perbedaan besar yang tidak dijelaskan oleh komponen yang dimasukkan"
+      "value": "Selisih yang belum dijelaskan"
      }
     },
     "ko": {
      "stringUnit": {
       "state": "translated",
-      "value": "입력된 구성 요소에 의해 설명되지 않은 총 차이점"
+      "value": "설명되지 않은 차이"
      }
     },
     "zh-Hans": {
      "stringUnit": {
       "state": "translated",
-      "value": "大差不由输入组件解释"
+      "value": "未解释的差额"
      }
     },
     "zh-Hant": {
      "stringUnit": {
       "state": "translated",
-      "value": "大差不由輸入組件解釋"
+      "value": "未解釋的差額"
      }
     }
    }
@@ -30991,43 +30991,43 @@
     "hi-IN": {
      "stringUnit": {
       "state": "translated",
-      "value": "इनमें से एक नेविगेशन लेबल कहें: डैशबोर्ड, कैलेंडर, आय, Payslips या अधिक. कोई वित्तीय रिकॉर्ड एक वॉयस कमांड द्वारा परिवर्तित नहीं होता है."
+      "value": "मुखपृष्ठ, कैलेंडर, कमाई, वेतन पर्चियाँ या और अधिक बोलें। ये निर्देश केवल स्क्रीन खोलते हैं, रिकॉर्ड नहीं बदलते।"
      }
     },
     "ar": {
      "stringUnit": {
       "state": "translated",
-      "value": "قل واحدة من علامات الملاحة: لوحة المفاتيح، التقويم، الأرباح، Payslips أو أكثر."
+      "value": "قل الرئيسية أو التقويم أو الأجور أو كشوف الرواتب أو المزيد. تفتح هذه الأوامر الشاشات دون تعديل سجلاتك."
      }
     },
     "tr-TR": {
      "stringUnit": {
       "state": "translated",
-      "value": "Navigasyon etiketlerinden birini söyleyin: Dashboard, Takvim, Kazançlar, Payslips veya Daha fazlası."
+      "value": "Özet, Takvim, Kazançlar, Maaş bordroları veya Daha fazla de. Bu komutlar yalnızca ekran açar, kayıtları değiştirmez."
      }
     },
     "id-ID": {
      "stringUnit": {
       "state": "translated",
-      "value": "Katakan salah satu label navigasi: Dashboard, Kalendar, Pendapatan, Payslips atau Lebih. Tidak ada rekaman keuangan yang diubah oleh perintah suara."
+      "value": "Ucapkan Ringkasan, Kalender, Pendapatan, Slip gaji, atau Lebih banyak. Perintah ini hanya membuka layar tanpa mengubah catatan."
      }
     },
     "ko": {
      "stringUnit": {
       "state": "translated",
-      "value": "탐색 라벨 중 하나를 말하십시오 : Dashboard, Calendar, Income, Payslips 또는 More."
+      "value": "홈, 일정, 수입, 급여 명세서 또는 더보기를 말하세요. 화면만 열리고 기록은 변경되지 않습니다."
      }
     },
     "zh-Hans": {
      "stringUnit": {
       "state": "translated",
-      "value": "说一个导航标签: 磁盘, 日历, 收入, Payslips 或 更多. 没有财务记录由语音命令更改。"
+      "value": "请说“总览”“日历”“收入”“工资单”或“更多”。这些指令只打开页面，不会更改记录。"
      }
     },
     "zh-Hant": {
      "stringUnit": {
       "state": "translated",
-      "value": "說一個導航標籤: 磁盤, 日曆, 收入, Payslips 或 更多. 沒有財務記錄由語音命令更改。"
+      "value": "請說「總覽」「行事曆」「收入」「薪資單」或「更多」。這些指令只會開啟畫面，不會更改紀錄。"
      }
     }
    }
@@ -31867,7 +31867,7 @@
     "id-ID": {
      "stringUnit": {
       "state": "translated",
-      "value": "Saya telah mencatat semua pekerjaan untuk minggu-minggu overtime yang terkena"
+      "value": "Saya sudah mencatat semua pekerjaan pada minggu lembur terkait"
      }
     },
     "ko": {

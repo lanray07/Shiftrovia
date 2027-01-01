@@ -3,6 +3,13 @@ import Charts
 import AppIntents
 
 @main struct ShiftroviaApp: App {
+    #if DEBUG && targetEnvironment(simulator)
+    init() {
+        if ProcessInfo.processInfo.arguments.contains("-reduceMotionForUITests") {
+            UIView.setAnimationsEnabled(false)
+        }
+    }
+    #endif
     @State private var store = Store()
     @State private var access = Purchases()
     @Environment(\.scenePhase) var phase

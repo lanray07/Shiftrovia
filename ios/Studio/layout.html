@@ -1,7 +1,7 @@
 <!doctype html><meta charset="utf-8">
 <style>
 * {box-sizing:border-box}
-body{margin:0;overflow:hidden;background:#102839;color:white;font-family:'Segoe UI','Nirmala UI','Microsoft YaHei','Malgun Gothic',sans-serif;text-align:center}
+body{margin:0;position:fixed;inset:0;overflow:hidden;background:#102839;color:white;font-family:'Segoe UI','Nirmala UI','Microsoft YaHei','Malgun Gothic',sans-serif;text-align:center}
 body.light{background:#e3f5f0;color:#102839}
 body:before,body:after{content:"";position:absolute;border:1.6vw solid #40cbb6;opacity:.31;width:115vw;height:115vw;border-radius:34%;transform:rotate(35deg);left:-50vw;top:48vh}
 body:after{transform:rotate(28deg);left:20vw;top:52vh;border-color:#7cd3fc}
@@ -24,7 +24,7 @@ p{margin-block-start:1.3vh}
 <script>
 async function compose({locale,title,caption,light,pad,icon,screen}){
  document.documentElement.lang=locale
- document.documentElement.dir=locale==='ar'?'rtl':'ltr'
+ document.querySelector('#copy').dir=locale==='ar'?'rtl':'ltr'
  document.body.className=(light?'light ':'')+(pad?'pad':'')
  const [h,p,box,s,m]=['h1','p','#copy','#ui','#mark'].map(k=>document.querySelector(k))
  h.textContent=title;p.textContent=caption;s.src=screen;m.src=icon

@@ -74,7 +74,7 @@ final class Journey: XCTestCase {
     }
     func testLaunch() {
         let app = XCUIApplication()
-        app.launchArguments = ["-AppleLanguages","(en-GB)","-AppleLocale","en_GB","-language","en-GB"]
+        app.launchArguments = ["-reduceMotionForUITests","-AppleLanguages","(en-GB)","-AppleLocale","en_GB","-language","en-GB"]
         app.launch()
         let name = app.textFields["employerName"]
         if name.waitForExistence(timeout:25) {
