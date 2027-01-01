@@ -123,8 +123,16 @@ jobs:
           xcodegen generate
           xcodebuild -quiet -configuration Release -scheme Shiftrovia -destination 'generic/platform=iOS' -derivedDataPath build CODE_SIGNING_ALLOWED=NO build
           python3 Scripts/check_release.py build/Build/Products/Release-iphoneos/Shiftrovia.app
+          python3 -B Scripts/test_signing.py
+      - name: Compile device-only sandbox tests without signing or running them
+        working-directory: ios
+        run: |
+          set -eo pipefail
+          xcodebuild -quiet -scheme Shiftrovia -configuration Debug -destination 'generic/platform=iOS' -derivedDataPath build CODE_SIGNING_ALLOWED=NO build-for-testing
+          test ! -e build/Build/Products/Debug-iphoneos/Shiftrovia.app/Shiftrovia.storekit
+          test -d build/Build/Products/Debug-iphoneos/Shiftrovia.app/PlugIns/ShiftroviaReaderTests.xctest
   localized:
-    needs: payroll
+    needs: verify
     if: contains(github.event.head_commit.message, '[locale-qa]')
     permissions:
       actions: read
@@ -132,6 +140,7 @@ jobs:
     runs-on: macos-15
     timeout-minutes: 40
     strategy:
+      max-parallel: 3
       fail-fast: false
       matrix:
         device: [iPhone, iPad]
@@ -146,18 +155,6 @@ jobs:
       - uses: actions/checkout@v4
         with:
           sparse-checkout: ios
-      - name: Wait for this revision's simulator build
-        env:
-          GH_TOKEN: ${{ github.token }}
-        run: |
-          set -eo pipefail
-          for ((i=0;i<60;i++)); do
-            if gh api "repos/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID/artifacts" --jq '.artifacts[].name' | grep -Fxq "unsigned-$FAMILY"; then
-              exit 0
-            fi
-            sleep 15
-          done
-          exit 1
       - uses: actions/download-artifact@v5
         with:
           name: unsigned-${{ matrix.device }}

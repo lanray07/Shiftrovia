@@ -8,6 +8,12 @@ xcuserdata/
 *.xcresult
 *.p12
 *.p8
+*.mobileprovision
+*.provisionprofile
+*.keychain-db
+*.cer
+*.pem
+*.pfx
 .env
 build/
 captures/

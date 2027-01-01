@@ -38,6 +38,8 @@ targets:
       configs:
         Release:
           EXCLUDED_SOURCE_FILE_NAMES: Shiftrovia.storekit
+        Debug:
+          "EXCLUDED_SOURCE_FILE_NAMES[sdk=iphoneos*]": Shiftrovia.storekit
   ShiftroviaWidgets:
     type: app-extension
     platform: iOS

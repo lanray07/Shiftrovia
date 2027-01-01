@@ -5,6 +5,9 @@ id="${1:?dedicated simulator UDID required}"
 locale="${2:-en-GB}"
 out="captures/$id/$locale"
 mkdir -p "$out"
+# Keep status indicators consistent across all language sets on the dedicated simulator.
+xcrun simctl status_bar "$id" override --time "9:41" --batteryState charged --batteryLevel 100 --wifiBars 3
+trap 'xcrun simctl status_bar "$id" clear' EXIT
 dir="$(xcrun simctl get_app_container "$id" com.Shiftrovia.app data)/Documents"
 mkdir -p "$dir"
 printf 'idle' > "$dir/capture-request"

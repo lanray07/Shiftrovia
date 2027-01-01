@@ -8,7 +8,7 @@ import AppIntents
 
 @MainActor @Observable final class Purchases {
     let sku = "shiftrovia_premium_lifetime"
-    var active = false
+    private(set) var active = false
     var product: Product?
     var notice = ""
     var loading = false
@@ -16,9 +16,10 @@ import AppIntents
     func refresh() async {
         var allowed = false
         for await result in StoreKit.Transaction.currentEntitlements {
-            if case .verified(let tx) = result, tx.productID == sku, tx.revocationDate == nil { allowed = true }
+            if case .verified(let tx) = result, tx.productID == sku, tx.productType == .nonConsumable, tx.revocationDate == nil { allowed = true }
         }
         active = allowed
+        if allowed { notice = "" }
     }
     func listen() async {
         await refresh()
@@ -32,7 +33,8 @@ import AppIntents
     func load() async {
         loading = true
         defer { loading = false }
-        product = try? await Product.products(for:[sku]).first
+        let products = try? await Product.products(for:[sku])
+        product = products?.first { $0.id == sku && $0.type == .nonConsumable }
     }
     func buy(restore:Bool) async {
         guard !processing else { return }
@@ -46,6 +48,7 @@ import AppIntents
                 if !active { notice = t("restore_empty") }
                 return
             }
+            guard !active else { return }
             guard let product else { throw Fault.invalid }
             switch try await product.purchase() {
             case .success(.verified(let tx)) where tx.productID == sku:

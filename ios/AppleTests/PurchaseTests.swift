@@ -37,6 +37,32 @@ final class PurchaseTests: XCTestCase {
         }
         XCTAssertFalse(reopened.active)
     }
+    @MainActor func testPendingApprovalUpdatesOpenPaywall() async throws {
+        let session = try SKTestSession(configurationFileNamed:"Shiftrovia")
+        session.resetToDefaultState()
+        session.clearTransactions()
+        defer { session.resetToDefaultState(); session.clearTransactions() }
+        session.disableDialogs = true
+        session.askToBuyEnabled = true
+        let access = Purchases()
+        let observer = Task { await access.listen() }
+        defer { observer.cancel() }
+        await access.load()
+        await access.buy(restore:false)
+        XCTAssertFalse(access.active)
+        XCTAssertEqual(access.notice,t("pending_payment"))
+        let pending = try XCTUnwrap(session.allTransactions().first)
+        try session.approveAskToBuyTransaction(identifier:pending.identifier)
+        for _ in 0..<50 {
+            if access.active { break }
+            try await Task.sleep(for:.milliseconds(200))
+        }
+        XCTAssertTrue(access.active)
+        XCTAssertTrue(access.notice.isEmpty)
+        await access.buy(restore:false)
+        XCTAssertEqual(session.allTransactions().count,1)
+    }
+
     @MainActor func testPendingDoesNotUnlock() async throws {
         let session = try SKTestSession(configurationFileNamed:"Shiftrovia")
         session.resetToDefaultState()
