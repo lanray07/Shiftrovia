@@ -72,6 +72,22 @@ final class Journey: XCTestCase {
         XCTAssertTrue(delta.waitForExistence(timeout:12))
         XCTAssertTrue(delta.label.contains("60.00"))
     }
+    func testVoiceNightShiftOpensReviewWithoutSaving() {
+        continueAfterFailure = false
+        let app = XCUIApplication()
+        app.launchArguments = ["-fictionalPayroll","-capture","voice","-AppleLanguages","(en-GB)","-AppleLocale","en_GB","-language","en-GB"]
+        app.launch()
+        let input = app.textFields["voiceTranscript"]
+        XCTAssertTrue(input.waitForExistence(timeout:25))
+        input.tap()
+        input.typeText("Tomorrow 8 pm to 8 am\n")
+        XCTAssertTrue(app.buttons["saveShift"].waitForExistence(timeout:15))
+        XCTAssertEqual(app.alerts.count,0)
+        app.buttons["cancelDraft"].tap()
+        XCTAssertTrue(input.waitForExistence(timeout:10))
+        XCTAssertFalse(app.buttons["saveShift"].exists)
+    }
+
     func testTypedVoiceFallbackWithLargeText() {
         continueAfterFailure = false
         let app = XCUIApplication()

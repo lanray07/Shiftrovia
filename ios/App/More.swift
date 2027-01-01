@@ -159,6 +159,8 @@ struct VoicePanel: View {
                 if speak { Button(t("voice_read")) { voice.speak(answer) } }
             }
             DisclosureGroup(t("voice_examples")) {
+                let example = Assistant.tomorrow(in:voice.locale) + " 20:00–08:00"
+                Button(example) { recording?.cancel(); voice.stop(); voice.text = example }
                 ForEach(VoiceQuery.keys,id:\.self) { key in
                     Button(t(key)) { recording?.cancel(); voice.stop(); voice.text = t(key) }
                 }
@@ -166,17 +168,7 @@ struct VoicePanel: View {
             Section(t("assistant_request")) {
                 Text(t("assistant_draft_help"))
                 Text(t("assistant_review_note"))
-                Button(t("add_shift")) {
-                    voice.stop()
-                    let words = ["en":"tomorrow","fr":"demain","es":"mañana","de":"morgen","it":"domani","pt":"amanhã","nl":"morgen","pl":"jutro","sv":"imorgon","ar":"غدًا","ja":"明日","ko":"내일","tr":"yarın","id":"besok","zh":"明天"]
-                    let word = words[voice.locale.language.languageCode?.identifier ?? "en"] ?? "tomorrow"
-                    if let job = store.job {
-                        do {
-                            draft = try Assistant.draft(voice.text,job:job,zone:.current,today:.now,tomorrow:word)
-                            unclear = false
-                        } catch { unclear = true }
-                    }
-                }
+                Button(t("add_shift"), action: reviewDraft)
                 if unclear { Text(t("assistant_clarify")) }
             }
             if voice.error { Text(t("voice_fallback")) }
@@ -193,12 +185,33 @@ struct VoicePanel: View {
                 }.navigationTitle(t("voice_open"))
             }
         }
+        .onReceive(NotificationCenter.default.publisher(for:AVAudioSession.interruptionNotification)) { note in
+            guard let type = note.userInfo?[AVAudioSessionInterruptionTypeKey] as? UInt,
+                  type == AVAudioSession.InterruptionType.began.rawValue else { return }
+            if voice.listening { voice.error = true }
+            recording?.cancel()
+            voice.stop()
+            voice.silence()
+        }
+        .onAppear { leaving = false }
         .onChange(of:speak) { if !speak { voice.silence() } }
         .onChange(of:phase) { if phase != .active { voice.silence() }
             if phase == .background || (phase != .active && voice.listening) { recording?.cancel(); voice.stop() } }
         .onDisappear { recording?.cancel(); voice.stop(); if !leaving { voice.silence() } }
     }
     @State private var leaving = false
+    private func reviewDraft() {
+        recording?.cancel()
+        voice.stop()
+        voice.silence()
+        guard let job = store.job else { unclear = true; return }
+        do {
+            draft = try Assistant.draft(voice.text,job:job,zone:.current,today:.now,
+                                         tomorrow:Assistant.tomorrow(in:voice.locale))
+            unclear = false
+        } catch { unclear = true }
+    }
+
     private func execute() {
         recording?.cancel()
         voice.stop()
@@ -206,7 +219,7 @@ struct VoicePanel: View {
         voice.silence()
         answer = ""
         answeredText = voice.text
-        guard let key = VoiceQuery.resolve(voice.text,labels:VoiceQuery.keys.map(t),locale:voice.locale) else { unclear = true; return }
+        guard let key = VoiceQuery.resolve(voice.text,labels:VoiceQuery.keys.map(t),locale:voice.locale) else { reviewDraft(); return }
         unclear = false
         if let index = VoiceQuery.tabs.firstIndex(of:key) {
             leaving = true

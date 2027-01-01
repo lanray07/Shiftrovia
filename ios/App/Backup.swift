@@ -91,7 +91,10 @@ struct BackupPanel: View {
                     guard book.history.contains(where:{ $0.id == parent && $0.revision < snap.revision && $0.estimate.period == snap.estimate.period }) else { throw Fault.invalid }
                 }
             }
-            if let clock = book.timer { guard ids.contains(clock.job),clock.start <= Date() else { throw Fault.invalid } }
+            if let clock = book.timer {
+                guard ids.contains(clock.job) else { throw Fault.invalid }
+                try clock.validateHistory(at: .now)
+            }
             book.events = [:]
             restored = book
         } catch { store.message = t("invalid_input") }

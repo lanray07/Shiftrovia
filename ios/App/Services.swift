@@ -88,7 +88,8 @@ extension Store {
     func calendar(_ shift: Shift) async {
         let db = EKEventStore()
         do {
-            guard try await db.requestFullAccessToEvents() else { throw Fault.invalid }
+            guard try await db.requestFullAccessToEvents(), ready, unlocked,
+                  book.shifts.contains(shift) else { throw Fault.invalid }
             let key = shift.id.uuidString
             let event: EKEvent
             if let id = book.events[key] {
@@ -111,6 +112,7 @@ extension Store {
         let key = shift.id.uuidString
         do {
             guard let id = book.events[key], try await db.requestFullAccessToEvents(),
+                  ready, unlocked, book.events[key] == id, book.shifts.contains(shift),
                   let event = db.event(withIdentifier:id), event.url?.absoluteString == "shiftrovia://shift/" + key else { throw Fault.invalid }
             try db.remove(event,span:.thisEvent)
             save { $0.events[key] = nil }
@@ -123,7 +125,7 @@ extension Store {
     }
     func updateReminder(_ shift:Shift) async {
         let pending = await UNUserNotificationCenter.current().pendingNotificationRequests()
-        guard let request = pending.first(where:{ $0.identifier == shift.id.uuidString }) else { return }
+        guard ready, unlocked, book.shifts.contains(shift), let request = pending.first(where:{ $0.identifier == shift.id.uuidString }) else { return }
         let lead = request.content.userInfo["lead"] as? Int ?? 15
         clearReminder(shift.id)
         if !shift.completed && shift.start.timeIntervalSinceNow > Double(lead*60) {
@@ -133,7 +135,7 @@ extension Store {
     func remind(_ shift:Shift,lead:Int = 15) async {
         let center = UNUserNotificationCenter.current()
         do {
-            guard (0...10080).contains(lead), !shift.completed, try await center.requestAuthorization(options:[.alert,.sound]), book.shifts.contains(shift), shift.start.timeIntervalSinceNow > Double(lead*60) else { throw Fault.invalid }
+            guard (0...10080).contains(lead), !shift.completed, try await center.requestAuthorization(options:[.alert,.sound]), ready, unlocked, book.shifts.contains(shift), shift.start.timeIntervalSinceNow > Double(lead*60) else { throw Fault.invalid }
             let content = UNMutableNotificationContent()
             content.title = "Shiftrovia"
             content.body = t("next_shift") + " · " + shift.start.formatted()
@@ -153,23 +155,24 @@ extension Store {
             gate.publishNext(next, to: shared)
             WidgetCenter.shared.reloadAllTimelines()
         }
-        if gate.enabled {
-            for activity in Activity<WorkStatus>.activities {
-                Task { await activity.end(nil, dismissalPolicy: .immediate) }
-            }
-            return
-        }
-        if old == nil && data.timer == nil { return }
-        let content = ActivityContent(state:WorkStatus.ContentState(onBreak:data.timer?.paused != nil),staleDate:nil)
-        if let timer = data.timer, old == nil, ActivityAuthorizationInfo().areActivitiesEnabled {
-            _ = try? Activity.request(attributes:WorkStatus(start:timer.start),content:content,pushType:nil)
-        } else {
-            for activity in Activity<WorkStatus>.activities {
-                Task {
-                    if data.timer == nil { await activity.end(nil,dismissalPolicy:.immediate) }
-                    else { await activity.update(content) }
+        // A restore may replace one running timer with another. Activity attributes
+        // are immutable, so end obsolete instances instead of reusing their start.
+        let timer = gate.enabled ? nil : data.timer
+        let content = ActivityContent(state:WorkStatus.ContentState(onBreak:timer?.paused != nil),staleDate:nil)
+        var found = false
+        for activity in Activity<WorkStatus>.activities {
+            if let timer, !found, activity.attributes.start == timer.start,
+               activity.activityState == .active || activity.activityState == .stale {
+                found = true
+                if activity.content.state != content.state {
+                    Task { await activity.update(content) }
                 }
+            } else {
+                Task { await activity.end(nil,dismissalPolicy:.immediate) }
             }
+        }
+        if let timer, !found, timer.start != old?.start, ActivityAuthorizationInfo().areActivitiesEnabled {
+            _ = try? Activity.request(attributes:WorkStatus(start:timer.start),content:content,pushType:nil)
         }
     }
 }

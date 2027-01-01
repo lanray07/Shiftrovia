@@ -93,7 +93,19 @@ struct TimerPanel: View {
         Section(t("work_timer")) {
             if let clock = store.book.timer {
                 Text(store.book.jobs.first { $0.id == clock.job }?.name ?? "")
-                Text(clock.start,style:.timer).font(.title.monospacedDigit())
+                TimelineView(.periodic(from: .now, by: 1)) { context in
+                    if let worked = try? clock.workedSeconds(at: context.date) {
+                        LabeledContent(t("work_timer")) {
+                            Text(Duration.seconds(Int(worked)).formatted(.time(pattern: .hourMinuteSecond)))
+                                .font(.title.monospacedDigit())
+                        }
+                        if let pause = clock.paused {
+                            LabeledContent(t("break_running")) { Text(pause,style:.timer).monospacedDigit() }
+                        }
+                    } else {
+                        Text(t("invalid_input"))
+                    }
+                }
                 Button(t(clock.paused == nil ? "start_break" : "end_break")) {
                     var updated = clock
                     do { try updated.toggle(.now); store.save { $0.timer = updated } }
@@ -215,7 +227,7 @@ struct ShiftEditor: View {
                 }
             }.navigationTitle(t("shift_details")).navigationBarTitleDisplayMode(.inline)
             .toolbar {
-                ToolbarItem(placement:.cancellationAction) { Button(t("cancel")) { dismiss() } }
+                ToolbarItem(placement:.cancellationAction) { Button(t("cancel")) { dismiss() }.accessibilityIdentifier("cancelDraft") }
                 ToolbarItem(placement:.confirmationAction) { Button(t("save"),action:prepare).accessibilityIdentifier("saveShift") }
             }
             .alert(t("invalid_input"),isPresented:$invalid) {}

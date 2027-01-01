@@ -55,6 +55,7 @@ jobs:
           xcodegen generate
           ditto -c -k --keepParent Shiftrovia.xcodeproj Project.zip
           xcodebuild -configuration Debug -scheme Shiftrovia -destination 'generic/platform=iOS Simulator' -derivedDataPath build ARCHS=arm64 CODE_SIGNING_ALLOWED=NO build 2>&1 | tee simulator.log
+          python3 Scripts/check_resources.py build/Build/Products/Debug-iphonesimulator/Shiftrovia.app
           ditto -c -k --keepParent build/Build/Products/Debug-iphonesimulator/Shiftrovia.app Simulator.zip
       - uses: actions/upload-artifact@v4
         with:
