@@ -1,5 +1,7 @@
 import datetime as dt
 import unittest
+import hashlib
+from signing import check_local_identity
 from signing import APP, GROUP, GROUPS, TEAM, check_pair
 
 
@@ -23,6 +25,28 @@ class SigningTests(unittest.TestCase):
     def test_development_and_store(self):
         check_pair(pair(),True,"test-device")
         check_pair(pair(False),False)
+
+    def test_preflight(self):
+        profiles = [item[2] for item in pair()]
+        identity = '  1) ' + hashlib.sha1(b"test").hexdigest().upper() + ' "Apple Development"'
+        profiles[0]["DeveloperCertificates"].insert(0, b"other")
+        check_local_identity(profiles, "test-device", identity)
+        with self.assertRaisesRegex(ValueError, "device"):
+            check_local_identity(profiles, "different", identity)
+        with self.assertRaisesRegex(ValueError, "App ID"):
+            check_local_identity(profiles[::-1], "test-device", identity)
+
+    def test_preflight_requires_local_key(self):
+        profiles = [item[2] for item in pair()]
+        for identities in ["0 valid identities found", "1) " + "A"*40 + " unrelated"]:
+            with self.assertRaisesRegex(ValueError, "local signing identity"):
+                check_local_identity(profiles, "test-device", identities)
+
+    def test_preflight_requires_shared_certificate(self):
+        profiles = [item[2] for item in pair()]
+        profiles[1]["DeveloperCertificates"] = [b"different"]
+        with self.assertRaisesRegex(ValueError, "share a development certificate"):
+            check_local_identity(profiles, "test-device", "")
 
     def test_wrong_signer(self):
         for allowed in ([], [b"other"]):

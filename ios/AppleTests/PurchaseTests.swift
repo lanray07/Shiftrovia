@@ -36,6 +36,11 @@ final class PurchaseTests: XCTestCase {
             try await Task.sleep(for:.milliseconds(200))
         }
         XCTAssertFalse(reopened.active)
+        let afterRefund = Purchases()
+        await afterRefund.buy(restore:true)
+        XCTAssertFalse(afterRefund.active)
+        XCTAssertEqual(afterRefund.notice, t("restore_empty"))
+        XCTAssertFalse(afterRefund.processing)
     }
     @MainActor func testPendingApprovalUpdatesOpenPaywall() async throws {
         let session = try SKTestSession(configurationFileNamed:"Shiftrovia")
