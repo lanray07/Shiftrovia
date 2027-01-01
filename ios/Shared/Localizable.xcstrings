@@ -109,19 +109,19 @@
     "ar": {
      "stringUnit": {
       "state": "translated",
-      "value": "إضافة صاحب العمل"
+      "value": "إضافة جهة عمل"
      }
     },
     "tr-TR": {
      "stringUnit": {
       "state": "translated",
-      "value": "işveren ekleyin"
+      "value": "İşveren ekle"
      }
     },
     "id-ID": {
      "stringUnit": {
       "state": "translated",
-      "value": "Tambahkan karyawan"
+      "value": "Tambah pemberi kerja"
      }
     },
     "ko": {
@@ -139,7 +139,7 @@
     "zh-Hant": {
      "stringUnit": {
       "state": "translated",
-      "value": "添加僱主"
+      "value": "新增雇主"
      }
     }
    }
@@ -389,19 +389,19 @@
     "hi-IN": {
      "stringUnit": {
       "state": "translated",
-      "value": "बदलाव जोड़ें"
+      "value": "शिफ्ट जोड़ें"
      }
     },
     "ar": {
      "stringUnit": {
       "state": "translated",
-      "value": "إضافة التغيير"
+      "value": "إضافة مناوبة"
      }
     },
     "tr-TR": {
      "stringUnit": {
       "state": "translated",
-      "value": "Değişimi eklemek"
+      "value": "Vardiya ekle"
      }
     },
     "id-ID": {
@@ -413,19 +413,19 @@
     "ko": {
      "stringUnit": {
       "state": "translated",
-      "value": "추가 변경"
+      "value": "근무 추가"
      }
     },
     "zh-Hans": {
      "stringUnit": {
       "state": "translated",
-      "value": "添加转换"
+      "value": "添加班次"
      }
     },
     "zh-Hant": {
      "stringUnit": {
       "state": "translated",
-      "value": "添加轉換"
+      "value": "新增班次"
      }
     }
    }
@@ -1962,43 +1962,43 @@
     "hi-IN": {
      "stringUnit": {
       "state": "translated",
-      "value": "तारीख और दो 24 घंटे की बार स्पष्ट करें. कई तारीखें, समान समय और अस्पष्ट दिन की रोशनी-बचत के लिए उपकरणों को मैन्युअल इनपुट की आवश्यकता होती है. कुछ भी बचाया नहीं गया."
+      "value": "एक तारीख और शुरू तथा समाप्ति का समय दें। बाकी जानकारी समीक्षा के समय जोड़ें।"
      }
     },
     "ar": {
      "stringUnit": {
       "state": "translated",
-      "value": "توضيح التاريخ و 24 ساعة مرتين.تاريخ متعدد، وتوقيت متساو، وفرص ضياع ضوء النهار غير الواضحة تحتاج إلى إدخال يدوي."
+      "value": "أدخل تاريخًا واحدًا ووقتَي البدء والانتهاء. أضف التفاصيل الأخرى عند المراجعة."
      }
     },
     "tr-TR": {
      "stringUnit": {
       "state": "translated",
-      "value": "Tarih ve iki 24 saat süren açıklama. Çok sayıda tarih, eşit zaman ve gün ışığı tasarrufu için çelişkili offsetler manuel giriş gerektirir."
+      "value": "Bir tarih ile başlangıç ve bitiş saatlerini girin. Diğer bilgileri inceleme sırasında ekleyin."
      }
     },
     "id-ID": {
      "stringUnit": {
       "state": "translated",
-      "value": "Menjelaskan tanggal dan dua kali 24 jam. banyak tanggal, waktu yang sama dan sepotong hari yang tidak jelas-menyelamatkan memerlukan input manual."
+      "value": "Masukkan satu tanggal, waktu mulai, dan waktu selesai. Tambahkan detail lain saat meninjau."
      }
     },
     "ko": {
      "stringUnit": {
       "state": "translated",
-      "value": "날짜와 두 24 시간 시간을 명확히합니다.다수의 날짜, 동일한 시간 및 쌍둥이 일광 저장 옵션은 수동 입력이 필요합니다."
+      "value": "날짜 하나와 시작 및 종료 시간을 입력하세요. 다른 정보는 검토 화면에서 추가하세요."
      }
     },
     "zh-Hans": {
      "stringUnit": {
       "state": "translated",
-      "value": "清晰日期和24小时时间两次。 多日期、同等时间和双重日光节约的预订需要手动输入。"
+      "value": "请输入一个日期和起止时间，其他信息请在核对时添加。"
      }
     },
     "zh-Hant": {
      "stringUnit": {
       "state": "translated",
-      "value": "清晰日期和24小時時間兩次。 多日期、同等時間和雙重日光節約的預訂需要手動輸入。"
+      "value": "請輸入一個日期和起訖時間，其他資訊請在確認時新增。"
      }
     }
    }
@@ -2248,43 +2248,43 @@
     "hi-IN": {
      "stringUnit": {
       "state": "translated",
-      "value": "परिवर्तन प्रस्ताव"
+      "value": "शिफ्ट का मसौदा"
      }
     },
     "ar": {
      "stringUnit": {
       "state": "translated",
-      "value": "تغيير مشروع الطلب"
+      "value": "مسودة مناوبة"
      }
     },
     "tr-TR": {
      "stringUnit": {
       "state": "translated",
-      "value": "değişim başvuru planı"
+      "value": "Vardiya taslağı"
      }
     },
     "id-ID": {
      "stringUnit": {
       "state": "translated",
-      "value": "Permohonan pergantian"
+      "value": "Draf sif"
      }
     },
     "ko": {
      "stringUnit": {
       "state": "translated",
-      "value": "변경 요청"
+      "value": "근무 초안"
      }
     },
     "zh-Hans": {
      "stringUnit": {
       "state": "translated",
-      "value": "转换请求草案"
+      "value": "班次草稿"
      }
     },
     "zh-Hant": {
      "stringUnit": {
       "state": "translated",
-      "value": "轉換請求草案"
+      "value": "班次草稿"
      }
     }
    }
@@ -2677,43 +2677,43 @@
     "hi-IN": {
      "stringUnit": {
       "state": "translated",
-      "value": "निजी आउटपुट प्रीव्यू"
+      "value": "वेतन पर्ची का निजी पूर्वावलोकन"
      }
     },
     "ar": {
      "stringUnit": {
       "state": "translated",
-      "value": "ملاحظة ملاحظة ملاحظة خاصة"
+      "value": "معاينة خاصة لقسيمة الراتب"
      }
     },
     "tr-TR": {
      "stringUnit": {
       "state": "translated",
-      "value": "Özel paylip eklenti önizleme"
+      "value": "Bordronun özel önizlemesi"
      }
     },
     "id-ID": {
      "stringUnit": {
       "state": "translated",
-      "value": "Praktek Praktek Praktek Praktek Praktek"
+      "value": "Pratinjau pribadi slip gaji"
      }
     },
     "ko": {
      "stringUnit": {
       "state": "translated",
-      "value": "개인용 가치 링크 프리비전"
+      "value": "급여명세서 비공개 미리보기"
      }
     },
     "zh-Hans": {
      "stringUnit": {
       "state": "translated",
-      "value": "隐私 附件 预览"
+      "value": "私密预览工资单"
      }
     },
     "zh-Hant": {
      "stringUnit": {
       "state": "translated",
-      "value": "隱私 附件 預覽"
+      "value": "私密預覽薪資單"
      }
     }
    }
@@ -5126,7 +5126,7 @@
     "id-ID": {
      "stringUnit": {
       "state": "translated",
-      "value": "Pembatalan"
+      "value": "Batal"
      }
     },
     "ko": {
@@ -5251,43 +5251,43 @@
     "hi-IN": {
      "stringUnit": {
       "state": "translated",
-      "value": "करीब"
+      "value": "बंद करें"
      }
     },
     "ar": {
      "stringUnit": {
       "state": "translated",
-      "value": "قريبة"
+      "value": "إغلاق"
      }
     },
     "tr-TR": {
      "stringUnit": {
       "state": "translated",
-      "value": "yakın"
+      "value": "Kapat"
      }
     },
     "id-ID": {
      "stringUnit": {
       "state": "translated",
-      "value": "dekat"
+      "value": "Tutup"
      }
     },
     "ko": {
      "stringUnit": {
       "state": "translated",
-      "value": "가까운"
+      "value": "닫기"
      }
     },
     "zh-Hans": {
      "stringUnit": {
       "state": "translated",
-      "value": "接近"
+      "value": "关闭"
      }
     },
     "zh-Hant": {
      "stringUnit": {
       "state": "translated",
-      "value": "接近"
+      "value": "關閉"
      }
     }
    }
@@ -5537,43 +5537,43 @@
     "hi-IN": {
      "stringUnit": {
       "state": "translated",
-      "value": "पूरा काम की पुष्टि"
+      "value": "काम पूरा होने की पुष्टि की गई"
      }
     },
     "ar": {
      "stringUnit": {
       "state": "translated",
-      "value": "العمل المكتمل مؤكد"
+      "value": "تم تأكيد إتمام العمل"
      }
     },
     "tr-TR": {
      "stringUnit": {
       "state": "translated",
-      "value": "Tamamlanmış çalışma onaylandı"
+      "value": "Çalışma tamamlandı ve onaylandı"
      }
     },
     "id-ID": {
      "stringUnit": {
       "state": "translated",
-      "value": "kerja yang selesai dikonfirmasi"
+      "value": "Sif selesai dikonfirmasi"
      }
     },
     "ko": {
      "stringUnit": {
       "state": "translated",
-      "value": "완성된 작업 확인"
+      "value": "근무 완료 확인"
      }
     },
     "zh-Hans": {
      "stringUnit": {
       "state": "translated",
-      "value": "完成工作确认"
+      "value": "已确认完成工作"
      }
     },
     "zh-Hant": {
      "stringUnit": {
       "state": "translated",
-      "value": "完成工作確認"
+      "value": "已確認完成工作"
      }
     }
    }
@@ -7682,43 +7682,43 @@
     "hi-IN": {
      "stringUnit": {
       "state": "translated",
-      "value": "इस बदलाव को हटा दें?"
+      "value": "यह शिफ्ट हटाएँ?"
      }
     },
     "ar": {
      "stringUnit": {
       "state": "translated",
-      "value": "إلغاء هذا التغيير؟"
+      "value": "هل تريد حذف هذه المناوبة؟"
      }
     },
     "tr-TR": {
      "stringUnit": {
       "state": "translated",
-      "value": "Bu değişimleri kaldırır mısınız?"
+      "value": "Bu vardiya silinsin mi?"
      }
     },
     "id-ID": {
      "stringUnit": {
       "state": "translated",
-      "value": "Menghapus perubahan ini?"
+      "value": "Hapus sif ini?"
      }
     },
     "ko": {
      "stringUnit": {
       "state": "translated",
-      "value": "이 변화를 삭제할 수 있나요?"
+      "value": "이 근무를 삭제할까요?"
      }
     },
     "zh-Hans": {
      "stringUnit": {
       "state": "translated",
-      "value": "取消这个转换?"
+      "value": "删除此班次？"
      }
     },
     "zh-Hant": {
      "stringUnit": {
       "state": "translated",
-      "value": "取消這個轉換?"
+      "value": "刪除此班次？"
      }
     }
    }
@@ -8254,43 +8254,43 @@
     "hi-IN": {
      "stringUnit": {
       "state": "translated",
-      "value": "टाइम टाइम टाइम"
+      "value": "टाइमर हटाएँ"
      }
     },
     "ar": {
      "stringUnit": {
       "state": "translated",
-      "value": "التوقيت المفقود"
+      "value": "إلغاء المؤقت"
      }
     },
     "tr-TR": {
      "stringUnit": {
       "state": "translated",
-      "value": "Sıkıştırma Zamanı"
+      "value": "Sayacı sil"
      }
     },
     "id-ID": {
      "stringUnit": {
       "state": "translated",
-      "value": "Menghilangkan Timer"
+      "value": "Buang catatan waktu"
      }
     },
     "ko": {
      "stringUnit": {
       "state": "translated",
-      "value": "타이머 삭감"
+      "value": "타이머 삭제"
      }
     },
     "zh-Hans": {
      "stringUnit": {
       "state": "translated",
-      "value": "缺点时间"
+      "value": "放弃计时"
      }
     },
     "zh-Hant": {
      "stringUnit": {
       "state": "translated",
-      "value": "缺點時間"
+      "value": "放棄計時"
      }
     }
    }
@@ -8683,13 +8683,13 @@
     "hi-IN": {
      "stringUnit": {
       "state": "translated",
-      "value": "एडिट"
+      "value": "संपादित करें"
      }
     },
     "ar": {
      "stringUnit": {
       "state": "translated",
-      "value": "إديت"
+      "value": "تعديل"
      }
     },
     "tr-TR": {
@@ -8707,7 +8707,7 @@
     "ko": {
      "stringUnit": {
       "state": "translated",
-      "value": "에디트"
+      "value": "편집"
      }
     },
     "zh-Hans": {
@@ -8832,7 +8832,7 @@
     "ar": {
      "stringUnit": {
       "state": "translated",
-      "value": "صاحب العمل"
+      "value": "جهة العمل"
      }
     },
     "tr-TR": {
@@ -8844,7 +8844,7 @@
     "id-ID": {
      "stringUnit": {
       "state": "translated",
-      "value": "Pekerja"
+      "value": "Pemberi kerja"
      }
     },
     "ko": {
@@ -8862,7 +8862,7 @@
     "zh-Hant": {
      "stringUnit": {
       "state": "translated",
-      "value": "僱主"
+      "value": "雇主"
      }
     }
    }
@@ -9112,25 +9112,25 @@
     "hi-IN": {
      "stringUnit": {
       "state": "translated",
-      "value": "नियोक्ता नाम"
+      "value": "नियोक्ता का नाम"
      }
     },
     "ar": {
      "stringUnit": {
       "state": "translated",
-      "value": "اسم صاحب العمل"
+      "value": "اسم جهة العمل"
      }
     },
     "tr-TR": {
      "stringUnit": {
       "state": "translated",
-      "value": "İşveren Adı"
+      "value": "İşveren adı"
      }
     },
     "id-ID": {
      "stringUnit": {
       "state": "translated",
-      "value": "Nama Pekerja"
+      "value": "Nama pemberi kerja"
      }
     },
     "ko": {
@@ -9148,7 +9148,7 @@
     "zh-Hant": {
      "stringUnit": {
       "state": "translated",
-      "value": "僱主名稱"
+      "value": "雇主名稱"
      }
     }
    }
@@ -9684,43 +9684,43 @@
     "hi-IN": {
      "stringUnit": {
       "state": "translated",
-      "value": "काम और समीक्षा के समय का अंत"
+      "value": "काम समाप्त करें"
      }
     },
     "ar": {
      "stringUnit": {
       "state": "translated",
-      "value": "أوقات العمل والنظر"
+      "value": "إنهاء العمل"
      }
     },
     "tr-TR": {
      "stringUnit": {
       "state": "translated",
-      "value": "Son çalışma ve inceleme zamanları"
+      "value": "İşi bitir"
      }
     },
     "id-ID": {
      "stringUnit": {
       "state": "translated",
-      "value": "Waktu kerja dan review"
+      "value": "Akhiri kerja"
      }
     },
     "ko": {
      "stringUnit": {
       "state": "translated",
-      "value": "작업 및 검토 시간의 종료"
+      "value": "근무 종료"
      }
     },
     "zh-Hans": {
      "stringUnit": {
       "state": "translated",
-      "value": "工作结束和审查时间"
+      "value": "结束工作"
      }
     },
     "zh-Hant": {
      "stringUnit": {
       "state": "translated",
-      "value": "工作結束和審查時間"
+      "value": "結束工作"
      }
     }
    }
@@ -10971,43 +10971,43 @@
     "hi-IN": {
      "stringUnit": {
       "state": "translated",
-      "value": "बदलाव के लिए निश्चित अनुदान"
+      "value": "प्रति शिफ्ट तय भत्ता"
      }
     },
     "ar": {
      "stringUnit": {
       "state": "translated",
-      "value": "الإعانة الثابتة حسب التغيير"
+      "value": "بدل ثابت لكل مناوبة"
      }
     },
     "tr-TR": {
      "stringUnit": {
       "state": "translated",
-      "value": "Fiksel değişim ücreti"
+      "value": "Vardiya başına sabit ek ödeme"
      }
     },
     "id-ID": {
      "stringUnit": {
       "state": "translated",
-      "value": "Biaya tetap per pertukaran"
+      "value": "Tunjangan tetap per sif"
      }
     },
     "ko": {
      "stringUnit": {
       "state": "translated",
-      "value": "견고한 수수료 견고한 수수료 견고한 수수료"
+      "value": "근무당 고정 수당"
      }
     },
     "zh-Hans": {
      "stringUnit": {
       "state": "translated",
-      "value": "固定补贴每交换"
+      "value": "每班固定津贴"
      }
     },
     "zh-Hant": {
      "stringUnit": {
       "state": "translated",
-      "value": "固定補貼每交換"
+      "value": "每班固定津貼"
      }
     }
    }
@@ -12115,43 +12115,43 @@
     "hi-IN": {
      "stringUnit": {
       "state": "translated",
-      "value": "भुगतान घंटे के लिए अनुदान"
+      "value": "प्रति सवेतन घंटे का भत्ता"
      }
     },
     "ar": {
      "stringUnit": {
       "state": "translated",
-      "value": "التمويل لكل ساعة مدفوعة"
+      "value": "بدل لكل ساعة مدفوعة"
      }
     },
     "tr-TR": {
      "stringUnit": {
       "state": "translated",
-      "value": "Ödeme saatine göre ücret"
+      "value": "Ücretli saat başına ek ödeme"
      }
     },
     "id-ID": {
      "stringUnit": {
       "state": "translated",
-      "value": "Pembayaran per jam yang dibayar"
+      "value": "Tunjangan per jam berbayar"
      }
     },
     "ko": {
      "stringUnit": {
       "state": "translated",
-      "value": "1시간당 지불금"
+      "value": "유급 시간당 수당"
      }
     },
     "zh-Hans": {
      "stringUnit": {
       "state": "translated",
-      "value": "每小时付费"
+      "value": "每个计薪小时的津贴"
      }
     },
     "zh-Hant": {
      "stringUnit": {
       "state": "translated",
-      "value": "每小時付費"
+      "value": "每個計薪小時的津貼"
      }
     }
    }
@@ -12258,43 +12258,43 @@
     "hi-IN": {
      "stringUnit": {
       "state": "translated",
-      "value": "घंटे की दर"
+      "value": "प्रति घंटे की दर"
      }
     },
     "ar": {
      "stringUnit": {
       "state": "translated",
-      "value": "سعر الساعة"
+      "value": "الأجر بالساعة"
      }
     },
     "tr-TR": {
      "stringUnit": {
       "state": "translated",
-      "value": "saatlik oran"
+      "value": "Saatlik ücret"
      }
     },
     "id-ID": {
      "stringUnit": {
       "state": "translated",
-      "value": "Hourly rata-rata"
+      "value": "Upah per jam"
      }
     },
     "ko": {
      "stringUnit": {
       "state": "translated",
-      "value": "시계 값"
+      "value": "시급"
      }
     },
     "zh-Hans": {
      "stringUnit": {
       "state": "translated",
-      "value": "时率"
+      "value": "时薪"
      }
     },
     "zh-Hant": {
      "stringUnit": {
       "state": "translated",
-      "value": "時率"
+      "value": "時薪"
      }
     }
    }
@@ -15189,13 +15189,13 @@
     "es-ES": {
      "stringUnit": {
       "state": "translated",
-      "value": "Próximo turno programado"
+      "value": "Próximo turno"
      }
     },
     "es-419": {
      "stringUnit": {
       "state": "translated",
-      "value": "Próximo turno programado"
+      "value": "Próximo turno"
      }
     },
     "fr-FR": {
@@ -15207,49 +15207,49 @@
     "fr-CA": {
      "stringUnit": {
       "state": "translated",
-      "value": "Prochain poste prévu"
+      "value": "Prochain quart"
      }
     },
     "de-DE": {
      "stringUnit": {
       "state": "translated",
-      "value": "Nächste geplante Schicht"
+      "value": "Nächste Schicht"
      }
     },
     "it-IT": {
      "stringUnit": {
       "state": "translated",
-      "value": "Prossimo turno pianificato"
+      "value": "Prossimo turno"
      }
     },
     "pt-BR": {
      "stringUnit": {
       "state": "translated",
-      "value": "Próximo turno agendado"
+      "value": "Próximo turno"
      }
     },
     "pt-PT": {
      "stringUnit": {
       "state": "translated",
-      "value": "Próximo turno agendado"
+      "value": "Próximo turno"
      }
     },
     "nl-NL": {
      "stringUnit": {
       "state": "translated",
-      "value": "Volgende geplande dienst"
+      "value": "Volgende dienst"
      }
     },
     "pl-PL": {
      "stringUnit": {
       "state": "translated",
-      "value": "Następna zaplanowana zmiana"
+      "value": "Następna zmiana"
      }
     },
     "sv-SE": {
      "stringUnit": {
       "state": "translated",
-      "value": "Nästa planerade arbetspass"
+      "value": "Nästa arbetspass"
      }
     },
     "ja-JP": {
@@ -15261,43 +15261,43 @@
     "hi-IN": {
      "stringUnit": {
       "state": "translated",
-      "value": "अगला अनुमानित परिवर्तन"
+      "value": "अगली शिफ्ट"
      }
     },
     "ar": {
      "stringUnit": {
       "state": "translated",
-      "value": "التالي التغيير المقرر"
+      "value": "المناوبة القادمة"
      }
     },
     "tr-TR": {
      "stringUnit": {
       "state": "translated",
-      "value": "Sonraki YazıSonraki Değişim"
+      "value": "Sonraki vardiya"
      }
     },
     "id-ID": {
      "stringUnit": {
       "state": "translated",
-      "value": "Perubahan yang dijadwalkan selanjutnya"
+      "value": "Sif berikutnya"
      }
     },
     "ko": {
      "stringUnit": {
       "state": "translated",
-      "value": "다음 예정된 변화"
+      "value": "다음 근무"
      }
     },
     "zh-Hans": {
      "stringUnit": {
       "state": "translated",
-      "value": "下一篇 预定转会"
+      "value": "下个班次"
      }
     },
     "zh-Hant": {
      "stringUnit": {
       "state": "translated",
-      "value": "下一篇 預定轉會"
+      "value": "下一個班次"
      }
     }
    }
@@ -15976,43 +15976,43 @@
     "hi-IN": {
      "stringUnit": {
       "state": "translated",
-      "value": "कोई आने वाला परिवर्तन रिकॉर्ड नहीं किया गया है. जब आप तैयार हैं तो अपना अगला परिवर्तन जोड़ें."
+      "value": "कोई आगामी शिफ्ट नहीं"
      }
     },
     "ar": {
      "stringUnit": {
       "state": "translated",
-      "value": "لا تسجل أي تغيير قادم.إضافة التغيير التالي عندما تكون جاهزًا."
+      "value": "لا توجد مناوبات قادمة"
      }
     },
     "tr-TR": {
      "stringUnit": {
       "state": "translated",
-      "value": "Bir sonraki değişim kaydedilmemiştir. hazır olduğunuzda bir sonraki değişim ekleyin."
+      "value": "Yaklaşan vardiya yok"
      }
     },
     "id-ID": {
      "stringUnit": {
       "state": "translated",
-      "value": "Tidak ada perubahan yang akan datang yang tercatat. tambahkan perubahan berikutnya saat Anda siap."
+      "value": "Tidak ada sif mendatang"
      }
     },
     "ko": {
      "stringUnit": {
       "state": "translated",
-      "value": "앞으로의 움직임이 기록되지 않습니다. 준비가 되었을 때 다음 움직임을 추가합니다."
+      "value": "예정된 근무 없음"
      }
     },
     "zh-Hans": {
      "stringUnit": {
       "state": "translated",
-      "value": "未來的轉移沒有記錄,當你準備好時,請添加下一個轉移。"
+      "value": "暂无即将开始的班次"
      }
     },
     "zh-Hant": {
      "stringUnit": {
       "state": "translated",
-      "value": "未來的轉移沒有記錄,當你準備好時,請添加下一個轉移。"
+      "value": "沒有即將開始的班次"
      }
     }
    }
@@ -17978,43 +17978,43 @@
     "hi-IN": {
      "stringUnit": {
       "state": "translated",
-      "value": "अतिरिक्त समय बैंड"
+      "value": "ओवरटाइम का आधार"
      }
     },
     "ar": {
      "stringUnit": {
       "state": "translated",
-      "value": "باند الزمن الزائد"
+      "value": "أساس احتساب العمل الإضافي"
      }
     },
     "tr-TR": {
      "stringUnit": {
       "state": "translated",
-      "value": "Süreçli gruplar"
+      "value": "Fazla mesai ölçütü"
      }
     },
     "id-ID": {
      "stringUnit": {
       "state": "translated",
-      "value": "Aturan lembur"
+      "value": "Dasar perhitungan lembur"
      }
     },
     "ko": {
      "stringUnit": {
       "state": "translated",
-      "value": "오랜 시간 밴드"
+      "value": "초과 근무 산정 기준"
      }
     },
     "zh-Hans": {
      "stringUnit": {
       "state": "translated",
-      "value": "超时乐队"
+      "value": "加班计算依据"
      }
     },
     "zh-Hant": {
      "stringUnit": {
       "state": "translated",
-      "value": "超時樂隊"
+      "value": "加班計算依據"
      }
     }
    }
@@ -18264,43 +18264,43 @@
     "hi-IN": {
      "stringUnit": {
       "state": "translated",
-      "value": "इस परिवर्तन के भीतर अतिरिक्त अतिरिक्त समय मिनट"
+      "value": "इस शिफ्ट में ओवरटाइम (मिनट)"
      }
     },
     "ar": {
      "stringUnit": {
       "state": "translated",
-      "value": "دقائق إضافية في هذا التغيير"
+      "value": "دقائق العمل الإضافي في هذه المناوبة"
      }
     },
     "tr-TR": {
      "stringUnit": {
       "state": "translated",
-      "value": "Bu değişim içinde ekstra zaman geçirmez dakika"
+      "value": "Bu vardiyadaki fazla mesai (dk.)"
      }
     },
     "id-ID": {
      "stringUnit": {
       "state": "translated",
-      "value": "Lebih banyak waktu tambahan dalam perubahan ini"
+      "value": "Lembur dalam sif ini (menit)"
      }
     },
     "ko": {
      "stringUnit": {
       "state": "translated",
-      "value": "이 변화 내에 추가 시간 초과 분"
+      "value": "이번 근무의 초과 근무 시간(분)"
      }
     },
     "zh-Hans": {
      "stringUnit": {
       "state": "translated",
-      "value": "在此转换中额外的过时分钟"
+      "value": "本班次加班时间（分钟）"
      }
     },
     "zh-Hant": {
      "stringUnit": {
       "state": "translated",
-      "value": "在此轉換中額外的過時分鐘"
+      "value": "本班次加班時間（分鐘）"
      }
     }
    }
@@ -18407,43 +18407,43 @@
     "hi-IN": {
      "stringUnit": {
       "state": "translated",
-      "value": "अतिरिक्त समय मल्टीपल"
+      "value": "ओवरटाइम दर का गुणक"
      }
     },
     "ar": {
      "stringUnit": {
       "state": "translated",
-      "value": "زائدة الزمن المتعدد"
+      "value": "معامل أجر العمل الإضافي"
      }
     },
     "tr-TR": {
      "stringUnit": {
       "state": "translated",
-      "value": "Süreç Çoğaltma"
+      "value": "Fazla mesai katsayısı"
      }
     },
     "id-ID": {
      "stringUnit": {
       "state": "translated",
-      "value": "waktu berlebihan multiplier"
+      "value": "Pengali upah lembur"
      }
     },
     "ko": {
      "stringUnit": {
       "state": "translated",
-      "value": "과도한 시간 복제"
+      "value": "초과 근무 수당 배율"
      }
     },
     "zh-Hans": {
      "stringUnit": {
       "state": "translated",
-      "value": "过时多元化"
+      "value": "加班费倍数"
      }
     },
     "zh-Hant": {
      "stringUnit": {
       "state": "translated",
-      "value": "過時多元化"
+      "value": "加班費倍數"
      }
     }
    }
@@ -19122,43 +19122,43 @@
     "hi-IN": {
      "stringUnit": {
       "state": "translated",
-      "value": "प्रत्येक तुलना भुगतान अवधि"
+      "value": "वेतन अवधि"
      }
     },
     "ar": {
      "stringUnit": {
       "state": "translated",
-      "value": "كل مقارنة مدة الدفع"
+      "value": "فترة الأجر"
      }
     },
     "tr-TR": {
      "stringUnit": {
       "state": "translated",
-      "value": "Her karşılaştırma ödeme süresi"
+      "value": "Ücret dönemi"
      }
     },
     "id-ID": {
      "stringUnit": {
       "state": "translated",
-      "value": "Setiap perbandingan periode pembayaran"
+      "value": "Periode gaji"
      }
     },
     "ko": {
      "stringUnit": {
       "state": "translated",
-      "value": "각 비교 지불 기간"
+      "value": "급여 기간"
      }
     },
     "zh-Hans": {
      "stringUnit": {
       "state": "translated",
-      "value": "每個比較付款期"
+      "value": "工资周期"
      }
     },
     "zh-Hant": {
      "stringUnit": {
       "state": "translated",
-      "value": "每個比較付款期"
+      "value": "薪資週期"
      }
     }
    }
@@ -19265,43 +19265,43 @@
     "hi-IN": {
      "stringUnit": {
       "state": "translated",
-      "value": "भुगतान अवधि सेटअप"
+      "value": "वेतन अवधि की सेटिंग"
      }
     },
     "ar": {
      "stringUnit": {
       "state": "translated",
-      "value": "مدة الدفع المحددة"
+      "value": "إعدادات فترة الأجر"
      }
     },
     "tr-TR": {
      "stringUnit": {
       "state": "translated",
-      "value": "Ödeme Süresi Settings"
+      "value": "Ücret dönemi ayarları"
      }
     },
     "id-ID": {
      "stringUnit": {
       "state": "translated",
-      "value": "Pembayaran Periode Pengaturan"
+      "value": "Pengaturan periode gaji"
      }
     },
     "ko": {
      "stringUnit": {
       "state": "translated",
-      "value": "지불 기간 설정"
+      "value": "급여 기간 설정"
      }
     },
     "zh-Hans": {
      "stringUnit": {
       "state": "translated",
-      "value": "支付期限设置"
+      "value": "工资周期设置"
      }
     },
     "zh-Hant": {
      "stringUnit": {
       "state": "translated",
-      "value": "支付期限設置"
+      "value": "薪資週期設定"
      }
     }
    }
@@ -19551,43 +19551,43 @@
     "hi-IN": {
      "stringUnit": {
       "state": "translated",
-      "value": "कुल श्रेणी रोटिंग"
+      "value": "श्रेणी के कुल की पूर्णांकन विधि"
      }
     },
     "ar": {
      "stringUnit": {
       "state": "translated",
-      "value": "الفئة الكاملة الدوران"
+      "value": "تقريب مجموع كل فئة"
      }
     },
     "tr-TR": {
      "stringUnit": {
       "state": "translated",
-      "value": "Kategori Toplam yuvarlak"
+      "value": "Kategori toplamını yuvarlama"
      }
     },
     "id-ID": {
      "stringUnit": {
       "state": "translated",
-      "value": "Kategori Total Ronde"
+      "value": "Pembulatan total per kategori"
      }
     },
     "ko": {
      "stringUnit": {
       "state": "translated",
-      "value": "전체 라운드 분류"
+      "value": "항목별 합계 반올림"
      }
     },
     "zh-Hans": {
      "stringUnit": {
       "state": "translated",
-      "value": "全集 全集 全集 全集"
+      "value": "各类别合计的舍入方式"
      }
     },
     "zh-Hant": {
      "stringUnit": {
       "state": "translated",
-      "value": "全集 全集 全集 全集"
+      "value": "各類別合計的進位方式"
      }
     }
    }
@@ -20266,43 +20266,43 @@
     "hi-IN": {
      "stringUnit": {
       "state": "translated",
-      "value": "भुगतान अवधि समाप्त · YYY-MM-DD"
+      "value": "वेतन अवधि का अंत · YYYY-MM-DD"
      }
     },
     "ar": {
      "stringUnit": {
       "state": "translated",
-      "value": "انتهاء فترة الدفع · YYY-MM-DD"
+      "value": "نهاية فترة الأجر · YYYY-MM-DD"
      }
     },
     "tr-TR": {
      "stringUnit": {
       "state": "translated",
-      "value": "Ödeme Süresi Sonu · YYYY-MM-DD"
+      "value": "Ücret dönemi sonu · YYYY-MM-DD"
      }
     },
     "id-ID": {
      "stringUnit": {
       "state": "translated",
-      "value": "Pembayaran akhir periode · YYYY-MM-DD"
+      "value": "Akhir periode gaji · YYYY-MM-DD"
      }
     },
     "ko": {
      "stringUnit": {
       "state": "translated",
-      "value": "지불 기간 종료 · YYY-MM-DD"
+      "value": "급여 기간 종료 · YYYY-MM-DD"
      }
     },
     "zh-Hans": {
      "stringUnit": {
       "state": "translated",
-      "value": "付款期限结束 · YYYY-MM-DD"
+      "value": "工资周期结束 · YYYY-MM-DD"
      }
     },
     "zh-Hant": {
      "stringUnit": {
       "state": "translated",
-      "value": "付款期限結束 · YYYY-MM-DD"
+      "value": "薪資週期結束 · YYYY-MM-DD"
      }
     }
    }
@@ -20695,43 +20695,43 @@
     "hi-IN": {
      "stringUnit": {
       "state": "translated",
-      "value": "भुगतान अवधि शुरू · YYY-MM-DD"
+      "value": "वेतन अवधि की शुरुआत · YYYY-MM-DD"
      }
     },
     "ar": {
      "stringUnit": {
       "state": "translated",
-      "value": "بدء فترة الدفع · YYY-MM-DD"
+      "value": "بداية فترة الأجر · YYYY-MM-DD"
      }
     },
     "tr-TR": {
      "stringUnit": {
       "state": "translated",
-      "value": "Ödeme Süresi Başlangıç · YYY-MM-DD"
+      "value": "Ücret dönemi başlangıcı · YYYY-MM-DD"
      }
     },
     "id-ID": {
      "stringUnit": {
       "state": "translated",
-      "value": "Permulaan periode pembayaran · YYYY-MM-DD"
+      "value": "Awal periode gaji · YYYY-MM-DD"
      }
     },
     "ko": {
      "stringUnit": {
       "state": "translated",
-      "value": "지불 기간 시작 · YYYY-MM-DD"
+      "value": "급여 기간 시작 · YYYY-MM-DD"
      }
     },
     "zh-Hans": {
      "stringUnit": {
       "state": "translated",
-      "value": "付款期开始 · YYYY-MM-DD"
+      "value": "工资周期开始 · YYYY-MM-DD"
      }
     },
     "zh-Hant": {
      "stringUnit": {
       "state": "translated",
-      "value": "付款期開始 · YYYY-MM-DD"
+      "value": "薪資週期開始 · YYYY-MM-DD"
      }
     }
    }
@@ -21124,43 +21124,43 @@
     "hi-IN": {
      "stringUnit": {
       "state": "translated",
-      "value": "प्रीमियम प्रीमियम प्रीमियम प्रीमियम प्रीमियम प्रीमियम प्रीमियम प्रीमियम प्रीमियम प्रीमियम प्रीमियम प्रीमियम प्रीमियम प्रीमियम प्रीमियम प्रीमियम प्रीमियम प्रीमियम प्रीमियम प्रीमियम प्रीमियम प्रीमियम प्रीमियम प्रीमियम प्रीमियम प्रीमियम प्रीमियम प्रीमियम प्रीमियम प्रीमियम प्रीमियम प्रीमियम प्रीमियम प्रीमियम प्रीमियम प्रीमियम प्रीमियम प्रीमियम प्रीमियम प्रीमियम प्रीमियम प्रीमियम"
+      "value": "Premium की पुष्टि हो गई है"
      }
     },
     "ar": {
      "stringUnit": {
       "state": "translated",
-      "value": "حق المبالغ المفروضة"
+      "value": "تم التحقق من تفعيل Premium"
      }
     },
     "tr-TR": {
      "stringUnit": {
       "state": "translated",
-      "value": "Premium hakları doğrulanmış"
+      "value": "Premium erişimi doğrulandı"
      }
     },
     "id-ID": {
      "stringUnit": {
       "state": "translated",
-      "value": "Hak premium yang diperiksa"
+      "value": "Akses Premium terverifikasi"
      }
     },
     "ko": {
      "stringUnit": {
       "state": "translated",
-      "value": "보너스 권한 확인"
+      "value": "Premium 이용 권한 확인됨"
      }
     },
     "zh-Hans": {
      "stringUnit": {
       "state": "translated",
-      "value": "优惠证实"
+      "value": "已验证 Premium 权益"
      }
     },
     "zh-Hant": {
      "stringUnit": {
       "state": "translated",
-      "value": "優惠證實"
+      "value": "已驗證 Premium 權益"
      }
     }
    }
@@ -21553,43 +21553,43 @@
     "hi-IN": {
      "stringUnit": {
       "state": "translated",
-      "value": "स्टोर या रिसेप्शन की पुष्टि पूरी नहीं हो सकती. एक भुगतान अभी भी पुष्टि की आवश्यकता हो सकती है. खरीदों को पुनर्स्थापित करने का प्रयास करें; आपके कार्य रिकॉर्ड उपलब्ध रहते हैं."
+      "value": "खरीदारी की पुष्टि नहीं हो सकी। भुगतान की जाँच करें और फिर से कोशिश करें।"
      }
     },
     "ar": {
      "stringUnit": {
       "state": "translated",
-      "value": "لا يمكن إكمال التحقق من متجر أو استلام. قد لا يزال هناك حاجة إلى التحقق من الدفع. حاول استرداد المشتريات؛ لا تزال سجلات عملك متاحة."
+      "value": "تعذّر تأكيد الشراء. تحقّق من حالة الدفع ثم أعد المحاولة."
      }
     },
     "tr-TR": {
      "stringUnit": {
       "state": "translated",
-      "value": "Mağaza veya alım doğrulama tamamlanamazdı. bir ödeme hala doğrulama gerekebilir. satın alma geri yükleme deneyin; çalışma kayıtları mevcut kalır."
+      "value": "Satın alma doğrulanamadı. Ödeme durumunu kontrol edip tekrar deneyin."
      }
     },
     "id-ID": {
      "stringUnit": {
       "state": "translated",
-      "value": "Pengesahan toko atau penerimaan tidak dapat selesai. pembayaran masih mungkin membutuhkan verifikasi. coba memulihkan pembelian; rekaman kerja Anda tetap tersedia."
+      "value": "Pembelian tidak dapat diverifikasi. Periksa status pembayaran lalu coba lagi."
      }
     },
     "ko": {
      "stringUnit": {
       "state": "translated",
-      "value": "스토어 또는 수신 확인이 완료되지 않았습니다. 지불은 여전히 확인이 필요할 수 있습니다. 구매를 복구하려고합니다. 작업 기록은 여전히 사용할 수 있습니다."
+      "value": "구매를 확인할 수 없습니다. 결제 상태를 확인한 후 다시 시도하세요."
      }
     },
     "zh-Hans": {
      "stringUnit": {
       "state": "translated",
-      "value": "商店或收件验证无法完成. 支付可能仍然需要验证. 尝试恢复购买; 工作记录仍然可用。"
+      "value": "无法验证购买。请检查付款状态后重试。"
      }
     },
     "zh-Hant": {
      "stringUnit": {
       "state": "translated",
-      "value": "商店或收件驗證無法完成. 支付可能仍然需要驗證. 嘗試恢復購買; 工作記錄仍然可用。"
+      "value": "無法驗證購買。請確認付款狀態後再試一次。"
      }
     }
    }
@@ -21839,43 +21839,43 @@
     "hi-IN": {
      "stringUnit": {
       "state": "translated",
-      "value": "मौजूदा परिवर्तनों को अपनी बचत दर को बनाए रखते हैं जब तक कि आप उन्हें स्पष्ट रूप से संपादित नहीं करते हैं।"
+      "value": "नई दर नई शिफ्ट पर लागू होगी। पुरानी शिफ्ट की दर बदलने के लिए उसे संपादित करें।"
      }
     },
     "ar": {
      "stringUnit": {
       "state": "translated",
-      "value": "تغييرات الأسعار تنطبق على التغييرات الجديدة.تحتفظ التغييرات الموجودة بسعرها المحفوظ حتى تقوم بتحريرها صراحة."
+      "value": "ينطبق الأجر الجديد على المناوبات الجديدة فقط. عدّل المناوبة السابقة لتغيير أجرها."
      }
     },
     "tr-TR": {
      "stringUnit": {
       "state": "translated",
-      "value": "Fiyat değişiklikleri yeni değişiklikler için geçerlidir. mevcut değişiklikler, onları açıkça düzenleyene kadar kaydedilen oranlarını tutar."
+      "value": "Yeni ücret yalnızca yeni vardiyalara uygulanır. Mevcut vardiyanın ücretini değiştirmek için vardiyayı düzenleyin."
      }
     },
     "id-ID": {
      "stringUnit": {
       "state": "translated",
-      "value": "Perubahan kadar berlaku untuk perubahan baru. perubahan yang ada tetap kadar yang disimpan sampai Anda secara eksplisit mengeditnya."
+      "value": "Tarif baru hanya berlaku untuk sif baru. Edit sif yang sudah ada untuk mengubah tarifnya."
      }
     },
     "ko": {
      "stringUnit": {
       "state": "translated",
-      "value": "속도 변화는 새로운 변환에 적용됩니다.존재하는 변환은 명시적으로 편집할 때까지 저장된 속도를 유지합니다."
+      "value": "새 시급은 새 근무에만 적용됩니다. 기존 근무의 시급은 해당 근무를 편집해 변경하세요."
      }
     },
     "zh-Hans": {
      "stringUnit": {
       "state": "translated",
-      "value": "利率变化适用于新变更. 现有变更保持其保存的速度,直到您明确编辑它们。"
+      "value": "新时薪仅用于新班次。如需更改已有班次的时薪，请编辑该班次。"
      }
     },
     "zh-Hant": {
      "stringUnit": {
       "state": "translated",
-      "value": "利率變化適用於新變更. 現有變更保持其保存的速度,直到您明確編輯它們。"
+      "value": "新時薪僅適用於新班次。如要變更現有班次的時薪，請編輯該班次。"
      }
     }
    }
@@ -22554,43 +22554,43 @@
     "hi-IN": {
      "stringUnit": {
       "state": "translated",
-      "value": "स्मृतियों को बदलना"
+      "value": "शिफ्ट रिमाइंडर"
      }
     },
     "ar": {
      "stringUnit": {
       "state": "translated",
-      "value": "تذكير التغيير"
+      "value": "تذكير بالمناوبة"
      }
     },
     "tr-TR": {
      "stringUnit": {
       "state": "translated",
-      "value": "Değişken hatırlatma"
+      "value": "Vardiya hatırlatıcısı"
      }
     },
     "id-ID": {
      "stringUnit": {
       "state": "translated",
-      "value": "Perubahan kenangan"
+      "value": "Pengingat sif"
      }
     },
     "ko": {
      "stringUnit": {
       "state": "translated",
-      "value": "움직임 추억"
+      "value": "근무 알림"
      }
     },
     "zh-Hans": {
      "stringUnit": {
       "state": "translated",
-      "value": "转换提醒"
+      "value": "班次提醒"
      }
     },
     "zh-Hant": {
      "stringUnit": {
       "state": "translated",
-      "value": "轉換提醒"
+      "value": "班次提醒"
      }
     }
    }
@@ -24127,31 +24127,31 @@
     "hi-IN": {
      "stringUnit": {
       "state": "translated",
-      "value": "खरीदें पुनर्स्थापित करें"
+      "value": "खरीदारी बहाल करें"
      }
     },
     "ar": {
      "stringUnit": {
       "state": "translated",
-      "value": "استعادة الشراء"
+      "value": "استعادة المشتريات"
      }
     },
     "tr-TR": {
      "stringUnit": {
       "state": "translated",
-      "value": "Satın Alma Restorasyonu"
+      "value": "Satın alımları geri yükle"
      }
     },
     "id-ID": {
      "stringUnit": {
       "state": "translated",
-      "value": "Restorasi Pembelian"
+      "value": "Pulihkan pembelian"
      }
     },
     "ko": {
      "stringUnit": {
       "state": "translated",
-      "value": "구매를 복원"
+      "value": "구매 복원"
      }
     },
     "zh-Hans": {
@@ -24163,7 +24163,7 @@
     "zh-Hant": {
      "stringUnit": {
       "state": "translated",
-      "value": "恢復購買"
+      "value": "回復購買項目"
      }
     }
    }
@@ -25557,43 +25557,43 @@
     "hi-IN": {
      "stringUnit": {
       "state": "translated",
-      "value": "आधा आधा आधा आधा आधा आधा आधा आधा आधा आधा आधा आधा आधा आधा आधा आधा आधा आधा आधा आधा आधा आधा आधा आधा आधा आधा आधा आधा आधा आधा आधा आधा आधा आधा आधा आधा आधा आधा आधा आधा आधा आधा आधा आधा आधा आधा आधा आधा आधा आधा आधा आधा आधा आधा आधा आधा आधा आधा आधा आधा आधा आधा आधा आधा आधा आधा आधा आधा आधा आधा आधा आधा आधा आधा आधा आधा आधा आधा आधा आधा आधा आधा आधा आधा आधा आधा आधा आधा आधा आधा आधा आधा आधा आधा आधा आधा आधा आधा आधा आधा आधा आधा आधा आधा आधा आधा आधा आधा आधा आ"
+      "value": "आधा होने पर सम संख्या चुनें"
      }
     },
     "ar": {
      "stringUnit": {
       "state": "translated",
-      "value": "أقرب - نصف"
+      "value": "عند التعادل لأقرب عدد زوجي"
      }
     },
     "tr-TR": {
      "stringUnit": {
       "state": "translated",
-      "value": "Yakın - yarı bile"
+      "value": "Eşitlikte çift sayıya yuvarla"
      }
     },
     "id-ID": {
      "stringUnit": {
       "state": "translated",
-      "value": "Halaman yang paling dekat"
+      "value": "Jika tepat di tengah, pilih angka genap"
      }
     },
     "ko": {
      "stringUnit": {
       "state": "translated",
-      "value": "가장 가까운 · 반도"
+      "value": "중간값은 짝수 쪽으로"
      }
     },
     "zh-Hans": {
      "stringUnit": {
       "state": "translated",
-      "value": "最接近 · 半 甚至"
+      "value": "正好居中时取偶数"
      }
     },
     "zh-Hant": {
      "stringUnit": {
       "state": "translated",
-      "value": "最接近 · 半 甚至"
+      "value": "正好居中時取偶數"
      }
     }
    }
@@ -25700,43 +25700,43 @@
     "hi-IN": {
      "stringUnit": {
       "state": "translated",
-      "value": "आधा ऊपर आधा ऊपर"
+      "value": "आधा होने पर शून्य से दूर"
      }
     },
     "ar": {
      "stringUnit": {
       "state": "translated",
-      "value": "أقرب - نصف أعلى"
+      "value": "عند التعادل بعيدًا عن الصفر"
      }
     },
     "tr-TR": {
      "stringUnit": {
       "state": "translated",
-      "value": "Yakın - yarı yukarı"
+      "value": "Eşitlikte sıfırdan uzağa"
      }
     },
     "id-ID": {
      "stringUnit": {
       "state": "translated",
-      "value": "Halaman Utama Terjemah Inggeris kepada Melayu half up"
+      "value": "Jika tepat di tengah, jauhi nol"
      }
     },
     "ko": {
      "stringUnit": {
       "state": "translated",
-      "value": "가장 가까운 · 반 위"
+      "value": "중간값은 0에서 먼 쪽으로"
      }
     },
     "zh-Hans": {
      "stringUnit": {
       "state": "translated",
-      "value": "最接近 · 半上"
+      "value": "正好居中时远离零"
      }
     },
     "zh-Hant": {
      "stringUnit": {
       "state": "translated",
-      "value": "最接近 · 半上"
+      "value": "正好居中時遠離零"
      }
     }
    }
@@ -27273,7 +27273,7 @@
     "hi-IN": {
      "stringUnit": {
       "state": "translated",
-      "value": "बचाओ"
+      "value": "सहेजें"
      }
     },
     "ar": {
@@ -27285,13 +27285,13 @@
     "tr-TR": {
      "stringUnit": {
       "state": "translated",
-      "value": "kurtarma"
+      "value": "Kaydet"
      }
     },
     "id-ID": {
      "stringUnit": {
       "state": "translated",
-      "value": "menyelamatkan"
+      "value": "Simpan"
      }
     },
     "ko": {
@@ -27303,13 +27303,13 @@
     "zh-Hans": {
      "stringUnit": {
       "state": "translated",
-      "value": "拯救"
+      "value": "保存"
      }
     },
     "zh-Hant": {
      "stringUnit": {
       "state": "translated",
-      "value": "拯救"
+      "value": "儲存"
      }
     }
    }
@@ -27702,43 +27702,43 @@
     "hi-IN": {
      "stringUnit": {
       "state": "translated",
-      "value": "अनुसूची · काम के रूप में पुष्टि नहीं"
+      "value": "निर्धारित · काम की पुष्टि बाकी"
      }
     },
     "ar": {
      "stringUnit": {
       "state": "translated",
-      "value": "المقرر · غير مؤكد كما عملت"
+      "value": "مجدولة · لم يُؤكّد العمل بعد"
      }
     },
     "tr-TR": {
      "stringUnit": {
       "state": "translated",
-      "value": "İşe Alım Süresi: İşe Alım Süresi: İşe Alım Süresi: İşe Alım Süresi"
+      "value": "Planlandı · çalışma doğrulanmadı"
      }
     },
     "id-ID": {
      "stringUnit": {
       "state": "translated",
-      "value": "Tanggal · tidak disahkan sebagai bekerja"
+      "value": "Terjadwal · belum dikonfirmasi bekerja"
      }
     },
     "ko": {
      "stringUnit": {
       "state": "translated",
-      "value": "일정 · 확인되지 않은 작동"
+      "value": "예정됨 · 근무 미확인"
      }
     },
     "zh-Hans": {
      "stringUnit": {
       "state": "translated",
-      "value": "按日程 · 不确认工作"
+      "value": "已排班 · 尚未确认出勤"
      }
     },
     "zh-Hant": {
      "stringUnit": {
       "state": "translated",
-      "value": "按日程 · 不確認工作"
+      "value": "已排班 · 尚未確認出勤"
      }
     }
    }
@@ -27988,43 +27988,43 @@
     "hi-IN": {
      "stringUnit": {
       "state": "translated",
-      "value": "विवरण बदलना"
+      "value": "शिफ्ट का विवरण"
      }
     },
     "ar": {
      "stringUnit": {
       "state": "translated",
-      "value": "تغيير التفاصيل"
+      "value": "تفاصيل المناوبة"
      }
     },
     "tr-TR": {
      "stringUnit": {
       "state": "translated",
-      "value": "Detayları Değiştir"
+      "value": "Vardiya bilgileri"
      }
     },
     "id-ID": {
      "stringUnit": {
       "state": "translated",
-      "value": "Perubahan detail"
+      "value": "Detail sif"
      }
     },
     "ko": {
      "stringUnit": {
       "state": "translated",
-      "value": "세부 사항 변경"
+      "value": "근무 상세 정보"
      }
     },
     "zh-Hans": {
      "stringUnit": {
       "state": "translated",
-      "value": "更换细节"
+      "value": "班次详情"
      }
     },
     "zh-Hant": {
      "stringUnit": {
       "state": "translated",
-      "value": "更換細節"
+      "value": "班次詳細資料"
      }
     }
    }
@@ -29001,7 +29001,7 @@
     "tr-TR": {
      "stringUnit": {
       "state": "translated",
-      "value": "Başlangıç işleri"
+      "value": "İşe başla"
      }
     },
     "id-ID": {
@@ -29013,7 +29013,7 @@
     "ko": {
      "stringUnit": {
       "state": "translated",
-      "value": "작업 시작"
+      "value": "근무 시작"
      }
     },
     "zh-Hans": {
@@ -29561,43 +29561,43 @@
     "hi-IN": {
      "stringUnit": {
       "state": "translated",
-      "value": "अपने घंटे का अनुसरण करें. अपने भुगतान को समझें."
+      "value": "शिफ्ट देखें। काम के घंटे दर्ज करें। वेतन समझें।"
      }
     },
     "ar": {
      "stringUnit": {
       "state": "translated",
-      "value": "تعرّف على أوقاتك، تعرّف على أوقاتك، تعرّف على أوقاتك، تعرّف على أوقاتك."
+      "value": "نظّم مناوباتك وتابع ساعاتك وافهم أجرك."
      }
     },
     "tr-TR": {
      "stringUnit": {
       "state": "translated",
-      "value": "Girişlerinizi bilin, saatlerinizi takip edin, ücretlerinizi anlayın."
+      "value": "Vardiyalarını planla, saatlerini takip et ve ücretini anla."
      }
     },
     "id-ID": {
      "stringUnit": {
       "state": "translated",
-      "value": "Ketahui pergeseran Anda, ikuti jam Anda, ketahui gaji Anda."
+      "value": "Atur sif, catat jam kerja, dan pahami gaji Anda."
      }
     },
     "ko": {
      "stringUnit": {
       "state": "translated",
-      "value": "당신의 움직임을 알아보십시오.당신의 시간을 추적하십시오.당신의 급여를 이해하십시오."
+      "value": "근무 일정을 확인하고 근무 시간과 급여를 파악하세요."
      }
     },
     "zh-Hans": {
      "stringUnit": {
       "state": "translated",
-      "value": "知道你的交换,跟踪你的时间,了解你的薪水。"
+      "value": "查看班次，记录工时，了解工资。"
      }
     },
     "zh-Hant": {
      "stringUnit": {
       "state": "translated",
-      "value": "知道你的交換,跟蹤你的時間,瞭解你的薪水。"
+      "value": "查看班次，記錄工時，了解薪資。"
      }
     }
    }
@@ -29847,43 +29847,43 @@
     "hi-IN": {
      "stringUnit": {
       "state": "translated",
-      "value": "भुगतान मिनट में अतिरिक्त समय सीमा"
+      "value": "ओवरटाइम की सीमा (सवेतन मिनट)"
      }
     },
     "ar": {
      "stringUnit": {
       "state": "translated",
-      "value": "الحد الأقصى لفترة الزمن في دقائق مدفوعة الأجر"
+      "value": "حد العمل الإضافي بالدقائق المدفوعة"
      }
     },
     "tr-TR": {
      "stringUnit": {
       "state": "translated",
-      "value": "Ödeme dakikalarında aşırı zaman sınırı"
+      "value": "Fazla mesai eşiği (ücretli dakika)"
      }
     },
     "id-ID": {
      "stringUnit": {
       "state": "translated",
-      "value": "Waktu berlebihan dalam menit yang dibayar"
+      "value": "Ambang lembur (menit berbayar)"
      }
     },
     "ko": {
      "stringUnit": {
       "state": "translated",
-      "value": "지불 분에 과도한 시간 제한"
+      "value": "초과 근무 기준(유급 시간, 분)"
      }
     },
     "zh-Hans": {
      "stringUnit": {
       "state": "translated",
-      "value": "付费分钟的过时限制"
+      "value": "加班门槛（计薪分钟）"
      }
     },
     "zh-Hant": {
      "stringUnit": {
       "state": "translated",
-      "value": "付費分鐘的過時限制"
+      "value": "加班門檻（計薪分鐘）"
      }
     }
    }
@@ -30991,43 +30991,43 @@
     "hi-IN": {
      "stringUnit": {
       "state": "translated",
-      "value": "अनपेक्षित ब्रेक"
+      "value": "अवैतनिक ब्रेक (मिनट)"
      }
     },
     "ar": {
      "stringUnit": {
       "state": "translated",
-      "value": "انقطاع غير مدفوع"
+      "value": "استراحة غير مدفوعة (دقيقة)"
      }
     },
     "tr-TR": {
      "stringUnit": {
       "state": "translated",
-      "value": "Ödeme yapılmaz"
+      "value": "Ücretsiz mola (dk.)"
      }
     },
     "id-ID": {
      "stringUnit": {
       "state": "translated",
-      "value": "Tidak dibayar break"
+      "value": "Istirahat tanpa upah (menit)"
      }
     },
     "ko": {
      "stringUnit": {
       "state": "translated",
-      "value": "끊임없는 휴식"
+      "value": "무급 휴식(분)"
      }
     },
     "zh-Hans": {
      "stringUnit": {
       "state": "translated",
-      "value": "无偿休息"
+      "value": "无薪休息（分钟）"
      }
     },
     "zh-Hant": {
      "stringUnit": {
       "state": "translated",
-      "value": "無償休息"
+      "value": "無薪休息（分鐘）"
      }
     }
    }
@@ -31420,43 +31420,43 @@
     "hi-IN": {
      "stringUnit": {
       "state": "translated",
-      "value": "वॉयस नेविगेशन"
+      "value": "वॉइस सहायक"
      }
     },
     "ar": {
      "stringUnit": {
       "state": "translated",
-      "value": "صوت الملاحة"
+      "value": "المساعد الصوتي"
      }
     },
     "tr-TR": {
      "stringUnit": {
       "state": "translated",
-      "value": "Ses Navigasyonu"
+      "value": "Sesli asistan"
      }
     },
     "id-ID": {
      "stringUnit": {
       "state": "translated",
-      "value": "Navigasi suara"
+      "value": "Asisten suara"
      }
     },
     "ko": {
      "stringUnit": {
       "state": "translated",
-      "value": "목소리 항해"
+      "value": "음성 도우미"
      }
     },
     "zh-Hans": {
      "stringUnit": {
       "state": "translated",
-      "value": "声音导航"
+      "value": "语音助手"
      }
     },
     "zh-Hant": {
      "stringUnit": {
       "state": "translated",
-      "value": "聲音導航"
+      "value": "語音助理"
      }
     }
    }
@@ -34566,43 +34566,43 @@
     "hi-IN": {
      "stringUnit": {
       "state": "translated",
-      "value": "काम का समय"
+      "value": "काम का टाइमर"
      }
     },
     "ar": {
      "stringUnit": {
       "state": "translated",
-      "value": "ساعات العمل"
+      "value": "مؤقت العمل"
      }
     },
     "tr-TR": {
      "stringUnit": {
       "state": "translated",
-      "value": "Çalışma saatleri"
+      "value": "Çalışma sayacı"
      }
     },
     "id-ID": {
      "stringUnit": {
       "state": "translated",
-      "value": "Waktu Kerja"
+      "value": "Penghitung waktu kerja"
      }
     },
     "ko": {
      "stringUnit": {
       "state": "translated",
-      "value": "작업 시간"
+      "value": "근무 타이머"
      }
     },
     "zh-Hans": {
      "stringUnit": {
       "state": "translated",
-      "value": "工作时间"
+      "value": "工作计时器"
      }
     },
     "zh-Hant": {
      "stringUnit": {
       "state": "translated",
-      "value": "工作時間"
+      "value": "工作計時器"
      }
     }
    }

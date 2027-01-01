@@ -1,0 +1,44 @@
+key|hi-IN|ar|tr-TR|id-ID|ko|zh-Hans|zh-Hant
+close|बंद करें|إغلاق|Kapat|Tutup|닫기|关闭|關閉
+save|सहेजें|حفظ|Kaydet|Simpan|저장|保存|儲存
+cancel|रद्द करें|إلغاء|İptal|Batal|취소|取消|取消
+edit|संपादित करें|تعديل|Düzenle|Edit|편집|编辑|編輯
+employer|नियोक्ता|جهة العمل|İşveren|Pemberi kerja|고용주|雇主|雇主
+add_employer|नियोक्ता जोड़ें|إضافة جهة عمل|İşveren ekle|Tambah pemberi kerja|고용주 추가|添加雇主|新增雇主
+add_shift|शिफ्ट जोड़ें|إضافة مناوبة|Vardiya ekle|Tambah sif|근무 추가|添加班次|新增班次
+next_shift|अगली शिफ्ट|المناوبة القادمة|Sonraki vardiya|Sif berikutnya|다음 근무|下个班次|下一個班次
+no_next_shift|कोई आगामी शिफ्ट नहीं|لا توجد مناوبات قادمة|Yaklaşan vardiya yok|Tidak ada sif mendatang|예정된 근무 없음|暂无即将开始的班次|沒有即將開始的班次
+shift_details|शिफ्ट का विवरण|تفاصيل المناوبة|Vardiya bilgileri|Detail sif|근무 상세 정보|班次详情|班次詳細資料
+scheduled|निर्धारित · काम की पुष्टि बाकी|مجدولة · لم يُؤكّد العمل بعد|Planlandı · çalışma doğrulanmadı|Terjadwal · belum dikonfirmasi bekerja|예정됨 · 근무 미확인|已排班 · 尚未确认出勤|已排班 · 尚未確認出勤
+completed|काम पूरा होने की पुष्टि की गई|تم تأكيد إتمام العمل|Çalışma tamamlandı ve onaylandı|Sif selesai dikonfirmasi|근무 완료 확인|已确认完成工作|已確認完成工作
+attachment_preview|वेतन पर्ची का निजी पूर्वावलोकन|معاينة خاصة لقسيمة الراتب|Bordronun özel önizlemesi|Pratinjau pribadi slip gaji|급여명세서 비공개 미리보기|私密预览工资单|私密預覽薪資單
+hourly_rate|प्रति घंटे की दर|الأجر بالساعة|Saatlik ücret|Upah per jam|시급|时薪|時薪
+unpaid_break|अवैतनिक ब्रेक (मिनट)|استراحة غير مدفوعة (دقيقة)|Ücretsiz mola (dk.)|Istirahat tanpa upah (menit)|무급 휴식(분)|无薪休息（分钟）|無薪休息（分鐘）
+overtime_minutes|इस शिफ्ट में ओवरटाइम (मिनट)|دقائق العمل الإضافي في هذه المناوبة|Bu vardiyadaki fazla mesai (dk.)|Lembur dalam sif ini (menit)|이번 근무의 초과 근무 시간(분)|本班次加班时间（分钟）|本班次加班時間（分鐘）
+fixed_allowance|प्रति शिफ्ट तय भत्ता|بدل ثابت لكل مناوبة|Vardiya başına sabit ek ödeme|Tunjangan tetap per sif|근무당 고정 수당|每班固定津贴|每班固定津貼
+hourly_allowance|प्रति सवेतन घंटे का भत्ता|بدل لكل ساعة مدفوعة|Ücretli saat başına ek ödeme|Tunjangan per jam berbayar|유급 시간당 수당|每个计薪小时的津贴|每個計薪小時的津貼
+threshold_minutes|ओवरटाइम की सीमा (सवेतन मिनट)|حد العمل الإضافي بالدقائق المدفوعة|Fazla mesai eşiği (ücretli dakika)|Ambang lembur (menit berbayar)|초과 근무 기준(유급 시간, 분)|加班门槛（计薪分钟）|加班門檻（計薪分鐘）
+pay_settings|वेतन अवधि की सेटिंग|إعدادات فترة الأجر|Ücret dönemi ayarları|Pengaturan periode gaji|급여 기간 설정|工资周期设置|薪資週期設定
+pay_period|वेतन अवधि|فترة الأجر|Ücret dönemi|Periode gaji|급여 기간|工资周期|薪資週期
+work_timer|काम का टाइमर|مؤقت العمل|Çalışma sayacı|Penghitung waktu kerja|근무 타이머|工作计时器|工作計時器
+start_work|काम शुरू करें|بدء العمل|İşe başla|Mulai kerja|근무 시작|开始工作|開始工作
+end_work|काम समाप्त करें|إنهاء العمل|İşi bitir|Akhiri kerja|근무 종료|结束工作|結束工作
+discard_timer|टाइमर हटाएँ|إلغاء المؤقت|Sayacı sil|Buang catatan waktu|타이머 삭제|放弃计时|放棄計時
+voice|वॉइस सहायक|المساعد الصوتي|Sesli asistan|Asisten suara|음성 도우미|语音助手|語音助理
+assistant_request|शिफ्ट का मसौदा|مسودة مناوبة|Vardiya taslağı|Draf sif|근무 초안|班次草稿|班次草稿
+payroll_rounding|श्रेणी के कुल की पूर्णांकन विधि|تقريب مجموع كل فئة|Kategori toplamını yuvarlama|Pembulatan total per kategori|항목별 합계 반올림|各类别合计的舍入方式|各類別合計的進位方式
+round_half_even|आधा होने पर सम संख्या चुनें|عند التعادل لأقرب عدد زوجي|Eşitlikte çift sayıya yuvarla|Jika tepat di tengah, pilih angka genap|중간값은 짝수 쪽으로|正好居中时取偶数|正好居中時取偶數
+round_half_up|आधा होने पर शून्य से दूर|عند التعادل بعيدًا عن الصفر|Eşitlikte sıfırdan uzağa|Jika tepat di tengah, jauhi nol|중간값은 0에서 먼 쪽으로|正好居中时远离零|正好居中時遠離零
+premium_active|Premium की पुष्टि हो गई है|تم التحقق من تفعيل Premium|Premium erişimi doğrulandı|Akses Premium terverifikasi|Premium 이용 권한 확인됨|已验证 Premium 权益|已驗證 Premium 權益
+tagline|शिफ्ट देखें। काम के घंटे दर्ज करें। वेतन समझें।|نظّم مناوباتك وتابع ساعاتك وافهم أجرك.|Vardiyalarını planla, saatlerini takip et ve ücretini anla.|Atur sif, catat jam kerja, dan pahami gaji Anda.|근무 일정을 확인하고 근무 시간과 급여를 파악하세요.|查看班次，记录工时，了解工资。|查看班次，記錄工時，了解薪資。
+reminders|शिफ्ट रिमाइंडर|تذكير بالمناوبة|Vardiya hatırlatıcısı|Pengingat sif|근무 알림|班次提醒|班次提醒
+employer_name|नियोक्ता का नाम|اسم جهة العمل|İşveren adı|Nama pemberi kerja|고용주 이름|雇主名称|雇主名稱
+delete_shift|यह शिफ्ट हटाएँ?|هل تريد حذف هذه المناوبة؟|Bu vardiya silinsin mi?|Hapus sif ini?|이 근무를 삭제할까요?|删除此班次？|刪除此班次？
+overtime_multiplier|ओवरटाइम दर का गुणक|معامل أجر العمل الإضافي|Fazla mesai katsayısı|Pengali upah lembur|초과 근무 수당 배율|加班费倍数|加班費倍數
+overtime_bands|ओवरटाइम का आधार|أساس احتساب العمل الإضافي|Fazla mesai ölçütü|Dasar perhitungan lembur|초과 근무 산정 기준|加班计算依据|加班計算依據
+restore_purchases|खरीदारी बहाल करें|استعادة المشتريات|Satın alımları geri yükle|Pulihkan pembelian|구매 복원|恢复购买|回復購買項目
+purchase_error|खरीदारी की पुष्टि नहीं हो सकी। भुगतान की जाँच करें और फिर से कोशिश करें।|تعذّر تأكيد الشراء. تحقّق من حالة الدفع ثم أعد المحاولة.|Satın alma doğrulanamadı. Ödeme durumunu kontrol edip tekrar deneyin.|Pembelian tidak dapat diverifikasi. Periksa status pembayaran lalu coba lagi.|구매를 확인할 수 없습니다. 결제 상태를 확인한 후 다시 시도하세요.|无法验证购买。请检查付款状态后重试。|無法驗證購買。請確認付款狀態後再試一次。
+assistant_clarify|एक तारीख और शुरू तथा समाप्ति का समय दें। बाकी जानकारी समीक्षा के समय जोड़ें।|أدخل تاريخًا واحدًا ووقتَي البدء والانتهاء. أضف التفاصيل الأخرى عند المراجعة.|Bir tarih ile başlangıç ve bitiş saatlerini girin. Diğer bilgileri inceleme sırasında ekleyin.|Masukkan satu tanggal, waktu mulai, dan waktu selesai. Tambahkan detail lain saat meninjau.|날짜 하나와 시작 및 종료 시간을 입력하세요. 다른 정보는 검토 화면에서 추가하세요.|请输入一个日期和起止时间，其他信息请在核对时添加。|請輸入一個日期和起訖時間，其他資訊請在確認時新增。
+period_start|वेतन अवधि की शुरुआत · YYYY-MM-DD|بداية فترة الأجر · YYYY-MM-DD|Ücret dönemi başlangıcı · YYYY-MM-DD|Awal periode gaji · YYYY-MM-DD|급여 기간 시작 · YYYY-MM-DD|工资周期开始 · YYYY-MM-DD|薪資週期開始 · YYYY-MM-DD
+period_end|वेतन अवधि का अंत · YYYY-MM-DD|نهاية فترة الأجر · YYYY-MM-DD|Ücret dönemi sonu · YYYY-MM-DD|Akhir periode gaji · YYYY-MM-DD|급여 기간 종료 · YYYY-MM-DD|工资周期结束 · YYYY-MM-DD|薪資週期結束 · YYYY-MM-DD
+rate_snapshot|नई दर नई शिफ्ट पर लागू होगी। पुरानी शिफ्ट की दर बदलने के लिए उसे संपादित करें।|ينطبق الأجر الجديد على المناوبات الجديدة فقط. عدّل المناوبة السابقة لتغيير أجرها.|Yeni ücret yalnızca yeni vardiyalara uygulanır. Mevcut vardiyanın ücretini değiştirmek için vardiyayı düzenleyin.|Tarif baru hanya berlaku untuk sif baru. Edit sif yang sudah ada untuk mengubah tarifnya.|새 시급은 새 근무에만 적용됩니다. 기존 근무의 시급은 해당 근무를 편집해 변경하세요.|新时薪仅用于新班次。如需更改已有班次的时薪，请编辑该班次。|新時薪僅適用於新班次。如要變更現有班次的時薪，請編輯該班次。

@@ -50,6 +50,25 @@ regional['id-ID'].update(add_shift='Tambah sif',annual_salary='Gaji bruto tahuna
     rounding_note='Menit dihitung sebelum pembulatan. Setiap kategori dibulatkan sekali sesuai mata uang sebelum dijumlahkan. Nilai tiap baris dapat dibulatkan.',
     threshold_note='Kosongkan ambang untuk menonaktifkan lembur otomatis. Pengali berlaku setelah ambang menit berbayar. Lembur manual diutamakan. Aturan mingguan memerlukan catatan lengkap.',
     weekly_context_confirmed='Saya sudah mencatat semua pekerjaan pada minggu lembur terkait')
+# Curated iOS terminology takes precedence over imported Android preview strings.
+labels = (root/'Scripts/shift_labels.txt').read_text(encoding='utf8').splitlines()
+locales = labels[0].split('|')[1:]
+for row in labels[1:]:
+    key,*values = row.split('|')
+    assert key in keys and set(locales) <= codes.keys(),key
+    for code,value in zip(locales,values,strict=True):
+        regional.setdefault(code,{})[key] = value
+for code,label in {
+    'es-ES':'Próximo turno','es-419':'Próximo turno','fr-CA':'Prochain quart',
+    'de-DE':'Nächste Schicht','it-IT':'Prossimo turno','pt-PT':'Próximo turno',
+    'pt-BR':'Próximo turno','nl-NL':'Volgende dienst','pl-PL':'Następna zmiana',
+    'sv-SE':'Nästa arbetspass'
+}.items():
+    regional.setdefault(code,{})['next_shift'] = label
+for language, entries in regional.items():
+    for key in ('period_start','period_end'):
+        if key in entries:
+            assert 'YYYY-MM-DD' in entries[key],(language,key)
 for lang, suffix in codes.items():
     path = src/('values' if suffix=='_' else 'values-'+suffix)/'strings.xml'
     strings = {e.attrib['name']:''.join(e.itertext()).replace("\\'","'").replace('\\n','\n') for e in ET.parse(path).findall('string')}
@@ -63,6 +82,9 @@ for lang, suffix in codes.items():
     for k in sorted(keys):
         value = strings[k]
         assert value.strip() and '�' not in value
+        assert not re.search(r'(.{3,}?)\1\1',value), (lang,k,'repeated copy')
+        if k == 'next_shift':
+            assert len(value) <= 22,(lang,k,'navigation title too long')
         if not lang.startswith("en") and k in {"buy_premium","payslip","gross","ocr_privacy","confirm_payslip"}:
             assert value != catalog["strings"][k]["localizations"]["en"]["stringUnit"]["value"],(lang,k)
         if not lang.startswith('en'):
