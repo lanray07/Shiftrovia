@@ -36,6 +36,21 @@ final class ReadingTests: XCTestCase {
         XCTAssertTrue(parse("Item | Current | YTD\nGross pay | 9400").suggestions.isEmpty)
         XCTAssertTrue(parse("Item | YTD | Unknown\nGross pay | 9000 | 1000").suggestions.isEmpty)
     }
+    func testVisionColumnAlignment() {
+        func row(_ labels:[String],_ centers:[Double],page:Int = 1) -> SlipLine {
+            SlipLine(text:labels.joined(separator:" "),page:page,confidence:0.95,
+                     columns:zip(labels,centers).map { SlipCell(text:$0,center:$1) })
+        }
+        let header = row(["Item","YTD","Current"],[0.1,0.5,0.85])
+        let amounts = ["Gross pay","9400","1790"]
+        func read(_ line:SlipLine) -> Values {
+            Reading(lines:[header,line],labels:[:],job:job,locale:.current).suggestions
+        }
+        XCTAssertEqual(read(row(amounts,[0.18,0.52,0.86])),[.gross:1790])
+        XCTAssertTrue(read(row(amounts,[0.18,0.38,0.61])).isEmpty)
+        XCTAssertTrue(read(row(amounts,[0.18,0.5,0.85],page:2)).isEmpty)
+        XCTAssertTrue(read(row(["Gross pay","9400"],[0.18,0.5])).isEmpty)
+    }
     func testScopes() {
         let r = parse("Current period\nGross pay 1790.00\nYear to date\nGross pay 13400.00")
         XCTAssertEqual(r.suggestions[.gross],1790)

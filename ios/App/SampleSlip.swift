@@ -2,7 +2,12 @@
 import UIKit
 enum SampleSlip {
     static func pdf() -> Data {
-        let rows = ["Harbour Studio","Pay period: 2025-09-01 to 2025-09-30","Current period","Basic pay: £1,600.00","Overtime pay: £30.00","Allowances: £160.00","Gross pay: £1,790.00","Year to date","Gross pay: £9,600.00"]
+        func line(_ key:Field, _ amount:Decimal) -> String {
+            t(key.rawValue) + ": GBP " + amount.formatted(.number.locale(.payroll).precision(.fractionLength(2)))
+        }
+        let rows = ["Harbour Studio","Pay period: 2025-09-01 to 2025-09-30","Current period",
+                    line(.basic_pay,1600),line(.overtime_pay,30),line(.allowances,160),
+                    line(.gross,1790),"Year to date",line(.gross,9600)]
         return UIGraphicsPDFRenderer(bounds:CGRect(x:0,y:0,width:600,height:750)).pdfData { context in
             context.beginPage()
             for (i,row) in rows.enumerated() {

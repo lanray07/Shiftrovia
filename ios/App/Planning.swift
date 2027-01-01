@@ -80,7 +80,7 @@ struct RateEditor: View {
             Text(t("rate_snapshot"))
             Button(t("save")) {
                 do {
-                    let n = try Decimal.input(rate)
+                    let n = try Decimal.input(rate,locale:.payroll)
                     guard (n ?? 0) >= 0,(n ?? 0) <= 999999999,
                           !name.trimmingCharacters(in:.whitespacesAndNewlines).isEmpty,
                           let index = store.book.jobs.firstIndex(where:{ $0.id == job.id }) else { throw Fault.invalid }
@@ -90,7 +90,7 @@ struct RateEditor: View {
         }.navigationTitle(t("edit"))
         .onAppear {
             name = job.name
-            rate = job.rate?.formatted(.number.grouping(.never).precision(.fractionLength(0...8))) ?? ""
+            rate = job.rate?.formatted(.number.locale(.payroll).grouping(.never).precision(.fractionLength(0...8))) ?? ""
         }.alert(t("invalid_input"),isPresented:$invalid) {}
     }
 }

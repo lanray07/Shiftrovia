@@ -173,6 +173,9 @@ final class PayrollTests: XCTestCase {
     func testPrecision() throws {
         XCTAssertEqual(try Decimal.input("12,50",locale:Locale(identifier:"fr_FR")),12.5)
         XCTAssertThrowsError(try Decimal.input("12abc"))
+        XCTAssertThrowsError(try Decimal.input("1.234",locale:Locale(identifier:"de_DE")))
+        XCTAssertThrowsError(try Decimal.input("⑩"))
+        XCTAssertEqual(try Decimal.input("١٢٫٥",locale:Locale(identifier:"ar_EG")),12.5)
         var s = shift(1)
         s.rate = try Decimal.input("1.005")
         XCTAssertEqual(try estimate(s).totals[.gross],1.01)

@@ -20,8 +20,8 @@ struct SalaryForm: View {
                 Input("salary_payment_count",$count)
                 Button(t("calculate_salary")) {
                     do {
-                        guard let n = try Decimal.input(annual),let payments = Int(count) else { throw Fault.invalid }
-                        base = try Salary.allocation(n,payments:payments,job:estimate.job).formatted(.number.grouping(.never).precision(.fractionLength(estimate.job.digits)))
+                        guard let n = try Decimal.input(annual,locale:.payroll),let payments = Int(count) else { throw Fault.invalid }
+                        base = try Salary.allocation(n,payments:payments,job:estimate.job).formatted(.number.locale(.payroll).grouping(.never).precision(.fractionLength(estimate.job.digits)))
                     } catch { problem = true }
                 }
             }
@@ -32,7 +32,7 @@ struct SalaryForm: View {
                 Toggle(t("salary_confirmed"),isOn:$confirmed)
                 Button(t("save")) {
                     do {
-                        guard let value = try Decimal.input(base) else { throw Fault.invalid }
+                        guard let value = try Decimal.input(base,locale:.payroll) else { throw Fault.invalid }
                         let salary = Salary(period:estimate.period,base:value,extras:extras,notes:notes)
                         _ = try Estimate(estimate.job,estimate.period,store.book.shifts,salary:salary)
                         replace(salary)
@@ -46,7 +46,7 @@ struct SalaryForm: View {
         .onChange(of:base) { confirmed = false }.onChange(of:extras) { confirmed = false }
         .onAppear {
             if let salary = estimate.salary {
-                base = salary.base.formatted(.number.grouping(.never).precision(.fractionLength(estimate.job.digits)))
+                base = salary.base.formatted(.number.locale(.payroll).grouping(.never).precision(.fractionLength(estimate.job.digits)))
                 notes = salary.notes
                 extras = salary.extras
             }

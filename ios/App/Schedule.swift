@@ -32,7 +32,8 @@ struct Upcoming: View {
 }
 struct Schedule: View {
     @Environment(Store.self) var store
-    @State private var day = Date()
+    @State private var day: Date
+    init(day: Date = Date()) { _day = State(initialValue:day) }
     @State private var all = true
     @State private var draft: Shift?
     @State private var remove: Shift?
@@ -138,7 +139,7 @@ struct ShiftEditor: View {
         _timed = State(initialValue:s.window != nil)
         _shift = State(initialValue:s)
         let values: [String:Decimal?] = ["hourly_rate":s.rate,"unpaid_break":Decimal(s.unpaid),"paid_break":Decimal(s.paid),"overtime_minutes":Decimal(s.overtime),"threshold_minutes":s.threshold.map { Decimal($0) },"overtime_multiplier":s.factor,"fixed_allowance":s.fixed,"hourly_allowance":s.hourly,"bonuses":s.bonus,"adjustments":s.adjustment,"fixed_shift_payment":s.fixedPay]
-        var inputs = values.compactMapValues { $0?.formatted(.number.grouping(.never).precision(.fractionLength(0...8))) }
+        var inputs = values.compactMapValues { $0?.formatted(.number.locale(.payroll).grouping(.never).precision(.fractionLength(0...8))) }
         inputs["night_window_start"] = PremiumWindow.time(window.start)
         inputs["night_window_end"] = PremiumWindow.time(window.end)
         inputs["offset"] = (window.unpaidOffset ?? s.breakOffset).map(String.init)
@@ -218,7 +219,7 @@ struct ShiftEditor: View {
     }
     func prepare() {
         do {
-            func number(_ key:String) throws -> Decimal? { try Decimal.input(fields[key] ?? "") }
+            func number(_ key:String) throws -> Decimal? { try Decimal.input(fields[key] ?? "",locale:.payroll) }
             func minutes(_ key:String) throws -> Int? {
                 guard let n = try number(key) else { return nil }
                 guard n >= 0, n <= (key == "threshold_minutes" ? 1000000 : 10080), n == n.rounded(0) else { throw Fault.invalid }

@@ -7,7 +7,7 @@ struct CaptureRoute: View {
         NavigationStack {
             if let estimate = store.estimate, let last = store.book.history.last {
                 switch screen {
-                case "calendar": Schedule()
+                case "calendar": Schedule(day:estimate.period.from)
                 case "earnings": Earnings()
                 case "overtime":
                     if let shift = estimate.trail.last?.shift { ShiftEditor(original:shift) }

@@ -75,14 +75,20 @@ struct Book: Codable {
         catch { message = t("lock_unavailable") }
     }
 }
+extension Locale {
+    static var payroll: Locale {
+        let code = UserDefaults.standard.string(forKey:"language") ?? ""
+        return code.isEmpty ? .current : Locale(identifier:code)
+    }
+}
 extension Job {
     func money(_ amount: Decimal?) -> String {
-        amount?.formatted(.currency(code:currency).precision(.fractionLength(digits))) ?? "—"
+        amount?.formatted(.currency(code:currency).locale(.payroll).precision(.fractionLength(digits))) ?? "—"
     }
 }
 extension Field {
     func display(_ value: Decimal?, _ job: Job) -> String {
-        hours ? value?.formatted(.number.precision(.fractionLength(0...8))) ?? "—" : job.money(value)
+        hours ? value?.formatted(.number.locale(.payroll).precision(.fractionLength(0...8))) ?? "—" : job.money(value)
     }
 }
 struct Input: View {

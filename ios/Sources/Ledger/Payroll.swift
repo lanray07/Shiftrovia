@@ -16,6 +16,9 @@ extension Decimal {
     static func input(_ text: String, locale: Locale = .current) throws -> Decimal? {
         let raw = text.trimmingCharacters(in: .whitespacesAndNewlines)
         if raw.isEmpty { return nil }
+        let separator = locale.decimalSeparator ?? "."
+        guard raw.allSatisfy({ String($0) == separator || $0 == "-" ||
+            ($0.unicodeScalars.count == 1 && $0.unicodeScalars.allSatisfy(CharacterSet.decimalDigits.contains)) }) else { throw Fault.invalid }
         let normalized = raw.map { c in c.wholeNumberValue.map(String.init) ?? String(c) }.joined()
             .replacingOccurrences(of: locale.decimalSeparator ?? ".", with: ".")
         guard normalized.range(of: #"^-?[0-9]{1,12}(\.[0-9]{1,8})?$"#, options: .regularExpression) != nil,

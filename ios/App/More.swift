@@ -119,7 +119,7 @@ struct VoicePanel: View {
             Button(t("voice_done")) {
                 voice.stop()
                 let options = ["nav_dashboard","calendar","earnings","payslips","more"].map(t)
-                if let index = options.firstIndex(where:{ $0.localizedCaseInsensitiveCompare(voice.text.trimmingCharacters(in:.punctuationCharacters)) == .orderedSame }) {
+                if let index = options.firstIndex(where:{ $0.localizedCaseInsensitiveCompare(voice.text.trimmingCharacters(in:.punctuationCharacters.union(.whitespacesAndNewlines))) == .orderedSame }) {
                     if speak { voice.speak() }
                     store.tab = index
                 } else { voice.error = true }

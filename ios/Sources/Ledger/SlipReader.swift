@@ -103,8 +103,11 @@ enum SlipReader {
             } else { groups.append([block]) }
         }
         return groups.map { group in
-            let text = group.sorted { $0.box.minX < $1.box.minX }.map(\.text).joined(separator:" ")
-            return SlipLine(text:text,page:page,confidence:group.map(\.confidence).min())
+            let cells = group.sorted { $0.box.minX < $1.box.minX }.map {
+                SlipCell(text:$0.text,center:Double($0.box.midX))
+            }
+            return SlipLine(text:cells.map(\.text).joined(separator:" "),page:page,
+                            confidence:group.map(\.confidence).min(),columns:cells)
         }
     }
 }

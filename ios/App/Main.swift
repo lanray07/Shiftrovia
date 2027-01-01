@@ -90,7 +90,7 @@ struct Employer: View {
                 if invalid { Text(t("invalid_input")).foregroundStyle(.red) }
                 Button(t("save")) {
                     do {
-                        let n = try Decimal.input(rate)
+                        let n = try Decimal.input(rate,locale:.payroll)
                         guard (n ?? 0) >= 0, (n ?? 0) <= 999999999 else { throw Fault.invalid }
                         let job = Job(name:name,currency:currency,rate:n)
                         if store.save({ $0.jobs.append(job) }) { store.selected = job.id; dismiss() }

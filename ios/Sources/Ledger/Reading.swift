@@ -4,6 +4,12 @@ struct SlipLine: Equatable, Sendable {
     let text: String
     var page = 1
     var confidence: Float?
+    var columns: [SlipCell] = []
+}
+
+struct SlipCell: Equatable, Sendable {
+    let text: String
+    let center: Double
 }
 
 struct SlipCandidate: Identifiable {
@@ -54,6 +60,7 @@ struct Reading {
         let mixed = texts.contains { s in Self.cumulative.contains(where:s.contains) }
         var scope = false
         var currentColumn: Int?
+        var anchors = [Double]()
         var previous = 0
         var seen = [Field:Int]()
         let trim = CharacterSet(charactersIn:" :|")
@@ -62,10 +69,13 @@ struct Reading {
             var text = texts[index]
             guard !text.isEmpty else { continue }
             // A separated table is usable only with an unambiguous column header.
-            let cells = line.text.replacingOccurrences(of:"\t",with:"|")
+            let positions = line.columns.map(\.center)
+            let spatial = positions.count == 3 && positions[1] - positions[0] > 0.09 && positions[2] - positions[1] > 0.09
+            let cells = spatial ? line.columns.map { Self.clean($0.text) } : line.text.replacingOccurrences(of:"\t",with:"|")
                 .components(separatedBy:"|").map(Self.clean)
             if Self.cumulative.contains(where:text.contains) {
                 currentColumn = nil
+                anchors = spatial ? positions : []
                 if cells.count == 3, (line.confidence ?? 1) >= 0.85 {
                     let currentFields = ["current","period"] + Self.current
                     if currentFields.contains(cells[1]),Self.cumulative.contains(cells[2]) { currentColumn = 1 }
@@ -92,7 +102,9 @@ struct Reading {
                 if dates.map(String.init) != expected { conflicts.insert("period_mismatch") }
             }
             var marked = false
-            if let column = currentColumn, cells.count == 3 {
+            let aligned = anchors.isEmpty ? !spatial : (spatial &&
+                abs(anchors[1] - positions[1]) < 0.045 && abs(anchors[2] - positions[2]) < 0.045)
+            if let column = currentColumn, cells.count == 3, aligned {
                 text = cells[0] + ": " + cells[column]
                 marked = true
             } else if currentColumn != nil { currentColumn = nil }
