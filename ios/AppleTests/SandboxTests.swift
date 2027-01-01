@@ -13,7 +13,10 @@ final class SandboxTests: XCTestCase {
         XCTAssertEqual(product.id,"shiftrovia_premium_lifetime")
         XCTAssertEqual(product.type,.nonConsumable)
         XCTAssertFalse(product.displayPrice.isEmpty)
-        if await Storefront.current?.countryCode == "GBR" {
+        let current = await Storefront.current
+        let storefront = try XCTUnwrap(current)
+        XCTAssertGreaterThan(product.price, 0)
+        if storefront.countryCode == "GBR" {
             XCTAssertEqual(product.price,Decimal(string:"9.99"))
             XCTAssertEqual(product.priceFormatStyle.currencyCode,"GBP")
         }
@@ -30,6 +33,7 @@ final class SandboxTests: XCTestCase {
         guard case .verified(let transaction)? = result else {
             return XCTFail("No verified transaction for Premium")
         }
+        XCTAssertEqual(transaction.appBundleID, "com.Shiftrovia.app")
         XCTAssertEqual(transaction.environment,.sandbox)
         XCTAssertEqual(transaction.productType,.nonConsumable)
         XCTAssertEqual(transaction.productID,access.sku)

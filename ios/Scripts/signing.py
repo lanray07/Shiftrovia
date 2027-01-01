@@ -4,6 +4,7 @@ import datetime as dt
 from pathlib import Path
 import plistlib
 import subprocess
+import tempfile
 
 APP = "com.Shiftrovia.app"
 GROUP = "group.com.shiftrovia.ios"
@@ -19,7 +20,13 @@ def require(ok, reason):
 def check_pair(items, development, device=None):
     require(len(items) == 2, "Expected an app and a widget")
     teams, prefixes, common = set(), set(), None
-    for (bundle, signed, profile), expected in zip(items, [APP, APP+".widgets"]):
+    certificates = set()
+    for (bundle, signed, profile, certificate), expected in zip(items, [APP, APP+".widgets"]):
+        require(isinstance(certificate, bytes) and certificate and
+                certificate in profile.get("DeveloperCertificates", []),
+                "Signing certificate absent from provisioning profile")
+        certificates.add(certificate)
+        require("iOS" in profile.get("Platform", []), "Expected iOS provisioning profile")
         require(bundle == expected, "Unexpected bundle identifier")
         require(profile["ExpirationDate"] > dt.datetime.now(dt.timezone.utc).replace(tzinfo=None),
                 "Provisioning profile expired")
@@ -40,7 +47,7 @@ def check_pair(items, development, device=None):
         else:
             require("ProvisionedDevices" not in profile, "Ad hoc profile is not an App Store profile")
             require(profile["Entitlements"].get("beta-reports-active") is True, "Expected App Store profile")
-    require(len(teams) == len(prefixes) == 1, "App and widget signing identities differ")
+    require(len(certificates) == len(teams) == len(prefixes) == 1, "App and widget signing identities differ")
     if development:
         require(common and (not device or device in common), "No matching provisioned device")
 
@@ -51,7 +58,12 @@ def inspect(bundle):
     command("codesign","--verify","--strict",str(bundle))
     ent = plistlib.loads(command("codesign","-d","--entitlements",":-",str(bundle)))
     profile = plistlib.loads(command("security","cms","-D","-i",str(bundle/"embedded.mobileprovision")))
-    return plistlib.loads((bundle/"Info.plist").read_bytes())["CFBundleIdentifier"], ent, profile
+    with tempfile.TemporaryDirectory() as folder:
+        prefix = Path(folder) / "signer"
+        command("codesign", "-d", f"--extract-certificates={prefix}", str(bundle))
+        certificate = (prefix.parent / "signer0").read_bytes()
+    identifier = plistlib.loads((bundle/"Info.plist").read_bytes())["CFBundleIdentifier"]
+    return identifier, ent, profile, certificate
 
 
 def main():

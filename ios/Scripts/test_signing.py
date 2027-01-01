@@ -8,13 +8,14 @@ def pair(development=True):
     for bundle in (APP,APP+".widgets"):
         ent = {TEAM:"EXAMPLE", "application-identifier":"PREFIX."+bundle,
                GROUPS:[GROUP], "get-task-allow":development}
-        profile = {"TeamIdentifier":["EXAMPLE"],"ApplicationIdentifierPrefix":["PREFIX"],
+        profile = {"DeveloperCertificates":[b"test"], "Platform":["iOS"],
+                   "TeamIdentifier":["EXAMPLE"],"ApplicationIdentifierPrefix":["PREFIX"],
                    "ExpirationDate":dt.datetime(2099,1,1), "Entitlements":dict(ent)}
         if development:
             profile["ProvisionedDevices"] = ["test-device"]
         else:
             profile["Entitlements"]["beta-reports-active"] = True
-        items.append((bundle,ent,profile))
+        items.append((bundle,ent,profile,b"test"))
     return items
 
 
@@ -22,6 +23,26 @@ class SigningTests(unittest.TestCase):
     def test_development_and_store(self):
         check_pair(pair(),True,"test-device")
         check_pair(pair(False),False)
+
+    def test_wrong_signer(self):
+        for allowed in ([], [b"other"]):
+            fixtures = pair()
+            fixtures[1][2]["DeveloperCertificates"] = allowed
+            with self.assertRaisesRegex(ValueError, "certificate absent"):
+                check_pair(fixtures, True)
+
+    def test_different_authorised_signers(self):
+        fixtures = pair(False)
+        fixtures[1][2]["DeveloperCertificates"].append(b"other")
+        fixtures[1] = (*fixtures[1][:3], b"other")
+        with self.assertRaisesRegex(ValueError, "identities differ"):
+            check_pair(fixtures, False)
+
+    def test_wrong_platform(self):
+        fixtures = pair()
+        fixtures[0][2]["Platform"] = ["OSX"]
+        with self.assertRaisesRegex(ValueError, "iOS provisioning"):
+            check_pair(fixtures, True)
 
     def test_wrong_device_or_mode(self):
         with self.assertRaises(ValueError):
