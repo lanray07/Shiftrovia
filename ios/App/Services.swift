@@ -40,7 +40,12 @@ import AppIntents
         defer { processing = false }
         notice = ""
         do {
-            if restore { try await AppStore.sync(); await refresh(); return }
+            if restore {
+                try await AppStore.sync()
+                await refresh()
+                if !active { notice = t("restore_empty") }
+                return
+            }
             guard let product else { throw Fault.invalid }
             switch try await product.purchase() {
             case .success(.verified(let tx)) where tx.productID == sku:
@@ -66,9 +71,15 @@ struct Paywall: View {
                 else if access.loading { ProgressView() }
                 else if let product = access.product {
                     Button(t("buy_premium") + " · " + product.displayPrice) { Task { await access.buy(restore:false) } }
-                } else { Text(t("purchase_error")) }
+                } else {
+                    Text(t("purchase_error"))
+                    Button(t("store_retry")) { Task { await access.load() } }
+                }
                 Button(t("restore_purchases")) { Task { await access.buy(restore:true) } }
-                Text(access.notice)
+                if access.processing { ProgressView() }
+                if !access.notice.isEmpty {
+                    Text(access.notice)
+                }
             }.disabled(access.processing).toolbar { Button(t("close")) { dismiss() } }.task { await access.load() }
         }
     }

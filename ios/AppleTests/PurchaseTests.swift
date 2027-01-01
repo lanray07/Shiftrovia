@@ -1,5 +1,6 @@
 import StoreKit
 import StoreKitTest
+import SwiftUI
 import XCTest
 @testable import Shiftrovia
 
@@ -53,6 +54,43 @@ final class PurchaseTests: XCTestCase {
         try session.declineAskToBuyTransaction(identifier:pending.identifier)
         await access.refresh()
         XCTAssertFalse(access.active)
+    }
+    @MainActor func testEmptyRestoreAndPremiumScreen() async throws {
+        let session = try SKTestSession(configurationFileNamed:"Shiftrovia")
+        session.resetToDefaultState()
+        session.clearTransactions()
+        session.disableDialogs = true
+        defer { session.resetToDefaultState() }
+        let access = Purchases()
+        await access.buy(restore:true)
+        XCTAssertFalse(access.active)
+        XCTAssertEqual(access.notice,t("restore_empty"))
+        XCTAssertFalse(access.processing)
+        access.notice = ""
+        await access.load()
+        let product = try XCTUnwrap(access.product)
+        XCTAssertEqual(product.type,.nonConsumable)
+        XCTAssertEqual(product.price,Decimal(string:"9.99"))
+        let scene = try XCTUnwrap(UIApplication.shared.connectedScenes.compactMap { $0 as? UIWindowScene }.first)
+        let window = UIWindow(windowScene:scene)
+        window.overrideUserInterfaceStyle = .light
+        let host = UIHostingController(rootView:Paywall().environment(access).tint(Color(red:0.07,green:0.42,blue:0.36)))
+        window.rootViewController = host
+        window.isHidden = false
+        defer { window.isHidden = true }
+        try await Task.sleep(for:.seconds(2))
+        XCTAssertFalse(access.loading)
+        XCTAssertEqual(access.product?.id,access.sku)
+        let renderer = UIGraphicsImageRenderer(bounds:window.bounds)
+        let png = renderer.pngData { _ in
+            XCTAssertTrue(window.drawHierarchy(in:window.bounds,afterScreenUpdates:true))
+        }
+        XCTAssertGreaterThan(png.count,10000)
+        try png.write(to:URL.documentsDirectory.appending(path:"Premium.png"),options:.atomic)
+        let evidence = XCTAttachment(data:png,uniformTypeIdentifier:"public.png")
+        evidence.name = "Premium"
+        evidence.lifetime = .keepAlways
+        add(evidence)
     }
     #endif
 }
