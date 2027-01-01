@@ -1,0 +1,721 @@
+{
+ "sourceLanguage": "en",
+ "strings": {
+  "NSFaceIDUsageDescription": {
+   "extractionState": "manual",
+   "localizations": {
+    "en": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Unlock your private work records."
+     }
+    },
+    "en-GB": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Unlock your private work records."
+     }
+    },
+    "en-US": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Unlock your private work records."
+     }
+    },
+    "en-AU": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Unlock your private work records."
+     }
+    },
+    "es-ES": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Desbloquear tus registros de trabajo privados."
+     }
+    },
+    "es-419": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Desbloquear tus registros de trabajo privados."
+     }
+    },
+    "fr-FR": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Déverrouiller vos données de travail privées."
+     }
+    },
+    "fr-CA": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Déverrouiller vos données de travail privées."
+     }
+    },
+    "de-DE": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Private Arbeitsdaten entsperren."
+     }
+    },
+    "it-IT": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Sblocca i tuoi dati di lavoro privati."
+     }
+    },
+    "pt-BR": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Desbloquear os seus dados de trabalho privados."
+     }
+    },
+    "pt-PT": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Desbloquear os seus dados de trabalho privados."
+     }
+    },
+    "nl-NL": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Ontgrendel je privéwerkgegevens."
+     }
+    },
+    "pl-PL": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Odblokuj prywatne dane o pracy."
+     }
+    },
+    "sv-SE": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Lås upp dina privata arbetsuppgifter."
+     }
+    },
+    "ja-JP": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "非公開の勤務記録のロックを解除します。"
+     }
+    },
+    "hi-IN": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "काम के निजी रिकॉर्ड अनलॉक करें।"
+     }
+    },
+    "ar": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "فتح سجلات العمل الخاصة بك."
+     }
+    },
+    "tr-TR": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Özel çalışma kayıtlarının kilidini aç."
+     }
+    },
+    "id-ID": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Buka kunci catatan kerja pribadi Anda."
+     }
+    },
+    "ko": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "개인 근무 기록 잠금을 해제합니다."
+     }
+    },
+    "zh-Hans": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "解锁你的私人工作记录。"
+     }
+    },
+    "zh-Hant": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "解鎖你的私人工作紀錄。"
+     }
+    }
+   }
+  },
+  "NSCameraUsageDescription": {
+   "extractionState": "manual",
+   "localizations": {
+    "en": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Scan a payslip on this device."
+     }
+    },
+    "en-GB": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Scan a payslip on this device."
+     }
+    },
+    "en-US": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Scan a payslip on this device."
+     }
+    },
+    "en-AU": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Scan a payslip on this device."
+     }
+    },
+    "es-ES": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Escanear una nómina en este dispositivo."
+     }
+    },
+    "es-419": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Escanear una nómina en este dispositivo."
+     }
+    },
+    "fr-FR": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Scanner une fiche de paie sur cet appareil."
+     }
+    },
+    "fr-CA": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Scanner une fiche de paie sur cet appareil."
+     }
+    },
+    "de-DE": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Lohnabrechnung auf diesem Gerät scannen."
+     }
+    },
+    "it-IT": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Scansiona la busta paga su questo dispositivo."
+     }
+    },
+    "pt-BR": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Digitalizar o recibo de pagamento neste dispositivo."
+     }
+    },
+    "pt-PT": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Digitalizar o recibo de pagamento neste dispositivo."
+     }
+    },
+    "nl-NL": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Scan een loonstrook op dit apparaat."
+     }
+    },
+    "pl-PL": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Zeskanuj pasek płacowy na tym urządzeniu."
+     }
+    },
+    "sv-SE": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Skanna ett lönebesked på enheten."
+     }
+    },
+    "ja-JP": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "この端末で給与明細をスキャンします。"
+     }
+    },
+    "hi-IN": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "इस डिवाइस पर वेतन पर्ची स्कैन करें।"
+     }
+    },
+    "ar": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "مسح قسيمة الراتب على هذا الجهاز."
+     }
+    },
+    "tr-TR": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Bu cihazda bordro tara."
+     }
+    },
+    "id-ID": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Pindai slip gaji di perangkat ini."
+     }
+    },
+    "ko": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "이 기기에서 급여명세서를 스캔합니다."
+     }
+    },
+    "zh-Hans": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "在本机扫描工资单。"
+     }
+    },
+    "zh-Hant": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "在本機掃描薪資單。"
+     }
+    }
+   }
+  },
+  "NSMicrophoneUsageDescription": {
+   "extractionState": "manual",
+   "localizations": {
+    "en": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Listen while you dictate a command."
+     }
+    },
+    "en-GB": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Listen while you dictate a command."
+     }
+    },
+    "en-US": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Listen while you dictate a command."
+     }
+    },
+    "en-AU": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Listen while you dictate a command."
+     }
+    },
+    "es-ES": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Escuchar el comando que dictas."
+     }
+    },
+    "es-419": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Escuchar el comando que dictas."
+     }
+    },
+    "fr-FR": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Écouter la commande que vous dictez."
+     }
+    },
+    "fr-CA": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Écouter la commande que vous dictez."
+     }
+    },
+    "de-DE": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Deinen Sprachbefehl aufnehmen."
+     }
+    },
+    "it-IT": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Ascolta il comando che detti."
+     }
+    },
+    "pt-BR": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Ouvir o comando que ditar."
+     }
+    },
+    "pt-PT": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Ouvir o comando que ditar."
+     }
+    },
+    "nl-NL": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Luister naar je ingesproken opdracht."
+     }
+    },
+    "pl-PL": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Słuchaj dyktowanego polecenia."
+     }
+    },
+    "sv-SE": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Lyssna när du dikterar ett kommando."
+     }
+    },
+    "ja-JP": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "音声コマンドの入力に使用します。"
+     }
+    },
+    "hi-IN": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "आपके बोलने पर निर्देश सुनें।"
+     }
+    },
+    "ar": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "الاستماع أثناء إملاء أمر صوتي."
+     }
+    },
+    "tr-TR": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Sesli komutunu dinle."
+     }
+    },
+    "id-ID": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Dengarkan perintah yang Anda ucapkan."
+     }
+    },
+    "ko": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "음성 명령을 듣습니다."
+     }
+    },
+    "zh-Hans": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "听取你口述的指令。"
+     }
+    },
+    "zh-Hant": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "聆聽你口述的指令。"
+     }
+    }
+   }
+  },
+  "NSSpeechRecognitionUsageDescription": {
+   "extractionState": "manual",
+   "localizations": {
+    "en": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Convert your spoken command to text."
+     }
+    },
+    "en-GB": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Convert your spoken command to text."
+     }
+    },
+    "en-US": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Convert your spoken command to text."
+     }
+    },
+    "en-AU": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Convert your spoken command to text."
+     }
+    },
+    "es-ES": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Convertir tu comando de voz en texto."
+     }
+    },
+    "es-419": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Convertir tu comando de voz en texto."
+     }
+    },
+    "fr-FR": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Transcrire votre commande vocale."
+     }
+    },
+    "fr-CA": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Transcrire votre commande vocale."
+     }
+    },
+    "de-DE": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Deinen Sprachbefehl in Text umwandeln."
+     }
+    },
+    "it-IT": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Trascrivi il tuo comando vocale."
+     }
+    },
+    "pt-BR": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Transcrever o comando de voz."
+     }
+    },
+    "pt-PT": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Transcrever o comando de voz."
+     }
+    },
+    "nl-NL": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Zet je gesproken opdracht om in tekst."
+     }
+    },
+    "pl-PL": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Zamień polecenie głosowe na tekst."
+     }
+    },
+    "sv-SE": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Omvandla ditt talade kommando till text."
+     }
+    },
+    "ja-JP": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "音声コマンドを文字に変換します。"
+     }
+    },
+    "hi-IN": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "आपके बोले गए निर्देश को टेक्स्ट में बदलें।"
+     }
+    },
+    "ar": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "تحويل الأمر الصوتي إلى نص."
+     }
+    },
+    "tr-TR": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Sesli komutunu metne dönüştür."
+     }
+    },
+    "id-ID": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Ubah perintah suara menjadi teks."
+     }
+    },
+    "ko": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "음성 명령을 텍스트로 변환합니다."
+     }
+    },
+    "zh-Hans": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "将语音指令转为文字。"
+     }
+    },
+    "zh-Hant": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "將語音指令轉成文字。"
+     }
+    }
+   }
+  },
+  "NSCalendarsFullAccessUsageDescription": {
+   "extractionState": "manual",
+   "localizations": {
+    "en": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Create and update selected shift events without duplicating them."
+     }
+    },
+    "en-GB": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Create and update selected shift events without duplicating them."
+     }
+    },
+    "en-US": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Create and update selected shift events without duplicating them."
+     }
+    },
+    "en-AU": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Create and update selected shift events without duplicating them."
+     }
+    },
+    "es-ES": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Crear y actualizar los turnos elegidos sin duplicarlos."
+     }
+    },
+    "es-419": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Crear y actualizar los turnos elegidos sin duplicarlos."
+     }
+    },
+    "fr-FR": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Créer et mettre à jour les postes choisis sans doublons."
+     }
+    },
+    "fr-CA": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Créer et mettre à jour les postes choisis sans doublons."
+     }
+    },
+    "de-DE": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Ausgewählte Schichttermine ohne Duplikate erstellen und aktualisieren."
+     }
+    },
+    "it-IT": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Crea e aggiorna i turni scelti senza duplicarli."
+     }
+    },
+    "pt-BR": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Criar e atualizar os turnos selecionados sem duplicações."
+     }
+    },
+    "pt-PT": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Criar e atualizar os turnos selecionados sem duplicações."
+     }
+    },
+    "nl-NL": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Maak geselecteerde diensten aan en werk ze bij zonder dubbele afspraken."
+     }
+    },
+    "pl-PL": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Twórz i aktualizuj wybrane zmiany bez powielania wpisów."
+     }
+    },
+    "sv-SE": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Skapa och uppdatera valda arbetspass utan dubbletter."
+     }
+    },
+    "ja-JP": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "選択したシフトを重複なくカレンダーに登録、更新します。"
+     }
+    },
+    "hi-IN": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "चुनी हुई शिफ्ट के इवेंट बनाएँ और बिना दोहराव के अपडेट करें।"
+     }
+    },
+    "ar": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "إنشاء مواعيد المناوبات المختارة وتحديثها دون تكرار."
+     }
+    },
+    "tr-TR": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Seçtiğin vardiya etkinliklerini yinelemeden oluştur ve güncelle."
+     }
+    },
+    "id-ID": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Buat dan perbarui acara sif pilihan tanpa duplikat."
+     }
+    },
+    "ko": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "선택한 근무 일정을 중복 없이 만들고 업데이트합니다."
+     }
+    },
+    "zh-Hans": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "创建和更新选定的班次日程，避免重复。"
+     }
+    },
+    "zh-Hant": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "建立及更新所選的班次行程，避免重複。"
+     }
+    }
+   }
+  }
+ },
+ "version": "1.0"
+}

@@ -716,6 +716,292 @@
     }
    }
   },
+  "allocate_end": {
+   "extractionState": "manual",
+   "localizations": {
+    "en": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Allocate the whole shift by its last working date"
+     }
+    },
+    "en-GB": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Allocate the whole shift by its last working date"
+     }
+    },
+    "en-US": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Allocate the whole shift by its last working date"
+     }
+    },
+    "en-AU": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Allocate the whole shift by its last working date"
+     }
+    },
+    "es-ES": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Asignar todo el turno por su último día trabajado"
+     }
+    },
+    "es-419": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Asignar todo el turno por su último día trabajado"
+     }
+    },
+    "fr-FR": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Affecter tout le poste à son dernier jour travaillé"
+     }
+    },
+    "fr-CA": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Affecter tout le poste à son dernier jour travaillé"
+     }
+    },
+    "de-DE": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Gesamte Schicht nach letztem Arbeitstag zuordnen"
+     }
+    },
+    "it-IT": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Assegna l’intero turno all’ultima data lavorata"
+     }
+    },
+    "pt-BR": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Alocar todo o turno pelo último dia trabalhado"
+     }
+    },
+    "pt-PT": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Atribuir todo o turno pelo último dia trabalhado"
+     }
+    },
+    "nl-NL": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Hele dienst toewijzen op laatste werkdatum"
+     }
+    },
+    "pl-PL": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Przypisz całą zmianę według ostatniego dnia pracy"
+     }
+    },
+    "sv-SE": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Tilldela hela passet efter sista arbetsdatum"
+     }
+    },
+    "ja-JP": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "シフト全体を最後に勤務した日に割り当てる"
+     }
+    },
+    "hi-IN": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "अपने अंतिम कार्य तिथि के लिए पूरे परिवर्तन को आवंटित करें"
+     }
+    },
+    "ar": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "تخصيص التغيير بأكمله حتى آخر موعد عمل"
+     }
+    },
+    "tr-TR": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Son çalışma tarihine kadar tüm değişimleri atama"
+     }
+    },
+    "id-ID": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Menerima seluruh pertukaran pada tanggal kerja terakhirnya"
+     }
+    },
+    "ko": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "마지막 작업 날짜까지 전체 교환을 할당하십시오."
+     }
+    },
+    "zh-Hans": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "将整个转换分配到其最后工作日期"
+     }
+    },
+    "zh-Hant": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "將整個轉換分配到其最後工作日期"
+     }
+    }
+   }
+  },
+  "allocate_start": {
+   "extractionState": "manual",
+   "localizations": {
+    "en": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Allocate the whole shift by its start date"
+     }
+    },
+    "en-GB": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Allocate the whole shift by its start date"
+     }
+    },
+    "en-US": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Allocate the whole shift by its start date"
+     }
+    },
+    "en-AU": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Allocate the whole shift by its start date"
+     }
+    },
+    "es-ES": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Asignar todo el turno por su fecha de inicio"
+     }
+    },
+    "es-419": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Asignar todo el turno por su fecha de inicio"
+     }
+    },
+    "fr-FR": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Affecter tout le poste à sa date de début"
+     }
+    },
+    "fr-CA": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Affecter tout le poste à sa date de début"
+     }
+    },
+    "de-DE": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Gesamte Schicht nach Startdatum zuordnen"
+     }
+    },
+    "it-IT": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Assegna l’intero turno alla data iniziale"
+     }
+    },
+    "pt-BR": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Alocar todo o turno pela data de início"
+     }
+    },
+    "pt-PT": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Atribuir todo o turno pela data de início"
+     }
+    },
+    "nl-NL": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Hele dienst toewijzen op begindatum"
+     }
+    },
+    "pl-PL": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Przypisz całą zmianę według daty rozpoczęcia"
+     }
+    },
+    "sv-SE": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Tilldela hela passet efter startdatum"
+     }
+    },
+    "ja-JP": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "シフト全体を開始日に割り当てる"
+     }
+    },
+    "hi-IN": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "अपनी शुरुआती तारीख तक पूरे परिवर्तन को आवंटित करें"
+     }
+    },
+    "ar": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "تخصيص التغيير بأكمله في تاريخ بدءه"
+     }
+    },
+    "tr-TR": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Başlangıç tarihi itibariyle tüm değişimleri ayırın"
+     }
+    },
+    "id-ID": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Menerima seluruh pertukaran pada tanggal awalnya"
+     }
+    },
+    "ko": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "시작 날짜에 전체 변환을 할당하십시오"
+     }
+    },
+    "zh-Hans": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "将整个转换分配到其开始日期"
+     }
+    },
+    "zh-Hant": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "將整個轉換分配到其開始日期"
+     }
+    }
+   }
+  },
   "allowance_include_ot": {
    "extractionState": "manual",
    "localizations": {
@@ -4041,7 +4327,7 @@
     "es-419": {
      "stringUnit": {
       "state": "translated",
-      "value": "Unlock Premium — one-time purchase"
+      "value": "Desbloquear Premium — pago único"
      }
     },
     "fr-FR": {
@@ -6293,6 +6579,149 @@
     }
    }
   },
+  "daily": {
+   "extractionState": "manual",
+   "localizations": {
+    "en": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Each day"
+     }
+    },
+    "en-GB": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Each day"
+     }
+    },
+    "en-US": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Each day"
+     }
+    },
+    "en-AU": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Each day"
+     }
+    },
+    "es-ES": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Cada día"
+     }
+    },
+    "es-419": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Cada día"
+     }
+    },
+    "fr-FR": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Chaque jour"
+     }
+    },
+    "fr-CA": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Chaque jour"
+     }
+    },
+    "de-DE": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Jeden Tag"
+     }
+    },
+    "it-IT": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Ogni giorno"
+     }
+    },
+    "pt-BR": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Cada dia"
+     }
+    },
+    "pt-PT": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Cada dia"
+     }
+    },
+    "nl-NL": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Elke dag"
+     }
+    },
+    "pl-PL": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Każdego dnia"
+     }
+    },
+    "sv-SE": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Varje dag"
+     }
+    },
+    "ja-JP": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "日ごと"
+     }
+    },
+    "hi-IN": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "हर दिन"
+     }
+    },
+    "ar": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "كل يوم"
+     }
+    },
+    "tr-TR": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Her gün"
+     }
+    },
+    "id-ID": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Setiap hari"
+     }
+    },
+    "ko": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "매일 매일"
+     }
+    },
+    "zh-Hans": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "每一天"
+     }
+    },
+    "zh-Hant": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "每一天"
+     }
+    }
+   }
+  },
   "deductions": {
    "extractionState": "manual",
    "localizations": {
@@ -8123,7 +8552,7 @@
     "tr-TR": {
      "stringUnit": {
       "state": "translated",
-      "value": "Edit"
+      "value": "Düzenle"
      }
     },
     "id-ID": {
@@ -10579,6 +11008,149 @@
      "stringUnit": {
       "state": "translated",
       "value": "固定支付此全交換"
+     }
+    }
+   }
+  },
+  "free_scope": {
+   "extractionState": "manual",
+   "localizations": {
+    "en": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Free · One employer and one new comparison period per month. Corrections remain available."
+     }
+    },
+    "en-GB": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Free · One employer and one new comparison period per month. Corrections remain available."
+     }
+    },
+    "en-US": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Free · One employer and one new comparison period per month. Corrections remain available."
+     }
+    },
+    "en-AU": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Free · One employer and one new comparison period per month. Corrections remain available."
+     }
+    },
+    "es-ES": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Gratis · Una empresa y un periodo de comparación nuevo al mes. Incluye correcciones."
+     }
+    },
+    "es-419": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Gratis · Una empresa y un periodo de comparación nuevo al mes. Incluye correcciones."
+     }
+    },
+    "fr-FR": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Gratuit · Un employeur et une nouvelle période par mois. Corrections incluses."
+     }
+    },
+    "fr-CA": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Gratuit · Un employeur et une nouvelle période par mois. Corrections incluses."
+     }
+    },
+    "de-DE": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Kostenlos · Ein Arbeitgeber und ein neuer Vergleichszeitraum pro Monat. Korrekturen bleiben möglich."
+     }
+    },
+    "it-IT": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Gratis · Un datore e un nuovo periodo di confronto al mese. Correzioni incluse."
+     }
+    },
+    "pt-BR": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Grátis · Um empregador e um novo período de comparação por mês. Inclui correções."
+     }
+    },
+    "pt-PT": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Grátis · Um empregador e um novo período de comparação por mês. Inclui correções."
+     }
+    },
+    "nl-NL": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Gratis · Eén werkgever en één nieuwe vergelijkingsperiode per maand. Correcties blijven mogelijk."
+     }
+    },
+    "pl-PL": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Bezpłatnie · Jeden pracodawca i jeden nowy okres porównania miesięcznie. Korekty w cenie."
+     }
+    },
+    "sv-SE": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Gratis · En arbetsgivare och en ny jämförelseperiod per månad. Rättelser ingår."
+     }
+    },
+    "ja-JP": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "無料 · 勤務先1件、毎月新しい比較期間1件。修正もできます。"
+     }
+    },
+    "hi-IN": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "मुफ़्त · एक नियोक्ता और प्रति माह एक नई तुलना अवधि। सुधार कर सकते हैं।"
+     }
+    },
+    "ar": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "مجانًا · جهة عمل واحدة وفترة مقارنة جديدة شهريًا. التصحيحات متاحة."
+     }
+    },
+    "tr-TR": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Ücretsiz · Bir işveren ve ayda bir yeni karşılaştırma dönemi. Düzeltmeler dahil."
+     }
+    },
+    "id-ID": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Gratis · Satu pemberi kerja dan satu periode perbandingan baru per bulan. Koreksi tetap tersedia."
+     }
+    },
+    "ko": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "무료 · 근무지 한 곳과 매월 새 비교 기간 한 개. 수정 가능."
+     }
+    },
+    "zh-Hans": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "免费 · 一个雇主，每月新增一个对比周期。可继续更正。"
+     }
+    },
+    "zh-Hant": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "免費 · 一位雇主，每月新增一個比較期間。可繼續更正。"
      }
     }
    }
@@ -18305,6 +18877,149 @@
     }
    }
   },
+  "pay_period": {
+   "extractionState": "manual",
+   "localizations": {
+    "en": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Each comparison pay period"
+     }
+    },
+    "en-GB": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Each comparison pay period"
+     }
+    },
+    "en-US": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Each comparison pay period"
+     }
+    },
+    "en-AU": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Each comparison pay period"
+     }
+    },
+    "es-ES": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Cada período de pago comparado"
+     }
+    },
+    "es-419": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Cada período de pago comparado"
+     }
+    },
+    "fr-FR": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Chaque période de paie comparée"
+     }
+    },
+    "fr-CA": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Chaque période de paie comparée"
+     }
+    },
+    "de-DE": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Je Vergleichszeitraum"
+     }
+    },
+    "it-IT": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Ogni periodo di paga confrontato"
+     }
+    },
+    "pt-BR": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Cada período de pagamento comparado"
+     }
+    },
+    "pt-PT": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Cada período de pagamento comparado"
+     }
+    },
+    "nl-NL": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Elke vergeleken loonperiode"
+     }
+    },
+    "pl-PL": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Każdy porównywany okres płacowy"
+     }
+    },
+    "sv-SE": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Varje jämförd löneperiod"
+     }
+    },
+    "ja-JP": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "比較する給与期間ごと"
+     }
+    },
+    "hi-IN": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "प्रत्येक तुलना भुगतान अवधि"
+     }
+    },
+    "ar": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "كل مقارنة مدة الدفع"
+     }
+    },
+    "tr-TR": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Her karşılaştırma ödeme süresi"
+     }
+    },
+    "id-ID": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Setiap perbandingan periode pembayaran"
+     }
+    },
+    "ko": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "각 비교 지불 기간"
+     }
+    },
+    "zh-Hans": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "每個比較付款期"
+     }
+    },
+    "zh-Hant": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "每個比較付款期"
+     }
+    }
+   }
+  },
   "pay_settings": {
    "extractionState": "manual",
    "localizations": {
@@ -18854,7 +19569,7 @@
     "id-ID": {
      "stringUnit": {
       "state": "translated",
-      "value": "Payslip"
+      "value": "Slip gaji"
      }
     },
     "ko": {
@@ -18866,13 +19581,13 @@
     "zh-Hans": {
      "stringUnit": {
       "state": "translated",
-      "value": "Payslip"
+      "value": "工资单"
      }
     },
     "zh-Hant": {
      "stringUnit": {
       "state": "translated",
-      "value": "Payslip"
+      "value": "薪資單"
      }
     }
    }
@@ -20303,6 +21018,149 @@
      "stringUnit": {
       "state": "translated",
       "value": "優惠證實"
+     }
+    }
+   }
+  },
+  "premium_scope": {
+   "extractionState": "manual",
+   "localizations": {
+    "en": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Premium · Multiple employers, unlimited comparisons and PDF or CSV exports."
+     }
+    },
+    "en-GB": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Premium · Multiple employers, unlimited comparisons and PDF or CSV exports."
+     }
+    },
+    "en-US": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Premium · Multiple employers, unlimited comparisons and PDF or CSV exports."
+     }
+    },
+    "en-AU": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Premium · Multiple employers, unlimited comparisons and PDF or CSV exports."
+     }
+    },
+    "es-ES": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Premium · Varias empresas, comparaciones ilimitadas y exportación PDF o CSV."
+     }
+    },
+    "es-419": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Premium · Varias empresas, comparaciones ilimitadas y exportación PDF o CSV."
+     }
+    },
+    "fr-FR": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Premium · Plusieurs employeurs, comparaisons illimitées et exports PDF ou CSV."
+     }
+    },
+    "fr-CA": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Premium · Plusieurs employeurs, comparaisons illimitées et exports PDF ou CSV."
+     }
+    },
+    "de-DE": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Premium · Mehrere Arbeitgeber, unbegrenzte Vergleiche und PDF- oder CSV-Export."
+     }
+    },
+    "it-IT": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Premium · Più datori, confronti illimitati ed esportazioni PDF o CSV."
+     }
+    },
+    "pt-BR": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Premium · Vários empregadores, comparações ilimitadas e exportação em PDF ou CSV."
+     }
+    },
+    "pt-PT": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Premium · Vários empregadores, comparações ilimitadas e exportação em PDF ou CSV."
+     }
+    },
+    "nl-NL": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Premium · Meerdere werkgevers, onbeperkt vergelijken en export naar PDF of CSV."
+     }
+    },
+    "pl-PL": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Premium · Wielu pracodawców, porównania bez limitu i eksport PDF lub CSV."
+     }
+    },
+    "sv-SE": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Premium · Flera arbetsgivare, obegränsade jämförelser och export till PDF eller CSV."
+     }
+    },
+    "ja-JP": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Premium · 複数の勤務先、無制限の比較、PDF・CSV出力。"
+     }
+    },
+    "hi-IN": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Premium · कई नियोक्ता, असीमित तुलनाएँ और PDF या CSV निर्यात।"
+     }
+    },
+    "ar": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Premium · جهات عمل متعددة ومقارنات بلا حدود وتصدير PDF أو CSV."
+     }
+    },
+    "tr-TR": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Premium · Birden çok işveren, sınırsız karşılaştırma ve PDF veya CSV dışa aktarımı."
+     }
+    },
+    "id-ID": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Premium · Beberapa pemberi kerja, perbandingan tanpa batas, serta ekspor PDF atau CSV."
+     }
+    },
+    "ko": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Premium · 여러 근무지, 무제한 비교, PDF 또는 CSV 내보내기."
+     }
+    },
+    "zh-Hans": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Premium · 多个雇主、无限次对比及 PDF 或 CSV 导出。"
+     }
+    },
+    "zh-Hant": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Premium · 多位雇主、無限次比較及 PDF 或 CSV 匯出。"
      }
     }
    }
@@ -22881,6 +23739,149 @@
     }
    }
   },
+  "restore_scope": {
+   "extractionState": "manual",
+   "localizations": {
+    "en": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Keep your password safe. Restoring replaces all records. Android imports support basic shift-only backups."
+     }
+    },
+    "en-GB": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Keep your password safe. Restoring replaces all records. Android imports support basic shift-only backups."
+     }
+    },
+    "en-US": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Keep your password safe. Restoring replaces all records. Android imports support basic shift-only backups."
+     }
+    },
+    "en-AU": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Keep your password safe. Restoring replaces all records. Android imports support basic shift-only backups."
+     }
+    },
+    "es-ES": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Guarda la contraseña. La restauración reemplaza todos los datos. Solo se admiten copias de Android con turnos básicos."
+     }
+    },
+    "es-419": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Guarda la contraseña. La restauración reemplaza todos los datos. Solo se admiten copias de Android con turnos básicos."
+     }
+    },
+    "fr-FR": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Conservez votre mot de passe. La restauration remplace tout. Seules les sauvegardes Android de postes simples sont prises en charge."
+     }
+    },
+    "fr-CA": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Conservez votre mot de passe. La restauration remplace tout. Seules les sauvegardes Android de postes simples sont prises en charge."
+     }
+    },
+    "de-DE": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Passwort sicher aufbewahren. Wiederherstellen ersetzt alle Daten. Android-Import nur für Sicherungen mit einfachen Schichten."
+     }
+    },
+    "it-IT": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Conserva la password. Il ripristino sostituisce tutti i dati. Da Android importa solo backup di turni semplici."
+     }
+    },
+    "pt-BR": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Guarde a senha. A restauração substitui todos os dados. Só é possível importar backups do Android com turnos básicos."
+     }
+    },
+    "pt-PT": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Guarde a palavra-passe. O restauro substitui todos os registos. Só são aceites cópias Android com turnos básicos."
+     }
+    },
+    "nl-NL": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Bewaar je wachtwoord. Herstellen vervangt alle gegevens. Alleen Android-back-ups met eenvoudige diensten worden ondersteund."
+     }
+    },
+    "pl-PL": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Zachowaj hasło. Przywracanie zastąpi wszystkie dane. Import z Androida obsługuje tylko kopie prostych zmian."
+     }
+    },
+    "sv-SE": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Spara lösenordet säkert. Återställning ersätter alla uppgifter. Endast Android-kopior med enkla pass stöds."
+     }
+    },
+    "ja-JP": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "パスワードを保管してください。復元すると全記録が置き換わります。Androidからは基本シフトのみのバックアップに対応します。"
+     }
+    },
+    "hi-IN": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "पासवर्ड सुरक्षित रखें। बहाल करने पर सभी रिकॉर्ड बदल जाएँगे। Android से केवल सामान्य शिफ्ट के बैकअप आयात होते हैं।"
+     }
+    },
+    "ar": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "احتفظ بكلمة المرور. تحل الاستعادة محل جميع السجلات. لا يدعم استيراد Android إلا نسخ المناوبات البسيطة."
+     }
+    },
+    "tr-TR": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Parolanı sakla. Geri yükleme tüm kayıtları değiştirir. Yalnızca temel vardiya içeren Android yedekleri desteklenir."
+     }
+    },
+    "id-ID": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Simpan kata sandi. Pemulihan mengganti semua data. Impor Android hanya mendukung cadangan berisi sif dasar."
+     }
+    },
+    "ko": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "암호를 보관하세요. 복원하면 모든 기록이 대체됩니다. Android에서는 기본 근무만 포함한 백업을 지원합니다."
+     }
+    },
+    "zh-Hans": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "请保管好密码。恢复将替换所有记录。仅支持导入只含基本班次的 Android 备份。"
+     }
+    },
+    "zh-Hant": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "請妥善保管密碼。還原會取代所有紀錄。僅支援匯入只含基本班次的 Android 備份。"
+     }
+    }
+   }
+  },
   "review": {
    "extractionState": "manual",
    "localizations": {
@@ -23878,6 +24879,435 @@
      "stringUnit": {
       "state": "translated",
       "value": "旋轉變型"
+     }
+    }
+   }
+  },
+  "round_down": {
+   "extractionState": "manual",
+   "localizations": {
+    "en": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Towards zero"
+     }
+    },
+    "en-GB": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Towards zero"
+     }
+    },
+    "en-US": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Towards zero"
+     }
+    },
+    "en-AU": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Towards zero"
+     }
+    },
+    "es-ES": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Hacia cero"
+     }
+    },
+    "es-419": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Hacia cero"
+     }
+    },
+    "fr-FR": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Vers zéro"
+     }
+    },
+    "fr-CA": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Vers zéro"
+     }
+    },
+    "de-DE": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "In Richtung null"
+     }
+    },
+    "it-IT": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Verso zero"
+     }
+    },
+    "pt-BR": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Em direção a zero"
+     }
+    },
+    "pt-PT": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Em direção a zero"
+     }
+    },
+    "nl-NL": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Naar nul toe"
+     }
+    },
+    "pl-PL": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "W stronę zera"
+     }
+    },
+    "sv-SE": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Mot noll"
+     }
+    },
+    "ja-JP": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "ゼロに近づける"
+     }
+    },
+    "hi-IN": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "0 की ओर"
+     }
+    },
+    "ar": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "نحو الصفر"
+     }
+    },
+    "tr-TR": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "0'a doğru"
+     }
+    },
+    "id-ID": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "ke arah nol"
+     }
+    },
+    "ko": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "0으로 향하는"
+     }
+    },
+    "zh-Hans": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "向零"
+     }
+    },
+    "zh-Hant": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "向零"
+     }
+    }
+   }
+  },
+  "round_half_even": {
+   "extractionState": "manual",
+   "localizations": {
+    "en": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Nearest · half even"
+     }
+    },
+    "en-GB": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Nearest · half even"
+     }
+    },
+    "en-US": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Nearest · half even"
+     }
+    },
+    "en-AU": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Nearest · half even"
+     }
+    },
+    "es-ES": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Al más cercano · empate al dígito par"
+     }
+    },
+    "es-419": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Al más cercano · empate al dígito par"
+     }
+    },
+    "fr-FR": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Au plus proche · égalité vers le chiffre pair"
+     }
+    },
+    "fr-CA": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Au plus proche · égalité vers le chiffre pair"
+     }
+    },
+    "de-DE": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Nächster Wert · bei Gleichstand zur geraden Ziffer"
+     }
+    },
+    "it-IT": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Al più vicino · a metà verso la cifra pari"
+     }
+    },
+    "pt-BR": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Mais próximo · empate para o dígito par"
+     }
+    },
+    "pt-PT": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Mais próximo · empate para o algarismo par"
+     }
+    },
+    "nl-NL": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Dichtstbij · bij gelijke afstand naar even cijfer"
+     }
+    },
+    "pl-PL": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Do najbliższej · przy remisie do cyfry parzystej"
+     }
+    },
+    "sv-SE": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Närmaste · vid lika avstånd till jämn siffra"
+     }
+    },
+    "ja-JP": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "最も近い値・中間は偶数へ"
+     }
+    },
+    "hi-IN": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "आधा आधा आधा आधा आधा आधा आधा आधा आधा आधा आधा आधा आधा आधा आधा आधा आधा आधा आधा आधा आधा आधा आधा आधा आधा आधा आधा आधा आधा आधा आधा आधा आधा आधा आधा आधा आधा आधा आधा आधा आधा आधा आधा आधा आधा आधा आधा आधा आधा आधा आधा आधा आधा आधा आधा आधा आधा आधा आधा आधा आधा आधा आधा आधा आधा आधा आधा आधा आधा आधा आधा आधा आधा आधा आधा आधा आधा आधा आधा आधा आधा आधा आधा आधा आधा आधा आधा आधा आधा आधा आधा आधा आधा आधा आधा आधा आधा आधा आधा आधा आधा आधा आधा आधा आधा आधा आधा आधा आधा आ"
+     }
+    },
+    "ar": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "أقرب - نصف"
+     }
+    },
+    "tr-TR": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Yakın - yarı bile"
+     }
+    },
+    "id-ID": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Halaman yang paling dekat"
+     }
+    },
+    "ko": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "가장 가까운 · 반도"
+     }
+    },
+    "zh-Hans": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "最接近 · 半 甚至"
+     }
+    },
+    "zh-Hant": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "最接近 · 半 甚至"
+     }
+    }
+   }
+  },
+  "round_half_up": {
+   "extractionState": "manual",
+   "localizations": {
+    "en": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Nearest · half up"
+     }
+    },
+    "en-GB": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Nearest · half up"
+     }
+    },
+    "en-US": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Nearest · half up"
+     }
+    },
+    "en-AU": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Nearest · half up"
+     }
+    },
+    "es-ES": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Al más cercano · empate alejándose de cero"
+     }
+    },
+    "es-419": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Al más cercano · empate alejándose de cero"
+     }
+    },
+    "fr-FR": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Au plus proche · égalité en s’éloignant de zéro"
+     }
+    },
+    "fr-CA": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Au plus proche · égalité en s’éloignant de zéro"
+     }
+    },
+    "de-DE": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Nächster Wert · bei Gleichstand weg von null"
+     }
+    },
+    "it-IT": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Al più vicino · a metà lontano da zero"
+     }
+    },
+    "pt-BR": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Mais próximo · empate afastando de zero"
+     }
+    },
+    "pt-PT": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Mais próximo · empate afastando de zero"
+     }
+    },
+    "nl-NL": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Dichtstbij · bij gelijke afstand van nul af"
+     }
+    },
+    "pl-PL": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Do najbliższej · przy remisie od zera"
+     }
+    },
+    "sv-SE": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Närmaste · vid lika avstånd bort från noll"
+     }
+    },
+    "ja-JP": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "最も近い値・中間はゼロから遠い方へ"
+     }
+    },
+    "hi-IN": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "आधा ऊपर आधा ऊपर"
+     }
+    },
+    "ar": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "أقرب - نصف أعلى"
+     }
+    },
+    "tr-TR": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Yakın - yarı yukarı"
+     }
+    },
+    "id-ID": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Halaman Utama Terjemah Inggeris kepada Melayu half up"
+     }
+    },
+    "ko": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "가장 가까운 · 반 위"
+     }
+    },
+    "zh-Hans": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "最接近 · 半上"
+     }
+    },
+    "zh-Hant": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "最接近 · 半上"
      }
     }
    }
@@ -30170,6 +31600,149 @@
      "stringUnit": {
       "state": "translated",
       "value": "週末班次"
+     }
+    }
+   }
+  },
+  "weekly": {
+   "extractionState": "manual",
+   "localizations": {
+    "en": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Each week, starting Monday"
+     }
+    },
+    "en-GB": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Each week, starting Monday"
+     }
+    },
+    "en-US": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Each week, starting Monday"
+     }
+    },
+    "en-AU": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Each week, starting Monday"
+     }
+    },
+    "es-ES": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Cada semana desde el lunes"
+     }
+    },
+    "es-419": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Cada semana desde el lunes"
+     }
+    },
+    "fr-FR": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Chaque semaine à partir du lundi"
+     }
+    },
+    "fr-CA": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Chaque semaine à partir du lundi"
+     }
+    },
+    "de-DE": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Jede Woche ab Montag"
+     }
+    },
+    "it-IT": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Ogni settimana da lunedì"
+     }
+    },
+    "pt-BR": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Cada semana a partir de segunda-feira"
+     }
+    },
+    "pt-PT": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Cada semana a partir de segunda-feira"
+     }
+    },
+    "nl-NL": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Elke week vanaf maandag"
+     }
+    },
+    "pl-PL": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Każdy tydzień od poniedziałku"
+     }
+    },
+    "sv-SE": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Varje vecka från måndag"
+     }
+    },
+    "ja-JP": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "月曜日からの週ごと"
+     }
+    },
+    "hi-IN": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "हर हफ्ते सोमवार से शुरू"
+     }
+    },
+    "ar": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "كل يوم، بدءا من الاثنين"
+     }
+    },
+    "tr-TR": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Her hafta, Pazartesi başlangıç"
+     }
+    },
+    "id-ID": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Setiap hari, mulai hari Senin"
+     }
+    },
+    "ko": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "매주 월요일부터 시작"
+     }
+    },
+    "zh-Hans": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "每周,从周一开始"
+     }
+    },
+    "zh-Hant": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "每週,從週一開始"
      }
     }
    }

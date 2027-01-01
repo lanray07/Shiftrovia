@@ -60,8 +60,8 @@ struct Paywall: View {
         NavigationStack {
             List {
                 Text("Shiftrovia Premium").font(.title.bold())
-                Text("Free · 1 employer and 1 new comparison period per month. Corrections stay available.")
-                Text("Premium · Multiple employers, unlimited comparisons and PDF / CSV evidence.")
+                Text(t("free_scope"))
+                Text(t("premium_scope"))
                 if access.active { Text(t("premium_active")) }
                 else if access.loading { ProgressView() }
                 else if let product = access.product {

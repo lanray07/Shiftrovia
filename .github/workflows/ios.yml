@@ -103,7 +103,7 @@ jobs:
     needs: verify
     if: contains(github.event.head_commit.message, '[locale-qa]')
     runs-on: macos-15
-    timeout-minutes: 28
+    timeout-minutes: 40
     strategy:
       fail-fast: false
       matrix:

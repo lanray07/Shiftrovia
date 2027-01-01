@@ -22,7 +22,7 @@ struct BackupPanel: View {
                 } catch { store.message = t("storage_error") }
             }
             Button(t("backup_restore")) { importing = true }
-        } footer: { Text("Keep your password safe. Restoring replaces all current records. Android imports support basic shift-only backups.") }
+        } footer: { Text(t("restore_scope")) }
         .fileExporter(isPresented:$exporting,document:output,contentType:.data,defaultFilename:"Shiftrovia-backup") { result in
             if case .failure = result { store.message = t("storage_error") }
         }

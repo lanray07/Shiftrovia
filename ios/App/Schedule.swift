@@ -149,8 +149,14 @@ struct ShiftEditor: View {
         NavigationStack {
             Form {
                 Section {
-                    DatePicker(t("start_time"),selection:$shift.start)
-                    DatePicker(t("end_time"),selection:$shift.end)
+                    VStack(alignment:.leading) {
+                        Text(t("start_time")).font(.caption).foregroundStyle(.secondary)
+                        DatePicker(t("start_time"),selection:$shift.start).labelsHidden()
+                    }
+                    VStack(alignment:.leading) {
+                        Text(t("end_time")).font(.caption).foregroundStyle(.secondary)
+                        DatePicker(t("end_time"),selection:$shift.end).labelsHidden()
+                    }
                     Toggle(t("completed"),isOn:$shift.completed)
                     TextField(t("notes"),text:$shift.notes)
                 }

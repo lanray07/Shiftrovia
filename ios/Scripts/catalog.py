@@ -9,7 +9,14 @@ files = [p.name for folder in ['App','Shared','Sources'] for p in (root/folder).
 assert len(files) == len(set(files)), 'Duplicate Swift source filenames in the application target'
 source = '\n'.join(p.read_text(encoding='utf8') for folder in ['App','Shared','Widgets','Sources'] for p in (root/folder).rglob('*.swift'))
 keys = set(re.findall(r'"([a-z][a-z_]+)"',source))
-keys.update("regular_hours overtime_hours basic_pay overtime_pay allowances bonuses adjustments gross deductions net".split())
+# Raw values used as labels do not appear as quoted Swift strings.
+dynamic = set()
+for name in ('Field','ThresholdBasis','Rounding','Allocation','ReviewState'):
+    block = re.search(r'enum '+name+r'\s*:[^{]+\{([^}]*)\}',source).group(1)
+    for row in re.findall(r'^\s*case ([a-z_, ]+)$',block,re.MULTILINE):
+        dynamic.update(k.strip() for k in row.split(','))
+assert {'allocate_start','round_down','daily','gross','queried'} <= dynamic
+keys.update(dynamic)
 rows = [line.split('|') for line in Path(__file__).with_name('reader.txt').read_text(encoding='utf8').splitlines()]
 extras = [line.split('|') for line in Path(__file__).with_name('planning.txt').read_text(encoding='utf8').splitlines()]
 reader = {row[0]:dict(zip(rows[0][1:],row[1:],strict=True)) for row in rows[1:]}
@@ -18,22 +25,49 @@ for row in extras[1:]:
 keys.update(extras[0][1:])
 keys.update(rows[0][1:])
 reader['pt-BR'] = dict(reader['pt'],scan="Digitalizar contracheque",voice_done="Abrir tela",reading_document="Lendo…",rotate="Girar")
+regional = {
+    'es-419': {'buy_premium':'Desbloquear Premium — pago único'},
+    'zh-Hans': {'payslip':'工资单'}, 'zh-Hant': {'payslip':'薪資單'},
+    'id-ID': {'payslip':'Slip gaji'}, 'tr-TR': {'edit':'Düzenle'},
+    'pt-BR': {'restore_scope':'Guarde a senha. A restauração substitui todos os dados. Só é possível importar backups do Android com turnos básicos.'},
+    'pt-PT': {'restore_scope':'Guarde a palavra-passe. O restauro substitui todos os registos. Só são aceites cópias Android com turnos básicos.'}
+}
 for lang, suffix in codes.items():
     path = src/('values' if suffix=='_' else 'values-'+suffix)/'strings.xml'
     strings = {e.attrib['name']:''.join(e.itertext()).replace("\\'","'").replace('\\n','\n') for e in ET.parse(path).findall('string')}
     strings.update(reader[lang if lang in reader else lang.split('-')[0]])
+    strings.update(regional.get(lang,{}))
     if lang=='en':
         missing = set(re.findall(r't\("([a-z_]+)"\)',source))-strings.keys()
+        missing |= dynamic-strings.keys()
         assert not missing,missing
         keys &= strings.keys()
     for k in sorted(keys):
         value = strings[k]
-        assert value.strip()
+        assert value.strip() and '�' not in value
+        if not lang.startswith("en") and k in {"buy_premium","payslip","gross","ocr_privacy","confirm_payslip"}:
+            assert value != catalog["strings"][k]["localizations"]["en"]["stringUnit"]["value"],(lang,k)
         if k=='enquiry_template':
             assert sorted(re.findall(r'%\d\$s',value))==['%1$s','%2$s','%3$s','%4$s'],lang
             value = value.replace('$s','$@')
         entry = catalog['strings'].setdefault(k,{'extractionState':'manual','localizations':{}})
         entry['localizations'][lang] = {'stringUnit':{'state':'translated','value':value}}
+permissions = {"sourceLanguage":"en","strings":{},"version":"1.0"}
+rows = [line.split('|') for line in Path(__file__).with_name("permissions.txt").read_text(encoding="utf8").splitlines()]
+translations = {row[0]:dict(zip(rows[0][1:],row[1:],strict=True)) for row in rows[1:]}
+expected = dict(re.findall(r'INFOPLIST_KEY_(NS\w+UsageDescription): (.+)',(root/'project.yml').read_text(encoding="utf8")))
+assert expected == translations['en']
+for lang in codes:
+    copy = translations.get(lang) or translations[lang.split('-')[0]]
+    for k,value in copy.items():
+        assert value.strip()
+        entry = permissions['strings'].setdefault(k,{'extractionState':'manual','localizations':{}})
+        entry['localizations'][lang] = {'stringUnit':{'state':'translated','value':value}}
+plist = root/'App/InfoPlist.xcstrings'
+if '--check' in sys.argv:
+    assert json.loads(plist.read_text(encoding='utf8')) == permissions
+else:
+    plist.write_text(json.dumps(permissions,ensure_ascii=False,indent=1)+'\n',encoding='utf8')
 out = root/'Shared/Localizable.xcstrings'
 if '--check' in sys.argv:
     assert json.loads(out.read_text(encoding='utf8'))==catalog, 'Regenerate catalog'
