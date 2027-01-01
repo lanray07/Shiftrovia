@@ -5,6 +5,8 @@ src = root.parent/'app/src/main/res'
 codes = dict(zip("en en-GB en-US en-AU es-ES es-419 fr-FR fr-CA de-DE it-IT pt-BR pt-PT nl-NL pl-PL sv-SE ja-JP hi-IN ar tr-TR id-ID ko zh-Hans zh-Hant".split(),
                  "_ en-rGB en-rUS en-rAU es-rES b+es+419 fr-rFR fr-rCA de it pt-rBR pt-rPT nl pl sv ja hi ar tr in ko zh-rCN zh-rTW".split(),strict=True))
 catalog = {"sourceLanguage":"en","strings":{},"version":"1.0"}
+files = [p.name for folder in ['App','Shared','Sources'] for p in (root/folder).rglob('*.swift')]
+assert len(files) == len(set(files)), 'Duplicate Swift source filenames in the application target'
 source = '\n'.join(p.read_text(encoding='utf8') for folder in ['App','Shared','Widgets','Sources'] for p in (root/folder).rglob('*.swift'))
 keys = set(re.findall(r'"([a-z][a-z_]+)"',source))
 keys.update("regular_hours overtime_hours basic_pay overtime_pay allowances bonuses adjustments gross deductions net".split())
