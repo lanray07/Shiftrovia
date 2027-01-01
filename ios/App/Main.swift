@@ -13,14 +13,13 @@ import AppIntents
     @State private var store = Store()
     @State private var access = Purchases()
     @Environment(\.scenePhase) var phase
-    @AppStorage("lock") var lock = false
     @AppStorage("language") var code = ""
     @Environment(\.colorScheme) var scheme
     var body: some Scene {
         WindowGroup {
             Group {
                 if !store.ready { Text(t("storage_error")) }
-                else if !store.unlocked { Button(t("unlock")) { Task { await store.unlock() } } }
+                else if !store.unlocked { Button(t("unlock")) { Task { await store.authenticate() } }.disabled(store.gate.pending != nil) }
                 else if store.job == nil { NavigationStack { Employer() } }
                 else {
                     #if DEBUG && targetEnvironment(simulator)
@@ -39,7 +38,7 @@ import AppIntents
             .tint(scheme == .dark ? Color.mint : Color(red:0.07,green:0.42,blue:0.36))
             .overlay { if phase != .active { Color(uiColor:.systemBackground).ignoresSafeArea() } }
             .onChange(of:phase) {
-                if phase == .background && lock { store.unlocked = false }
+                if phase == .background { store.background() }
                 if phase == .active { store.tab = Route.pending ?? store.tab; Route.pending = nil }
             }
             .task { await access.listen() }

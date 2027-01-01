@@ -150,8 +150,14 @@ extension Store {
     func refreshApple(_ data:Book,old:ClockRecord?) {
         if let shared = UserDefaults(suiteName:groupID) {
             let next = data.shifts.filter { !$0.completed && $0.start > .now }.map(\.start).min()
-            shared.set(next,forKey:"next")
+            gate.publishNext(next, to: shared)
             WidgetCenter.shared.reloadAllTimelines()
+        }
+        if gate.enabled {
+            for activity in Activity<WorkStatus>.activities {
+                Task { await activity.end(nil, dismissalPolicy: .immediate) }
+            }
+            return
         }
         if old == nil && data.timer == nil { return }
         let content = ActivityContent(state:WorkStatus.ContentState(onBreak:data.timer?.paused != nil),staleDate:nil)

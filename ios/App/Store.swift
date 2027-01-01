@@ -25,7 +25,9 @@ struct Book: Codable {
     var message: String?
     var tab = 0
     var ready = false
-    var unlocked = false
+    private(set) var gate = AccessGate(enabled: UserDefaults.standard.bool(forKey: "lock"))
+    var unlocked: Bool { gate.isUnlocked }
+    @ObservationIgnored private var authentication: LAContext?
     var job: Job? { book.jobs.first { $0.id == selected } ?? book.jobs.first }
     var period: Period? { job.map { Period(job:$0.id,currency:$0.currency,from:from,until:until) } }
     var estimate: Estimate? {
@@ -41,17 +43,17 @@ struct Book: Codable {
         return URL.applicationSupportDirectory.appending(path:"Shiftrovia-v1.json")
     }
     init() {
+        if gate.enabled { refreshApple(Book(), old: nil) }
         do {
             try FileManager.default.createDirectory(at:URL.applicationSupportDirectory,withIntermediateDirectories:true)
             #if DEBUG && targetEnvironment(simulator)
-            if fixture { ready = true; unlocked = true; seed(); return }
+            if fixture { ready = true; gate = AccessGate(enabled: false); seed(); return }
             #endif
             if FileManager.default.fileExists(atPath:file.path) {
                 book = try JSONDecoder().decode(Book.self,from:Data(contentsOf:file))
                 guard book.schema == 1 else { throw Fault.invalid }
             }
             ready = true
-            unlocked = !UserDefaults.standard.bool(forKey:"lock")
         } catch { message = t("storage_error") }
     }
     @discardableResult func save(_ change: (inout Book) -> Void) -> Bool {
@@ -71,9 +73,31 @@ struct Book: Codable {
             return true
         } catch { message = t("storage_error"); return false }
     }
-    func unlock() async {
-        do { unlocked = try await LAContext().evaluatePolicy(.deviceOwnerAuthentication,localizedReason:t("unlock")) }
-        catch { message = t("lock_unavailable") }
+    func background() {
+        gate.background()
+        authentication?.invalidate()
+        authentication = nil
+    }
+
+    func authenticate(target: Bool? = nil) async {
+        guard ready, let token = gate.begin(target: target) else { return }
+        let context = LAContext()
+        authentication = context
+        var granted = false
+        if context.canEvaluatePolicy(.deviceOwnerAuthentication, error: nil) {
+            let reason = t(target == true ? "app_lock_enable" : "unlock")
+            granted = (try? await context.evaluatePolicy(.deviceOwnerAuthentication, localizedReason: reason)) == true
+        }
+        guard gate.pending == token else { return }
+        authentication = nil
+        guard gate.complete(token, granted: granted) else {
+            message = t("lock_unavailable")
+            return
+        }
+        if target != nil {
+            UserDefaults.standard.set(gate.enabled, forKey: "lock")
+            refreshApple(book, old: nil)
+        }
     }
 }
 extension Locale {

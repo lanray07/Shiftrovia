@@ -6,7 +6,6 @@ import UserNotifications
 struct More: View {
     @Environment(Store.self) var store
     @Environment(Purchases.self) var access
-    @AppStorage("lock") var lock = false
     @State private var deleting = false
     @State private var pay = false
     var body: some View {
@@ -20,7 +19,10 @@ struct More: View {
             NavigationLink(t("voice")) { VoicePanel() }
             Language()
             Button(t("premium")) { pay = true }
-            Toggle(t("app_lock_enable"),isOn:$lock)
+            Toggle(t("app_lock_enable"), isOn: Binding(
+                get: { store.gate.enabled },
+                set: { target in Task { await store.authenticate(target: target) } }
+            )).disabled(store.gate.pending != nil)
             Text(t("local_first"))
             BackupPanel()
             Button(t("delete_all"),role:.destructive) { deleting = true }

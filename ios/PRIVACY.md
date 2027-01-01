@@ -4,7 +4,7 @@ Shiftrovia stores your work records on your device. The developer does not opera
 
 ## Work and pay records
 
-Employer labels, shift times, breaks, rates, pay rules, notes, templates, timers, entered payslip values, imported work records and comparison history are used to calculate estimates and show your history. They remain in local app storage until you edit or delete them, replace your records with a backup, or delete the app. The records file uses iOS file protection and is excluded from automatic device backup. Device preferences are stored separately. The optional app lock uses device authentication. The app does not receive biometric templates.
+Employer labels, shift times, breaks, rates, pay rules, notes, templates, timers, entered payslip values, imported work records and comparison history are used to calculate estimates and show your history. They remain in local app storage until you edit or delete them, replace your records with a backup, or delete the app. The records file uses iOS file protection and is excluded from automatic device backup. Device preferences are stored separately. The optional app lock requires device authentication to enable, disable or unlock. While enabled, Shiftrovia clears the next shift time shared with the widget, requests a widget refresh and ends timer Live Activities. iOS controls when those changes appear. Calendar events and scheduled notifications remain visible according to your device settings. The app does not receive biometric templates.
 
 ## Documents and voice
 
