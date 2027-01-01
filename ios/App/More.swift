@@ -12,6 +12,9 @@ struct More: View {
     var body: some View {
         List {
             Scope(dates:false)
+            if let job = store.job {
+                NavigationLink(t("edit") + " · " + job.name) { RateEditor(job:job) }
+            }
             if access.active { NavigationLink(t("add_employer")) { Employer() } }
             else { Button(t("add_employer")) { pay = true } }
             NavigationLink(t("voice")) { VoicePanel() }
@@ -110,7 +113,7 @@ struct VoicePanel: View {
             Text(t("voice_privacy"))
             Toggle(t("spoken_feedback"),isOn:$speak)
             TextField(t("voice"),text:$voice.text)
-            Button(t(voice.listening ? "voice_done" : "start_listening")) {
+            Button(t(voice.listening ? "cancel" : "start_listening")) {
                 if voice.listening { voice.stop() } else { recording?.cancel(); recording = Task { await voice.start() } }
             }
             Button(t("voice_done")) {

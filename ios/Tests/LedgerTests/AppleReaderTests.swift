@@ -58,6 +58,35 @@ final class AppleReaderTests: XCTestCase {
     func testTextPDF() throws { try check(pdf(scanned:false),vision:false) }
     func testScannedPDF() throws { try check(pdf(scanned:true),vision:true) }
     func testPhotograph() throws { try check(SlipReader.jpeg(image()),vision:true) }
+    #if os(iOS)
+    func testLocalBackupAndRestore() throws {
+        let job = Job(name:"Test Clinic",currency:"GBP",rate:22)
+        let start = Date(timeIntervalSince1970:1704139200)
+        let shift = Shift(job:job.id,start:start,end:start.addingTimeInterval(28800),rate:22,completed:true)
+        let book = Book(jobs:[job],shifts:[shift])
+        let password = UUID().uuidString
+        let bytes = try Vault.seal(JSONEncoder().encode(book),password:password)
+        let restored = try Vault.open(bytes,password:password)
+        XCTAssertEqual(restored.jobs,book.jobs)
+        XCTAssertEqual(restored.shifts,book.shifts)
+        XCTAssertThrowsError(try Vault.open(bytes,password:UUID().uuidString))
+    }
+    @MainActor func testEvidenceExport() throws {
+        let job = Job(name:"=Example",currency:"GBP",rate:22)
+        let start = Date(timeIntervalSince1970:1704139200)
+        let shift = Shift(job:job.id,start:start,end:start.addingTimeInterval(28800),rate:22,completed:true)
+        let period = Period(job:job.id,currency:"GBP",from:start,until:start.addingTimeInterval(86400))
+        let snap = try Snapshot(Estimate(job,period,[shift]),slip:period,actual:[.gross:150],confirmed:true,notes:"@Mock")
+        XCTAssertTrue(snap.csv(includeNotes:true).contains("'=Example"))
+        XCTAssertTrue(snap.csv(includeNotes:true).contains("'@Mock"))
+        XCTAssertFalse(snap.csv().contains("@Mock"))
+        XCTAssertFalse(snap.text().contains("@Mock"))
+        let pdf = try XCTUnwrap(PDFDocument(data:snap.pdf()))
+        XCTAssertFalse(pdf.string?.contains("@Mock") == true)
+        XCTAssertTrue(pdf.pageCount > 0)
+        XCTAssertTrue(pdf.string?.contains("Shiftrovia") == true)
+    }
+    #endif
     func testBadInput() {
         XCTAssertThrowsError(try SlipReader.read(Data("not a payslip".utf8),language:"en-US"))
         XCTAssertThrowsError(try SlipReader.read(Data(count:SlipReader.maximumBytes+1),language:"en-US"))

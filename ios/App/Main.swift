@@ -112,7 +112,26 @@ struct Scope: View {
             if dates {
                 DatePicker(t("period_start"),selection:$model.from,in: ...Calendar.current.date(byAdding:.day,value:-1,to:store.until)!,displayedComponents:.date)
                 DatePicker(t("period_end"),selection:Binding(get:{Calendar.current.date(byAdding:.day,value:-1,to:store.until)!},set:{store.until = Calendar.current.date(byAdding:.day,value:1,to:Calendar.current.startOfDay(for:$0))!}),in:store.from...,displayedComponents:.date)
-                Text(t("allocate_start")).font(.caption).foregroundStyle(.secondary)
+                Text(t(store.allocation.rawValue)).font(.caption).foregroundStyle(.secondary)
+                DisclosureGroup(t("pay_settings")) {
+                    Picker(t("boundary_allocation"),selection:$model.allocation) {
+                        ForEach(Allocation.allCases,id:\.self) { rule in Text(t(rule.rawValue)).tag(rule) }
+                    }
+                    Picker(t("payroll_rounding"),selection:$model.rounding) {
+                        ForEach(Rounding.allCases,id:\.self) { rule in Text(t(rule.rawValue)).tag(rule) }
+                    }
+                    ForEach([7,14,28],id:\.self) { days in
+                        Button(t(days == 7 ? "frequency_weekly" : days == 14 ? "frequency_fortnightly" : "frequency_four_weekly")) {
+                            store.until = Calendar.current.date(byAdding:.day,value:days,to:store.from) ?? store.until
+                        }
+                    }
+                    Button(t("period_month")) {
+                        if let range = Calendar.current.dateInterval(of:.month,for:.now) { store.from = range.start; store.until = range.end }
+                    }
+                }
+                if store.shifts.contains(where:{ $0.basis == .weekly && $0.threshold != nil && $0.end >= store.from && $0.start < store.until }) {
+                    Toggle(t("weekly_context_confirmed"),isOn:$model.weeklyConfirmed)
+                }
             }
         }
     }
@@ -145,7 +164,7 @@ struct Home: View {
                     NavigationLink(t(last.status)) { Evidence(item:last) }
                 }
                 Scope(dates:false)
-            }
+            } else { Text(t("invalid_input")); Scope() }
         }.navigationTitle("Shiftrovia").sheet(item:$draft) { ShiftEditor(original:$0) }
     }
 }
@@ -169,6 +188,7 @@ struct Earnings: View {
                     }
                     Trail(estimate:e)
                 }
+                WorkSummary(estimate:e,shifts:store.shifts)
             }
         }.navigationTitle(t("earnings"))
     }

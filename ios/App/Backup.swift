@@ -1,5 +1,6 @@
 import SwiftUI
 import UniformTypeIdentifiers
+import UserNotifications
 
 struct BackupPanel: View {
     @Environment(Store.self) var store
@@ -38,11 +39,29 @@ struct BackupPanel: View {
                       Set(book.history.map(\.id)).count == book.history.count,
                       book.jobs.allSatisfy({ Locale.commonISOCurrencyCodes.contains($0.currency) }),
                       book.shifts.allSatisfy({ ids.contains($0.job) }) else { throw Fault.invalid }
-                for s in book.shifts { try s.validate() }
+                for s in book.shifts {
+                    try s.validate()
+                    if let window = s.window { _ = try window.eligible(s) }
+                }
+                let templates = book.templates ?? []
+                guard Set(templates.map(\.id)).count == templates.count else { throw Fault.duplicate }
+                for template in templates {
+                    guard ids.contains(template.example.job) else { throw Fault.invalid }
+                    try template.example.validate()
+                }
+                for salary in book.salaries ?? [] {
+                    guard let job = book.jobs.first(where:{ $0.id == salary.period.job }) else { throw Fault.invalid }
+                    _ = try Estimate(job,salary.period,[],salary:salary)
+                }
                 for snap in book.history {
                     guard ids.contains(snap.estimate.job.id), snap.version == 1 else { throw Fault.invalid }
                     for line in snap.estimate.trail { try line.shift.validate() }
-                    _ = try Snapshot(snap.estimate,slip:snap.estimate.period,actual:snap.actual,confirmed:true)
+                    let check = try Snapshot(snap.estimate,slip:snap.estimate.period,actual:snap.actual,confirmed:true,sources:snap.sources ?? [:])
+                    guard check.differences == snap.differences, check.status == snap.status,
+                          check.residual == snap.residual, check.findings == snap.findings else { throw Fault.invalid }
+                    if let parent = snap.parentID {
+                        guard book.history.contains(where:{ $0.id == parent && $0.revision < snap.revision && $0.estimate.period == snap.estimate.period }) else { throw Fault.invalid }
+                    }
                 }
                 if let clock = book.timer { guard ids.contains(clock.job),clock.start <= Date() else { throw Fault.invalid } }
                 book.events = [:]
@@ -51,7 +70,12 @@ struct BackupPanel: View {
         }
         .confirmationDialog(t("restore_confirm"),isPresented:Binding(get:{restored != nil},set:{if !$0 { restored = nil }}),presenting:restored) { book in
             Button(t("backup_restore"),role:.destructive) {
-                if store.save({ $0 = book }) { store.selected = nil; store.tab = 0 }
+                if store.save({ $0 = book }) {
+                    UNUserNotificationCenter.current().removeAllPendingNotificationRequests()
+                    UNUserNotificationCenter.current().removeAllDeliveredNotifications()
+                    store.selected = nil
+                    store.tab = 0
+                }
             }
         }
     }

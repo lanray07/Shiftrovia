@@ -14,7 +14,12 @@ targets:
   Shiftrovia:
     type: application
     platform: iOS
-    sources: [App, Sources/Ledger, Shared]
+    sources:
+      - App
+      - Sources/Ledger
+      - Shared
+      - path: Configuration/Shiftrovia.storekit
+        buildPhase: resources
     dependencies:
       - target: ShiftroviaWidgets
     settings:
@@ -30,6 +35,9 @@ targets:
         INFOPLIST_KEY_NSMicrophoneUsageDescription: Listen while you dictate a command.
         INFOPLIST_KEY_NSSpeechRecognitionUsageDescription: Convert your spoken command to text.
         INFOPLIST_KEY_NSCalendarsFullAccessUsageDescription: Create and update selected shift events without duplicating them.
+      configs:
+        Release:
+          EXCLUDED_SOURCE_FILE_NAMES: Shiftrovia.storekit
   ShiftroviaWidgets:
     type: app-extension
     platform: iOS
@@ -47,7 +55,7 @@ targets:
   ShiftroviaReaderTests:
     type: bundle.unit-test
     platform: iOS
-    sources: [Tests/LedgerTests/AppleReaderTests.swift]
+    sources: [Tests/LedgerTests/AppleReaderTests.swift, AppleTests]
     dependencies:
       - target: Shiftrovia
     settings:

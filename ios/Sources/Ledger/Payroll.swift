@@ -52,6 +52,10 @@ struct Shift: Identifiable, Codable, Equatable {
     var completed = false
     var unpaid = 0, paid = 0, overtime = 0
     var threshold: Int?
+    var basis: ThresholdBasis?
+    var breakOffset: Int?
+    var plannedStart: Date?
+    var plannedEnd: Date?
     var factor: Decimal = 1.5
     var fixed: Decimal = 0, hourly: Decimal = 0, bonus: Decimal = 0, adjustment: Decimal = 0
     var window: PremiumWindow?
@@ -62,8 +66,9 @@ struct Shift: Identifiable, Codable, Equatable {
     var extra: Int { overtime > 0 ? overtime : max(0, payable - (threshold ?? payable)) }
     func validate() throws {
         guard end > start, end.timeIntervalSince(start) <= 604800, TimeZone(identifier: zone) != nil,
-              [paid,unpaid,overtime,threshold ?? 0].allSatisfy({ (0...10080).contains($0) }),
-              payable > 0, paid <= payable, extra <= payable,
+              (0...1000000).contains(threshold ?? 0),
+              [paid,unpaid,overtime].allSatisfy({ (0...10080).contains($0) }),
+              payable > 0, paid <= payable, extra <= payable, (0...max(0,payable)).contains(breakOffset ?? 0),
               [rate ?? 0, fixedPay ?? 0, fixed,hourly,bonus,factor].allSatisfy({ $0 >= 0 && $0 <= 999999999 }),
               abs(adjustment) <= 999999999, factor > 0, factor <= 100,
               fixedPay == nil || (overtime == 0 && threshold == nil) else { throw Fault.invalid }
@@ -89,6 +94,8 @@ struct Shift: Identifiable, Codable, Equatable {
 struct Line: Codable {
     let shift: Shift
     let eligibleMinutes: Int?
+    var overtimePaid: Int?
+    var priorWork: [UUID]?
     let values: Values
 }
 struct Salary: Codable {
@@ -101,7 +108,20 @@ struct Salary: Codable {
         return (annual / Decimal(payments)).rounded(job.digits)
     }
 }
+enum Allocation: String,Codable,CaseIterable {
+    case allocate_start, allocate_end
+    func contains(_ shift:Shift,period:Period) -> Bool {
+        guard shift.job == period.job else { return false }
+        switch self {
+        case .allocate_start: return shift.start >= period.from && shift.start < period.until
+        case .allocate_end: return shift.end > period.from && shift.end <= period.until
+        }
+    }
+}
 struct Estimate: Codable {
+    let allocation: Allocation?
+    let rounding: Rounding?
+    let weeklyConfirmed: Bool?
     let salary: Salary?
     let job: Job
     let period: Period
@@ -109,7 +129,7 @@ struct Estimate: Codable {
     let totals: Values
     let warnings: [String]
 
-    init(_ job: Job, _ period: Period, _ shifts: [Shift], now: Date = .now, salary: Salary? = nil) throws {
+    init(_ job: Job, _ period: Period, _ shifts: [Shift], now: Date = .now, salary: Salary? = nil, rounding: Rounding = .round_half_up, weeklyConfirmed: Bool = false, allocation: Allocation = .allocate_start) throws {
         guard period.from < period.until, job.id == period.job, job.currency == period.currency,
               Locale.commonISOCurrencyCodes.contains(job.currency) else { throw Fault.mismatch }
         guard Set(shifts.map(\.id)).count == shifts.count else { throw Fault.duplicate }
@@ -117,10 +137,13 @@ struct Estimate: Codable {
             guard salary.period == period, salary.base >= 0, salary.base <= 999999999,
                   salary.base == salary.base.rounded(job.digits) else { throw Fault.mismatch }
         }
+        self.allocation = allocation
+        self.rounding = rounding
+        self.weeklyConfirmed = weeklyConfirmed
         self.salary = salary
         self.job = job
         self.period = period
-        let scoped = shifts.filter { $0.job == job.id && $0.start >= period.from && $0.start < period.until }
+        let scoped = shifts.filter { allocation.contains($0,period:period) }
         let work = scoped.filter(\.completed).sorted { $0.start < $1.start }
         var issues = [String]()
         if work.isEmpty && salary == nil { issues.append("no_completed_work") }
@@ -129,11 +152,20 @@ struct Estimate: Codable {
         var lines = [Line]()
         var unknown = Set<Field>()
         var sums = Values()
+        var periodPaid = 0
+        let calendarRules = work.contains { $0.threshold != nil && $0.overtime == 0 && ($0.basis == .daily || $0.basis == .weekly) }
+        let context = calendarRules ? shifts.filter { $0.job == job.id && $0.end > period.from.addingTimeInterval(-15*86400) && $0.start < period.until }.sorted { $0.start < $1.start } : []
+        if !weeklyConfirmed && work.contains(where:{ $0.threshold != nil && $0.overtime == 0 && $0.basis == .weekly }) {
+            issues.append("context_required")
+        }
         for s in work {
             try s.validate()
             guard s.end <= now else { throw Fault.invalid }
-            let base = Decimal(s.payable - s.extra), ot = Decimal(s.extra)
-            let eligible = try s.window?.eligible(s) ?? s.payable
+            let allocation = try OvertimeAllocation.calculate(s,earlier:context,periodPaid:periodPaid)
+            periodPaid += s.payable
+            if allocation.uncertain && !issues.contains("incomplete_work") { issues.append("incomplete_work") }
+            let base = Decimal(s.payable - allocation.count), ot = Decimal(allocation.count)
+            let eligible = try s.window?.eligible(s,allocation:allocation) ?? s.payable
             var v: Values = [.regular_hours:base, .overtime_hours:ot, .allowances:s.fixed * 60 + s.hourly * Decimal(eligible),
                              .bonuses:s.bonus, .adjustments:s.adjustment]
             if salary != nil { v[.basic_pay] = 0 }
@@ -148,9 +180,10 @@ struct Estimate: Codable {
                 if let amount = v[key] { sums[key,default:0] += amount }
                 else { unknown.insert(key) }
             }
-            lines.append(Line(shift:s, eligibleMinutes:eligible, values:v.mapValuesWithKey { k,n in
+            let shown = v.mapValuesWithKey { k,n in
                 k == .bonuses || k == .adjustments ? n : (n / 60).rounded(8)
-            }))
+            }
+            lines.append(Line(shift:s,eligibleMinutes:eligible,overtimePaid:allocation.count,priorWork:allocation.prior,values:shown))
         }
         if let salary {
             for k in Field.parts where sums[k] == nil && !unknown.contains(k) { sums[k] = 0 }
@@ -160,7 +193,10 @@ struct Estimate: Codable {
         var result = Values()
         for (key,n) in sums where !unknown.contains(key) {
             let amount = key == .bonuses || key == .adjustments ? n : n / 60
-            result[key] = amount.rounded(key.hours ? 8 : job.digits)
+            result[key] = key.hours ? amount.rounded(8) : rounding.apply(amount,job.digits)
+        }
+        if issues.contains("incomplete_work") || issues.contains("context_required") {
+            for k in [Field.regular_hours,.overtime_hours,.basic_pay,.overtime_pay,.allowances] { result[k] = nil }
         }
         if issues.isEmpty { result[.gross] = Field.parts.reduce(Decimal.zero) { $0 + result[$1,default:0] } }
         totals = result

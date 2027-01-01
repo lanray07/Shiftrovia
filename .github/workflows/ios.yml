@@ -54,7 +54,7 @@ jobs:
           command -v xcodegen || HOMEBREW_NO_AUTO_UPDATE=1 brew install xcodegen
           xcodegen generate
           ditto -c -k --keepParent Shiftrovia.xcodeproj Project.zip
-          xcodebuild -configuration Debug -scheme Shiftrovia -destination 'generic/platform=iOS Simulator' -derivedDataPath build ARCHS=arm64 CODE_SIGNING_ALLOWED=NO build 2>&1 | tee simulator.log
+          xcodebuild -configuration Debug -scheme Shiftrovia -destination 'generic/platform=iOS Simulator' -derivedDataPath build ARCHS=arm64 CODE_SIGNING_ALLOWED=NO build-for-testing 2>&1 | tee simulator.log
           ditto -c -k --keepParent build/Build/Products/Debug-iphonesimulator/Shiftrovia.app Simulator.zip
       - uses: actions/upload-artifact@v4
         with:

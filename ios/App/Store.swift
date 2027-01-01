@@ -5,6 +5,7 @@ import ActivityKit
 
 struct Book: Codable {
     var schema = 1
+    var templates: [ShiftTemplate]?
     var jobs = [Job]()
     var shifts = [Shift]()
     var history = [Snapshot]()
@@ -14,9 +15,12 @@ struct Book: Codable {
 }
 @MainActor @Observable final class Store {
     private(set) var book = Book()
-    var selected: UUID?
-    var from = Calendar.current.dateInterval(of:.month,for:.now)!.start
-    var until = Calendar.current.dateInterval(of:.month,for:.now)!.end
+    var selected: UUID? { didSet { weeklyConfirmed = false } }
+    var allocation = Allocation.allocate_start { didSet { weeklyConfirmed = false } }
+    var weeklyConfirmed = false
+    var rounding = Rounding.round_half_up
+    var from = Calendar.current.dateInterval(of:.month,for:.now)!.start { didSet { weeklyConfirmed = false } }
+    var until = Calendar.current.dateInterval(of:.month,for:.now)!.end { didSet { weeklyConfirmed = false } }
     var message: String?
     var tab = 0
     var ready = false
@@ -25,7 +29,7 @@ struct Book: Codable {
     var period: Period? { job.map { Period(job:$0.id,currency:$0.currency,from:from,until:until) } }
     var estimate: Estimate? {
         guard let job, let period else { return nil }
-        return try? Estimate(job,period,book.shifts,salary:book.salaries?.first { $0.period == period })
+        return try? Estimate(job,period,book.shifts,salary:book.salaries?.first { $0.period == period },rounding:rounding,weeklyConfirmed:weeklyConfirmed,allocation:allocation)
     }
     var shifts: [Shift] { book.shifts.filter { $0.job == job?.id }.sorted { $0.start < $1.start } }
     var next: Shift? { shifts.first { !$0.completed && $0.start >= .now } }
@@ -60,6 +64,7 @@ struct Book: Codable {
             if directory.standardizedFileURL == URL.applicationSupportDirectory.standardizedFileURL { try directory.setResourceValues(flags) }
             try JSONEncoder().encode(copy).write(to:file,options:[.atomic,.completeFileProtection])
             let old = book.timer
+            if book.shifts != copy.shifts { weeklyConfirmed = false }
             book = copy
             refreshApple(copy,old:old)
             return true

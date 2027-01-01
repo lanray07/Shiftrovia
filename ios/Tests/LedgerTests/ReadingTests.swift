@@ -28,6 +28,14 @@ final class ReadingTests: XCTestCase {
         XCTAssertTrue(duplicate.suggestions.isEmpty)
         XCTAssertEqual(duplicate.candidates.compactMap(\.issue),["ocr_duplicate","ocr_duplicate"])
     }
+    func testLabelledColumns() {
+        let a = parse("Item | Current | YTD\nGross pay | 1790.00 | 9400.00\nNet pay | 1300 | 8000")
+        XCTAssertEqual(a.suggestions,[.gross:1790,.net:1300])
+        let b = parse("Item\tYear to date\tThis period\nGross pay\t9400\t1790")
+        XCTAssertEqual(b.suggestions,[.gross:1790])
+        XCTAssertTrue(parse("Item | Current | YTD\nGross pay | 9400").suggestions.isEmpty)
+        XCTAssertTrue(parse("Item | YTD | Unknown\nGross pay | 9000 | 1000").suggestions.isEmpty)
+    }
     func testScopes() {
         let r = parse("Current period\nGross pay 1790.00\nYear to date\nGross pay 13400.00")
         XCTAssertEqual(r.suggestions[.gross],1790)

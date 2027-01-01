@@ -11,6 +11,8 @@ import AppIntents
     var active = false
     var product: Product?
     var notice = ""
+    var loading = false
+    var processing = false
     func refresh() async {
         var allowed = false
         for await result in StoreKit.Transaction.currentEntitlements {
@@ -27,8 +29,15 @@ import AppIntents
             }
         }
     }
-    func load() async { product = try? await Product.products(for:[sku]).first }
+    func load() async {
+        loading = true
+        defer { loading = false }
+        product = try? await Product.products(for:[sku]).first
+    }
     func buy(restore:Bool) async {
+        guard !processing else { return }
+        processing = true
+        defer { processing = false }
         notice = ""
         do {
             if restore { try await AppStore.sync(); await refresh(); return }
@@ -37,7 +46,7 @@ import AppIntents
             case .success(.verified(let tx)) where tx.productID == sku:
                 await refresh()
                 await tx.finish()
-            case .pending: notice = "Pending"
+            case .pending: notice = t("pending_payment")
             case .userCancelled: return
             default: throw Fault.invalid
             }
@@ -54,12 +63,13 @@ struct Paywall: View {
                 Text("Free · 1 employer and 1 new comparison period per month. Corrections stay available.")
                 Text("Premium · Multiple employers, unlimited comparisons and PDF / CSV evidence.")
                 if access.active { Text(t("premium_active")) }
+                else if access.loading { ProgressView() }
                 else if let product = access.product {
                     Button(t("buy_premium") + " · " + product.displayPrice) { Task { await access.buy(restore:false) } }
                 } else { Text(t("purchase_error")) }
                 Button(t("restore_purchases")) { Task { await access.buy(restore:true) } }
                 Text(access.notice)
-            }.toolbar { Button(t("close")) { dismiss() } }.task { await access.load() }
+            }.disabled(access.processing).toolbar { Button(t("close")) { dismiss() } }.task { await access.load() }
         }
     }
 }
@@ -85,20 +95,45 @@ extension Store {
             if !save({ $0.events[key] = event.eventIdentifier }) && book.events[key] == nil { try db.remove(event,span:.thisEvent) }
         } catch { message = t("error") }
     }
-    func remind(_ shift:Shift) async {
+    func removeExport(_ shift:Shift) async {
+        let db = EKEventStore()
+        let key = shift.id.uuidString
+        do {
+            guard let id = book.events[key], try await db.requestFullAccessToEvents(),
+                  let event = db.event(withIdentifier:id), event.url?.absoluteString == "shiftrovia://shift/" + key else { throw Fault.invalid }
+            try db.remove(event,span:.thisEvent)
+            save { $0.events[key] = nil }
+        } catch { message = t("error") }
+    }
+    func clearReminder(_ id:UUID) {
+        let center = UNUserNotificationCenter.current()
+        center.removePendingNotificationRequests(withIdentifiers:[id.uuidString])
+        center.removeDeliveredNotifications(withIdentifiers:[id.uuidString])
+    }
+    func updateReminder(_ shift:Shift) async {
+        let pending = await UNUserNotificationCenter.current().pendingNotificationRequests()
+        guard let request = pending.first(where:{ $0.identifier == shift.id.uuidString }) else { return }
+        let lead = request.content.userInfo["lead"] as? Int ?? 15
+        clearReminder(shift.id)
+        if !shift.completed && shift.start.timeIntervalSinceNow > Double(lead*60) {
+            await remind(shift,lead:lead)
+        }
+    }
+    func remind(_ shift:Shift,lead:Int = 15) async {
         let center = UNUserNotificationCenter.current()
         do {
-            guard shift.start.timeIntervalSinceNow > 900, try await center.requestAuthorization(options:[.alert,.sound]) else { throw Fault.invalid }
+            guard (0...10080).contains(lead), !shift.completed, try await center.requestAuthorization(options:[.alert,.sound]), book.shifts.contains(shift), shift.start.timeIntervalSinceNow > Double(lead*60) else { throw Fault.invalid }
             let content = UNMutableNotificationContent()
             content.title = "Shiftrovia"
             content.body = t("next_shift") + " · " + shift.start.formatted()
-            let trigger = UNTimeIntervalNotificationTrigger(timeInterval:shift.start.timeIntervalSinceNow-900,repeats:false)
+            content.userInfo = ["lead":lead]
+            let trigger = UNTimeIntervalNotificationTrigger(timeInterval:max(1,shift.start.timeIntervalSinceNow-Double(lead*60)),repeats:false)
             try await center.add(UNNotificationRequest(identifier:shift.id.uuidString,content:content,trigger:trigger))
         } catch { message = t("notification_denied") }
     }
     func removeShift(_ s:Shift) {
         if save({ $0.shifts.removeAll { $0.id == s.id } }) {
-            UNUserNotificationCenter.current().removePendingNotificationRequests(withIdentifiers:[s.id.uuidString])
+            clearReminder(s.id)
         }
     }
     func refreshApple(_ data:Book,old:ClockRecord?) {

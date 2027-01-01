@@ -15,7 +15,7 @@ struct PremiumWindow: Codable, Equatable {
     }
     static func time(_ n:Int) -> String { String(format:"%02d:%02d",n/60,n%60) }
 
-    func eligible(_ shift:Shift) throws -> Int {
+    func eligible(_ shift:Shift,allocation:OvertimeAllocation? = nil) throws -> Int {
         guard (0..<1440).contains(start),(0..<1440).contains(end),start != end,
               !weekdays.isEmpty, weekdays.isSubset(of:Set(1...7)),
               let zone = TimeZone(identifier:shift.zone) else { throw Fault.invalid }
@@ -28,8 +28,9 @@ struct PremiumWindow: Codable, Equatable {
         var count = 0, paid = 0
         for i in 0..<shift.duration {
             if shift.unpaid > 0 && (unpaid..<(unpaid + shift.unpaid)).contains(i) { continue }
-            if !includeOvertime && paid >= shift.payable - shift.extra { break }
+            let isExtra = allocation?.paidIndices?.contains(paid) ?? (paid >= shift.payable - (allocation?.count ?? shift.extra))
             paid += 1
+            if !includeOvertime && isExtra { continue }
             let instant = shift.start.addingTimeInterval(TimeInterval(i * 60))
             let c = calendar.dateComponents([.weekday,.hour,.minute],from:instant)
             guard let day = c.weekday, let h = c.hour, let m = c.minute else { throw Fault.invalid }

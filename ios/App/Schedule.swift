@@ -11,18 +11,20 @@ struct ShiftRow: View {
     }
 }
 struct Upcoming: View {
+    @AppStorage("leadMinutes") var lead = 15
     @Environment(Store.self) var store
     var body: some View {
         List {
+            Stepper(t("reminder_lead") + " · " + String(lead),value:$lead,in:0...10080,step:5)
             ForEach(store.shifts.filter { !$0.completed && $0.start > Date() }) { shift in
                 Section {
                     ShiftRow(shift:shift)
                     Button { Task { await store.calendar(shift) } } label: {
                         Label(t("export_calendar"),systemImage:"calendar.badge.plus")
                     }
-                    Button { Task { await store.remind(shift) } } label: {
-                        Label(t("reminders") + " · −15 min",systemImage:"bell")
-                    }.disabled(shift.start.timeIntervalSinceNow <= 900)
+                    Button { Task { await store.remind(shift,lead:lead) } } label: {
+                        Label(t("reminders") + " · −\(lead) min",systemImage:"bell")
+                    }.disabled(shift.start.timeIntervalSinceNow <= Double(lead*60))
                 }
             }
         }.navigationTitle(t("next_shift"))
@@ -35,10 +37,13 @@ struct Schedule: View {
     @State private var draft: Shift?
     @State private var remove: Shift?
     @State private var query = ""
+    @State private var removeEvent: Shift?
+    @AppStorage("leadMinutes") var lead = 15
     var body: some View {
         List {
             Scope(dates:false)
             DatePicker(t("calendar"),selection:$day,displayedComponents:.date).datePickerStyle(.graphical).onChange(of:day) { all = false }
+            TemplateList(day:day,draft:$draft)
             Toggle(t("all_records"),isOn:$all)
             let list = store.shifts.filter { (all || Calendar.current.isDate($0.start,inSameDayAs:day)) && (query.isEmpty || $0.notes.localizedCaseInsensitiveContains(query)) }
             if list.isEmpty { Text(t("no_data")) }
@@ -57,7 +62,13 @@ struct Schedule: View {
                     }
                     .contextMenu {
                         Button(t("export_calendar")) { Task { await store.calendar(s) } }
-                        Button(t("reminders")) { Task { await store.remind(s) } }
+                        if store.book.events[s.id.uuidString] != nil {
+                            Button(t("remove_event"),role:.destructive) { removeEvent = s }
+                        }
+                        if !s.completed {
+                            Button(t("reminders")) { Task { await store.remind(s,lead:lead) } }
+                            Button(t("remove_reminder")) { store.clearReminder(s.id) }
+                        }
                     }
             }
         }.searchable(text:$query).navigationTitle(t("calendar"))
@@ -65,6 +76,9 @@ struct Schedule: View {
             if let j = store.job { draft = Shift(job:j.id,start:day,end:day.addingTimeInterval(28800),rate:j.rate) }
         } }
         .sheet(item:$draft) { ShiftEditor(original:$0) }
+        .confirmationDialog(t("remove_event"),isPresented:Binding(get:{removeEvent != nil},set:{if !$0 { removeEvent = nil }}),presenting:removeEvent) { s in
+            Button(t("remove_event"),role:.destructive) { Task { await store.removeExport(s) } }
+        }
         .confirmationDialog(t("delete_shift"),isPresented:Binding(get:{remove != nil},set:{if !$0 { remove = nil }}),presenting:remove) { s in
             Button(t("delete"),role:.destructive) { store.removeShift(s) }
         }
@@ -73,15 +87,21 @@ struct Schedule: View {
 struct TimerPanel: View {
     @Environment(Store.self) var store
     @State private var finished: Shift?
+    @State private var discard = false
     var body: some View {
         Section(t("work_timer")) {
             if let clock = store.book.timer {
+                Text(store.book.jobs.first { $0.id == clock.job }?.name ?? "")
                 Text(clock.start,style:.timer).font(.title.monospacedDigit())
                 Button(t(clock.paused == nil ? "start_break" : "end_break")) {
                     var updated = clock
                     do { try updated.toggle(.now); store.save { $0.timer = updated } }
                     catch { store.message = t("invalid_input") }
                 }
+                Button(t("discard_timer"),role:.destructive) { discard = true }
+                    .confirmationDialog(t("discard_timer"),isPresented:$discard) {
+                        Button(t("discard_timer"),role:.destructive) { store.save { $0.timer = nil } }
+                    }
                 Button(t("end_work")) {
                     do { finished = try clock.finish(.now,rate:store.book.jobs.first { $0.id == clock.job }?.rate) }
                     catch { store.message = t("invalid_input") }
@@ -100,14 +120,19 @@ struct ShiftEditor: View {
     @State var fields: [String:String]
     @State private var window: PremiumWindow
     @State private var timed: Bool
+    @State private var basis: ThresholdBasis
+    let original: Shift
     @State private var onDays = 1
     @State private var offDays = 0
     @State private var cycles = 1
     @State private var pending = [Shift]()
+    @State private var template = ""
     @State private var invalid = false
     @State private var warning = false
     init(original s: Shift,timer:Bool = false) {
         self.timer = timer
+        self.original = s
+        _basis = State(initialValue:s.basis ?? .shift_details)
         let window = s.window ?? PremiumWindow()
         _window = State(initialValue:window)
         _timed = State(initialValue:s.window != nil)
@@ -116,7 +141,7 @@ struct ShiftEditor: View {
         var inputs = values.compactMapValues { $0?.formatted(.number.grouping(.never).precision(.fractionLength(0...8))) }
         inputs["night_window_start"] = PremiumWindow.time(window.start)
         inputs["night_window_end"] = PremiumWindow.time(window.end)
-        inputs["offset"] = window.unpaidOffset.map(String.init)
+        inputs["offset"] = (window.unpaidOffset ?? s.breakOffset).map(String.init)
         _fields = State(initialValue:inputs)
     }
     var body: some View {
@@ -128,13 +153,25 @@ struct ShiftEditor: View {
                     Toggle(t("completed"),isOn:$shift.completed)
                     TextField(t("notes"),text:$shift.notes)
                 }
+                Section(t("templates")) {
+                    TextField(t("pattern_name"),text:$template)
+                }
                 Section(t("minutes")) {
                     Input("unpaid_break",entry("unpaid_break"))
                     Input("paid_break",entry("paid_break"))
+                    if timed || basis == .daily || basis == .weekly {
+                        TextField(t("break_offset"),text:entry("offset")).keyboardType(.numberPad)
+                    }
                 }
                 Section {
                     ForEach(["hourly_rate","overtime_minutes","threshold_minutes","overtime_multiplier","fixed_allowance","hourly_allowance","bonuses","adjustments","fixed_shift_payment"],id:\.self) { key in
                         Input(key,entry(key))
+                        if key == "threshold_minutes" {
+                            Picker(t("overtime_bands"),selection:$basis) {
+                                ForEach(ThresholdBasis.allCases,id:\.self) { type in Text(t(type == .shift_details ? "same_shift" : type.rawValue)).tag(type) }
+                            }
+                            Text(t("threshold_note")).font(.caption)
+                        }
                     }
                 }
                 Section(t("hourly_allowance")) {
@@ -143,7 +180,6 @@ struct ShiftEditor: View {
                         Input("night_window_start",entry("night_window_start"))
                         Input("night_window_end",entry("night_window_end"))
                         Toggle(t("allowance_include_ot"),isOn:$window.includeOvertime)
-                        TextField("Unpaid break starts after (min)",text:entry("offset")).keyboardType(.numberPad)
                         ForEach(1...7,id:\.self) { day in
                             Toggle(Calendar.current.weekdaySymbols[day-1],isOn:Binding(get:{window.weekdays.contains(day)},set:{ selected in
                                 if selected { window.weekdays.insert(day) } else { window.weekdays.remove(day) }
@@ -185,7 +221,7 @@ struct ShiftEditor: View {
             func number(_ key:String) throws -> Decimal? { try Decimal.input(fields[key] ?? "") }
             func minutes(_ key:String) throws -> Int? {
                 guard let n = try number(key) else { return nil }
-                guard n >= 0, n <= 10080, n == n.rounded(0) else { throw Fault.invalid }
+                guard n >= 0, n <= (key == "threshold_minutes" ? 1000000 : 10080), n == n.rounded(0) else { throw Fault.invalid }
                 return NSDecimalNumber(decimal:n).intValue
             }
             var s = shift
@@ -195,6 +231,13 @@ struct ShiftEditor: View {
             s.paid = try minutes("paid_break") ?? 0
             s.overtime = try minutes("overtime_minutes") ?? 0
             s.threshold = try minutes("threshold_minutes")
+            s.basis = basis
+            s.breakOffset = try minutes("offset")
+            if !original.completed && s.completed && store.book.shifts.contains(where:{ $0.id == original.id }) {
+                s.plannedStart = original.start
+                s.plannedEnd = original.end
+            }
+            if !s.completed { s.plannedStart = nil; s.plannedEnd = nil }
             s.factor = try number("overtime_multiplier") ?? 1.5
             s.fixed = try number("fixed_allowance") ?? 0
             s.hourly = try number("hourly_allowance") ?? 0
@@ -218,7 +261,19 @@ struct ShiftEditor: View {
         if store.save({ book in
             book.shifts.removeAll { $0.id == shift.id }
             book.shifts += pending
+            let name = template.trimmingCharacters(in:.whitespacesAndNewlines)
+            if !name.isEmpty, var example = pending.first {
+                example.notes = ""
+                example.adjustment = 0
+                example.bonus = 0
+                example.plannedStart = nil
+                example.plannedEnd = nil
+                book.templates = (book.templates ?? []) + [ShiftTemplate(name:name,example:example)]
+            }
             if timer { book.timer = nil }
-        }) { dismiss() }
+        }) {
+            if let edited = pending.first, edited.id == original.id, edited != original { Task { await store.updateReminder(edited) } }
+            dismiss()
+        }
     }
 }

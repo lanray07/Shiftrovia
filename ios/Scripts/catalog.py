@@ -9,7 +9,11 @@ source = '\n'.join(p.read_text(encoding='utf8') for folder in ['App','Shared','W
 keys = set(re.findall(r'"([a-z][a-z_]+)"',source))
 keys.update("regular_hours overtime_hours basic_pay overtime_pay allowances bonuses adjustments gross deductions net".split())
 rows = [line.split('|') for line in Path(__file__).with_name('reader.txt').read_text(encoding='utf8').splitlines()]
+extras = [line.split('|') for line in Path(__file__).with_name('planning.txt').read_text(encoding='utf8').splitlines()]
 reader = {row[0]:dict(zip(rows[0][1:],row[1:],strict=True)) for row in rows[1:]}
+for row in extras[1:]:
+    reader[row[0]].update(dict(zip(extras[0][1:],row[1:],strict=True)))
+keys.update(extras[0][1:])
 keys.update(rows[0][1:])
 reader['pt-BR'] = dict(reader['pt'],scan="Digitalizar contracheque",voice_done="Abrir tela",reading_document="Lendo…",rotate="Girar")
 for lang, suffix in codes.items():

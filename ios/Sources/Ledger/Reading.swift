@@ -53,14 +53,24 @@ struct Reading {
         let texts = lines.map { Self.clean($0.text) }
         let mixed = texts.contains { s in Self.cumulative.contains(where:s.contains) }
         var scope = false
+        var currentColumn: Int?
         var previous = 0
         var seen = [Field:Int]()
         let trim = CharacterSet(charactersIn:" :|")
         for (index,line) in lines.enumerated() {
-            if line.page != previous { scope = false; previous = line.page }
+            if line.page != previous { scope = false; currentColumn = nil; previous = line.page }
             var text = texts[index]
             guard !text.isEmpty else { continue }
+            // A separated table is usable only with an unambiguous column header.
+            let cells = line.text.replacingOccurrences(of:"\t",with:"|")
+                .components(separatedBy:"|").map(Self.clean)
             if Self.cumulative.contains(where:text.contains) {
+                currentColumn = nil
+                if cells.count == 3, (line.confidence ?? 1) >= 0.85 {
+                    let currentFields = ["current","period"] + Self.current
+                    if currentFields.contains(cells[1]),Self.cumulative.contains(cells[2]) { currentColumn = 1 }
+                    if currentFields.contains(cells[2]),Self.cumulative.contains(cells[1]) { currentColumn = 2 }
+                }
                 excluded += 1
                 scope = false
                 continue
@@ -82,8 +92,12 @@ struct Reading {
                 if dates.map(String.init) != expected { conflicts.insert("period_mismatch") }
             }
             var marked = false
+            if let column = currentColumn, cells.count == 3 {
+                text = cells[0] + ": " + cells[column]
+                marked = true
+            } else if currentColumn != nil { currentColumn = nil }
             for tag in Self.current {
-                if text.trimmingCharacters(in:trim) == tag { scope = true; text = ""; break }
+                if text.trimmingCharacters(in:trim) == tag { scope = (line.confidence ?? 1) >= 0.85; text = ""; break }
                 if text.hasPrefix(tag + ":") || text.hasPrefix(tag + " ") {
                     text = String(text.dropFirst(tag.count)).trimmingCharacters(in:trim)
                     marked = true
