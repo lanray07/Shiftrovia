@@ -1288,6 +1288,149 @@
     }
    }
   },
+  "android_history": {
+   "extractionState": "manual",
+   "localizations": {
+    "en": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Android history"
+     }
+    },
+    "en-GB": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Android history"
+     }
+    },
+    "en-US": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Android history"
+     }
+    },
+    "en-AU": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Android history"
+     }
+    },
+    "es-ES": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Historial de Android"
+     }
+    },
+    "es-419": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Historial de Android"
+     }
+    },
+    "fr-FR": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Historique Android"
+     }
+    },
+    "fr-CA": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Historique Android"
+     }
+    },
+    "de-DE": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Android-Verlauf"
+     }
+    },
+    "it-IT": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Cronologia Android"
+     }
+    },
+    "pt-BR": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Histórico do Android"
+     }
+    },
+    "pt-PT": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Histórico do Android"
+     }
+    },
+    "nl-NL": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Android-geschiedenis"
+     }
+    },
+    "pl-PL": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Historia z Androida"
+     }
+    },
+    "sv-SE": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Android-historik"
+     }
+    },
+    "ja-JP": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Androidの履歴"
+     }
+    },
+    "hi-IN": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Android इतिहास"
+     }
+    },
+    "ar": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "سجل Android"
+     }
+    },
+    "tr-TR": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Android geçmişi"
+     }
+    },
+    "id-ID": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Riwayat Android"
+     }
+    },
+    "ko": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Android 기록"
+     }
+    },
+    "zh-Hans": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Android 历史记录"
+     }
+    },
+    "zh-Hant": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Android 歷史紀錄"
+     }
+    }
+   }
+  },
   "annual_salary": {
    "extractionState": "manual",
    "localizations": {
@@ -23596,6 +23739,149 @@
     }
    }
   },
+  "restore_preview": {
+   "extractionState": "manual",
+   "localizations": {
+    "en": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Review before replacing records"
+     }
+    },
+    "en-GB": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Review before replacing records"
+     }
+    },
+    "en-US": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Review before replacing records"
+     }
+    },
+    "en-AU": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Review before replacing records"
+     }
+    },
+    "es-ES": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Revisar antes de reemplazar"
+     }
+    },
+    "es-419": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Revisar antes de reemplazar"
+     }
+    },
+    "fr-FR": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Vérifier avant de remplacer"
+     }
+    },
+    "fr-CA": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Vérifier avant de remplacer"
+     }
+    },
+    "de-DE": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Vor dem Ersetzen prüfen"
+     }
+    },
+    "it-IT": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Verifica prima di sostituire"
+     }
+    },
+    "pt-BR": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Rever antes de substituir"
+     }
+    },
+    "pt-PT": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Rever antes de substituir"
+     }
+    },
+    "nl-NL": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Controleer voor het vervangen"
+     }
+    },
+    "pl-PL": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Sprawdź przed zastąpieniem"
+     }
+    },
+    "sv-SE": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Granska innan du ersätter"
+     }
+    },
+    "ja-JP": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "置き換える前に確認"
+     }
+    },
+    "hi-IN": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "बदलने से पहले जाँचें"
+     }
+    },
+    "ar": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "راجع قبل الاستبدال"
+     }
+    },
+    "tr-TR": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Değiştirmeden önce kontrol et"
+     }
+    },
+    "id-ID": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Periksa sebelum mengganti"
+     }
+    },
+    "ko": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "교체 전에 확인"
+     }
+    },
+    "zh-Hans": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "替换前检查"
+     }
+    },
+    "zh-Hant": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "取代前檢查"
+     }
+    }
+   }
+  },
   "restore_purchases": {
    "extractionState": "manual",
    "localizations": {
@@ -31175,6 +31461,292 @@
     }
    }
   },
+  "voice_examples": {
+   "extractionState": "manual",
+   "localizations": {
+    "en": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Available commands"
+     }
+    },
+    "en-GB": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Available commands"
+     }
+    },
+    "en-US": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Available commands"
+     }
+    },
+    "en-AU": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Available commands"
+     }
+    },
+    "es-ES": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Comandos disponibles"
+     }
+    },
+    "es-419": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Comandos disponibles"
+     }
+    },
+    "fr-FR": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Commandes disponibles"
+     }
+    },
+    "fr-CA": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Commandes disponibles"
+     }
+    },
+    "de-DE": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Verfügbare Befehle"
+     }
+    },
+    "it-IT": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Comandi disponibili"
+     }
+    },
+    "pt-BR": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Comandos disponíveis"
+     }
+    },
+    "pt-PT": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Comandos disponíveis"
+     }
+    },
+    "nl-NL": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Beschikbare opdrachten"
+     }
+    },
+    "pl-PL": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Dostępne polecenia"
+     }
+    },
+    "sv-SE": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Tillgängliga kommandon"
+     }
+    },
+    "ja-JP": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "利用可能なコマンド"
+     }
+    },
+    "hi-IN": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "उपलब्ध निर्देश"
+     }
+    },
+    "ar": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "الأوامر المتاحة"
+     }
+    },
+    "tr-TR": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Kullanılabilir komutlar"
+     }
+    },
+    "id-ID": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Perintah tersedia"
+     }
+    },
+    "ko": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "사용 가능한 명령"
+     }
+    },
+    "zh-Hans": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "可用指令"
+     }
+    },
+    "zh-Hant": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "可用指令"
+     }
+    }
+   }
+  },
+  "voice_execute": {
+   "extractionState": "manual",
+   "localizations": {
+    "en": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Run command"
+     }
+    },
+    "en-GB": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Run command"
+     }
+    },
+    "en-US": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Run command"
+     }
+    },
+    "en-AU": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Run command"
+     }
+    },
+    "es-ES": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Ejecutar"
+     }
+    },
+    "es-419": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Ejecutar"
+     }
+    },
+    "fr-FR": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Exécuter"
+     }
+    },
+    "fr-CA": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Exécuter"
+     }
+    },
+    "de-DE": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Ausführen"
+     }
+    },
+    "it-IT": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Esegui"
+     }
+    },
+    "pt-BR": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Executar"
+     }
+    },
+    "pt-PT": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Executar"
+     }
+    },
+    "nl-NL": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Uitvoeren"
+     }
+    },
+    "pl-PL": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Wykonaj"
+     }
+    },
+    "sv-SE": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Kör kommando"
+     }
+    },
+    "ja-JP": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "実行"
+     }
+    },
+    "hi-IN": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "निर्देश चलाएँ"
+     }
+    },
+    "ar": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "تنفيذ الأمر"
+     }
+    },
+    "tr-TR": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Komutu çalıştır"
+     }
+    },
+    "id-ID": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Jalankan"
+     }
+    },
+    "ko": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "실행"
+     }
+    },
+    "zh-Hans": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "执行指令"
+     }
+    },
+    "zh-Hant": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "執行指令"
+     }
+    }
+   }
+  },
   "voice_fallback": {
    "extractionState": "manual",
    "localizations": {
@@ -31318,6 +31890,721 @@
     }
    }
   },
+  "voice_listening": {
+   "extractionState": "manual",
+   "localizations": {
+    "en": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Listening"
+     }
+    },
+    "en-GB": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Listening"
+     }
+    },
+    "en-US": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Listening"
+     }
+    },
+    "en-AU": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Listening"
+     }
+    },
+    "es-ES": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Escuchando"
+     }
+    },
+    "es-419": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Escuchando"
+     }
+    },
+    "fr-FR": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Écoute en cours"
+     }
+    },
+    "fr-CA": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Écoute en cours"
+     }
+    },
+    "de-DE": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Hört zu"
+     }
+    },
+    "it-IT": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "In ascolto"
+     }
+    },
+    "pt-BR": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "A ouvir"
+     }
+    },
+    "pt-PT": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "A ouvir"
+     }
+    },
+    "nl-NL": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Luistert"
+     }
+    },
+    "pl-PL": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Słucham"
+     }
+    },
+    "sv-SE": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Lyssnar"
+     }
+    },
+    "ja-JP": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "聞き取り中"
+     }
+    },
+    "hi-IN": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "सुन रहे हैं"
+     }
+    },
+    "ar": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "جار الاستماع"
+     }
+    },
+    "tr-TR": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Dinleniyor"
+     }
+    },
+    "id-ID": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Mendengarkan"
+     }
+    },
+    "ko": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "듣는 중"
+     }
+    },
+    "zh-Hans": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "正在听取"
+     }
+    },
+    "zh-Hant": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "正在聆聽"
+     }
+    }
+   }
+  },
+  "voice_month": {
+   "extractionState": "manual",
+   "localizations": {
+    "en": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Earnings this month"
+     }
+    },
+    "en-GB": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Earnings this month"
+     }
+    },
+    "en-US": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Earnings this month"
+     }
+    },
+    "en-AU": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Earnings this month"
+     }
+    },
+    "es-ES": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Ingresos del mes"
+     }
+    },
+    "es-419": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Ingresos del mes"
+     }
+    },
+    "fr-FR": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Revenus du mois"
+     }
+    },
+    "fr-CA": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Revenus du mois"
+     }
+    },
+    "de-DE": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Verdienst diesen Monat"
+     }
+    },
+    "it-IT": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Guadagni del mese"
+     }
+    },
+    "pt-BR": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Ganhos do mês"
+     }
+    },
+    "pt-PT": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Ganhos do mês"
+     }
+    },
+    "nl-NL": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Inkomsten deze maand"
+     }
+    },
+    "pl-PL": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Zarobki w tym miesiącu"
+     }
+    },
+    "sv-SE": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Månadens lön"
+     }
+    },
+    "ja-JP": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "今月の収入"
+     }
+    },
+    "hi-IN": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "इस महीने की कमाई"
+     }
+    },
+    "ar": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "أجر هذا الشهر"
+     }
+    },
+    "tr-TR": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Bu ayki kazanç"
+     }
+    },
+    "id-ID": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Pendapatan bulan ini"
+     }
+    },
+    "ko": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "이번 달 수입"
+     }
+    },
+    "zh-Hans": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "本月收入"
+     }
+    },
+    "zh-Hant": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "本月收入"
+     }
+    }
+   }
+  },
+  "voice_next": {
+   "extractionState": "manual",
+   "localizations": {
+    "en": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Show my next shift"
+     }
+    },
+    "en-GB": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Show my next shift"
+     }
+    },
+    "en-US": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Show my next shift"
+     }
+    },
+    "en-AU": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Show my next shift"
+     }
+    },
+    "es-ES": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Mi próximo turno"
+     }
+    },
+    "es-419": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Mi próximo turno"
+     }
+    },
+    "fr-FR": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Mon prochain poste"
+     }
+    },
+    "fr-CA": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Mon prochain poste"
+     }
+    },
+    "de-DE": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Meine nächste Schicht"
+     }
+    },
+    "it-IT": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Prossimo turno"
+     }
+    },
+    "pt-BR": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Próximo turno"
+     }
+    },
+    "pt-PT": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Próximo turno"
+     }
+    },
+    "nl-NL": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Mijn volgende dienst"
+     }
+    },
+    "pl-PL": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Następna zmiana"
+     }
+    },
+    "sv-SE": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Nästa arbetspass"
+     }
+    },
+    "ja-JP": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "次のシフト"
+     }
+    },
+    "hi-IN": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "मेरी अगली शिफ्ट"
+     }
+    },
+    "ar": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "مناوبتي القادمة"
+     }
+    },
+    "tr-TR": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Sonraki vardiyam"
+     }
+    },
+    "id-ID": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Sif berikutnya"
+     }
+    },
+    "ko": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "다음 근무"
+     }
+    },
+    "zh-Hans": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "下个班次"
+     }
+    },
+    "zh-Hant": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "下個班次"
+     }
+    }
+   }
+  },
+  "voice_open": {
+   "extractionState": "manual",
+   "localizations": {
+    "en": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Unresolved comparisons"
+     }
+    },
+    "en-GB": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Unresolved comparisons"
+     }
+    },
+    "en-US": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Unresolved comparisons"
+     }
+    },
+    "en-AU": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Unresolved comparisons"
+     }
+    },
+    "es-ES": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Comparaciones pendientes"
+     }
+    },
+    "es-419": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Comparaciones pendientes"
+     }
+    },
+    "fr-FR": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Comparaisons en attente"
+     }
+    },
+    "fr-CA": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Comparaisons en attente"
+     }
+    },
+    "de-DE": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Offene Vergleiche"
+     }
+    },
+    "it-IT": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Confronti aperti"
+     }
+    },
+    "pt-BR": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Comparações pendentes"
+     }
+    },
+    "pt-PT": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Comparações pendentes"
+     }
+    },
+    "nl-NL": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Openstaande vergelijkingen"
+     }
+    },
+    "pl-PL": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Otwarte porównania"
+     }
+    },
+    "sv-SE": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Öppna jämförelser"
+     }
+    },
+    "ja-JP": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "未解決の比較"
+     }
+    },
+    "hi-IN": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "लंबित तुलनाएँ"
+     }
+    },
+    "ar": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "المقارنات المعلقة"
+     }
+    },
+    "tr-TR": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Açık karşılaştırmalar"
+     }
+    },
+    "id-ID": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Perbandingan tertunda"
+     }
+    },
+    "ko": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "미해결 비교"
+     }
+    },
+    "zh-Hans": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "待处理对比"
+     }
+    },
+    "zh-Hant": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "待處理比對"
+     }
+    }
+   }
+  },
+  "voice_permission": {
+   "extractionState": "manual",
+   "localizations": {
+    "en": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Allow speech and microphone access in Settings or type instead."
+     }
+    },
+    "en-GB": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Allow speech and microphone access in Settings or type instead."
+     }
+    },
+    "en-US": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Allow speech and microphone access in Settings or type instead."
+     }
+    },
+    "en-AU": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Allow speech and microphone access in Settings or type instead."
+     }
+    },
+    "es-ES": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Activa el micrófono y el reconocimiento de voz en Ajustes o escribe."
+     }
+    },
+    "es-419": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Activa el micrófono y el reconocimiento de voz en Ajustes o escribe."
+     }
+    },
+    "fr-FR": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Autorisez le micro et la reconnaissance vocale dans Réglages ou utilisez le clavier."
+     }
+    },
+    "fr-CA": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Autorisez le micro et la reconnaissance vocale dans Réglages ou utilisez le clavier."
+     }
+    },
+    "de-DE": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Mikrofon und Spracherkennung in Einstellungen erlauben oder tippen."
+     }
+    },
+    "it-IT": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Abilita microfono e riconoscimento vocale in Impostazioni o scrivi."
+     }
+    },
+    "pt-BR": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Ative o microfone e o reconhecimento de voz nas definições ou use o teclado."
+     }
+    },
+    "pt-PT": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Ative o microfone e o reconhecimento de voz nas definições ou use o teclado."
+     }
+    },
+    "nl-NL": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Sta microfoon en spraakherkenning toe in Instellingen of typ."
+     }
+    },
+    "pl-PL": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Zezwól na mikrofon i rozpoznawanie mowy w Ustawieniach lub pisz."
+     }
+    },
+    "sv-SE": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Tillåt mikrofon och taligenkänning i Inställningar eller skriv."
+     }
+    },
+    "ja-JP": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "設定でマイクと音声認識を許可するか、文字で入力してください。"
+     }
+    },
+    "hi-IN": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "सेटिंग्स में माइक्रोफ़ोन और आवाज़ पहचान की अनुमति दें या टाइप करें।"
+     }
+    },
+    "ar": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "اسمح بالميكروفون والتعرف على الكلام في الإعدادات أو اكتب."
+     }
+    },
+    "tr-TR": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Ayarlarda mikrofon ve konuşma tanımaya izin verin veya yazın."
+     }
+    },
+    "id-ID": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Izinkan mikrofon dan pengenalan suara di Pengaturan atau ketik."
+     }
+    },
+    "ko": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "설정에서 마이크와 음성 인식을 허용하거나 직접 입력하세요."
+     }
+    },
+    "zh-Hans": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "请在设置中允许麦克风和语音识别，或打字输入。"
+     }
+    },
+    "zh-Hant": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "請在設定中允許麥克風和語音辨識，或打字輸入。"
+     }
+    }
+   }
+  },
   "voice_privacy": {
    "extractionState": "manual",
    "localizations": {
@@ -31457,6 +32744,721 @@
      "stringUnit": {
       "state": "translated",
       "value": "支援的裝置會在本機辨識語音。也可打字輸入。請勿說出薪資詳情。"
+     }
+    }
+   }
+  },
+  "voice_read": {
+   "extractionState": "manual",
+   "localizations": {
+    "en": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Read aloud"
+     }
+    },
+    "en-GB": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Read aloud"
+     }
+    },
+    "en-US": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Read aloud"
+     }
+    },
+    "en-AU": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Read aloud"
+     }
+    },
+    "es-ES": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Leer en voz alta"
+     }
+    },
+    "es-419": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Leer en voz alta"
+     }
+    },
+    "fr-FR": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Lire à voix haute"
+     }
+    },
+    "fr-CA": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Lire à voix haute"
+     }
+    },
+    "de-DE": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Vorlesen"
+     }
+    },
+    "it-IT": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Leggi ad alta voce"
+     }
+    },
+    "pt-BR": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Ler em voz alta"
+     }
+    },
+    "pt-PT": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Ler em voz alta"
+     }
+    },
+    "nl-NL": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Voorlezen"
+     }
+    },
+    "pl-PL": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Czytaj na głos"
+     }
+    },
+    "sv-SE": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Läs upp"
+     }
+    },
+    "ja-JP": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "読み上げる"
+     }
+    },
+    "hi-IN": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "पढ़कर सुनाएँ"
+     }
+    },
+    "ar": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "اقرأ بصوت عالٍ"
+     }
+    },
+    "tr-TR": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Sesli oku"
+     }
+    },
+    "id-ID": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Bacakan"
+     }
+    },
+    "ko": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "소리 내어 읽기"
+     }
+    },
+    "zh-Hans": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "朗读"
+     }
+    },
+    "zh-Hant": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "朗讀"
+     }
+    }
+   }
+  },
+  "voice_ready": {
+   "extractionState": "manual",
+   "localizations": {
+    "en": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "On-device dictation available"
+     }
+    },
+    "en-GB": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "On-device dictation available"
+     }
+    },
+    "en-US": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "On-device dictation available"
+     }
+    },
+    "en-AU": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "On-device dictation available"
+     }
+    },
+    "es-ES": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Dictado local disponible"
+     }
+    },
+    "es-419": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Dictado local disponible"
+     }
+    },
+    "fr-FR": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Dictée locale disponible"
+     }
+    },
+    "fr-CA": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Dictée locale disponible"
+     }
+    },
+    "de-DE": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Lokales Diktieren verfügbar"
+     }
+    },
+    "it-IT": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Dettatura locale disponibile"
+     }
+    },
+    "pt-BR": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Ditado local disponível"
+     }
+    },
+    "pt-PT": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Ditado local disponível"
+     }
+    },
+    "nl-NL": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Lokaal dicteren beschikbaar"
+     }
+    },
+    "pl-PL": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Dyktowanie lokalne dostępne"
+     }
+    },
+    "sv-SE": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Lokal diktering tillgänglig"
+     }
+    },
+    "ja-JP": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "端末内の音声入力が可能です"
+     }
+    },
+    "hi-IN": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "डिवाइस पर बोलकर लिखना उपलब्ध है"
+     }
+    },
+    "ar": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "الإملاء المحلي متاح"
+     }
+    },
+    "tr-TR": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Yerel dikte kullanılabilir"
+     }
+    },
+    "id-ID": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Dikte lokal tersedia"
+     }
+    },
+    "ko": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "기기 음성 입력 가능"
+     }
+    },
+    "zh-Hans": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "可使用本机听写"
+     }
+    },
+    "zh-Hant": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "可使用本機聽寫"
+     }
+    }
+   }
+  },
+  "voice_unavailable": {
+   "extractionState": "manual",
+   "localizations": {
+    "en": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "On-device dictation unavailable. Type instead."
+     }
+    },
+    "en-GB": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "On-device dictation unavailable. Type instead."
+     }
+    },
+    "en-US": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "On-device dictation unavailable. Type instead."
+     }
+    },
+    "en-AU": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "On-device dictation unavailable. Type instead."
+     }
+    },
+    "es-ES": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Dictado local no disponible. Escribe el comando."
+     }
+    },
+    "es-419": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Dictado local no disponible. Escribe el comando."
+     }
+    },
+    "fr-FR": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Dictée locale indisponible. Utilisez le clavier."
+     }
+    },
+    "fr-CA": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Dictée locale indisponible. Utilisez le clavier."
+     }
+    },
+    "de-DE": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Lokales Diktieren nicht verfügbar. Bitte tippen."
+     }
+    },
+    "it-IT": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Dettatura locale non disponibile. Scrivi il comando."
+     }
+    },
+    "pt-BR": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Ditado local indisponível. Use o teclado."
+     }
+    },
+    "pt-PT": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Ditado local indisponível. Use o teclado."
+     }
+    },
+    "nl-NL": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Lokaal dicteren niet beschikbaar. Typ de opdracht."
+     }
+    },
+    "pl-PL": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Dyktowanie lokalne niedostępne. Wpisz tekst."
+     }
+    },
+    "sv-SE": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Lokal diktering saknas. Skriv i stället."
+     }
+    },
+    "ja-JP": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "端末内の音声入力は使えません。文字で入力してください。"
+     }
+    },
+    "hi-IN": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "डिवाइस पर बोलकर लिखना उपलब्ध नहीं है। टाइप करें।"
+     }
+    },
+    "ar": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "الإملاء المحلي غير متاح. اكتب الأمر."
+     }
+    },
+    "tr-TR": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Yerel dikte kullanılamıyor. Yazın."
+     }
+    },
+    "id-ID": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Dikte lokal tidak tersedia. Silakan ketik."
+     }
+    },
+    "ko": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "기기 음성 입력을 사용할 수 없습니다. 직접 입력하세요."
+     }
+    },
+    "zh-Hans": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "本机听写不可用，请打字。"
+     }
+    },
+    "zh-Hant": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "本機聽寫無法使用，請打字。"
+     }
+    }
+   }
+  },
+  "voice_unknown": {
+   "extractionState": "manual",
+   "localizations": {
+    "en": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Unknown"
+     }
+    },
+    "en-GB": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Unknown"
+     }
+    },
+    "en-US": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Unknown"
+     }
+    },
+    "en-AU": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Unknown"
+     }
+    },
+    "es-ES": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Desconocido"
+     }
+    },
+    "es-419": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Desconocido"
+     }
+    },
+    "fr-FR": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Inconnu"
+     }
+    },
+    "fr-CA": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Inconnu"
+     }
+    },
+    "de-DE": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Unbekannt"
+     }
+    },
+    "it-IT": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Sconosciuto"
+     }
+    },
+    "pt-BR": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Desconhecido"
+     }
+    },
+    "pt-PT": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Desconhecido"
+     }
+    },
+    "nl-NL": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Onbekend"
+     }
+    },
+    "pl-PL": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Nieznane"
+     }
+    },
+    "sv-SE": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Okänt"
+     }
+    },
+    "ja-JP": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "不明"
+     }
+    },
+    "hi-IN": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "अज्ञात"
+     }
+    },
+    "ar": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "غير معروف"
+     }
+    },
+    "tr-TR": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Bilinmiyor"
+     }
+    },
+    "id-ID": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Tidak diketahui"
+     }
+    },
+    "ko": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "알 수 없음"
+     }
+    },
+    "zh-Hans": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "未知"
+     }
+    },
+    "zh-Hant": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "未知"
+     }
+    }
+   }
+  },
+  "voice_week": {
+   "extractionState": "manual",
+   "localizations": {
+    "en": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Hours this week"
+     }
+    },
+    "en-GB": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Hours this week"
+     }
+    },
+    "en-US": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Hours this week"
+     }
+    },
+    "en-AU": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Hours this week"
+     }
+    },
+    "es-ES": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Horas de esta semana"
+     }
+    },
+    "es-419": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Horas de esta semana"
+     }
+    },
+    "fr-FR": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Heures cette semaine"
+     }
+    },
+    "fr-CA": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Heures cette semaine"
+     }
+    },
+    "de-DE": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Stunden diese Woche"
+     }
+    },
+    "it-IT": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Ore di questa settimana"
+     }
+    },
+    "pt-BR": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Horas desta semana"
+     }
+    },
+    "pt-PT": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Horas desta semana"
+     }
+    },
+    "nl-NL": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Uren deze week"
+     }
+    },
+    "pl-PL": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Godziny w tym tygodniu"
+     }
+    },
+    "sv-SE": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Timmar denna vecka"
+     }
+    },
+    "ja-JP": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "今週の勤務時間"
+     }
+    },
+    "hi-IN": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "इस सप्ताह के घंटे"
+     }
+    },
+    "ar": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "ساعات هذا الأسبوع"
+     }
+    },
+    "tr-TR": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Bu haftaki saatler"
+     }
+    },
+    "id-ID": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Jam minggu ini"
+     }
+    },
+    "ko": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "이번 주 근무 시간"
+     }
+    },
+    "zh-Hans": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "本周工时"
+     }
+    },
+    "zh-Hant": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "本週工時"
      }
     }
    }

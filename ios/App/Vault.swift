@@ -30,8 +30,8 @@ enum Vault {
         let box = try AES.GCM.SealedBox(combined:bytes.dropFirst(24))
         let plain = try AES.GCM.open(box,using:key(password,bytes.subdata(in:8..<24)),authenticating:header)
         if header == android {
-            let imported = try AndroidExport.read(plain)
-            return Book(jobs:imported.0,shifts:imported.1)
+            let imported = try AndroidExport.decode(plain)
+            return Book(jobs:imported.jobs,shifts:imported.shifts,salaries:imported.salaries,androidHistory:imported.history)
         }
         return try JSONDecoder().decode(Book.self,from:plain)
     }

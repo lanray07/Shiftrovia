@@ -7,7 +7,7 @@ settings:
   base:
     SWIFT_VERSION: "5.0"
     TARGETED_DEVICE_FAMILY: "1,2"
-    MARKETING_VERSION: 0.1.0
+    MARKETING_VERSION: "1.0"
     CURRENT_PROJECT_VERSION: 1
     GENERATE_INFOPLIST_FILE: YES
 targets:
@@ -24,7 +24,7 @@ targets:
       - target: ShiftroviaWidgets
     settings:
       base:
-        PRODUCT_BUNDLE_IDENTIFIER: com.shiftrovia.ios
+        PRODUCT_BUNDLE_IDENTIFIER: com.Shiftrovia.app
         CODE_SIGN_ENTITLEMENTS: Configuration/Groups.entitlements
         ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
         INFOPLIST_KEY_UILaunchScreen_Generation: YES
@@ -49,7 +49,7 @@ targets:
           NSExtensionPointIdentifier: com.apple.widgetkit-extension
     settings:
       base:
-        PRODUCT_BUNDLE_IDENTIFIER: com.shiftrovia.ios.widgets
+        PRODUCT_BUNDLE_IDENTIFIER: com.Shiftrovia.app.widgets
         CODE_SIGN_ENTITLEMENTS: Configuration/Groups.entitlements
         SKIP_INSTALL: YES
   ShiftroviaReaderTests:
@@ -60,7 +60,7 @@ targets:
       - target: Shiftrovia
     settings:
       base:
-        PRODUCT_BUNDLE_IDENTIFIER: com.shiftrovia.ios.readertests
+        PRODUCT_BUNDLE_IDENTIFIER: com.Shiftrovia.app.readertests
         TEST_HOST: "$(BUILT_PRODUCTS_DIR)/Shiftrovia.app/Shiftrovia"
         BUNDLE_LOADER: "$(TEST_HOST)"
   ShiftroviaUITests:
@@ -71,7 +71,7 @@ targets:
       - target: Shiftrovia
     settings:
       base:
-        PRODUCT_BUNDLE_IDENTIFIER: com.shiftrovia.ios.uitests
+        PRODUCT_BUNDLE_IDENTIFIER: com.Shiftrovia.app.uitests
         TEST_TARGET_NAME: Shiftrovia
 schemes:
   Shiftrovia:

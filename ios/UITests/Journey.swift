@@ -72,6 +72,25 @@ final class Journey: XCTestCase {
         XCTAssertTrue(delta.waitForExistence(timeout:12))
         XCTAssertTrue(delta.label.contains("60.00"))
     }
+    func testTypedVoiceFallbackWithLargeText() {
+        continueAfterFailure = false
+        let app = XCUIApplication()
+        app.launchArguments = ["-fictionalPayroll","-capture","voice","-AppleLanguages","(en-GB)","-AppleLocale","en_GB","-language","en-GB","-UIPreferredContentSizeCategoryName","UICTContentSizeCategoryAccessibilityL"]
+        app.launch()
+        let input = app.textFields["voiceTranscript"]
+        XCTAssertTrue(input.waitForExistence(timeout:25))
+        if !input.isHittable { app.swipeUp(velocity:.slow) }
+        XCTAssertFalse(input.label.isEmpty)
+        input.tap()
+        input.typeText("Show my next shift\n")
+        let answer = app.staticTexts["voiceAnswer"]
+        for _ in 0..<5 {
+            if answer.waitForExistence(timeout:2) { break }
+            app.swipeUp(velocity:.slow)
+        }
+        XCTAssertTrue(answer.label.hasPrefix("Show my next shift · "),answer.label)
+        XCTAssertEqual(app.alerts.count,0)
+    }
     func testLaunch() {
         let app = XCUIApplication()
         app.launchArguments = ["-reduceMotionForUITests","-AppleLanguages","(en-GB)","-AppleLocale","en_GB","-language","en-GB"]

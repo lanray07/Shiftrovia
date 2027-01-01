@@ -189,6 +189,8 @@ struct Earnings: View {
                         Chart(e.trail,id:\.shift.id) { line in
                             BarMark(x:.value(t("calendar"),line.shift.start,unit:.day),y:.value(t("minutes"),line.shift.payable))
                                 .foregroundStyle(.teal)
+                                .accessibilityLabel(Text(line.shift.start.formatted(date:.complete,time:.shortened)))
+                                .accessibilityValue(Text(line.shift.payable.formatted() + " " + t("minutes")))
                         }.frame(height:160).accessibilityLabel(t("minutes"))
                     }
                     ForEach([Field.regular_hours,.overtime_hours] + Field.parts,id:\.self) { key in

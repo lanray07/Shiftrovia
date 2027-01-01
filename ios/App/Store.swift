@@ -11,6 +11,7 @@ struct Book: Codable {
     var history = [Snapshot]()
     var timer: ClockRecord?
     var salaries: [Salary]?
+    var androidHistory: [AndroidRevision]?
     var events = [String:String]()
 }
 @MainActor @Observable final class Store {
@@ -97,8 +98,8 @@ struct Input: View {
     init(_ key: String,_ value: Binding<String>) { self.key = key; _value = value }
     var body: some View {
         VStack(alignment:.leading) {
-            Text(t(key)).font(.caption).foregroundStyle(.secondary)
-            TextField(t(key),text:$value).keyboardType(.numbersAndPunctuation).accessibilityIdentifier(key)
+            Text(t(key)).font(.caption).foregroundStyle(.secondary).accessibilityHidden(true)
+            TextField(t(key),text:$value).keyboardType(.numbersAndPunctuation).accessibilityLabel(Text(t(key))).accessibilityIdentifier(key)
         }
     }
 }

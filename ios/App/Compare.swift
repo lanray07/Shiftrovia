@@ -18,6 +18,9 @@ struct Slips: View {
                     }.disabled(e.trail.isEmpty && e.salary == nil).accessibilityIdentifier("compare")
                 }
             }
+            if let job = store.job, let archive = store.book.androidHistory {
+                AndroidHistory(job:job,archive:archive)
+            }
             Section(t("review_comparisons")) {
                 let history = store.book.history.filter { $0.estimate.job.id == store.job?.id }.reversed()
                 if history.isEmpty { Text(t("no_payslips")) }
@@ -103,7 +106,9 @@ struct DeltaSummary: View {
             }
             Text(job.money(item.differences[.gross]))
                 .font(.system(.largeTitle,design:.rounded,weight:.bold))
-                .monospacedDigit().accessibilityIdentifier("grossDelta")
+                .monospacedDigit()
+                .accessibilityLabel(Text(t("difference") + ", " + (item.differences[.gross].map { job.money($0) } ?? t("voice_unknown"))))
+                .accessibilityIdentifier("grossDelta")
             Divider().overlay(.white.opacity(0.4))
             LabeledContent(t("estimated_gross")) { Text(job.money(item.estimate.totals[.gross])).foregroundStyle(.white) }
             LabeledContent(t("payslip_gross")) { Text(job.money(item.actual[.gross])).foregroundStyle(.white) }
@@ -141,10 +146,10 @@ struct Evidence: View {
                 ForEach(Field.allCases,id:\.self) { key in
                     VStack(alignment:.leading) {
                         Text(t(key.rawValue)).bold()
-                        LabeledContent(t("expected"),value:key.display(item.estimate.totals[key],item.estimate.job))
-                        LabeledContent(t("payslip"),value:key.display(item.actual[key],item.estimate.job))
+                        LabeledContent(t("expected"),value:item.estimate.totals[key].map { key.display($0,item.estimate.job) } ?? t("voice_unknown"))
+                        LabeledContent(t("payslip"),value:item.actual[key].map { key.display($0,item.estimate.job) } ?? t("voice_unknown"))
                         if let source = item.sources?[key] { SourceBadge(source:source) }
-                        LabeledContent(t("difference"),value:key.display(item.differences[key],item.estimate.job))
+                        LabeledContent(t("difference"),value:item.differences[key].map { key.display($0,item.estimate.job) } ?? t("voice_unknown"))
                             .foregroundStyle(item.differences[key,default:0] == 0 ? Color.secondary : Color.orange)
                     }.monospacedDigit()
                 }

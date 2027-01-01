@@ -1,7 +1,7 @@
 # No runtime secrets required.
 # For a separately authorised device build on macOS only
 DEVELOPMENT_TEAM=
-PRODUCT_BUNDLE_IDENTIFIER=com.shiftrovia.ios
+PRODUCT_BUNDLE_IDENTIFIER=com.Shiftrovia.app
 APP_GROUP=group.com.shiftrovia.ios
 PREMIUM_PRODUCT=shiftrovia_premium_lifetime
 # Match these settings in project.yml, entitlements and platform services before signing.

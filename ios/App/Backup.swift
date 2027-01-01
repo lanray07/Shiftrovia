@@ -49,8 +49,11 @@ struct BackupPanel: View {
                     guard ids.contains(template.example.job) else { throw Fault.invalid }
                     try template.example.validate()
                 }
+                try AndroidExport.validate(book.androidHistory ?? [],book.jobs)
+                var periods = Set<String>()
                 for salary in book.salaries ?? [] {
-                    guard let job = book.jobs.first(where:{ $0.id == salary.period.job }) else { throw Fault.invalid }
+                    guard periods.insert("\(salary.period.job):\(salary.period.from.timeIntervalSince1970):\(salary.period.until.timeIntervalSince1970)").inserted,
+                          let job = book.jobs.first(where:{ $0.id == salary.period.job }) else { throw Fault.invalid }
                     _ = try Estimate(job,salary.period,[],salary:salary)
                 }
                 for snap in book.history {
@@ -77,6 +80,10 @@ struct BackupPanel: View {
                     store.tab = 0
                 }
             }
+        } message: { book in
+            Text([t("restore_preview"),book.jobs.prefix(3).map { $0.name + " · " + $0.currency }.joined(separator:", "),
+                  t("calendar") + " · " + book.shifts.count.formatted(),
+                  t("payslips") + " · " + (book.history.count + (book.androidHistory?.count ?? 0)).formatted()].joined(separator:"\n"))
         }
     }
 }

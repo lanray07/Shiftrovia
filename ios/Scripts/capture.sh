@@ -5,11 +5,11 @@ id="${1:?dedicated simulator UDID required}"
 locale="${2:-en-GB}"
 out="captures/$id/$locale"
 mkdir -p "$out"
-dir="$(xcrun simctl get_app_container "$id" com.shiftrovia.ios data)/Documents"
+dir="$(xcrun simctl get_app_container "$id" com.Shiftrovia.app data)/Documents"
 mkdir -p "$dir"
 printf 'idle' > "$dir/capture-request"
 : > "$dir/capture-ready"
-xcrun simctl launch --terminate-running-process "$id" com.shiftrovia.ios -fictionalPayroll -capture batch -AppleLanguages "($locale)" -AppleLocale "${locale//-/_}" -language "$locale"
+xcrun simctl launch --terminate-running-process "$id" com.Shiftrovia.app -fictionalPayroll -capture batch -AppleLanguages "($locale)" -AppleLocale "${locale//-/_}" -language "$locale"
 for screen in home calendar earnings overtime payslips comparison upcoming voice; do
     printf '%s' "$screen" > "$dir/capture-request"
     for ((attempt=0; attempt<100; attempt++)); do

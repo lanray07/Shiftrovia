@@ -24,6 +24,10 @@ for row in extras[1:]:
     reader[row[0]].update(dict(zip(extras[0][1:],row[1:],strict=True)))
 keys.update(extras[0][1:])
 keys.update(rows[0][1:])
+voices = [line.split('|') for line in Path(__file__).with_name('voice.txt').read_text(encoding='utf8').splitlines()]
+keys.update(voices[0][1:])
+for row in voices[1:]:
+    reader[row[0]].update(dict(zip(voices[0][1:],row[1:],strict=True)))
 reader['pt-BR'] = dict(reader['pt'],scan="Digitalizar contracheque",voice_done="Abrir tela",reading_document="Lendo…",rotate="Girar")
 regional = {
     'es-419': {'buy_premium':'Desbloquear Premium — pago único'},
