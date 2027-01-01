@@ -5435,6 +5435,149 @@
     }
    }
   },
+  "currency_mismatch": {
+   "extractionState": "manual",
+   "localizations": {
+    "en": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Currencies differ. Automatic currency conversion is unavailable."
+     }
+    },
+    "en-GB": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Currencies differ. Automatic currency conversion is unavailable."
+     }
+    },
+    "en-US": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Currencies differ. Automatic currency conversion is unavailable."
+     }
+    },
+    "en-AU": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Currencies differ. Automatic currency conversion is unavailable."
+     }
+    },
+    "es-ES": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Las monedas son distintas. No hay conversión automática."
+     }
+    },
+    "es-419": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Las monedas son distintas. No hay conversión automática."
+     }
+    },
+    "fr-FR": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Les devises diffèrent. La conversion automatique est indisponible."
+     }
+    },
+    "fr-CA": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Les devises diffèrent. La conversion automatique est indisponible."
+     }
+    },
+    "de-DE": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Die Währungen unterscheiden sich. Automatische Umrechnung ist nicht verfügbar."
+     }
+    },
+    "it-IT": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Le valute sono diverse. La conversione automatica non è disponibile."
+     }
+    },
+    "pt-BR": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "As moedas são diferentes. Não há conversão automática."
+     }
+    },
+    "pt-PT": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "As moedas são diferentes. Não há conversão automática."
+     }
+    },
+    "nl-NL": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "De valuta’s verschillen. Automatische omrekening is niet beschikbaar."
+     }
+    },
+    "pl-PL": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Waluty są różne. Automatyczne przeliczanie jest niedostępne."
+     }
+    },
+    "sv-SE": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Valutorna skiljer sig. Automatisk omräkning saknas."
+     }
+    },
+    "ja-JP": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "通貨が異なります。自動で通貨を換算することはできません。"
+     }
+    },
+    "hi-IN": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "मुद्रा अलग है. स्वचालित मुद्रा रूपांतरण उपलब्ध नहीं है."
+     }
+    },
+    "ar": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "العملات تختلف.تحويل العملة التلقائية غير متوفر."
+     }
+    },
+    "tr-TR": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Para birimleri farklıdır. otomatik para birimi dönüşümü mevcut değildir."
+     }
+    },
+    "id-ID": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Mata uang berbeda. penukaran mata uang otomatis tidak tersedia."
+     }
+    },
+    "ko": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "통화는 다릅니다.자동 통화 변환은 사용할 수 없습니다."
+     }
+    },
+    "zh-Hans": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "货币不同. 自动货币转换不适用。"
+     }
+    },
+    "zh-Hant": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "貨幣不同. 自動貨幣轉換不適用。"
+     }
+    }
+   }
+  },
   "deductions": {
    "extractionState": "manual",
    "localizations": {
@@ -7147,6 +7290,149 @@
      "stringUnit": {
       "state": "translated",
       "value": "僱主"
+     }
+    }
+   }
+  },
+  "employer_mismatch": {
+   "extractionState": "manual",
+   "localizations": {
+    "en": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "The records belong to different employers."
+     }
+    },
+    "en-GB": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "The records belong to different employers."
+     }
+    },
+    "en-US": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "The records belong to different employers."
+     }
+    },
+    "en-AU": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "The records belong to different employers."
+     }
+    },
+    "es-ES": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Los registros pertenecen a empleadores distintos."
+     }
+    },
+    "es-419": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Los registros pertenecen a empleadores distintos."
+     }
+    },
+    "fr-FR": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Les données concernent des employeurs différents."
+     }
+    },
+    "fr-CA": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Les données concernent des employeurs différents."
+     }
+    },
+    "de-DE": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Die Daten gehören zu unterschiedlichen Arbeitgebern."
+     }
+    },
+    "it-IT": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "I dati appartengono a datori diversi."
+     }
+    },
+    "pt-BR": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Os registros pertencem a empregadores diferentes."
+     }
+    },
+    "pt-PT": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Os registos pertencem a empregadores diferentes."
+     }
+    },
+    "nl-NL": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "De gegevens horen bij verschillende werkgevers."
+     }
+    },
+    "pl-PL": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Dane dotyczą różnych pracodawców."
+     }
+    },
+    "sv-SE": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Uppgifterna tillhör olika arbetsgivare."
+     }
+    },
+    "ja-JP": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "記録の勤務先が一致しません。"
+     }
+    },
+    "hi-IN": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "रिकॉर्ड अलग-अलग नियोक्ताओं के लिए हैं।"
+     }
+    },
+    "ar": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "هذه السجلات تنتمي إلى أرباب العمل المختلفين."
+     }
+    },
+    "tr-TR": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Kayıtlar farklı işverenlere aittir."
+     }
+    },
+    "id-ID": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Rekor ini dimiliki oleh karyawan yang berbeda."
+     }
+    },
+    "ko": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "기록은 다른 고용주에 속한다."
+     }
+    },
+    "zh-Hans": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "记录属于不同雇主。"
+     }
+    },
+    "zh-Hant": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "記錄屬於不同僱主。"
      }
     }
    }
@@ -15155,6 +15441,149 @@
      "stringUnit": {
       "state": "translated",
       "value": "付款期限結束 · YYYY-MM-DD"
+     }
+    }
+   }
+  },
+  "period_mismatch": {
+   "extractionState": "manual",
+   "localizations": {
+    "en": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "The pay periods differ. Align the start and end dates first."
+     }
+    },
+    "en-GB": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "The pay periods differ. Align the start and end dates first."
+     }
+    },
+    "en-US": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "The pay periods differ. Align the start and end dates first."
+     }
+    },
+    "en-AU": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "The pay periods differ. Align the start and end dates first."
+     }
+    },
+    "es-ES": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Los períodos de pago son distintos. Iguala primero las fechas de inicio y fin."
+     }
+    },
+    "es-419": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Los períodos de pago son distintos. Iguala primero las fechas de inicio y fin."
+     }
+    },
+    "fr-FR": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Les périodes de paie diffèrent. Alignez d’abord leurs dates de début et de fin."
+     }
+    },
+    "fr-CA": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Les périodes de paie diffèrent. Alignez d’abord leurs dates de début et de fin."
+     }
+    },
+    "de-DE": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Die Abrechnungszeiträume unterscheiden sich. Gleiche zuerst Anfang und Ende ab."
+     }
+    },
+    "it-IT": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "I periodi di paga sono diversi. Allinea prima le date iniziali e finali."
+     }
+    },
+    "pt-BR": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Os períodos de pagamento são diferentes. Alinhe primeiro as datas de início e fim."
+     }
+    },
+    "pt-PT": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Os períodos de pagamento são diferentes. Alinhe primeiro as datas de início e fim."
+     }
+    },
+    "nl-NL": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "De loonperioden verschillen. Stem eerst begin- en einddatum af."
+     }
+    },
+    "pl-PL": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Okresy płacowe są różne. Najpierw uzgodnij daty początku i końca."
+     }
+    },
+    "sv-SE": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Löneperioderna skiljer sig. Anpassa först start- och slutdatum."
+     }
+    },
+    "ja-JP": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "給与期間が異なります。最初に開始日と終了日をそろえてください。"
+     }
+    },
+    "hi-IN": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "भुगतान की अवधि अलग होती है. शुरुआती और अंत की तारीखों को पहले समायोजित करें."
+     }
+    },
+    "ar": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "فترات الدفع تختلف.تطابق مواعيد البداية والنهاية أولا."
+     }
+    },
+    "tr-TR": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Ödeme süresi farklıdır. başlangıç ve son tarihleri ilk olarak ayarlayın."
+     }
+    },
+    "id-ID": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Periode pembayaran berbeda. menyesuaikan tanggal awal dan akhir terlebih dahulu."
+     }
+    },
+    "ko": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "지불 기간이 다릅니다. 시작 및 끝 날짜를 먼저 조정합니다."
+     }
+    },
+    "zh-Hans": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "付款期不同,先调整开始和结束日期。"
+     }
+    },
+    "zh-Hant": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "付款期不同,先調整開始和結束日期。"
      }
     }
    }

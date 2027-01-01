@@ -44,6 +44,17 @@ targets:
         PRODUCT_BUNDLE_IDENTIFIER: com.shiftrovia.ios.widgets
         CODE_SIGN_ENTITLEMENTS: Configuration/Groups.entitlements
         SKIP_INSTALL: YES
+  ShiftroviaReaderTests:
+    type: bundle.unit-test
+    platform: iOS
+    sources: [Tests/LedgerTests/AppleReaderTests.swift]
+    dependencies:
+      - target: Shiftrovia
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.shiftrovia.ios.readertests
+        TEST_HOST: "$(BUILT_PRODUCTS_DIR)/Shiftrovia.app/Shiftrovia"
+        BUNDLE_LOADER: "$(TEST_HOST)"
   ShiftroviaUITests:
     type: bundle.ui-testing
     platform: iOS
@@ -60,4 +71,4 @@ schemes:
       targets:
         Shiftrovia: all
     test:
-      targets: [ShiftroviaUITests]
+      targets: [ShiftroviaReaderTests, ShiftroviaUITests]
