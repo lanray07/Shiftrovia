@@ -17,7 +17,8 @@ import AppIntents
                 else if store.job == nil { NavigationStack { Employer() } }
                 else {
                     #if DEBUG && targetEnvironment(simulator)
-                    if let screen = store.capture { CaptureRoute(screen:screen) }
+                    if store.capture == "batch" { CaptureBatch() }
+                    else if let screen = store.capture { CaptureRoute(screen:screen) }
                     else { Shell() }
                     #else
                     Shell()

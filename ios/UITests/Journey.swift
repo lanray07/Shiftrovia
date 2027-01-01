@@ -19,14 +19,20 @@ final class Journey: XCTestCase {
         }
         gross.tap()
         gross.typeText("1790")
-        let toggle = app.switches["confirm"].firstMatch
+        XCTAssertEqual(gross.value as? String,"1790")
+        let toggle = app.buttons["confirm"].firstMatch
         for _ in 0..<4 {
             if toggle.isHittable { break }
             app.swipeUp()
         }
-        toggle.coordinate(withNormalizedOffset:CGVector(dx:0.92,dy:0.5)).tap()
+        XCTAssertTrue(toggle.waitForExistence(timeout:10))
+        toggle.tap()
         let save = app.buttons["saveComparison"]
-        if !save.isHittable { app.swipeUp() }
+        for _ in 0..<4 {
+            if save.exists && save.isHittable { break }
+            app.swipeUp(velocity:.slow)
+        }
+        XCTAssertTrue(save.isEnabled)
         save.tap()
         let delta = app.staticTexts["grossDelta"]
         XCTAssertTrue(delta.waitForExistence(timeout:8))
@@ -62,8 +68,9 @@ final class Journey: XCTestCase {
             app.swipeUp(velocity:.slow)
         }
         XCTAssertFalse(save.isEnabled)
-        let toggle = app.switches["confirm"].firstMatch
-        toggle.coordinate(withNormalizedOffset:CGVector(dx:0.92,dy:0.5)).tap()
+        let toggle = app.buttons["confirm"].firstMatch
+        XCTAssertTrue(toggle.waitForExistence(timeout:10))
+        toggle.tap()
         XCTAssertTrue(save.isEnabled)
         save.tap()
         let delta = app.staticTexts["grossDelta"]

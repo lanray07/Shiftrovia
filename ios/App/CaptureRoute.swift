@@ -1,5 +1,29 @@
 #if DEBUG && targetEnvironment(simulator)
 import SwiftUI
+// Only the dedicated debug simulator fixture accepts these eight screen names.
+struct CaptureBatch: View {
+    @State private var name = "home"
+    var body: some View {
+        CaptureRoute(screen:name).id(name)
+            .task {
+                let folder = URL.documentsDirectory
+                let request = folder.appending(path:"capture-request")
+                let ready = folder.appending(path:"capture-ready")
+                var last = ""
+                while !Task.isCancelled {
+                    if let value = try? String(contentsOf:request,encoding:.utf8),
+                       value != last, ["home","calendar","earnings","overtime","payslips","comparison","upcoming","voice"].contains(value) {
+                        name = value
+                        last = value
+                        try? await Task.sleep(for:.seconds(2))
+                        if Task.isCancelled { return }
+                        try? value.write(to:ready,atomically:true,encoding:.utf8)
+                    }
+                    try? await Task.sleep(for:.milliseconds(200))
+                }
+            }
+    }
+}
 struct CaptureRoute: View {
     let screen: String
     @Environment(Store.self) var store

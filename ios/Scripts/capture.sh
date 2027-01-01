@@ -5,10 +5,19 @@ id="${1:?dedicated simulator UDID required}"
 locale="${2:-en-GB}"
 out="captures/$id/$locale"
 mkdir -p "$out"
-xcrun simctl get_app_container "$id" com.shiftrovia.ios app >/dev/null
+dir="$(xcrun simctl get_app_container "$id" com.shiftrovia.ios data)/Documents"
+mkdir -p "$dir"
+printf 'idle' > "$dir/capture-request"
+: > "$dir/capture-ready"
+xcrun simctl launch --terminate-running-process "$id" com.shiftrovia.ios -fictionalPayroll -capture batch -AppleLanguages "($locale)" -AppleLocale "${locale//-/_}" -language "$locale"
 for screen in home calendar earnings overtime payslips comparison upcoming voice; do
-    xcrun simctl launch --terminate-running-process "$id" com.shiftrovia.ios -fictionalPayroll -capture "$screen" -AppleLanguages "($locale)" -AppleLocale "${locale//-/_}" -language "$locale"
-    sleep 5
+    printf '%s' "$screen" > "$dir/capture-request"
+    for ((attempt=0; attempt<100; attempt++)); do
+        [[ "$(cat "$dir/capture-ready")" == "$screen" ]] && break
+        sleep 0.5
+    done
+    [[ "$(cat "$dir/capture-ready")" == "$screen" ]] || { echo "Missing screen $screen"; exit 1; }
+    sleep 1
     xcrun simctl io "$id" screenshot "$out/$screen.png"
 done
 python3 - "$out" "$locale" "$id" <<'PY'

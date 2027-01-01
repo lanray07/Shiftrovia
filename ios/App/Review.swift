@@ -52,12 +52,20 @@ struct Review: View {
                             ForEach(ReviewState.allCases,id:\.self) { Text(t($0.rawValue)).tag($0) }
                         }
                     }
-                    Toggle(t("confirm_payslip"),isOn:$confirmed).accessibilityIdentifier("confirm")
+                    Button { confirmed.toggle() } label: {
+                        Label(t("confirm_payslip"),systemImage:confirmed ? "checkmark.square.fill" : "square")
+                            .frame(maxWidth:.infinity,alignment:.leading)
+                            .padding(.vertical,6).contentShape(Rectangle())
+                    }.buttonStyle(.borderless)
+                    .accessibilityAddTraits(confirmed ? .isSelected : [])
+                    .accessibilityIdentifier("confirm")
                     Button(t("save_comparison"),action:save)
                         .disabled(!confirmed || busy || parsed?.conflicts.isEmpty == false)
                         .accessibilityIdentifier("saveComparison")
                 }.disabled(busy)
             }
+            .scrollDismissesKeyboard(.immediately)
+            .interactiveDismissDisabled(busy || entries.values.contains(where:{ !$0.isEmpty }) || !notes.isEmpty)
             .navigationTitle(t("payslip")).navigationBarTitleDisplayMode(.inline)
             .toolbar { Button(t("close")) { dismiss() } }
             .onAppear { prefill() }
@@ -173,7 +181,7 @@ struct Review: View {
             state = original.reviewState ?? .outstanding
         }
         #if DEBUG && targetEnvironment(simulator)
-        if store.capture == "payslips" { process(.bytes(SampleSlip.pdf())) }
+        if store.capture == "payslips" || store.capture == "batch" { process(.bytes(SampleSlip.pdf())) }
         #endif
     }
     private func apply(_ candidate:SlipCandidate) {
