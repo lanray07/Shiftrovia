@@ -90,6 +90,24 @@ final class PayrollTests: XCTestCase {
         XCTAssertTrue(result.findings.contains("net_mismatch"))
         XCTAssertEqual(result.status,"review")
     }
+    func testCorrectionRetainsEvidence() throws {
+        let e = try estimate(shift())
+        let ref = SourceReference(page:2,confidence:0.98)
+        let old = try Snapshot(e,slip:period,actual:[.gross:100],confirmed:true,sources:[.gross:ref])
+        let next = try Snapshot(e,slip:period,actual:[.gross:120],confirmed:true,notes:"Checked",history:[old],state:.resolved,parent:old.id)
+        XCTAssertEqual(old.differences[.gross],20)
+        XCTAssertEqual(next.differences[.gross],0)
+        XCTAssertEqual(next.revision,2)
+        XCTAssertEqual(next.parentID,old.id)
+        XCTAssertEqual(next.reviewState,.resolved)
+        XCTAssertEqual(old.sources?[.gross],ref)
+        XCTAssertNil(next.sources)
+        XCTAssertThrowsError(try Snapshot(e,slip:period,actual:[.gross:100],confirmed:true,sources:[.net:ref]))
+        XCTAssertThrowsError(try Snapshot(e,slip:period,actual:[.gross:100],confirmed:true,parent:UUID()))
+        let copy = try JSONDecoder().decode([Snapshot].self,from:JSONEncoder().encode([old,next]))
+        XCTAssertEqual(copy.last?.parentID,copy.first?.id)
+        XCTAssertEqual(copy.first?.sources?[.gross],ref)
+    }
     func testRevision() throws {
         var s = shift()
         s.fixedPay = 1850

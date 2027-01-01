@@ -8,9 +8,14 @@ catalog = {"sourceLanguage":"en","strings":{},"version":"1.0"}
 source = '\n'.join(p.read_text(encoding='utf8') for folder in ['App','Shared','Widgets','Sources'] for p in (root/folder).rglob('*.swift'))
 keys = set(re.findall(r'"([a-z][a-z_]+)"',source))
 keys.update("regular_hours overtime_hours basic_pay overtime_pay allowances bonuses adjustments gross deductions net".split())
+rows = [line.split('|') for line in Path(__file__).with_name('reader.txt').read_text(encoding='utf8').splitlines()]
+reader = {row[0]:dict(zip(rows[0][1:],row[1:],strict=True)) for row in rows[1:]}
+keys.update(rows[0][1:])
+reader['pt-BR'] = dict(reader['pt'],scan="Digitalizar contracheque",voice_done="Abrir tela",reading_document="Lendo…",rotate="Girar")
 for lang, suffix in codes.items():
     path = src/('values' if suffix=='_' else 'values-'+suffix)/'strings.xml'
     strings = {e.attrib['name']:''.join(e.itertext()).replace("\\'","'").replace('\\n','\n') for e in ET.parse(path).findall('string')}
+    strings.update(reader[lang if lang in reader else lang.split('-')[0]])
     if lang=='en':
         missing = set(re.findall(r't\("([a-z_]+)"\)',source))-strings.keys()
         assert not missing,missing

@@ -3433,6 +3433,149 @@
     }
    }
   },
+  "bottom_edge": {
+   "extractionState": "manual",
+   "localizations": {
+    "en": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Bottom edge"
+     }
+    },
+    "en-GB": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Bottom edge"
+     }
+    },
+    "en-US": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Bottom edge"
+     }
+    },
+    "en-AU": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Bottom edge"
+     }
+    },
+    "es-ES": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Borde inferior"
+     }
+    },
+    "es-419": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Borde inferior"
+     }
+    },
+    "fr-FR": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Bord inférieur"
+     }
+    },
+    "fr-CA": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Bord inférieur"
+     }
+    },
+    "de-DE": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Unterkante"
+     }
+    },
+    "it-IT": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Bordo inferiore"
+     }
+    },
+    "pt-BR": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Margem inferior"
+     }
+    },
+    "pt-PT": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Margem inferior"
+     }
+    },
+    "nl-NL": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Onderkant"
+     }
+    },
+    "pl-PL": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Dolna krawędź"
+     }
+    },
+    "sv-SE": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Underkant"
+     }
+    },
+    "ja-JP": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "下端"
+     }
+    },
+    "hi-IN": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "निचला किनारा"
+     }
+    },
+    "ar": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "الحافة السفلى"
+     }
+    },
+    "tr-TR": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Alt kenar"
+     }
+    },
+    "id-ID": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Tepi bawah"
+     }
+    },
+    "ko": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "아래쪽"
+     }
+    },
+    "zh-Hans": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "下边缘"
+     }
+    },
+    "zh-Hant": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "下邊緣"
+     }
+    }
+   }
+  },
   "break_running": {
    "extractionState": "manual",
    "localizations": {
@@ -5288,6 +5431,292 @@
      "stringUnit": {
       "state": "translated",
       "value": "我已經檢查了這些數字對我的 payslip"
+     }
+    }
+   }
+  },
+  "copied": {
+   "extractionState": "manual",
+   "localizations": {
+    "en": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Added for review"
+     }
+    },
+    "en-GB": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Added for review"
+     }
+    },
+    "en-US": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Added for review"
+     }
+    },
+    "en-AU": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Added for review"
+     }
+    },
+    "es-ES": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Añadido para revisar"
+     }
+    },
+    "es-419": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Añadido para revisar"
+     }
+    },
+    "fr-FR": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "À vérifier"
+     }
+    },
+    "fr-CA": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "À vérifier"
+     }
+    },
+    "de-DE": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Zur Prüfung übernommen"
+     }
+    },
+    "it-IT": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Da verificare"
+     }
+    },
+    "pt-BR": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Para revisão"
+     }
+    },
+    "pt-PT": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Para revisão"
+     }
+    },
+    "nl-NL": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Ter controle"
+     }
+    },
+    "pl-PL": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Do sprawdzenia"
+     }
+    },
+    "sv-SE": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "För granskning"
+     }
+    },
+    "ja-JP": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "確認用に追加済み"
+     }
+    },
+    "hi-IN": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "जाँच के लिए जोड़ा"
+     }
+    },
+    "ar": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "أضيف للمراجعة"
+     }
+    },
+    "tr-TR": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "İncelemeye eklendi"
+     }
+    },
+    "id-ID": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Untuk ditinjau"
+     }
+    },
+    "ko": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "검토 목록에 추가됨"
+     }
+    },
+    "zh-Hans": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "已添加待核对"
+     }
+    },
+    "zh-Hant": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "已加入待核對"
+     }
+    }
+   }
+  },
+  "crop": {
+   "extractionState": "manual",
+   "localizations": {
+    "en": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Crop vertically"
+     }
+    },
+    "en-GB": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Crop vertically"
+     }
+    },
+    "en-US": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Crop vertically"
+     }
+    },
+    "en-AU": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Crop vertically"
+     }
+    },
+    "es-ES": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Recortar en vertical"
+     }
+    },
+    "es-419": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Recortar en vertical"
+     }
+    },
+    "fr-FR": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Recadrer en hauteur"
+     }
+    },
+    "fr-CA": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Recadrer en hauteur"
+     }
+    },
+    "de-DE": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Vertikal zuschneiden"
+     }
+    },
+    "it-IT": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Ritaglia in verticale"
+     }
+    },
+    "pt-BR": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Cortar na vertical"
+     }
+    },
+    "pt-PT": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Cortar na vertical"
+     }
+    },
+    "nl-NL": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Verticaal bijsnijden"
+     }
+    },
+    "pl-PL": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Przytnij w pionie"
+     }
+    },
+    "sv-SE": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Beskär vertikalt"
+     }
+    },
+    "ja-JP": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "上下を切り抜く"
+     }
+    },
+    "hi-IN": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "ऊपर और नीचे से काटें"
+     }
+    },
+    "ar": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "قص عمودي"
+     }
+    },
+    "tr-TR": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Dikey kırp"
+     }
+    },
+    "id-ID": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Pangkas vertikal"
+     }
+    },
+    "ko": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "세로 자르기"
+     }
+    },
+    "zh-Hans": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "上下裁剪"
+     }
+    },
+    "zh-Hant": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "上下裁剪"
      }
     }
    }
@@ -7872,139 +8301,139 @@
     "en": {
      "stringUnit": {
       "state": "translated",
-      "value": "Shift end with UTC offset"
+      "value": "Shift end"
      }
     },
     "en-GB": {
      "stringUnit": {
       "state": "translated",
-      "value": "Shift end with UTC offset"
+      "value": "Shift end"
      }
     },
     "en-US": {
      "stringUnit": {
       "state": "translated",
-      "value": "Shift end with UTC offset"
+      "value": "Shift end"
      }
     },
     "en-AU": {
      "stringUnit": {
       "state": "translated",
-      "value": "Shift end with UTC offset"
+      "value": "Shift end"
      }
     },
     "es-ES": {
      "stringUnit": {
       "state": "translated",
-      "value": "Fin del turno con desfase UTC"
+      "value": "Fin del turno"
      }
     },
     "es-419": {
      "stringUnit": {
       "state": "translated",
-      "value": "Fin del turno con desfase UTC"
+      "value": "Fin del turno"
      }
     },
     "fr-FR": {
      "stringUnit": {
       "state": "translated",
-      "value": "Fin du poste avec décalage UTC"
+      "value": "Fin du service"
      }
     },
     "fr-CA": {
      "stringUnit": {
       "state": "translated",
-      "value": "Fin du poste avec décalage UTC"
+      "value": "Fin du service"
      }
     },
     "de-DE": {
      "stringUnit": {
       "state": "translated",
-      "value": "Schichtende mit UTC-Abweichung"
+      "value": "Schichtende"
      }
     },
     "it-IT": {
      "stringUnit": {
       "state": "translated",
-      "value": "Fine turno con scostamento UTC"
+      "value": "Fine turno"
      }
     },
     "pt-BR": {
      "stringUnit": {
       "state": "translated",
-      "value": "Fim do turno com deslocamento UTC"
+      "value": "Fim do turno"
      }
     },
     "pt-PT": {
      "stringUnit": {
       "state": "translated",
-      "value": "Fim do turno com desvio UTC"
+      "value": "Fim do turno"
      }
     },
     "nl-NL": {
      "stringUnit": {
       "state": "translated",
-      "value": "Einde dienst met UTC-offset"
+      "value": "Einde dienst"
      }
     },
     "pl-PL": {
      "stringUnit": {
       "state": "translated",
-      "value": "Koniec zmiany z przesunięciem UTC"
+      "value": "Koniec zmiany"
      }
     },
     "sv-SE": {
      "stringUnit": {
       "state": "translated",
-      "value": "Passets slut med UTC-förskjutning"
+      "value": "Passets slut"
      }
     },
     "ja-JP": {
      "stringUnit": {
       "state": "translated",
-      "value": "シフト終了日時・UTCオフセット付き"
+      "value": "勤務終了"
      }
     },
     "hi-IN": {
      "stringUnit": {
       "state": "translated",
-      "value": "UTC के साथ स्विफ्ट समाप्त"
+      "value": "शिफ़्ट समाप्त"
      }
     },
     "ar": {
      "stringUnit": {
       "state": "translated",
-      "value": "انتهاء التغيير مع UTC offset"
+      "value": "نهاية المناوبة"
      }
     },
     "tr-TR": {
      "stringUnit": {
       "state": "translated",
-      "value": "UTC offset ile geçiş bitti"
+      "value": "Vardiya bitişi"
      }
     },
     "id-ID": {
      "stringUnit": {
       "state": "translated",
-      "value": "Berakhirnya pertukaran dengan offset UTC"
+      "value": "Akhir sif"
      }
     },
     "ko": {
      "stringUnit": {
       "state": "translated",
-      "value": "UTC 오프세트와 함께 옮기기 끝"
+      "value": "근무 종료"
      }
     },
     "zh-Hans": {
      "stringUnit": {
       "state": "translated",
-      "value": "交换结束与UTC折扣"
+      "value": "下班时间"
      }
     },
     "zh-Hant": {
      "stringUnit": {
       "state": "translated",
-      "value": "交換結束與UTC折扣"
+      "value": "下班時間"
      }
     }
    }
@@ -8730,139 +9159,139 @@
     "en": {
      "stringUnit": {
       "state": "translated",
-      "value": "Export calendar · ICS"
+      "value": "Add to Apple Calendar"
      }
     },
     "en-GB": {
      "stringUnit": {
       "state": "translated",
-      "value": "Export calendar · ICS"
+      "value": "Add to Apple Calendar"
      }
     },
     "en-US": {
      "stringUnit": {
       "state": "translated",
-      "value": "Export calendar · ICS"
+      "value": "Add to Apple Calendar"
      }
     },
     "en-AU": {
      "stringUnit": {
       "state": "translated",
-      "value": "Export calendar · ICS"
+      "value": "Add to Apple Calendar"
      }
     },
     "es-ES": {
      "stringUnit": {
       "state": "translated",
-      "value": "Exportar calendario · ICS"
+      "value": "Añadir al calendario de Apple"
      }
     },
     "es-419": {
      "stringUnit": {
       "state": "translated",
-      "value": "Exportar calendario · ICS"
+      "value": "Añadir al calendario de Apple"
      }
     },
     "fr-FR": {
      "stringUnit": {
       "state": "translated",
-      "value": "Exporter le calendrier · ICS"
+      "value": "Ajouter au calendrier Apple"
      }
     },
     "fr-CA": {
      "stringUnit": {
       "state": "translated",
-      "value": "Exporter le calendrier · ICS"
+      "value": "Ajouter au calendrier Apple"
      }
     },
     "de-DE": {
      "stringUnit": {
       "state": "translated",
-      "value": "Kalender exportieren · ICS"
+      "value": "Zum Apple-Kalender hinzufügen"
      }
     },
     "it-IT": {
      "stringUnit": {
       "state": "translated",
-      "value": "Esporta calendario · ICS"
+      "value": "Aggiungi al calendario Apple"
      }
     },
     "pt-BR": {
      "stringUnit": {
       "state": "translated",
-      "value": "Exportar calendário · ICS"
+      "value": "Adicionar ao calendário Apple"
      }
     },
     "pt-PT": {
      "stringUnit": {
       "state": "translated",
-      "value": "Exportar calendário · ICS"
+      "value": "Adicionar ao calendário Apple"
      }
     },
     "nl-NL": {
      "stringUnit": {
       "state": "translated",
-      "value": "Kalender exporteren · ICS"
+      "value": "Aan Apple Agenda toevoegen"
      }
     },
     "pl-PL": {
      "stringUnit": {
       "state": "translated",
-      "value": "Eksportuj kalendarz · ICS"
+      "value": "Dodaj do kalendarza Apple"
      }
     },
     "sv-SE": {
      "stringUnit": {
       "state": "translated",
-      "value": "Exportera kalender · ICS"
+      "value": "Lägg till i Apple Kalender"
      }
     },
     "ja-JP": {
      "stringUnit": {
       "state": "translated",
-      "value": "カレンダーを書き出す・ICS"
+      "value": "Appleカレンダーに追加"
      }
     },
     "hi-IN": {
      "stringUnit": {
       "state": "translated",
-      "value": "आउटपुट कैलेंडर · ICS"
+      "value": "Apple कैलेंडर में जोड़ें"
      }
     },
     "ar": {
      "stringUnit": {
       "state": "translated",
-      "value": "تقويم الصادرات · ICS"
+      "value": "إضافة إلى تقويم Apple"
      }
     },
     "tr-TR": {
      "stringUnit": {
       "state": "translated",
-      "value": "İhracat Takvimi · ICS"
+      "value": "Apple Takvim’e ekle"
      }
     },
     "id-ID": {
      "stringUnit": {
       "state": "translated",
-      "value": "Kalender Ekspor · ICS"
+      "value": "Tambah ke Kalender Apple"
      }
     },
     "ko": {
      "stringUnit": {
       "state": "translated",
-      "value": "수출 일정 · ICS"
+      "value": "Apple 캘린더에 추가"
      }
     },
     "zh-Hans": {
      "stringUnit": {
       "state": "translated",
-      "value": "出口日历 · ICS"
+      "value": "添加到 Apple 日历"
      }
     },
     "zh-Hant": {
      "stringUnit": {
       "state": "translated",
-      "value": "出口日曆 · ICS"
+      "value": "加入 Apple 行事曆"
      }
     }
    }
@@ -9149,6 +9578,149 @@
      "stringUnit": {
       "state": "translated",
       "value": "出口 PDF"
+     }
+    }
+   }
+  },
+  "extracted_text": {
+   "extractionState": "manual",
+   "localizations": {
+    "en": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Extracted text"
+     }
+    },
+    "en-GB": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Extracted text"
+     }
+    },
+    "en-US": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Extracted text"
+     }
+    },
+    "en-AU": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Extracted text"
+     }
+    },
+    "es-ES": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Texto extraído"
+     }
+    },
+    "es-419": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Texto extraído"
+     }
+    },
+    "fr-FR": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Texte extrait"
+     }
+    },
+    "fr-CA": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Texte extrait"
+     }
+    },
+    "de-DE": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Erkannter Text"
+     }
+    },
+    "it-IT": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Testo estratto"
+     }
+    },
+    "pt-BR": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Texto extraído"
+     }
+    },
+    "pt-PT": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Texto extraído"
+     }
+    },
+    "nl-NL": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Herkende tekst"
+     }
+    },
+    "pl-PL": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Odczytany tekst"
+     }
+    },
+    "sv-SE": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Avläst text"
+     }
+    },
+    "ja-JP": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "抽出したテキスト"
+     }
+    },
+    "hi-IN": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "निकाला गया पाठ"
+     }
+    },
+    "ar": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "النص المستخرج"
+     }
+    },
+    "tr-TR": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Okunan metin"
+     }
+    },
+    "id-ID": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Teks yang terbaca"
+     }
+    },
+    "ko": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "추출한 텍스트"
+     }
+    },
+    "zh-Hans": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "提取的文字"
+     }
+    },
+    "zh-Hant": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "擷取的文字"
      }
     }
    }
@@ -11161,49 +11733,49 @@
     "en": {
      "stringUnit": {
       "state": "translated",
-      "value": "minutes"
+      "value": "Minutes"
      }
     },
     "en-GB": {
      "stringUnit": {
       "state": "translated",
-      "value": "minutes"
+      "value": "Minutes"
      }
     },
     "en-US": {
      "stringUnit": {
       "state": "translated",
-      "value": "minutes"
+      "value": "Minutes"
      }
     },
     "en-AU": {
      "stringUnit": {
       "state": "translated",
-      "value": "minutes"
+      "value": "Minutes"
      }
     },
     "es-ES": {
      "stringUnit": {
       "state": "translated",
-      "value": "minutos"
+      "value": "Minutos"
      }
     },
     "es-419": {
      "stringUnit": {
       "state": "translated",
-      "value": "minutos"
+      "value": "Minutos"
      }
     },
     "fr-FR": {
      "stringUnit": {
       "state": "translated",
-      "value": "minutes"
+      "value": "Minutes"
      }
     },
     "fr-CA": {
      "stringUnit": {
       "state": "translated",
-      "value": "minutes"
+      "value": "Minutes"
      }
     },
     "de-DE": {
@@ -11215,37 +11787,37 @@
     "it-IT": {
      "stringUnit": {
       "state": "translated",
-      "value": "minuti"
+      "value": "Minuti"
      }
     },
     "pt-BR": {
      "stringUnit": {
       "state": "translated",
-      "value": "minutos"
+      "value": "Minutos"
      }
     },
     "pt-PT": {
      "stringUnit": {
       "state": "translated",
-      "value": "minutos"
+      "value": "Minutos"
      }
     },
     "nl-NL": {
      "stringUnit": {
       "state": "translated",
-      "value": "minuten"
+      "value": "Minuten"
      }
     },
     "pl-PL": {
      "stringUnit": {
       "state": "translated",
-      "value": "minuty"
+      "value": "Minuty"
      }
     },
     "sv-SE": {
      "stringUnit": {
       "state": "translated",
-      "value": "minuter"
+      "value": "Minuter"
      }
     },
     "ja-JP": {
@@ -11269,31 +11841,31 @@
     "tr-TR": {
      "stringUnit": {
       "state": "translated",
-      "value": "dakika"
+      "value": "Dakika"
      }
     },
     "id-ID": {
      "stringUnit": {
       "state": "translated",
-      "value": "Minit"
+      "value": "Menit"
      }
     },
     "ko": {
      "stringUnit": {
       "state": "translated",
-      "value": "분간"
+      "value": "분"
      }
     },
     "zh-Hans": {
      "stringUnit": {
       "state": "translated",
-      "value": "几分钟"
+      "value": "分钟"
      }
     },
     "zh-Hant": {
      "stringUnit": {
       "state": "translated",
-      "value": "幾分鐘"
+      "value": "分鐘"
      }
     }
    }
@@ -13586,6 +14158,149 @@
     }
    }
   },
+  "no_suggestions": {
+   "extractionState": "manual",
+   "localizations": {
+    "en": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "No reliable figures found. Enter manually."
+     }
+    },
+    "en-GB": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "No reliable figures found. Enter manually."
+     }
+    },
+    "en-US": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "No reliable figures found. Enter manually."
+     }
+    },
+    "en-AU": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "No reliable figures found. Enter manually."
+     }
+    },
+    "es-ES": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Introduce los importes manualmente."
+     }
+    },
+    "es-419": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Introduce los importes manualmente."
+     }
+    },
+    "fr-FR": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Saisissez les valeurs manuellement."
+     }
+    },
+    "fr-CA": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Saisissez les valeurs manuellement."
+     }
+    },
+    "de-DE": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Zahlen manuell eingeben."
+     }
+    },
+    "it-IT": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Inserisci i valori manualmente."
+     }
+    },
+    "pt-BR": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Introduza os valores manualmente."
+     }
+    },
+    "pt-PT": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Introduza os valores manualmente."
+     }
+    },
+    "nl-NL": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Voer de bedragen handmatig in."
+     }
+    },
+    "pl-PL": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Wpisz wartości ręcznie."
+     }
+    },
+    "sv-SE": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Ange beloppen manuellt."
+     }
+    },
+    "ja-JP": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "数値を手入力してください。"
+     }
+    },
+    "hi-IN": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "राशियाँ खुद भरें।"
+     }
+    },
+    "ar": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "أدخل القيم يدويًا."
+     }
+    },
+    "tr-TR": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Tutarları elle girin."
+     }
+    },
+    "id-ID": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Masukkan angka secara manual."
+     }
+    },
+    "ko": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "직접 입력하세요."
+     }
+    },
+    "zh-Hans": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "请手动输入数值。"
+     }
+    },
+    "zh-Hant": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "請手動輸入數值。"
+     }
+    }
+   }
+  },
   "no_tax_estimate": {
    "extractionState": "manual",
    "localizations": {
@@ -14011,6 +14726,1007 @@
      "stringUnit": {
       "state": "translated",
       "value": "通知不提供或許可被拒絕,您的日曆仍然可用。"
+     }
+    }
+   }
+  },
+  "ocr_duplicate": {
+   "extractionState": "manual",
+   "localizations": {
+    "en": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Multiple entries. Check the original."
+     }
+    },
+    "en-GB": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Multiple entries. Check the original."
+     }
+    },
+    "en-US": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Multiple entries. Check the original."
+     }
+    },
+    "en-AU": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Multiple entries. Check the original."
+     }
+    },
+    "es-ES": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Varios valores. Revisa el original."
+     }
+    },
+    "es-419": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Varios valores. Revisa el original."
+     }
+    },
+    "fr-FR": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Plusieurs valeurs. Vérifiez l’original."
+     }
+    },
+    "fr-CA": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Plusieurs valeurs. Vérifiez l’original."
+     }
+    },
+    "de-DE": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Mehrere Werte. Original prüfen."
+     }
+    },
+    "it-IT": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Più valori. Controlla l’originale."
+     }
+    },
+    "pt-BR": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Vários valores. Verifique o original."
+     }
+    },
+    "pt-PT": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Vários valores. Verifique o original."
+     }
+    },
+    "nl-NL": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Meerdere waarden. Controleer het origineel."
+     }
+    },
+    "pl-PL": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Kilka wartości. Sprawdź oryginał."
+     }
+    },
+    "sv-SE": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Flera värden. Kontrollera originalet."
+     }
+    },
+    "ja-JP": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "複数の値があります。原本を確認してください。"
+     }
+    },
+    "hi-IN": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "कई मान हैं। मूल दस्तावेज़ जाँचें।"
+     }
+    },
+    "ar": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "قيم متعددة. راجع الأصل."
+     }
+    },
+    "tr-TR": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Birden çok değer. Aslını kontrol edin."
+     }
+    },
+    "id-ID": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Ada beberapa angka. Periksa dokumen asli."
+     }
+    },
+    "ko": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "값이 여러 개입니다. 원본을 확인하세요."
+     }
+    },
+    "zh-Hans": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "存在多个数值，请核对原件。"
+     }
+    },
+    "zh-Hant": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "有多個數值，請核對原件。"
+     }
+    }
+   }
+  },
+  "ocr_failed": {
+   "extractionState": "manual",
+   "localizations": {
+    "en": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Couldn’t read the document. Try another file or enter figures manually."
+     }
+    },
+    "en-GB": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Couldn’t read the document. Try another file or enter figures manually."
+     }
+    },
+    "en-US": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Couldn’t read the document. Try another file or enter figures manually."
+     }
+    },
+    "en-AU": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Couldn’t read the document. Try another file or enter figures manually."
+     }
+    },
+    "es-ES": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "No se pudo leer. Prueba otro archivo o introduce los importes."
+     }
+    },
+    "es-419": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "No se pudo leer. Prueba otro archivo o introduce los importes."
+     }
+    },
+    "fr-FR": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Lecture impossible. Essayez un autre fichier ou saisissez les montants."
+     }
+    },
+    "fr-CA": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Lecture impossible. Essayez un autre fichier ou saisissez les montants."
+     }
+    },
+    "de-DE": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Lesen nicht möglich. Andere Datei wählen oder Zahlen eingeben."
+     }
+    },
+    "it-IT": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Lettura non riuscita. Prova un altro file o inserisci i valori."
+     }
+    },
+    "pt-BR": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Falha na leitura. Escolha outro ficheiro ou introduza os valores."
+     }
+    },
+    "pt-PT": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Falha na leitura. Escolha outro ficheiro ou introduza os valores."
+     }
+    },
+    "nl-NL": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Lezen mislukt. Kies een ander bestand of voer bedragen in."
+     }
+    },
+    "pl-PL": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Błąd odczytu. Wybierz inny plik lub wpisz kwoty."
+     }
+    },
+    "sv-SE": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Kunde inte läsa. Välj en annan fil eller ange belopp."
+     }
+    },
+    "ja-JP": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "読み取りに失敗しました。別のファイルを選ぶか手入力してください。"
+     }
+    },
+    "hi-IN": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "पढ़ नहीं सके। दूसरी फ़ाइल चुनें या राशियाँ भरें।"
+     }
+    },
+    "ar": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "تعذرت القراءة. اختر ملفًا آخر أو أدخل الأرقام يدويًا."
+     }
+    },
+    "tr-TR": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Okunamadı. Başka bir dosya seçin veya elle girin."
+     }
+    },
+    "id-ID": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Gagal membaca. Pilih file lain atau masukkan angka."
+     }
+    },
+    "ko": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "읽지 못했습니다. 다른 파일을 선택하거나 직접 입력하세요."
+     }
+    },
+    "zh-Hans": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "无法读取，请选择其他文件或手动输入。"
+     }
+    },
+    "zh-Hant": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "無法讀取，請選擇其他檔案或手動輸入。"
+     }
+    }
+   }
+  },
+  "ocr_limit": {
+   "extractionState": "manual",
+   "localizations": {
+    "en": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Maximum 15 MB and 12 pages."
+     }
+    },
+    "en-GB": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Maximum 15 MB and 12 pages."
+     }
+    },
+    "en-US": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Maximum 15 MB and 12 pages."
+     }
+    },
+    "en-AU": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Maximum 15 MB and 12 pages."
+     }
+    },
+    "es-ES": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Máximo 15 MB y 12 páginas."
+     }
+    },
+    "es-419": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Máximo 15 MB y 12 páginas."
+     }
+    },
+    "fr-FR": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "15 Mo et 12 pages maximum."
+     }
+    },
+    "fr-CA": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "15 Mo et 12 pages maximum."
+     }
+    },
+    "de-DE": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Höchstens 15 MB und 12 Seiten."
+     }
+    },
+    "it-IT": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Massimo 15 MB e 12 pagine."
+     }
+    },
+    "pt-BR": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Máximo de 15 MB e 12 páginas."
+     }
+    },
+    "pt-PT": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Máximo de 15 MB e 12 páginas."
+     }
+    },
+    "nl-NL": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Maximaal 15 MB en 12 pagina’s."
+     }
+    },
+    "pl-PL": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Maksymalnie 15 MB i 12 stron."
+     }
+    },
+    "sv-SE": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Högst 15 MB och 12 sidor."
+     }
+    },
+    "ja-JP": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "最大15 MB、12ページ。"
+     }
+    },
+    "hi-IN": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "अधिकतम 15 MB और 12 पृष्ठ।"
+     }
+    },
+    "ar": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "الحد الأقصى ١٥ ميغابايت و١٢ صفحة."
+     }
+    },
+    "tr-TR": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "En fazla 15 MB ve 12 sayfa."
+     }
+    },
+    "id-ID": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Maksimum 15 MB dan 12 halaman."
+     }
+    },
+    "ko": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "최대 15MB, 12페이지입니다."
+     }
+    },
+    "zh-Hans": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "最多 15 MB，12 页。"
+     }
+    },
+    "zh-Hant": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "最多 15 MB，12 頁。"
+     }
+    }
+   }
+  },
+  "ocr_locked": {
+   "extractionState": "manual",
+   "localizations": {
+    "en": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Unlock the PDF before importing."
+     }
+    },
+    "en-GB": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Unlock the PDF before importing."
+     }
+    },
+    "en-US": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Unlock the PDF before importing."
+     }
+    },
+    "en-AU": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Unlock the PDF before importing."
+     }
+    },
+    "es-ES": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Desbloquea el PDF antes de importarlo."
+     }
+    },
+    "es-419": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Desbloquea el PDF antes de importarlo."
+     }
+    },
+    "fr-FR": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Déverrouillez le PDF avant l’importation."
+     }
+    },
+    "fr-CA": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Déverrouillez le PDF avant l’importation."
+     }
+    },
+    "de-DE": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "PDF vor dem Import entsperren."
+     }
+    },
+    "it-IT": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Sblocca il PDF prima di importarlo."
+     }
+    },
+    "pt-BR": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Desbloqueie o PDF antes de importar."
+     }
+    },
+    "pt-PT": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Desbloqueie o PDF antes de importar."
+     }
+    },
+    "nl-NL": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Ontgrendel de pdf voor het importeren."
+     }
+    },
+    "pl-PL": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Odblokuj PDF przed importem."
+     }
+    },
+    "sv-SE": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Lås upp PDF-filen före import."
+     }
+    },
+    "ja-JP": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "PDFのロックを解除してください。"
+     }
+    },
+    "hi-IN": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "पहले PDF का लॉक खोलें।"
+     }
+    },
+    "ar": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "افتح قفل ملف PDF قبل الاستيراد."
+     }
+    },
+    "tr-TR": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Önce PDF kilidini açın."
+     }
+    },
+    "id-ID": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Buka kunci PDF sebelum mengimpor."
+     }
+    },
+    "ko": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "먼저 PDF 잠금을 해제하세요."
+     }
+    },
+    "zh-Hans": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "请先解锁 PDF。"
+     }
+    },
+    "zh-Hant": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "請先解鎖 PDF。"
+     }
+    }
+   }
+  },
+  "ocr_privacy": {
+   "extractionState": "manual",
+   "localizations": {
+    "en": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Check the employer, period and currency. Only confirmed figures are saved. The document stays on this device."
+     }
+    },
+    "en-GB": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Check the employer, period and currency. Only confirmed figures are saved. The document stays on this device."
+     }
+    },
+    "en-US": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Check the employer, period and currency. Only confirmed figures are saved. The document stays on this device."
+     }
+    },
+    "en-AU": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Check the employer, period and currency. Only confirmed figures are saved. The document stays on this device."
+     }
+    },
+    "es-ES": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Comprueba la empresa, el periodo y la moneda. Solo se guardan cifras confirmadas. El documento se queda en el dispositivo."
+     }
+    },
+    "es-419": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Comprueba la empresa, el periodo y la moneda. Solo se guardan cifras confirmadas. El documento se queda en el dispositivo."
+     }
+    },
+    "fr-FR": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Vérifiez l’employeur, la période et la devise. Seuls les montants confirmés sont enregistrés. Le document reste sur cet appareil."
+     }
+    },
+    "fr-CA": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Vérifiez l’employeur, la période et la devise. Seuls les montants confirmés sont enregistrés. Le document reste sur cet appareil."
+     }
+    },
+    "de-DE": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Arbeitgeber, Zeitraum und Währung prüfen. Nur bestätigte Zahlen werden gespeichert. Das Dokument bleibt auf diesem Gerät."
+     }
+    },
+    "it-IT": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Verifica datore di lavoro, periodo e valuta. Si salvano solo valori confermati. Il documento resta sul dispositivo."
+     }
+    },
+    "pt-BR": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Confirme o empregador, o período e a moeda. Apenas os valores confirmados são guardados. O documento fica no dispositivo."
+     }
+    },
+    "pt-PT": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Confirme o empregador, o período e a moeda. Apenas os valores confirmados são guardados. O documento fica no dispositivo."
+     }
+    },
+    "nl-NL": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Controleer werkgever, periode en valuta. Alleen bevestigde bedragen worden bewaard. Het document blijft op dit apparaat."
+     }
+    },
+    "pl-PL": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Sprawdź pracodawcę, okres i walutę. Zapisywane są tylko potwierdzone kwoty. Dokument pozostaje na urządzeniu."
+     }
+    },
+    "sv-SE": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Kontrollera arbetsgivare, period och valuta. Endast bekräftade belopp sparas. Dokumentet stannar på enheten."
+     }
+    },
+    "ja-JP": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "勤務先、期間、通貨を確認してください。確定した数値のみ保存し、書類は端末内で処理します。"
+     }
+    },
+    "hi-IN": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "नियोक्ता, अवधि और मुद्रा जाँचें। केवल पुष्ट अंक सहेजे जाते हैं। दस्तावेज़ इसी डिवाइस पर रहता है।"
+     }
+    },
+    "ar": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "تحقق من جهة العمل والفترة والعملة. تحفظ الأرقام المؤكدة فقط ويبقى المستند على الجهاز."
+     }
+    },
+    "tr-TR": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "İşvereni, dönemi ve para birimini kontrol edin. Yalnızca onaylanan tutarlar kaydedilir. Belge cihazda kalır."
+     }
+    },
+    "id-ID": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Periksa pemberi kerja, periode, dan mata uang. Hanya angka yang dikonfirmasi yang disimpan. Dokumen tetap di perangkat ini."
+     }
+    },
+    "ko": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "고용주, 기간 및 통화를 확인하세요. 확정한 수치만 저장하며 문서는 기기에 남습니다."
+     }
+    },
+    "zh-Hans": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "请核对雇主、期间和币种。仅保存确认的数值，文件保留在设备上。"
+     }
+    },
+    "zh-Hant": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "請核對雇主、期間和幣別。僅儲存確認的數值，文件保留在裝置上。"
+     }
+    }
+   }
+  },
+  "ocr_uncertain": {
+   "extractionState": "manual",
+   "localizations": {
+    "en": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Uncertain amount. Enter manually."
+     }
+    },
+    "en-GB": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Uncertain amount. Enter manually."
+     }
+    },
+    "en-US": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Uncertain amount. Enter manually."
+     }
+    },
+    "en-AU": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Uncertain amount. Enter manually."
+     }
+    },
+    "es-ES": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Importe dudoso. Introdúcelo a mano."
+     }
+    },
+    "es-419": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Importe dudoso. Introdúcelo a mano."
+     }
+    },
+    "fr-FR": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Montant incertain. Saisissez-le manuellement."
+     }
+    },
+    "fr-CA": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Montant incertain. Saisissez-le manuellement."
+     }
+    },
+    "de-DE": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Unsicherer Betrag. Manuell eingeben."
+     }
+    },
+    "it-IT": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Valore incerto. Inseriscilo a mano."
+     }
+    },
+    "pt-BR": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Valor incerto. Introduza manualmente."
+     }
+    },
+    "pt-PT": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Valor incerto. Introduza manualmente."
+     }
+    },
+    "nl-NL": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Onzeker bedrag. Voer handmatig in."
+     }
+    },
+    "pl-PL": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Niepewna kwota. Wpisz ręcznie."
+     }
+    },
+    "sv-SE": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Osäkert belopp. Ange manuellt."
+     }
+    },
+    "ja-JP": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "不確かな金額です。手入力してください。"
+     }
+    },
+    "hi-IN": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "राशि अस्पष्ट है। खुद भरें।"
+     }
+    },
+    "ar": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "المبلغ غير واضح. أدخله يدويًا."
+     }
+    },
+    "tr-TR": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Tutar belirsiz. Elle girin."
+     }
+    },
+    "id-ID": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Angka tidak pasti. Masukkan manual."
+     }
+    },
+    "ko": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "불확실한 금액입니다. 직접 입력하세요."
+     }
+    },
+    "zh-Hans": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "金额不确定，请手动输入。"
+     }
+    },
+    "zh-Hant": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "金額不確定，請手動輸入。"
+     }
+    }
+   }
+  },
+  "outstanding": {
+   "extractionState": "manual",
+   "localizations": {
+    "en": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Open"
+     }
+    },
+    "en-GB": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Open"
+     }
+    },
+    "en-US": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Open"
+     }
+    },
+    "en-AU": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Open"
+     }
+    },
+    "es-ES": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Pendiente"
+     }
+    },
+    "es-419": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Pendiente"
+     }
+    },
+    "fr-FR": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "En attente"
+     }
+    },
+    "fr-CA": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "En attente"
+     }
+    },
+    "de-DE": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Offen"
+     }
+    },
+    "it-IT": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Aperto"
+     }
+    },
+    "pt-BR": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Em aberto"
+     }
+    },
+    "pt-PT": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Em aberto"
+     }
+    },
+    "nl-NL": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Open"
+     }
+    },
+    "pl-PL": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Otwarte"
+     }
+    },
+    "sv-SE": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Öppen"
+     }
+    },
+    "ja-JP": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "未解決"
+     }
+    },
+    "hi-IN": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "खुला"
+     }
+    },
+    "ar": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "مفتوح"
+     }
+    },
+    "tr-TR": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Açık"
+     }
+    },
+    "id-ID": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Terbuka"
+     }
+    },
+    "ko": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "미해결"
+     }
+    },
+    "zh-Hans": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "待处理"
+     }
+    },
+    "zh-Hant": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "待處理"
      }
     }
    }
@@ -14730,145 +16446,288 @@
     }
    }
   },
+  "page": {
+   "extractionState": "manual",
+   "localizations": {
+    "en": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Page"
+     }
+    },
+    "en-GB": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Page"
+     }
+    },
+    "en-US": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Page"
+     }
+    },
+    "en-AU": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Page"
+     }
+    },
+    "es-ES": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Página"
+     }
+    },
+    "es-419": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Página"
+     }
+    },
+    "fr-FR": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Page"
+     }
+    },
+    "fr-CA": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Page"
+     }
+    },
+    "de-DE": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Seite"
+     }
+    },
+    "it-IT": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Pagina"
+     }
+    },
+    "pt-BR": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Página"
+     }
+    },
+    "pt-PT": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Página"
+     }
+    },
+    "nl-NL": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Pagina"
+     }
+    },
+    "pl-PL": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Strona"
+     }
+    },
+    "sv-SE": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Sida"
+     }
+    },
+    "ja-JP": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "ページ"
+     }
+    },
+    "hi-IN": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "पृष्ठ"
+     }
+    },
+    "ar": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "صفحة"
+     }
+    },
+    "tr-TR": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Sayfa"
+     }
+    },
+    "id-ID": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Halaman"
+     }
+    },
+    "ko": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "페이지"
+     }
+    },
+    "zh-Hans": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "页"
+     }
+    },
+    "zh-Hant": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "頁"
+     }
+    }
+   }
+  },
   "paid_break": {
    "extractionState": "manual",
    "localizations": {
     "en": {
      "stringUnit": {
       "state": "translated",
-      "value": "This break is paid"
+      "value": "Paid break (min)"
      }
     },
     "en-GB": {
      "stringUnit": {
       "state": "translated",
-      "value": "This break is paid"
+      "value": "Paid break (min)"
      }
     },
     "en-US": {
      "stringUnit": {
       "state": "translated",
-      "value": "This break is paid"
+      "value": "Paid break (min)"
      }
     },
     "en-AU": {
      "stringUnit": {
       "state": "translated",
-      "value": "This break is paid"
+      "value": "Paid break (min)"
      }
     },
     "es-ES": {
      "stringUnit": {
       "state": "translated",
-      "value": "Este descanso es remunerado"
+      "value": "Descanso pagado (min)"
      }
     },
     "es-419": {
      "stringUnit": {
       "state": "translated",
-      "value": "Este descanso es remunerado"
+      "value": "Descanso pagado (min)"
      }
     },
     "fr-FR": {
      "stringUnit": {
       "state": "translated",
-      "value": "Cette pause est rémunérée"
+      "value": "Pause payée (min)"
      }
     },
     "fr-CA": {
      "stringUnit": {
       "state": "translated",
-      "value": "Cette pause est rémunérée"
+      "value": "Pause payée (min)"
      }
     },
     "de-DE": {
      "stringUnit": {
       "state": "translated",
-      "value": "Diese Pause ist bezahlt"
+      "value": "Bezahlte Pause (Min.)"
      }
     },
     "it-IT": {
      "stringUnit": {
       "state": "translated",
-      "value": "Questa pausa è retribuita"
+      "value": "Pausa retribuita (min)"
      }
     },
     "pt-BR": {
      "stringUnit": {
       "state": "translated",
-      "value": "Esta pausa é remunerada"
+      "value": "Pausa paga (min)"
      }
     },
     "pt-PT": {
      "stringUnit": {
       "state": "translated",
-      "value": "Esta pausa é remunerada"
+      "value": "Pausa paga (min)"
      }
     },
     "nl-NL": {
      "stringUnit": {
       "state": "translated",
-      "value": "Deze pauze is betaald"
+      "value": "Betaalde pauze (min)"
      }
     },
     "pl-PL": {
      "stringUnit": {
       "state": "translated",
-      "value": "Ta przerwa jest płatna"
+      "value": "Płatna przerwa (min)"
      }
     },
     "sv-SE": {
      "stringUnit": {
       "state": "translated",
-      "value": "Den här rasten är betald"
+      "value": "Betald rast (min)"
      }
     },
     "ja-JP": {
      "stringUnit": {
       "state": "translated",
-      "value": "この休憩は有給"
+      "value": "有給休憩（分）"
      }
     },
     "hi-IN": {
      "stringUnit": {
       "state": "translated",
-      "value": "इस ब्रेक का भुगतान किया जाता है"
+      "value": "सवेतन विराम (मिनट)"
      }
     },
     "ar": {
      "stringUnit": {
       "state": "translated",
-      "value": "هذه الفراغات مدفوعة"
+      "value": "استراحة مدفوعة (دقيقة)"
      }
     },
     "tr-TR": {
      "stringUnit": {
       "state": "translated",
-      "value": "Bu boşluk ödenir"
+      "value": "Ücretli mola (dk.)"
      }
     },
     "id-ID": {
      "stringUnit": {
       "state": "translated",
-      "value": "Perhentian ini dibayar"
+      "value": "Istirahat berbayar (menit)"
      }
     },
     "ko": {
      "stringUnit": {
       "state": "translated",
-      "value": "이 휴식은 지불됩니다."
+      "value": "유급 휴식(분)"
      }
     },
     "zh-Hans": {
      "stringUnit": {
       "state": "translated",
-      "value": "这个休息会付出代价"
+      "value": "带薪休息（分钟）"
      }
     },
     "zh-Hant": {
      "stringUnit": {
       "state": "translated",
-      "value": "這個休息會付出代價"
+      "value": "有薪休息（分鐘）"
      }
     }
    }
@@ -15731,6 +17590,149 @@
     }
    }
   },
+  "photos": {
+   "extractionState": "manual",
+   "localizations": {
+    "en": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Choose a photo"
+     }
+    },
+    "en-GB": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Choose a photo"
+     }
+    },
+    "en-US": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Choose a photo"
+     }
+    },
+    "en-AU": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Choose a photo"
+     }
+    },
+    "es-ES": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Elegir foto"
+     }
+    },
+    "es-419": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Elegir foto"
+     }
+    },
+    "fr-FR": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Choisir une photo"
+     }
+    },
+    "fr-CA": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Choisir une photo"
+     }
+    },
+    "de-DE": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Foto auswählen"
+     }
+    },
+    "it-IT": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Scegli una foto"
+     }
+    },
+    "pt-BR": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Escolher foto"
+     }
+    },
+    "pt-PT": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Escolher foto"
+     }
+    },
+    "nl-NL": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Foto kiezen"
+     }
+    },
+    "pl-PL": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Wybierz zdjęcie"
+     }
+    },
+    "sv-SE": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Välj bild"
+     }
+    },
+    "ja-JP": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "写真を選択"
+     }
+    },
+    "hi-IN": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "फ़ोटो चुनें"
+     }
+    },
+    "ar": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "اختيار صورة"
+     }
+    },
+    "tr-TR": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Fotoğraf seç"
+     }
+    },
+    "id-ID": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Pilih foto"
+     }
+    },
+    "ko": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "사진 선택"
+     }
+    },
+    "zh-Hans": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "选择照片"
+     }
+    },
+    "zh-Hant": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "選擇照片"
+     }
+    }
+   }
+  },
   "premium": {
    "extractionState": "manual",
    "localizations": {
@@ -16160,6 +18162,435 @@
     }
    }
   },
+  "queried": {
+   "extractionState": "manual",
+   "localizations": {
+    "en": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Asked payroll"
+     }
+    },
+    "en-GB": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Asked payroll"
+     }
+    },
+    "en-US": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Asked payroll"
+     }
+    },
+    "en-AU": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Asked payroll"
+     }
+    },
+    "es-ES": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Consultado con nóminas"
+     }
+    },
+    "es-419": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Consultado con nóminas"
+     }
+    },
+    "fr-FR": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Demande envoyée au service paie"
+     }
+    },
+    "fr-CA": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Demande envoyée au service paie"
+     }
+    },
+    "de-DE": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Nachgefragt"
+     }
+    },
+    "it-IT": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Richiesta inoltrata"
+     }
+    },
+    "pt-BR": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Consulta realizada"
+     }
+    },
+    "pt-PT": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Consulta realizada"
+     }
+    },
+    "nl-NL": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Nagevraagd"
+     }
+    },
+    "pl-PL": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Zapytano dział płac"
+     }
+    },
+    "sv-SE": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Lönefråga ställd"
+     }
+    },
+    "ja-JP": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "問い合わせ済み"
+     }
+    },
+    "hi-IN": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "पूछताछ की गई"
+     }
+    },
+    "ar": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "تم الاستفسار"
+     }
+    },
+    "tr-TR": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Bordro birimine soruldu"
+     }
+    },
+    "id-ID": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Sudah ditanyakan"
+     }
+    },
+    "ko": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "급여 담당자에게 문의함"
+     }
+    },
+    "zh-Hans": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "已询问薪资部门"
+     }
+    },
+    "zh-Hant": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "已詢問薪資部門"
+     }
+    }
+   }
+  },
+  "read_again": {
+   "extractionState": "manual",
+   "localizations": {
+    "en": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Read again"
+     }
+    },
+    "en-GB": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Read again"
+     }
+    },
+    "en-US": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Read again"
+     }
+    },
+    "en-AU": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Read again"
+     }
+    },
+    "es-ES": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Volver a leer"
+     }
+    },
+    "es-419": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Volver a leer"
+     }
+    },
+    "fr-FR": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Relire"
+     }
+    },
+    "fr-CA": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Relire"
+     }
+    },
+    "de-DE": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Erneut lesen"
+     }
+    },
+    "it-IT": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Rileggi"
+     }
+    },
+    "pt-BR": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Ler novamente"
+     }
+    },
+    "pt-PT": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Ler novamente"
+     }
+    },
+    "nl-NL": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Opnieuw lezen"
+     }
+    },
+    "pl-PL": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Odczytaj ponownie"
+     }
+    },
+    "sv-SE": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Läs igen"
+     }
+    },
+    "ja-JP": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "再読み取り"
+     }
+    },
+    "hi-IN": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "फिर पढ़ें"
+     }
+    },
+    "ar": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "إعادة القراءة"
+     }
+    },
+    "tr-TR": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Tekrar oku"
+     }
+    },
+    "id-ID": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Baca lagi"
+     }
+    },
+    "ko": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "다시 읽기"
+     }
+    },
+    "zh-Hans": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "重新识别"
+     }
+    },
+    "zh-Hant": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "重新辨識"
+     }
+    }
+   }
+  },
+  "reading_document": {
+   "extractionState": "manual",
+   "localizations": {
+    "en": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Reading payslip…"
+     }
+    },
+    "en-GB": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Reading payslip…"
+     }
+    },
+    "en-US": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Reading payslip…"
+     }
+    },
+    "en-AU": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Reading payslip…"
+     }
+    },
+    "es-ES": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Leyendo nómina…"
+     }
+    },
+    "es-419": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Leyendo nómina…"
+     }
+    },
+    "fr-FR": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Lecture du bulletin…"
+     }
+    },
+    "fr-CA": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Lecture du bulletin…"
+     }
+    },
+    "de-DE": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Abrechnung wird gelesen…"
+     }
+    },
+    "it-IT": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Lettura in corso…"
+     }
+    },
+    "pt-BR": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Lendo…"
+     }
+    },
+    "pt-PT": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "A ler…"
+     }
+    },
+    "nl-NL": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Loonstrook lezen…"
+     }
+    },
+    "pl-PL": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Odczytywanie…"
+     }
+    },
+    "sv-SE": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Läser lönebesked…"
+     }
+    },
+    "ja-JP": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "読み取り中…"
+     }
+    },
+    "hi-IN": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "पढ़ रहे हैं…"
+     }
+    },
+    "ar": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "جارٍ قراءة القسيمة…"
+     }
+    },
+    "tr-TR": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Okunuyor…"
+     }
+    },
+    "id-ID": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Membaca slip…"
+     }
+    },
+    "ko": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "읽는 중…"
+     }
+    },
+    "zh-Hans": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "正在读取…"
+     }
+    },
+    "zh-Hant": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "正在讀取…"
+     }
+    }
+   }
+  },
   "regular_hours": {
    "extractionState": "manual",
    "localizations": {
@@ -16442,6 +18873,578 @@
      "stringUnit": {
       "state": "translated",
       "value": "轉換提醒"
+     }
+    }
+   }
+  },
+  "remove_document": {
+   "extractionState": "manual",
+   "localizations": {
+    "en": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Remove document and copied figures"
+     }
+    },
+    "en-GB": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Remove document and copied figures"
+     }
+    },
+    "en-US": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Remove document and copied figures"
+     }
+    },
+    "en-AU": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Remove document and copied figures"
+     }
+    },
+    "es-ES": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Quitar documento y cifras copiadas"
+     }
+    },
+    "es-419": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Quitar documento y cifras copiadas"
+     }
+    },
+    "fr-FR": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Retirer le document et les montants copiés"
+     }
+    },
+    "fr-CA": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Retirer le document et les montants copiés"
+     }
+    },
+    "de-DE": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Dokument und übernommene Zahlen entfernen"
+     }
+    },
+    "it-IT": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Rimuovi documento e valori copiati"
+     }
+    },
+    "pt-BR": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Remover documento e valores copiados"
+     }
+    },
+    "pt-PT": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Remover documento e valores copiados"
+     }
+    },
+    "nl-NL": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Document en gekopieerde waarden verwijderen"
+     }
+    },
+    "pl-PL": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Usuń dokument i skopiowane liczby"
+     }
+    },
+    "sv-SE": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Ta bort dokument och kopierade belopp"
+     }
+    },
+    "ja-JP": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "書類とコピーした数値を削除"
+     }
+    },
+    "hi-IN": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "दस्तावेज़ और कॉपी किए अंक हटाएँ"
+     }
+    },
+    "ar": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "إزالة المستند والأرقام المنسوخة"
+     }
+    },
+    "tr-TR": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Belgeyi ve kopyalanan değerleri kaldır"
+     }
+    },
+    "id-ID": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Hapus dokumen dan angka yang disalin"
+     }
+    },
+    "ko": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "문서 및 복사한 값 제거"
+     }
+    },
+    "zh-Hans": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "移除文件和复制的数值"
+     }
+    },
+    "zh-Hant": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "移除文件及複製的數值"
+     }
+    }
+   }
+  },
+  "replace_value": {
+   "extractionState": "manual",
+   "localizations": {
+    "en": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Replace this figure?"
+     }
+    },
+    "en-GB": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Replace this figure?"
+     }
+    },
+    "en-US": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Replace this figure?"
+     }
+    },
+    "en-AU": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Replace this figure?"
+     }
+    },
+    "es-ES": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "¿Sustituir este importe?"
+     }
+    },
+    "es-419": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "¿Sustituir este importe?"
+     }
+    },
+    "fr-FR": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Remplacer ce montant ?"
+     }
+    },
+    "fr-CA": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Remplacer ce montant ?"
+     }
+    },
+    "de-DE": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Betrag ersetzen?"
+     }
+    },
+    "it-IT": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Sostituire il valore?"
+     }
+    },
+    "pt-BR": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Substituir o valor?"
+     }
+    },
+    "pt-PT": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Substituir o valor?"
+     }
+    },
+    "nl-NL": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Bedrag vervangen?"
+     }
+    },
+    "pl-PL": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Zastąpić wartość?"
+     }
+    },
+    "sv-SE": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Ersätt beloppet?"
+     }
+    },
+    "ja-JP": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "この値を置き換えますか？"
+     }
+    },
+    "hi-IN": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "यह राशि बदलें?"
+     }
+    },
+    "ar": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "استبدال هذا المبلغ؟"
+     }
+    },
+    "tr-TR": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Bu değer değiştirilsin mi?"
+     }
+    },
+    "id-ID": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Ganti angka ini?"
+     }
+    },
+    "ko": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "이 값을 바꿀까요?"
+     }
+    },
+    "zh-Hans": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "替换此数值？"
+     }
+    },
+    "zh-Hant": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "取代此數值？"
+     }
+    }
+   }
+  },
+  "replace_values": {
+   "extractionState": "manual",
+   "localizations": {
+    "en": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Replace the document and clear all figures?"
+     }
+    },
+    "en-GB": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Replace the document and clear all figures?"
+     }
+    },
+    "en-US": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Replace the document and clear all figures?"
+     }
+    },
+    "en-AU": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Replace the document and clear all figures?"
+     }
+    },
+    "es-ES": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "¿Sustituir el documento y borrar todos los importes?"
+     }
+    },
+    "es-419": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "¿Sustituir el documento y borrar todos los importes?"
+     }
+    },
+    "fr-FR": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Remplacer le document et effacer tous les montants ?"
+     }
+    },
+    "fr-CA": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Remplacer le document et effacer tous les montants ?"
+     }
+    },
+    "de-DE": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Dokument ersetzen und alle Zahlen löschen?"
+     }
+    },
+    "it-IT": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Sostituire il documento e cancellare tutti i valori?"
+     }
+    },
+    "pt-BR": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Substituir o documento e apagar todos os valores?"
+     }
+    },
+    "pt-PT": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Substituir o documento e apagar todos os valores?"
+     }
+    },
+    "nl-NL": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Document vervangen en alle waarden wissen?"
+     }
+    },
+    "pl-PL": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Zastąpić dokument i usunąć wszystkie wartości?"
+     }
+    },
+    "sv-SE": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Ersätt dokumentet och radera alla belopp?"
+     }
+    },
+    "ja-JP": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "書類を置き換えてすべての値を消去しますか？"
+     }
+    },
+    "hi-IN": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "दस्तावेज़ बदलकर सभी अंक हटाएँ?"
+     }
+    },
+    "ar": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "استبدال المستند ومسح جميع الأرقام؟"
+     }
+    },
+    "tr-TR": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Belge değiştirilsin ve tüm değerler silinsin mi?"
+     }
+    },
+    "id-ID": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Ganti dokumen dan hapus semua angka?"
+     }
+    },
+    "ko": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "문서를 교체하고 모든 값을 지울까요?"
+     }
+    },
+    "zh-Hans": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "替换文件并清空所有数值？"
+     }
+    },
+    "zh-Hant": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "取代文件並清除所有數值？"
+     }
+    }
+   }
+  },
+  "resolved": {
+   "extractionState": "manual",
+   "localizations": {
+    "en": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Resolved"
+     }
+    },
+    "en-GB": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Resolved"
+     }
+    },
+    "en-US": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Resolved"
+     }
+    },
+    "en-AU": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Resolved"
+     }
+    },
+    "es-ES": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Resuelto"
+     }
+    },
+    "es-419": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Resuelto"
+     }
+    },
+    "fr-FR": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Résolu"
+     }
+    },
+    "fr-CA": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Résolu"
+     }
+    },
+    "de-DE": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Geklärt"
+     }
+    },
+    "it-IT": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Risolto"
+     }
+    },
+    "pt-BR": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Resolvido"
+     }
+    },
+    "pt-PT": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Resolvido"
+     }
+    },
+    "nl-NL": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Opgelost"
+     }
+    },
+    "pl-PL": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Wyjaśnione"
+     }
+    },
+    "sv-SE": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Löst"
+     }
+    },
+    "ja-JP": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "解決済み"
+     }
+    },
+    "hi-IN": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "हल हुआ"
+     }
+    },
+    "ar": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "تم الحل"
+     }
+    },
+    "tr-TR": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Çözüldü"
+     }
+    },
+    "id-ID": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Selesai"
+     }
+    },
+    "ko": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "해결됨"
+     }
+    },
+    "zh-Hans": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "已解决"
+     }
+    },
+    "zh-Hant": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "已解決"
      }
     }
    }
@@ -17161,6 +20164,149 @@
     }
    }
   },
+  "review_draft_slip": {
+   "extractionState": "manual",
+   "localizations": {
+    "en": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Check the figures"
+     }
+    },
+    "en-GB": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Check the figures"
+     }
+    },
+    "en-US": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Check the figures"
+     }
+    },
+    "en-AU": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Check the figures"
+     }
+    },
+    "es-ES": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Revisar importes"
+     }
+    },
+    "es-419": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Revisar importes"
+     }
+    },
+    "fr-FR": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Vérifier les montants"
+     }
+    },
+    "fr-CA": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Vérifier les montants"
+     }
+    },
+    "de-DE": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Beträge prüfen"
+     }
+    },
+    "it-IT": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Verifica gli importi"
+     }
+    },
+    "pt-BR": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Verificar valores"
+     }
+    },
+    "pt-PT": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Verificar valores"
+     }
+    },
+    "nl-NL": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Bedragen controleren"
+     }
+    },
+    "pl-PL": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Sprawdź kwoty"
+     }
+    },
+    "sv-SE": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Kontrollera beloppen"
+     }
+    },
+    "ja-JP": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "金額の確認"
+     }
+    },
+    "hi-IN": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "राशियाँ जाँचें"
+     }
+    },
+    "ar": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "مراجعة المبالغ"
+     }
+    },
+    "tr-TR": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Tutarları kontrol et"
+     }
+    },
+    "id-ID": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Periksa nominal"
+     }
+    },
+    "ko": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "금액 확인"
+     }
+    },
+    "zh-Hans": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "核对金额"
+     }
+    },
+    "zh-Hant": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "核對金額"
+     }
+    }
+   }
+  },
   "review_guidance": {
    "extractionState": "manual",
    "localizations": {
@@ -17300,6 +20446,292 @@
      "stringUnit": {
       "state": "translated",
       "value": "一個差異是審查記錄的理由,而不是低薪或錯誤的證據。"
+     }
+    }
+   }
+  },
+  "review_status": {
+   "extractionState": "manual",
+   "localizations": {
+    "en": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Review status"
+     }
+    },
+    "en-GB": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Review status"
+     }
+    },
+    "en-US": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Review status"
+     }
+    },
+    "en-AU": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Review status"
+     }
+    },
+    "es-ES": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Estado de revisión"
+     }
+    },
+    "es-419": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Estado de revisión"
+     }
+    },
+    "fr-FR": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Suivi"
+     }
+    },
+    "fr-CA": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Suivi"
+     }
+    },
+    "de-DE": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Prüfstatus"
+     }
+    },
+    "it-IT": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Stato della verifica"
+     }
+    },
+    "pt-BR": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Estado da revisão"
+     }
+    },
+    "pt-PT": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Estado da revisão"
+     }
+    },
+    "nl-NL": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Controlestatus"
+     }
+    },
+    "pl-PL": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Stan weryfikacji"
+     }
+    },
+    "sv-SE": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Granskningsstatus"
+     }
+    },
+    "ja-JP": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "確認状況"
+     }
+    },
+    "hi-IN": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "जाँच की स्थिति"
+     }
+    },
+    "ar": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "حالة المراجعة"
+     }
+    },
+    "tr-TR": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "İnceleme durumu"
+     }
+    },
+    "id-ID": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Status peninjauan"
+     }
+    },
+    "ko": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "검토 상태"
+     }
+    },
+    "zh-Hans": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "核对状态"
+     }
+    },
+    "zh-Hant": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "核對狀態"
+     }
+    }
+   }
+  },
+  "rotate": {
+   "extractionState": "manual",
+   "localizations": {
+    "en": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Rotate"
+     }
+    },
+    "en-GB": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Rotate"
+     }
+    },
+    "en-US": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Rotate"
+     }
+    },
+    "en-AU": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Rotate"
+     }
+    },
+    "es-ES": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Girar"
+     }
+    },
+    "es-419": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Girar"
+     }
+    },
+    "fr-FR": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Pivoter"
+     }
+    },
+    "fr-CA": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Pivoter"
+     }
+    },
+    "de-DE": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Drehen"
+     }
+    },
+    "it-IT": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Ruota"
+     }
+    },
+    "pt-BR": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Girar"
+     }
+    },
+    "pt-PT": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Rodar"
+     }
+    },
+    "nl-NL": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Draaien"
+     }
+    },
+    "pl-PL": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Obróć"
+     }
+    },
+    "sv-SE": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Rotera"
+     }
+    },
+    "ja-JP": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "回転"
+     }
+    },
+    "hi-IN": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "घुमाएँ"
+     }
+    },
+    "ar": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "تدوير"
+     }
+    },
+    "tr-TR": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Döndür"
+     }
+    },
+    "id-ID": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Putar"
+     }
+    },
+    "ko": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "회전"
+     }
+    },
+    "zh-Hans": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "旋转"
+     }
+    },
+    "zh-Hant": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "旋轉"
      }
     }
    }
@@ -19020,6 +22452,149 @@
     }
    }
   },
+  "scan": {
+   "extractionState": "manual",
+   "localizations": {
+    "en": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Scan payslip"
+     }
+    },
+    "en-GB": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Scan payslip"
+     }
+    },
+    "en-US": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Scan payslip"
+     }
+    },
+    "en-AU": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Scan payslip"
+     }
+    },
+    "es-ES": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Escanear nómina"
+     }
+    },
+    "es-419": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Escanear nómina"
+     }
+    },
+    "fr-FR": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Scanner le bulletin"
+     }
+    },
+    "fr-CA": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Scanner le bulletin"
+     }
+    },
+    "de-DE": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Abrechnung scannen"
+     }
+    },
+    "it-IT": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Scansiona busta paga"
+     }
+    },
+    "pt-BR": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Digitalizar contracheque"
+     }
+    },
+    "pt-PT": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Digitalizar recibo"
+     }
+    },
+    "nl-NL": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Loonstrook scannen"
+     }
+    },
+    "pl-PL": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Skanuj pasek płacowy"
+     }
+    },
+    "sv-SE": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Skanna lönebesked"
+     }
+    },
+    "ja-JP": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "給与明細をスキャン"
+     }
+    },
+    "hi-IN": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "वेतन पर्ची स्कैन करें"
+     }
+    },
+    "ar": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "مسح قسيمة الراتب"
+     }
+    },
+    "tr-TR": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Bordroyu tara"
+     }
+    },
+    "id-ID": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Pindai slip gaji"
+     }
+    },
+    "ko": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "급여 명세서 스캔"
+     }
+    },
+    "zh-Hans": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "扫描工资单"
+     }
+    },
+    "zh-Hant": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "掃描薪資單"
+     }
+    }
+   }
+  },
   "scheduled": {
    "extractionState": "manual",
    "localizations": {
@@ -19884,139 +23459,139 @@
     "en": {
      "stringUnit": {
       "state": "translated",
-      "value": "Shift start with UTC offset"
+      "value": "Shift start"
      }
     },
     "en-GB": {
      "stringUnit": {
       "state": "translated",
-      "value": "Shift start with UTC offset"
+      "value": "Shift start"
      }
     },
     "en-US": {
      "stringUnit": {
       "state": "translated",
-      "value": "Shift start with UTC offset"
+      "value": "Shift start"
      }
     },
     "en-AU": {
      "stringUnit": {
       "state": "translated",
-      "value": "Shift start with UTC offset"
+      "value": "Shift start"
      }
     },
     "es-ES": {
      "stringUnit": {
       "state": "translated",
-      "value": "Inicio del turno con desfase UTC"
+      "value": "Inicio del turno"
      }
     },
     "es-419": {
      "stringUnit": {
       "state": "translated",
-      "value": "Inicio del turno con desfase UTC"
+      "value": "Inicio del turno"
      }
     },
     "fr-FR": {
      "stringUnit": {
       "state": "translated",
-      "value": "Début du poste avec décalage UTC"
+      "value": "Début du service"
      }
     },
     "fr-CA": {
      "stringUnit": {
       "state": "translated",
-      "value": "Début du poste avec décalage UTC"
+      "value": "Début du service"
      }
     },
     "de-DE": {
      "stringUnit": {
       "state": "translated",
-      "value": "Schichtbeginn mit UTC-Abweichung"
+      "value": "Schichtbeginn"
      }
     },
     "it-IT": {
      "stringUnit": {
       "state": "translated",
-      "value": "Inizio turno con scostamento UTC"
+      "value": "Inizio turno"
      }
     },
     "pt-BR": {
      "stringUnit": {
       "state": "translated",
-      "value": "Início do turno com deslocamento UTC"
+      "value": "Início do turno"
      }
     },
     "pt-PT": {
      "stringUnit": {
       "state": "translated",
-      "value": "Início do turno com desvio UTC"
+      "value": "Início do turno"
      }
     },
     "nl-NL": {
      "stringUnit": {
       "state": "translated",
-      "value": "Begin dienst met UTC-offset"
+      "value": "Begin dienst"
      }
     },
     "pl-PL": {
      "stringUnit": {
       "state": "translated",
-      "value": "Początek zmiany z przesunięciem UTC"
+      "value": "Początek zmiany"
      }
     },
     "sv-SE": {
      "stringUnit": {
       "state": "translated",
-      "value": "Passets början med UTC-förskjutning"
+      "value": "Passets början"
      }
     },
     "ja-JP": {
      "stringUnit": {
       "state": "translated",
-      "value": "シフト開始日時・UTCオフセット付き"
+      "value": "勤務開始"
      }
     },
     "hi-IN": {
      "stringUnit": {
       "state": "translated",
-      "value": "स्विफ्ट UTC offset के साथ शुरू होता है"
+      "value": "शिफ़्ट शुरू"
      }
     },
     "ar": {
      "stringUnit": {
       "state": "translated",
-      "value": "بدء التغيير مع UTC offset"
+      "value": "بدء المناوبة"
      }
     },
     "tr-TR": {
      "stringUnit": {
       "state": "translated",
-      "value": "Shift UTC offset ile başlar"
+      "value": "Vardiya başlangıcı"
      }
     },
     "id-ID": {
      "stringUnit": {
       "state": "translated",
-      "value": "Pertukaran dimulai dengan offset UTC"
+      "value": "Awal sif"
      }
     },
     "ko": {
      "stringUnit": {
       "state": "translated",
-      "value": "Shift 시작 UTC offset"
+      "value": "근무 시작"
      }
     },
     "zh-Hans": {
      "stringUnit": {
       "state": "translated",
-      "value": "转换以 UTC 折扣开始"
+      "value": "上班时间"
      }
     },
     "zh-Hant": {
      "stringUnit": {
       "state": "translated",
-      "value": "轉換以 UTC 折扣開始"
+      "value": "上班時間"
      }
     }
    }
@@ -20736,6 +24311,149 @@
     }
    }
   },
+  "top_edge": {
+   "extractionState": "manual",
+   "localizations": {
+    "en": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Top edge"
+     }
+    },
+    "en-GB": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Top edge"
+     }
+    },
+    "en-US": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Top edge"
+     }
+    },
+    "en-AU": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Top edge"
+     }
+    },
+    "es-ES": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Borde superior"
+     }
+    },
+    "es-419": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Borde superior"
+     }
+    },
+    "fr-FR": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Bord supérieur"
+     }
+    },
+    "fr-CA": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Bord supérieur"
+     }
+    },
+    "de-DE": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Oberkante"
+     }
+    },
+    "it-IT": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Bordo superiore"
+     }
+    },
+    "pt-BR": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Margem superior"
+     }
+    },
+    "pt-PT": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Margem superior"
+     }
+    },
+    "nl-NL": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Bovenkant"
+     }
+    },
+    "pl-PL": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Górna krawędź"
+     }
+    },
+    "sv-SE": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Överkant"
+     }
+    },
+    "ja-JP": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "上端"
+     }
+    },
+    "hi-IN": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "ऊपरी किनारा"
+     }
+    },
+    "ar": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "الحافة العليا"
+     }
+    },
+    "tr-TR": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Üst kenar"
+     }
+    },
+    "id-ID": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Tepi atas"
+     }
+    },
+    "ko": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "위쪽"
+     }
+    },
+    "zh-Hans": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "上边缘"
+     }
+    },
+    "zh-Hant": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "上邊緣"
+     }
+    }
+   }
+  },
   "unconfirmed_shift": {
    "extractionState": "manual",
    "localizations": {
@@ -21308,6 +25026,149 @@
     }
    }
   },
+  "use_value": {
+   "extractionState": "manual",
+   "localizations": {
+    "en": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Use"
+     }
+    },
+    "en-GB": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Use"
+     }
+    },
+    "en-US": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Use"
+     }
+    },
+    "en-AU": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Use"
+     }
+    },
+    "es-ES": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Usar"
+     }
+    },
+    "es-419": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Usar"
+     }
+    },
+    "fr-FR": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Utiliser"
+     }
+    },
+    "fr-CA": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Utiliser"
+     }
+    },
+    "de-DE": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Übernehmen"
+     }
+    },
+    "it-IT": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Usa"
+     }
+    },
+    "pt-BR": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Usar"
+     }
+    },
+    "pt-PT": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Usar"
+     }
+    },
+    "nl-NL": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Gebruiken"
+     }
+    },
+    "pl-PL": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Użyj"
+     }
+    },
+    "sv-SE": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Använd"
+     }
+    },
+    "ja-JP": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "使用"
+     }
+    },
+    "hi-IN": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "उपयोग करें"
+     }
+    },
+    "ar": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "استخدام"
+     }
+    },
+    "tr-TR": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Kullan"
+     }
+    },
+    "id-ID": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Gunakan"
+     }
+    },
+    "ko": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "사용"
+     }
+    },
+    "zh-Hans": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "使用"
+     }
+    },
+    "zh-Hant": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "使用"
+     }
+    }
+   }
+  },
   "version": {
    "extractionState": "manual",
    "localizations": {
@@ -21743,139 +25604,139 @@
     "en": {
      "stringUnit": {
       "state": "translated",
-      "value": "Navigation opened"
+      "value": "Open screen"
      }
     },
     "en-GB": {
      "stringUnit": {
       "state": "translated",
-      "value": "Navigation opened"
+      "value": "Open screen"
      }
     },
     "en-US": {
      "stringUnit": {
       "state": "translated",
-      "value": "Navigation opened"
+      "value": "Open screen"
      }
     },
     "en-AU": {
      "stringUnit": {
       "state": "translated",
-      "value": "Navigation opened"
+      "value": "Open screen"
      }
     },
     "es-ES": {
      "stringUnit": {
       "state": "translated",
-      "value": "Pantalla abierta"
+      "value": "Abrir pantalla"
      }
     },
     "es-419": {
      "stringUnit": {
       "state": "translated",
-      "value": "Pantalla abierta"
+      "value": "Abrir pantalla"
      }
     },
     "fr-FR": {
      "stringUnit": {
       "state": "translated",
-      "value": "Écran ouvert"
+      "value": "Ouvrir l’écran"
      }
     },
     "fr-CA": {
      "stringUnit": {
       "state": "translated",
-      "value": "Écran ouvert"
+      "value": "Ouvrir l’écran"
      }
     },
     "de-DE": {
      "stringUnit": {
       "state": "translated",
-      "value": "Ansicht geöffnet"
+      "value": "Ansicht öffnen"
      }
     },
     "it-IT": {
      "stringUnit": {
       "state": "translated",
-      "value": "Schermata aperta"
+      "value": "Apri schermata"
      }
     },
     "pt-BR": {
      "stringUnit": {
       "state": "translated",
-      "value": "Tela aberta"
+      "value": "Abrir tela"
      }
     },
     "pt-PT": {
      "stringUnit": {
       "state": "translated",
-      "value": "Ecrã aberto"
+      "value": "Abrir ecrã"
      }
     },
     "nl-NL": {
      "stringUnit": {
       "state": "translated",
-      "value": "Scherm geopend"
+      "value": "Scherm openen"
      }
     },
     "pl-PL": {
      "stringUnit": {
       "state": "translated",
-      "value": "Otwarto ekran"
+      "value": "Otwórz ekran"
      }
     },
     "sv-SE": {
      "stringUnit": {
       "state": "translated",
-      "value": "Vyn öppnades"
+      "value": "Öppna vy"
      }
     },
     "ja-JP": {
      "stringUnit": {
       "state": "translated",
-      "value": "画面を開きました"
+      "value": "画面を開く"
      }
     },
     "hi-IN": {
      "stringUnit": {
       "state": "translated",
-      "value": "खुलने के लिए नाविगेशन"
+      "value": "स्क्रीन खोलें"
      }
     },
     "ar": {
      "stringUnit": {
       "state": "translated",
-      "value": "الملاحة مفتوحة"
+      "value": "فتح الشاشة"
      }
     },
     "tr-TR": {
      "stringUnit": {
       "state": "translated",
-      "value": "Navigasyon açıldı"
+      "value": "Ekranı aç"
      }
     },
     "id-ID": {
      "stringUnit": {
       "state": "translated",
-      "value": "Navigasi terbuka"
+      "value": "Buka layar"
      }
     },
     "ko": {
      "stringUnit": {
       "state": "translated",
-      "value": "항해가 열렸다"
+      "value": "화면 열기"
      }
     },
     "zh-Hans": {
      "stringUnit": {
       "state": "translated",
-      "value": "航行开放"
+      "value": "打开页面"
      }
     },
     "zh-Hant": {
      "stringUnit": {
       "state": "translated",
-      "value": "航行開放"
+      "value": "開啟畫面"
      }
     }
    }
@@ -22591,6 +26452,292 @@
      "stringUnit": {
       "state": "translated",
       "value": "工作時間"
+     }
+    }
+   }
+  },
+  "ytd_excluded": {
+   "extractionState": "manual",
+   "localizations": {
+    "en": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Cumulative or unclear rows excluded."
+     }
+    },
+    "en-GB": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Cumulative or unclear rows excluded."
+     }
+    },
+    "en-US": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Cumulative or unclear rows excluded."
+     }
+    },
+    "en-AU": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Cumulative or unclear rows excluded."
+     }
+    },
+    "es-ES": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Se excluyen filas acumuladas o ambiguas."
+     }
+    },
+    "es-419": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Se excluyen filas acumuladas o ambiguas."
+     }
+    },
+    "fr-FR": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Lignes cumulées ou ambiguës exclues."
+     }
+    },
+    "fr-CA": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Lignes cumulées ou ambiguës exclues."
+     }
+    },
+    "de-DE": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Kumulierte oder unklare Zeilen ausgeschlossen."
+     }
+    },
+    "it-IT": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Righe cumulative o ambigue escluse."
+     }
+    },
+    "pt-BR": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Linhas acumuladas ou ambíguas excluídas."
+     }
+    },
+    "pt-PT": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Linhas acumuladas ou ambíguas excluídas."
+     }
+    },
+    "nl-NL": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Cumulatieve of onduidelijke regels overgeslagen."
+     }
+    },
+    "pl-PL": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Pominięto niejasne i narastające kwoty."
+     }
+    },
+    "sv-SE": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Ackumulerade eller oklara rader utelämnas."
+     }
+    },
+    "ja-JP": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "累計や不明な行を除外しました。"
+     }
+    },
+    "hi-IN": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "संचयी या अस्पष्ट पंक्तियाँ छोड़ी गईं।"
+     }
+    },
+    "ar": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "تم استبعاد البنود التراكمية أو غير الواضحة."
+     }
+    },
+    "tr-TR": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Birikimli veya belirsiz satırlar hariç tutuldu."
+     }
+    },
+    "id-ID": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Baris kumulatif atau tidak jelas dikecualikan."
+     }
+    },
+    "ko": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "누계 또는 불명확한 항목을 제외했습니다."
+     }
+    },
+    "zh-Hans": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "已排除累计或不明确的项目。"
+     }
+    },
+    "zh-Hant": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "已排除累計或不明確的項目。"
+     }
+    }
+   }
+  },
+  "zoom": {
+   "extractionState": "manual",
+   "localizations": {
+    "en": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Zoom"
+     }
+    },
+    "en-GB": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Zoom"
+     }
+    },
+    "en-US": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Zoom"
+     }
+    },
+    "en-AU": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Zoom"
+     }
+    },
+    "es-ES": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Zoom"
+     }
+    },
+    "es-419": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Zoom"
+     }
+    },
+    "fr-FR": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Zoom"
+     }
+    },
+    "fr-CA": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Zoom"
+     }
+    },
+    "de-DE": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Zoom"
+     }
+    },
+    "it-IT": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Zoom"
+     }
+    },
+    "pt-BR": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Zoom"
+     }
+    },
+    "pt-PT": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Zoom"
+     }
+    },
+    "nl-NL": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Zoom"
+     }
+    },
+    "pl-PL": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Powiększenie"
+     }
+    },
+    "sv-SE": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Zooma"
+     }
+    },
+    "ja-JP": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "拡大"
+     }
+    },
+    "hi-IN": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "ज़ूम"
+     }
+    },
+    "ar": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "تكبير"
+     }
+    },
+    "tr-TR": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Yakınlaştır"
+     }
+    },
+    "id-ID": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Perbesar"
+     }
+    },
+    "ko": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "확대"
+     }
+    },
+    "zh-Hans": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "缩放"
+     }
+    },
+    "zh-Hant": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "縮放"
      }
     }
    }

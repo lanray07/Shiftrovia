@@ -36,6 +36,40 @@ final class Journey: XCTestCase {
         shot.lifetime = .keepAlways
         add(shot)
     }
+    func testPDFReview() {
+        continueAfterFailure = false
+        let app = XCUIApplication()
+        app.launchArguments = ["-fictionalPayroll","-capture","payslips","-AppleLanguages","(en-GB)","-AppleLocale","en_GB","-language","en-GB"]
+        app.launch()
+        let review = app.buttons["previewDocument"]
+        XCTAssertTrue(review.waitForExistence(timeout:30))
+        let use = app.buttons["use-gross"]
+        for _ in 0..<6 {
+            if use.isHittable { break }
+            app.swipeUp(velocity:.slow)
+        }
+        XCTAssertTrue(use.label.contains("1,790.00"),use.label)
+        use.tap()
+        let gross = app.textFields["gross"]
+        for _ in 0..<8 {
+            if gross.isHittable { break }
+            app.swipeUp(velocity:.slow)
+        }
+        XCTAssertEqual(gross.value as? String,"1790")
+        let save = app.buttons["saveComparison"]
+        for _ in 0..<4 {
+            if save.isHittable { break }
+            app.swipeUp(velocity:.slow)
+        }
+        XCTAssertFalse(save.isEnabled)
+        let toggle = app.switches["confirm"].firstMatch
+        toggle.coordinate(withNormalizedOffset:CGVector(dx:0.92,dy:0.5)).tap()
+        XCTAssertTrue(save.isEnabled)
+        save.tap()
+        let delta = app.staticTexts["grossDelta"]
+        XCTAssertTrue(delta.waitForExistence(timeout:12))
+        XCTAssertTrue(delta.label.contains("60.00"))
+    }
     func testLaunch() {
         let app = XCUIApplication()
         app.launchArguments = ["-AppleLanguages","(en-GB)","-AppleLocale","en_GB","-language","en-GB"]

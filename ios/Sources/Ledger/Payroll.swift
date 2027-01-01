@@ -174,7 +174,17 @@ private extension Dictionary {
     }
 }
 
+struct SourceReference: Codable, Equatable {
+    let page: Int
+    let confidence: Float?
+}
+enum ReviewState: String, Codable, CaseIterable {
+    case outstanding, queried, resolved
+}
 struct Snapshot: Codable, Identifiable {
+    let sources: [Field:SourceReference]?
+    let reviewState: ReviewState?
+    let parentID: UUID?
     let id: UUID
     let date: Date
     let version: Int
@@ -187,13 +197,21 @@ struct Snapshot: Codable, Identifiable {
     let status: String
     let notes: String
 
-    init(_ e: Estimate, slip: Period, actual: Values, confirmed: Bool, notes: String = "", history: [Snapshot] = []) throws {
+    init(_ e: Estimate, slip: Period, actual: Values, confirmed: Bool, notes: String = "", history: [Snapshot] = [], sources: [Field:SourceReference] = [:], state: ReviewState? = nil, parent: UUID? = nil) throws {
         guard slip == e.period else { throw Fault.mismatch }
         guard confirmed else { throw Fault.unconfirmed }
         for (key,n) in actual {
             guard (key == .adjustments || n >= 0), abs(n) <= 999999999999,
                   n == n.rounded(key.hours ? 8 : e.job.digits) else { throw Fault.invalid }
         }
+        if let parent {
+            guard history.contains(where:{ $0.id == parent && $0.estimate.period == slip }) else { throw Fault.mismatch }
+        }
+        guard sources.keys.allSatisfy({ actual[$0] != nil }),
+              sources.values.allSatisfy({ (1...12).contains($0.page) && (0...1).contains($0.confidence ?? 1) }) else { throw Fault.invalid }
+        self.sources = sources.isEmpty ? nil : sources
+        self.parentID = parent
+        self.reviewState = state
         id = UUID()
         date = .now
         version = 1

@@ -17,7 +17,7 @@ struct Slips: View {
                     Text(e.job.money(e.totals[.gross])).font(.largeTitle.bold())
                     Trail(estimate:e)
                     Button(t("add_payslip")) {
-                        let used = store.book.history.contains { Calendar.current.isDate($0.date,equalTo:.now,toGranularity:.month) && $0.estimate.period != e.period }
+                        let used = !store.book.history.contains { $0.estimate.period == e.period } && store.book.history.contains { Calendar.current.isDate($0.date,equalTo:.now,toGranularity:.month) }
                         if used && !access.active { premium = true } else { edit = true }
                     }.disabled(e.trail.isEmpty && e.salary == nil).accessibilityIdentifier("compare")
                 }
@@ -32,6 +32,7 @@ struct Slips: View {
                         VStack(alignment:.leading) {
                             Text(item.estimate.period.range).font(.headline)
                             Text(t(item.status) + " · #\(item.revision)")
+                            if let state = item.reviewState { Text(t(state.rawValue)).font(.caption) }
                             Text(item.estimate.job.money(item.differences[.gross])).monospacedDigit()
                         }
                     }
@@ -75,101 +76,6 @@ struct Trail: View {
     }
 }
 
-struct Review: View {
-    @Environment(Store.self) var store
-    @Environment(\.dismiss) var dismiss
-    let estimate: Estimate
-    @State private var entries = [Field:String]()
-    @State private var notes = ""
-    @State private var confirmed = false
-    @State private var importing = false
-    @State private var scanning = false
-    @State private var busy = false
-    @State private var reading: Task<Void,Never>?
-    @State private var raw = ""
-    @State private var suggestions = Values()
-    @State private var problem = false
-    @State private var result: Snapshot?
-    var body: some View {
-        NavigationStack {
-            Form {
-                Section(estimate.job.name + " · " + estimate.job.currency) {
-                    Text(estimate.period.range)
-                    LabeledContent(t("estimated_gross"),value:estimate.job.money(estimate.totals[.gross]))
-                    Trail(estimate:estimate)
-                }
-                Section {
-                    Button(t("attach_document")) { importing = true }
-                    if VNDocumentCameraViewController.isSupported {
-                        Button("Scan") { scanning = true }.disabled(busy)
-                    }
-                    if busy { ProgressView() }
-                    if !raw.isEmpty {
-                        DisclosureGroup(t("attachment_preview")) { Text(raw).textSelection(.enabled) }
-                        ForEach(Field.allCases,id:\.self) { key in
-                            if let n = suggestions[key] {
-                                Button([t(key.rawValue),n.formatted()].joined(separator:" · ")) {
-                                    entries[key] = n.formatted(.number.grouping(.never).precision(.fractionLength(0...8)))
-                                    suggestions[key] = nil
-                                }
-                            }
-                        }
-                    }
-                } footer: { Text("Check the current period and currency. Tap a suggestion to copy it. The document is not saved.") }
-                Section {
-                    Text(t("blank_is_unknown"))
-                    ForEach(Field.allCases,id:\.self) { key in Input(key.rawValue,Binding(get:{entries[key] ?? ""},set:{entries[key] = $0})) }
-                    TextField(t("notes"),text:$notes,axis:.vertical)
-                    Toggle(t("confirm_payslip"),isOn:$confirmed).accessibilityIdentifier("confirm")
-                    Button(t("save_comparison"),action:save).disabled(!confirmed || busy).accessibilityIdentifier("saveComparison")
-                }
-            }.navigationTitle(t("payslip")).navigationBarTitleDisplayMode(.inline)
-            .toolbar { Button(t("close")) { dismiss() } }
-            .onChange(of:entries) { confirmed = false }
-            .fileImporter(isPresented:$importing,allowedContentTypes:[.pdf,.jpeg,.png,.heic]) { selection in
-                if case .success(let url) = selection { process { try Document.text(url) } }
-            }
-            .sheet(isPresented:$scanning) {
-                Scanner { data in
-                    scanning = false
-                    if let data { process { try Document.pages(data) } } else { problem = true }
-                }
-            }
-            .alert(t("error"),isPresented:$problem) { Button("OK") {} } message: { Text(t("invalid_input")) }
-            .sheet(item:$result,onDismiss:{ dismiss() }) { snap in NavigationStack { Evidence(item:snap).toolbar { Button(t("close")) { result = nil } } } }
-            .onDisappear { reading?.cancel() }
-        }
-    }
-    func process(_ read: @escaping @Sendable () throws -> String) {
-        reading?.cancel()
-        busy = true
-        raw = ""
-        suggestions = [:]
-        confirmed = false
-        reading = Task {
-            let task = Task.detached(priority:.userInitiated) { try read() }
-            do {
-                let text = try await withTaskCancellationHandler(operation:{ try await task.value },onCancel:{ task.cancel() })
-                guard !Task.isCancelled else { return }
-                raw = text
-                let labels = Dictionary(uniqueKeysWithValues:Field.allCases.map { ($0,t($0.rawValue)) })
-                suggestions = Reading.suggestions(text,labels:labels,locale:.current)
-            } catch { if !Task.isCancelled { problem = true } }
-            if !Task.isCancelled { busy = false }
-        }
-    }
-    func save() {
-        do {
-            var actual = Values()
-            for (k,v) in entries { actual[k] = try Decimal.input(v) }
-            guard !actual.isEmpty else { throw Fault.invalid }
-            let snapshot = try Snapshot(estimate,slip:estimate.period,actual:actual,confirmed:confirmed,notes:notes,history:store.book.history)
-            if store.save({ $0.history.append(snapshot) }) { result = snapshot }
-            else { problem = true }
-        } catch { problem = true }
-    }
-}
-
 struct Evidence: View {
     let item: Snapshot
     @Environment(Purchases.self) var access
@@ -194,6 +100,7 @@ struct Evidence: View {
                         Text(t(key.rawValue)).bold()
                         LabeledContent(t("expected"),value:key.display(item.estimate.totals[key],item.estimate.job))
                         LabeledContent(t("payslip"),value:key.display(item.actual[key],item.estimate.job))
+                        if let source = item.sources?[key] { SourceBadge(source:source) }
                         LabeledContent(t("difference"),value:key.display(item.differences[key],item.estimate.job))
                             .foregroundStyle(item.differences[key,default:0] == 0 ? Color.secondary : Color.orange)
                     }.monospacedDigit()
@@ -201,7 +108,11 @@ struct Evidence: View {
             }
             Section {
                 Trail(estimate:item.estimate)
+                if let state = item.reviewState { Label(t(state.rawValue),systemImage:state == .resolved ? "checkmark.seal" : "clock") }
                 Text(item.notes)
+                if let parent = item.parentID, let earlier = store.book.history.first(where:{ $0.id == parent }) {
+                    NavigationLink("#" + String(earlier.revision)) { Evidence(item:earlier) }
+                }
                 Text(item.date.formatted() + " · v\(item.version)")
                 Button(t("new_revision")) { revision = true }
                 ShareLink(item:item.report) { Text(t("comparison_report")) }
@@ -214,7 +125,8 @@ struct Evidence: View {
         }.navigationTitle(t("comparison_report")).navigationBarTitleDisplayMode(.inline)
         .onAppear { if enquiry.isEmpty { enquiry = item.draft } }
         .sheet(isPresented:$revision) {
-            if let estimate = try? Estimate(item.estimate.job,item.estimate.period,store.book.shifts,salary:store.book.salaries?.first { $0.period == item.estimate.period }) { Review(estimate:estimate) }
+            if let estimate = try? Estimate(item.estimate.job,item.estimate.period,store.book.shifts,salary:store.book.salaries?.first { $0.period == item.estimate.period }) { Review(estimate:estimate,original:item) } else { Text(t("invalid_input")) }
         }
     }
 }
+

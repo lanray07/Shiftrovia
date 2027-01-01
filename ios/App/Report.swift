@@ -14,6 +14,9 @@ extension Snapshot {
         for k in Field.allCases {
             result.append([t(k.rawValue)] + [estimate.totals,actual,differences].map { k.display($0[k],estimate.job) })
         }
+        if let residual { result.append([t("unexplained"),estimate.job.money(residual)]) }
+        if let state = reviewState { result.append([t(state.rawValue)]) }
+        if let parentID { result.append([t("new_revision"),parentID.uuidString]) }
         result.append([t("difference_direction")])
         result.append([t("review_guidance")])
         result += findings.map { [t($0)] }
@@ -22,6 +25,9 @@ extension Snapshot {
             let s = line.shift
             result.append([s.start.formatted(),s.end.formatted(),s.zone,t("unpaid_break"),"\(s.unpaid) min"])
             result.append([t("hourly_rate"),estimate.job.money(s.rate),t("overtime_minutes"),"\(s.extra) × \(s.factor)",t("fixed_shift_payment"),estimate.job.money(s.fixedPay)])
+            result.append([t("paid_break"),"\(s.paid) min",t("fixed_allowance"),estimate.job.money(s.fixed),t("hourly_allowance"),estimate.job.money(s.hourly),"\(line.eligibleMinutes ?? s.payable) min"])
+            if let threshold = s.threshold { result.append([t("threshold_minutes"),String(threshold)]) }
+            if let window = s.window { result.append([PremiumWindow.time(window.start),PremiumWindow.time(window.end),window.weekdays.sorted().map(String.init).joined(separator:",")]) }
             for k in [Field.regular_hours,.overtime_hours] + Field.parts { result.append([t(k.rawValue),k.display(line.values[k],estimate.job)]) }
         }
         result.append([notes])

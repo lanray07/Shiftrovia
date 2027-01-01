@@ -5,12 +5,14 @@ on:
   workflow_dispatch:
 permissions:
   contents: read
+env:
+  DEVELOPER_DIR: /Applications/Xcode_26.3.app/Contents/Developer
 concurrency:
   group: ios-devices-${{ github.ref }}
   cancel-in-progress: true
 jobs:
   payroll:
-    runs-on: macos-26
+    runs-on: macos-15
     steps:
       - uses: actions/checkout@v4
         with:
@@ -26,8 +28,8 @@ jobs:
           name: payroll
           path: ios/payroll.log
   verify:
-    runs-on: macos-26
-    timeout-minutes: 30
+    runs-on: macos-15
+    timeout-minutes: 35
     strategy:
       fail-fast: false
       matrix:
@@ -62,14 +64,14 @@ jobs:
             ios/Project.zip
             ios/simulator.log
       - name: Start simulator
-        timeout-minutes: 8
+        timeout-minutes: 10
         run: |
           set -eo pipefail
           id=$(python3 Scripts/device.py "$FAMILY")
           echo "UDID=$id" >> "$GITHUB_ENV"
           xcrun simctl bootstatus "$id" -b 2>&1 | tee boot.log
       - name: Capture real interface
-        timeout-minutes: 6
+        timeout-minutes: 8
         run: |
           set -eo pipefail
           xcrun simctl install "$UDID" build/Build/Products/Debug-iphonesimulator/Shiftrovia.app
@@ -83,7 +85,7 @@ jobs:
             ios/*.log
       - name: Test payroll journey
         if: always() && env.UDID != ''
-        timeout-minutes: 9
+        timeout-minutes: 12
         run: |
           set -eo pipefail
           xcodebuild -scheme Shiftrovia -destination "platform=iOS Simulator,id=$UDID" -derivedDataPath build -resultBundlePath "$FAMILY.xcresult" -parallel-testing-enabled NO -test-timeouts-enabled YES -default-test-execution-time-allowance 110 test 2>&1 | tee "$FAMILY.log"
