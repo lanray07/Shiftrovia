@@ -1,5 +1,23 @@
 import XCTest
 final class Journey: XCTestCase {
+    private func confirmAndSave(_ app:XCUIApplication) {
+        let save = app.buttons["saveComparison"]
+        let confirm = app.buttons["confirm"].firstMatch
+        // Scroll the review form before tapping. Avoid the keyboard and partly visible rows.
+        for _ in 0..<7 {
+            if save.exists && save.isHittable && confirm.exists && confirm.isHittable { break }
+            app.swipeUp(velocity:.slow)
+        }
+        XCTAssertTrue(save.waitForExistence(timeout:10))
+        XCTAssertFalse(save.isEnabled)
+        XCTAssertTrue(confirm.isHittable)
+        confirm.tap()
+        let enabled = NSPredicate(format:"isEnabled == true")
+        let ready = XCTNSPredicateExpectation(predicate:enabled,object:save)
+        XCTAssertEqual(XCTWaiter.wait(for:[ready],timeout:12),.completed)
+        XCTAssertTrue(save.isEnabled)
+        save.tap()
+    }
     func testDifference() {
         continueAfterFailure = false
         let app = XCUIApplication()
@@ -18,22 +36,9 @@ final class Journey: XCTestCase {
             app.swipeUp()
         }
         gross.tap()
-        gross.typeText("1790")
+        gross.typeText("1790\n")
         XCTAssertEqual(gross.value as? String,"1790")
-        let toggle = app.buttons["confirm"].firstMatch
-        for _ in 0..<4 {
-            if toggle.isHittable { break }
-            app.swipeUp()
-        }
-        XCTAssertTrue(toggle.waitForExistence(timeout:10))
-        toggle.tap()
-        let save = app.buttons["saveComparison"]
-        for _ in 0..<4 {
-            if save.exists && save.isHittable { break }
-            app.swipeUp(velocity:.slow)
-        }
-        XCTAssertTrue(save.isEnabled)
-        save.tap()
+        confirmAndSave(app)
         let delta = app.staticTexts["grossDelta"]
         XCTAssertTrue(delta.waitForExistence(timeout:8))
         XCTAssertTrue(delta.label.contains("60.00"),delta.label)
@@ -62,17 +67,7 @@ final class Journey: XCTestCase {
             app.swipeUp(velocity:.slow)
         }
         XCTAssertEqual(gross.value as? String,"1790")
-        let save = app.buttons["saveComparison"]
-        for _ in 0..<4 {
-            if save.isHittable { break }
-            app.swipeUp(velocity:.slow)
-        }
-        XCTAssertFalse(save.isEnabled)
-        let toggle = app.buttons["confirm"].firstMatch
-        XCTAssertTrue(toggle.waitForExistence(timeout:10))
-        toggle.tap()
-        XCTAssertTrue(save.isEnabled)
-        save.tap()
+        confirmAndSave(app)
         let delta = app.staticTexts["grossDelta"]
         XCTAssertTrue(delta.waitForExistence(timeout:12))
         XCTAssertTrue(delta.label.contains("60.00"))

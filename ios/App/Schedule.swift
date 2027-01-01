@@ -149,13 +149,25 @@ struct ShiftEditor: View {
         NavigationStack {
             Form {
                 Section {
-                    VStack(alignment:.leading) {
-                        Text(t("start_time")).font(.caption).foregroundStyle(.secondary)
-                        DatePicker(t("start_time"),selection:$shift.start).labelsHidden()
+                    NavigationLink {
+                        ScrollView {
+                            DatePicker(t("start_time"),selection:$shift.start).datePickerStyle(.graphical).padding()
+                        }.navigationTitle(t("start_time"))
+                    } label: {
+                        LabeledContent(t("start_time")) {
+                            Text(shift.start,format:.dateTime.day().month().year().hour().minute())
+                                .fixedSize(horizontal:false,vertical:true)
+                        }
                     }
-                    VStack(alignment:.leading) {
-                        Text(t("end_time")).font(.caption).foregroundStyle(.secondary)
-                        DatePicker(t("end_time"),selection:$shift.end).labelsHidden()
+                    NavigationLink {
+                        ScrollView {
+                            DatePicker(t("end_time"),selection:$shift.end).datePickerStyle(.graphical).padding()
+                        }.navigationTitle(t("end_time"))
+                    } label: {
+                        LabeledContent(t("end_time")) {
+                            Text(shift.end,format:.dateTime.day().month().year().hour().minute())
+                                .fixedSize(horizontal:false,vertical:true)
+                        }
                     }
                     Toggle(t("completed"),isOn:$shift.completed)
                     TextField(t("notes"),text:$shift.notes)

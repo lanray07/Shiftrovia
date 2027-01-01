@@ -37,7 +37,7 @@ The simulator-only Debug argument -fictionalPayroll opens a separate temporary f
 
 ## Localised QA images
 
-The simulator-only Debug capture route selects screens in a single launch per locale. The standard checks capture en-GB. A commit containing [locale-qa] also requests all other preview languages after verification. These jobs run on dedicated simulators with fictional data. A PNG and a hash are evidence of a capture, not linguistic sign-off.
+The simulator-only Debug capture route selects screens in a single launch per locale. The standard checks capture en-GB. A commit containing [locale-qa] also requests all other preview languages after the Swift package checks. These jobs run on dedicated simulators with fictional data. A PNG and a hash are evidence of a capture, not linguistic sign-off.
 
 To produce editable local marketing drafts, install Python Playwright with Chromium and run `python3 Studio/render.py captures posters --channel ""` from ios. For an installed Microsoft Edge browser omit the channel argument. Input folders must contain the original manifest and eight PNG files each. Keep the source captures alongside the exported compositions. Review every image for translation quality, OS overlays, clipping, readability, local currency and accurate feature claims before use. The fictional employer is UK-based across locales.
 
