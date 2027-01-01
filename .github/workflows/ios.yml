@@ -99,6 +99,21 @@ jobs:
             ios/Project.zip
             ios/*.xcresult
             ios/captures/
+  device-release:
+    runs-on: macos-15
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: ios
+      - name: Compile and inspect unsigned iOS Release
+        working-directory: ios
+        run: |
+          set -eo pipefail
+          command -v xcodegen || HOMEBREW_NO_AUTO_UPDATE=1 brew install xcodegen
+          xcodegen generate
+          xcodebuild -quiet -configuration Release -scheme Shiftrovia -destination 'generic/platform=iOS' -derivedDataPath build CODE_SIGNING_ALLOWED=NO build
+          python3 Scripts/check_release.py build/Build/Products/Release-iphoneos/Shiftrovia.app
   localized:
     needs: payroll
     if: contains(github.event.head_commit.message, '[locale-qa]')

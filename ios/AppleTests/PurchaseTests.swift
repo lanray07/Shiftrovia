@@ -22,6 +22,11 @@ final class PurchaseTests: XCTestCase {
         let reopened = Purchases()
         await reopened.refresh()
         XCTAssertTrue(reopened.active)
+        let restored = Purchases()
+        await restored.buy(restore:true)
+        XCTAssertTrue(restored.active)
+        XCTAssertTrue(restored.notice.isEmpty)
+        XCTAssertFalse(restored.processing)
         let purchase = try XCTUnwrap(session.allTransactions().first)
         try session.refundTransaction(identifier:purchase.identifier)
         for _ in 0..<20 {
@@ -30,6 +35,24 @@ final class PurchaseTests: XCTestCase {
             try await Task.sleep(for:.milliseconds(200))
         }
         XCTAssertFalse(reopened.active)
+    }
+    @MainActor func testPendingDoesNotUnlock() async throws {
+        let session = try SKTestSession(configurationFileNamed:"Shiftrovia")
+        session.resetToDefaultState()
+        session.clearTransactions()
+        defer { session.resetToDefaultState(); session.clearTransactions() }
+        session.disableDialogs = true
+        session.askToBuyEnabled = true
+        let access = Purchases()
+        await access.load()
+        await access.buy(restore:false)
+        XCTAssertFalse(access.active)
+        XCTAssertEqual(access.notice,t("pending_payment"))
+        XCTAssertFalse(access.processing)
+        let pending = try XCTUnwrap(session.allTransactions().first)
+        try session.declineAskToBuyTransaction(identifier:pending.identifier)
+        await access.refresh()
+        XCTAssertFalse(access.active)
     }
     #endif
 }
