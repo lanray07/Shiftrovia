@@ -30,10 +30,16 @@ import AppIntents
             }
         }
     }
+    private var loadID = UUID()
     func load() async {
+        // A foreground refresh may overlap a lookup from the former storefront.
+        let request = UUID()
+        loadID = request
+        product = nil
         loading = true
-        defer { loading = false }
         let products = try? await Product.products(for:[sku])
+        guard loadID == request else { return }
+        loading = false
         product = products?.first { $0.id == sku && $0.type == .nonConsumable }
     }
     func buy(restore:Bool) async {
@@ -62,6 +68,7 @@ import AppIntents
     }
 }
 struct Paywall: View {
+    @Environment(\.scenePhase) private var phase
     @Environment(Purchases.self) var access
     @Environment(\.dismiss) var dismiss
     var body: some View {
@@ -84,7 +91,12 @@ struct Paywall: View {
                     Text(access.notice)
                         .onAppear { UIAccessibility.post(notification: .announcement, argument: access.notice) }
                 }
-            }.disabled(access.processing).toolbar { Button(t("close")) { dismiss() } }.task { await access.load() }
+            }.disabled(access.processing).toolbar { Button(t("close")) { dismiss() } }
+            .task(id:phase) {
+                guard phase == .active else { return }
+                await access.load()
+                await access.refresh()
+            }
         }
     }
 }

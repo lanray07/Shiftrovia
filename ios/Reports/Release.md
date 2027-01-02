@@ -1,6 +1,10 @@
 # Release readiness • development only
 
-**BLOCKED** for release. Do not submit. No signed device archive, IPA, TestFlight build, production transactions or store submission. The Git branch is the development deliverable. Select the matching commit in Actions for evidence. The device-release job checks an unsigned Release build, the app and widget identifiers, privacy files and absence of the test store. It does not sign or upload a build.
+**BLOCKED** for release. Do not submit. A development-signed IPA (Build 2, commit 739e9c4) was upgraded in place on the registered iPad. No distribution build, TestFlight upload or store submission.
+
+The iPad resolved the lifetime Premium product at $9.99 before tester sign-in, with no transaction. This does not verify UK pricing or a sandbox purchase. The synthetic image PDF passed Vision OCR and comparison, including the £60 gross discrepancy and year-to-date exclusion. Command labels resolved and local speech and synthesis were available. Live microphone, playback and document camera use remain unverified. The setup audit reported 11 Dynamic Type findings and no issues across the other six checks. Commit 97b58e8 passed heading growth and field reachability tests on both simulators. Repeat the audit on updated hardware before closing the findings.
+
+The Git branch is the development deliverable. Select the matching commit in Actions for evidence. The device-release job checks an unsigned Release build, the app and widget identifiers, privacy files and absence of the test store. It does not sign or upload a build.
 
 ## Evidence and product boundaries
 

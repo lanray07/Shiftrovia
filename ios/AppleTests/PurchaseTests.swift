@@ -6,6 +6,32 @@ import XCTest
 
 final class PurchaseTests: XCTestCase {
     #if targetEnvironment(simulator)
+    @MainActor func testPendingPremiumRequiresApproval() async throws {
+        let session = try SKTestSession(configurationFileNamed:"Shiftrovia")
+        session.resetToDefaultState()
+        session.clearTransactions()
+        defer { session.clearTransactions(); session.resetToDefaultState() }
+        session.disableDialogs = true
+        session.askToBuyEnabled = true
+        let access = Purchases()
+        await access.load()
+        XCTAssertNotNil(access.product)
+        await access.buy(restore:false)
+        XCTAssertEqual(access.notice,t("pending_payment"))
+        XCTAssertFalse(access.processing)
+        await access.refresh()
+        XCTAssertFalse(access.active)
+        let pending = try XCTUnwrap(session.allTransactions().first)
+        try session.approveAskToBuyTransaction(identifier:pending.identifier)
+        for _ in 0..<30 {
+            await access.refresh()
+            if access.active { break }
+            try await Task.sleep(for:.milliseconds(200))
+        }
+        XCTAssertTrue(access.active)
+        XCTAssertTrue(access.notice.isEmpty)
+    }
+
     @MainActor func testLocalPremiumLifecycle() async throws {
         let session = try SKTestSession(configurationFileNamed:"Shiftrovia")
         session.resetToDefaultState()
