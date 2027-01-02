@@ -73,6 +73,7 @@ def build(tmp, keychain, installed):
     specfile.write_text(spec)
     run("Generate", "xcodegen", "generate", "--spec", specfile)
     run("Compile", "xcodebuild", "-quiet", "-scheme", "Shiftrovia", "-configuration", "Release",
+        "CURRENT_PROJECT_VERSION=2", "SWIFT_ACTIVE_COMPILATION_CONDITIONS=$(inherited) SHIFTROVIA_DEVICE_CHECKS",
         "-destination", "generic/platform=iOS", "-derivedDataPath", tmp/"build", "build")
     app = tmp/"build/Build/Products/Release-iphoneos/Shiftrovia.app"
     widget = app/"PlugIns/ShiftroviaWidgets.appex"

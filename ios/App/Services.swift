@@ -67,7 +67,7 @@ struct Paywall: View {
     var body: some View {
         NavigationStack {
             List {
-                Text("Shiftrovia Premium").font(.title.bold())
+                Text("Shiftrovia Premium").font(.title.bold()).accessibilityAddTraits(.isHeader)
                 Text(t("free_scope"))
                 Text(t("premium_scope"))
                 if access.active { Text(t("premium_active")) }
@@ -82,6 +82,7 @@ struct Paywall: View {
                 if access.processing { ProgressView() }
                 if !access.notice.isEmpty {
                     Text(access.notice)
+                        .onAppear { UIAccessibility.post(notification: .announcement, argument: access.notice) }
                 }
             }.disabled(access.processing).toolbar { Button(t("close")) { dismiss() } }.task { await access.load() }
         }

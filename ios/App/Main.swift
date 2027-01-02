@@ -41,6 +41,9 @@ import AppIntents
                 if phase == .background { store.background() }
                 if phase == .active { store.tab = Route.pending ?? store.tab; Route.pending = nil }
             }
+            #if SHIFTROVIA_DEVICE_CHECKS && !targetEnvironment(simulator)
+            .task(id: phase) { if phase == .active { await DeviceChecks.run() } }
+            #endif
             .task { await access.listen() }
             .alert(t("error"),isPresented:Binding(get:{store.message != nil},set:{_ in store.message = nil})) {} message: { Text(store.message ?? "") }
         }
