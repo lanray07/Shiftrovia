@@ -1,0 +1,43 @@
+name: Encrypted development build
+on:
+  push:
+    branches: [ios/native-shiftrovia]
+    paths: ['.github/workflows/ipad-development.yml', 'ios/Scripts/ipad_build.py']
+permissions:
+  contents: read
+jobs:
+  ipad:
+    if: github.repository == 'lanray07/Shiftrovia' && github.actor == 'lanray07' && contains(github.event.head_commit.message, '[ipad-development]')
+    environment: shiftrovia-ipad-dev-2027
+    runs-on: macos-15
+    timeout-minutes: 22
+    defaults:
+      run:
+        working-directory: ios
+    env:
+      DEVELOPER_DIR: /Applications/Xcode_26.3.app/Contents/Developer
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          sparse-checkout: ios
+          persist-credentials: false
+      - name: Prepare Xcode tools
+        run: |
+          command -v xcodegen || HOMEBREW_NO_AUTO_UPDATE=1 brew install xcodegen
+          test -x /opt/homebrew/opt/openssl@3/bin/openssl
+          python3 -B Scripts/test_signing.py
+      - name: Build and encrypt a single-device development IPA
+        env:
+          BUILD_HOST: ${{ runner.environment }}
+          DEV_P12: ${{ secrets.DEV_P12 }}
+          P12_PASSWORD: ${{ secrets.P12_PASSWORD }}
+          APP_PROFILE: ${{ secrets.APP_PROFILE }}
+          WIDGET_PROFILE: ${{ secrets.WIDGET_PROFILE }}
+          IPA_RECEIVER: ${{ secrets.IPA_RECEIVER }}
+        run: python3 -B Scripts/ipad_build.py
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: ipad-encrypted
+          path: ios/Shiftrovia.ipa.cms
+          if-no-files-found: error
+          retention-days: 1
