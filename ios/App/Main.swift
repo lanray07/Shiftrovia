@@ -76,6 +76,7 @@ struct Language: View {
 struct Employer: View {
     @Environment(Store.self) var store
     @Environment(\.dismiss) var dismiss
+    @Environment(\.dynamicTypeSize) private var typeSize
     @State private var name = ""
     @State private var currency = Locale.current.currency?.identifier ?? "GBP"
     @State private var rate = ""
@@ -84,15 +85,20 @@ struct Employer: View {
         Form {
             if store.job == nil {
                 Section {
-                    Image("workers").resizable().scaledToFit().frame(maxHeight:210).accessibilityHidden(true)
+                    if !typeSize.isAccessibilitySize {
+                        Image("workers").resizable().scaledToFit().frame(maxHeight:210).accessibilityHidden(true)
+                    }
                     Text(t("welcome")).font(.title2.bold())
-                    Text(t("tagline"))
-                    Text(t("local_first"))
+                        .fixedSize(horizontal:false,vertical:true)
+                        .accessibilityAddTraits(.isHeader).accessibilityIdentifier("setupWelcome")
+                    Text(t("tagline")).fixedSize(horizontal:false,vertical:true)
+                    Text(t("local_first")).fixedSize(horizontal:false,vertical:true)
                     Language()
                 }
             }
             Section(t("add_employer")) {
-                TextField(t("employer_name"),text:$name).accessibilityIdentifier("employerName")
+                TextField(t("employer_name"),text:$name)
+                    .accessibilityLabel(Text(t("employer_name"))).accessibilityIdentifier("employerName")
                 Picker(t("currency"),selection:$currency) {
                     ForEach(Locale.commonISOCurrencyCodes.sorted(),id:\.self) { Text($0).tag($0) }
                 }

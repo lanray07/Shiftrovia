@@ -107,6 +107,36 @@ final class Journey: XCTestCase {
         XCTAssertTrue(answer.label.hasPrefix("Show my next shift · "),answer.label)
         XCTAssertEqual(app.alerts.count,0)
     }
+    func testSetupScalesWithDynamicType() {
+        continueAfterFailure = false
+        let app = XCUIApplication()
+        let args = ["-fictionalPayroll", "-emptySetup", "-language", "en-GB",
+                    "-UIPreferredContentSizeCategoryName"]
+        let heading = app.staticTexts["setupWelcome"]
+        app.launchArguments = args + ["UICTContentSizeCategoryL"]
+        app.launch()
+        XCTAssertTrue(heading.waitForExistence(timeout:25))
+        let standard = heading.frame.height
+        XCTAssertGreaterThan(standard, 0)
+        app.terminate()
+        app.launchArguments = args + ["UICTContentSizeCategoryAccessibilityL"]
+        app.launch()
+        XCTAssertTrue(heading.waitForExistence(timeout:25))
+        XCTAssertGreaterThan(heading.frame.height, standard)
+        for field in ["employerName", "hourly_rate"] {
+            let input = app.textFields[field]
+            for _ in 0..<6 {
+                if input.exists && input.isHittable { break }
+                app.swipeUp(velocity:.slow)
+            }
+            XCTAssertTrue(input.isHittable)
+            XCTAssertFalse(input.label.isEmpty)
+        }
+        let save = app.buttons["saveEmployer"]
+        if !save.exists { app.swipeUp(velocity:.slow) }
+        XCTAssertTrue(save.exists)
+        XCTAssertFalse(save.isEnabled)
+    }
     func testLaunch() {
         let app = XCUIApplication()
         app.launchArguments = ["-reduceMotionForUITests","-AppleLanguages","(en-GB)","-AppleLocale","en_GB","-language","en-GB"]

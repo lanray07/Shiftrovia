@@ -47,7 +47,12 @@ struct Book: Codable {
         do {
             try FileManager.default.createDirectory(at:URL.applicationSupportDirectory,withIntermediateDirectories:true)
             #if DEBUG && targetEnvironment(simulator)
-            if fixture { ready = true; gate = AccessGate(enabled: false); seed(); return }
+            if fixture {
+                ready = true
+                gate = AccessGate(enabled: false)
+                if !ProcessInfo.processInfo.arguments.contains("-emptySetup") { seed() }
+                return
+            }
             #endif
             if FileManager.default.fileExists(atPath:file.path) {
                 book = try JSONDecoder().decode(Book.self,from:Data(contentsOf:file))
