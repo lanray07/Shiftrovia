@@ -9,7 +9,7 @@ jobs:
   ipad:
     if: github.repository == 'lanray07/Shiftrovia' && github.actor == 'lanray07' && contains(github.event.head_commit.message, '[ipad-development]')
     environment: shiftrovia-ipad-dev-2027
-    runs-on: macos-15
+    runs-on: macos-15-intel
     timeout-minutes: 22
     defaults:
       run:
@@ -24,7 +24,8 @@ jobs:
       - name: Prepare Xcode tools
         run: |
           command -v xcodegen || HOMEBREW_NO_AUTO_UPDATE=1 brew install xcodegen
-          test -x /opt/homebrew/opt/openssl@3/bin/openssl
+          test -x "$(brew --prefix openssl@3)/bin/openssl"
+          echo "CMS_OPENSSL=$(brew --prefix openssl@3)/bin/openssl" >> "$GITHUB_ENV"
           python3 -B Scripts/test_signing.py
       - name: Build and encrypt a single-device development IPA
         env:

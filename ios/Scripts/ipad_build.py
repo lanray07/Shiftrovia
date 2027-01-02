@@ -77,7 +77,7 @@ def build(tmp, keychain, installed):
     (tmp/"Payload").mkdir()
     shutil.move(app, tmp/"Payload"/app.name)
     run("Package", "ditto", "-c", "-k", "--norsrc", "--keepParent", tmp/"Payload", tmp/"app.ipa")
-    run("Encrypt", "/opt/homebrew/opt/openssl@3/bin/openssl", "cms", "-encrypt", "-binary",
+    run("Encrypt", os.environ["CMS_OPENSSL"], "cms", "-encrypt", "-binary",
         "-aes-256-gcm", "-in", tmp/"app.ipa", "-outform", "DER", "-out", "Shiftrovia.ipa.cms",
         tmp/"IPA_RECEIVER")
 
