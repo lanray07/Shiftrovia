@@ -17,6 +17,11 @@ def run(label, *args):
     result = subprocess.run(args, stdout=subprocess.PIPE, stderr=subprocess.STDOUT)
     if result.returncode:
         # Keep keychain output, profile data and device identifiers out of public logs.
+        if label == "Import identity":
+            for reason in ["MAC verification failed", "unknown format", "Unable to decode",
+                           "User interaction is not allowed", "already exists", "could not be found"]:
+                if reason.lower() in result.stdout.decode(errors="replace").lower():
+                    print(reason)
         if label == "Compile":
             for line in result.stdout.decode(errors="replace").splitlines():
                 if "error:" in line:
@@ -37,7 +42,9 @@ def build(tmp, keychain, installed):
     unlock = secrets.token_hex(32)
     run("Temporary keychain", "security", "create-keychain", "-p", unlock, keychain)
     run("Unlock", "security", "unlock-keychain", "-p", unlock, keychain)
-    run("Import identity", "security", "import", tmp/"DEV_P12", "-P", password,
+    p12 = tmp/"development.p12"
+    (tmp/"DEV_P12").rename(p12)
+    run("Import identity", "security", "import", p12, "-f", "pkcs12", "-P", password,
         "-k", keychain, "-T", "/usr/bin/codesign")
     run("Signing access", "security", "set-key-partition-list", "-S", "apple-tool:,apple:,codesign:",
         "-s", "-k", unlock, keychain)
